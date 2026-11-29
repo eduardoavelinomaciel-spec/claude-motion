@@ -1,0 +1,6 @@
+{
+  "fps": 24,
+  "duration": 20,
+  "shots": [ { "id": 1, "start": 0.0, "end": 20.0, "name": "cartão final: inscrever-se, curtir, comentar" } ],
+  "beats": { "title": 0.4, "sub": 1.6, "subClick": 2.6, "like": 3.6, "likeClick": 4.4, "com": 5.2, "comClick": 6.0, "slots": 1.0 }
+}

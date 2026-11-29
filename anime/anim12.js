@@ -310,9 +310,9 @@ const DOOR = layer((g) => {
 // ================= Scene 12 "Companheiro" =================
 const GOLD = (g, a = 0.35) => { g.save(); g.globalCompositeOperation = 'soft-light'; g.fillStyle = `rgba(255,150,60,${a})`; g.fillRect(0, 0, W, H); g.restore(); };
 function collar(g, tagSwing = 0, text = true) { // drawn in dog-canvas coords (dogSit, facing right)
-  g.lineCap = 'round'; g.strokeStyle = '#a01e24'; g.lineWidth = 30; g.beginPath(); g.moveTo(352, 318); g.quadraticCurveTo(410, 382, 482, 344); g.stroke(); g.strokeStyle = '#d8343c'; g.lineWidth = 18; g.stroke();
-  g.fillStyle = '#e8c35a'; g.fillRect(400, 356, 14, 14);
-  g.save(); g.translate(430, 372); g.rotate(tagSwing); g.strokeStyle = '#c8a040'; g.lineWidth = 4; g.beginPath(); g.moveTo(0, 0); g.lineTo(0, 18); g.stroke(); E(g, 0, 40, 44, 26, 0, '#e8c35a'); E(g, -14, 32, 14, 7, -0.3, '#fff2b0'); g.strokeStyle = '#b8902a'; g.lineWidth = 3; g.beginPath(); g.ellipse(0, 40, 40, 22, 0, 0, 7); g.stroke(); g.restore();
+  g.lineCap = 'round'; g.strokeStyle = '#a01e24'; g.lineWidth = 30; g.beginPath(); g.moveTo(330, 352); g.quadraticCurveTo(396, 428, 466, 396); g.stroke(); g.strokeStyle = '#d8343c'; g.lineWidth = 18; g.stroke();
+  g.fillStyle = '#e8c35a'; g.fillRect(372, 394, 14, 14);
+  g.save(); g.translate(412, 410); g.rotate(tagSwing); g.strokeStyle = '#c8a040'; g.lineWidth = 4; g.beginPath(); g.moveTo(0, 0); g.lineTo(0, 18); g.stroke(); E(g, 0, 40, 44, 26, 0, '#e8c35a'); E(g, -14, 32, 14, 7, -0.3, '#fff2b0'); g.strokeStyle = '#b8902a'; g.lineWidth = 3; g.beginPath(); g.ellipse(0, 40, 40, 22, 0, 0, 7); g.stroke(); g.restore();
 }
 const DOGC = (() => { const [c, g] = off(700, 760); g.drawImage(dogSit(0), 0, 0); collar(g); return Object.assign(c, { anchor: [330, 720], tail: [110, 550] }); })();
 const DOGCB = (() => { const [c, g] = off(700, 760); g.drawImage(dogSit(1), 0, 0); collar(g); return Object.assign(c, { anchor: [330, 720], tail: [110, 550] }); })();
@@ -340,7 +340,7 @@ function shot2(t, lt) {
   const bg = ctx.createRadialGradient(960, 540, 100, 960, 540, 1200); bg.addColorStop(0, '#ffd8a0'); bg.addColorStop(1, '#c87a40'); ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
   const swing = (t > B.click ? Math.sin((t - B.click) * 9) * 0.5 * Math.exp(-(t - B.click) * 1.3) : 0);
   const [c, g] = off(700, 760); g.drawImage(DOGP, 0, 0); if (t > B.click - 0.6) collar(g, swing); 
-  const s = 3.4; ctx.save(); ctx.translate(960, 560); ctx.scale(-s, s); ctx.translate(-430, -400); ctx.drawImage(c, 0, 0); ctx.restore();
+  const s = 3.4; ctx.save(); ctx.translate(960, 560); ctx.scale(-s, s); ctx.translate(-420, -405); ctx.drawImage(c, 0, 0); ctx.restore();
   // engraved name on the tag (the tag sits at dog-canvas 430,412 → screen centre)
   if (t > B.tag - 0.2) { ctx.save(); ctx.translate(960, 560); ctx.scale(-s, s); ctx.translate(-430, -372); ctx.rotate(swing); ctx.translate(0, 40); ctx.scale(-1 / s * 3.4, 1 / s * 3.4); ctx.restore(); }
   // the buckle closing: two hands meet at the collar before the click
@@ -393,7 +393,7 @@ function render(t) {
   if (s.id !== 5) pixelate(ctx, 4, 12);
   if (s.id === 1) speech(ctx, (t - B.nome) / 0.35, 760, 170, 860, 360, ['VOCÊ PRECISA DE UM', 'NOME DE VERDADE.'], 58);
   if (s.id === 2) { sfx(ctx, 'CLICK', 1420, 300, 72, -0.1, (t - B.click) / 0.15, ['#ffffff', '#ffd890'], '#8a5a2a');
-    const k = (t - B.tag) / 0.4; if (k > 0) { ctx.save(); ctx.globalAlpha = clamp(k); ctx.translate(960, 560 + (372 - 400) * 3.4); ctx.rotate(-swing); ctx.translate(0, 40 * 3.4); ctx.font = '50px Bangers'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = '#6a4a10'; ctx.fillText('CASTANHA', 0, -8); ctx.font = '24px Bangers'; ctx.fillText('COMPANHEIRA', 0, 26); ctx.restore(); } }
+    const k = (t - B.tag) / 0.4; if (k > 0) { ctx.save(); ctx.globalAlpha = clamp(k); ctx.translate(960 + (420 - 412) * 3.4, 560 + (410 - 405) * 3.4); ctx.rotate(-swing); ctx.translate(0, 40 * 3.4); ctx.font = '50px Bangers'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = '#6a4a10'; ctx.fillText('CASTANHA', 0, -8); ctx.font = '24px Bangers'; ctx.fillText('COMPANHEIRA', 0, 26); ctx.restore(); } }
   if (s.id === 3) { speech(ctx, (t - B.soube) / 0.4, 1380, 220, 1100, 420, ['EU SEMPRE SOUBE.'], 64, true);
   }
   if (s.id === 4) captionAt(ctx, t, B.cap, 70, 70, 'O QUE NOS SALVA CHEGA DE GRAÇA.');
