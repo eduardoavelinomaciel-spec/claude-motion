@@ -1,0 +1,15 @@
+{
+  "note": "Retention cuts of the vertical Shorts. cold = [src start, seconds] cold open shown first; keep = scene ranges played after it; like = top text swapped in at likeAt (0-1 of the main part) for 3 s; cta = end card over the last 4 s (append: true adds 4 s held on the last frame instead). Framing comes from shorts.json.",
+  "shorts": [
+    { "id": "s8", "n": 8, "cold": [24.0, 1.6], "keep": [[0, 2.0], [4.5, 29.5]], "likeAt": 0.45,
+      "like": ["CURTE SE VOCÊ TÁ", "TORCENDO POR ELA"], "q": "O QUE ELA VAI FAZER?", "next": ["PARTE 9", "AMANHÃ ÀS 19H"] },
+    { "id": "s9", "n": 9, "cold": [8.0, 1.4], "keep": [[0, 20]], "likeAt": 0.55,
+      "like": ["CURTE SE ELA", "É UMA HEROÍNA"], "q": "VOCÊ ESPERAVA ESSE SALTO?", "next": ["PARTE 10", "AMANHÃ ÀS 19H"] },
+    { "id": "s10", "n": 10, "cold": [19.0, 1.8], "keep": [[0, 30]], "likeAt": 0.4,
+      "like": ["CURTE SE ISSO", "TE EMOCIONOU"], "q": "SEU BICHO TE ESCOLHEU?", "next": ["PARTE 11", "AMANHÃ ÀS 19H"] },
+    { "id": "s11", "n": 11, "cold": [18.8, 1.5], "keep": [[0, 30]], "likeAt": 0.45,
+      "like": ["CURTE SE VOCÊ", "APOIA A ADOÇÃO"], "q": "SEU BICHO É ADOTADO?", "next": ["PARTE 12 · FINAL", "AMANHÃ ÀS 19H"] },
+    { "id": "s12", "n": 12, "cold": [8.6, 1.4], "keep": [[0, 32]], "likeAt": 0.4, "append": true,
+      "like": ["CURTE SE VOCÊ", "SE EMOCIONOU"], "q": "QUEM JÁ TE SALVOU?", "next": ["HISTÓRIA COMPLETA", "NO CANAL"] }
+  ]
+}
