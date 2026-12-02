@@ -5,28 +5,23 @@ export const FPS = TL.fps;
 export const W = 1080;
 export const H = 1920;
 
-// Cara de Rica Skincare, identidade v2 ("ateliê"): marfim, rosé empoeirado e sálvia,
-// com dourado champanhe em fios finos e vinho profundo nos textos.
+// Cara de Rica Skincare: rosé, creme e verde-sálvia, com dourado champanhe e vinho suave nos textos.
 export const P = {
-  cream: '#F8F3EC',
-  creamDeep: '#EFE5DA',
-  blush: '#EED9D2',
-  rose: '#D8AAA1',
-  roseDeep: '#AE6F6A',
-  sage: '#A9B7A0',
-  sageDeep: '#55704F',
-  gold: '#B8975A',
-  goldLight: '#D8C39B',
-  goldDeep: '#8C6E3C',
-  wine: '#5A2131',
-  wineDim: 'rgba(90,33,49,0.55)',
-  white: '#FDFAF6',
+  cream: '#F7F0E8',
+  creamDeep: '#EFE2D4',
+  blush: '#F4DCD6',
+  rose: '#E7B3AC',
+  roseDeep: '#C9827E',
+  sage: '#A9BBA0',
+  sageDeep: '#5F7B5A',
+  gold: '#C6A46A',
+  goldDeep: '#9C7C45',
+  wine: '#7A3446',
+  wineDim: 'rgba(122,52,70,0.42)',
+  white: '#FFFDFA',
 };
 
 export const F = {
-  serif: '"Cormorant Garamond", Georgia, serif',
+  serif: '"Instrument Serif", Georgia, serif',
   sans: '"Inter Variable", Inter, system-ui, sans-serif',
 };
-
-/** Peso padrão do serifado de display. */
-export const SERIF_WEIGHT = 500;
