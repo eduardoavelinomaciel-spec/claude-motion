@@ -1,6 +1,6 @@
 import React from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
-import {easeOut, lerp, prog, sp} from '../lib';
+import {easeOut, prog, sp} from '../lib';
 import {Grain, Mask} from '../components/primitives';
 import {useFonts} from '../components/useFonts';
 import {Backdrop, Label} from './brand';
@@ -163,7 +163,6 @@ const Story3: React.FC<{t: number}> = ({t}) => {
   const tl = s3;
   const frame = Math.round(t * FPS);
   const items = ['Rotina personalizada', 'Vídeos explicativos', 'Lista de produtos'];
-  const price = sp(frame, tl.price, {damping: 9, stiffness: 210, mass: 0.75});
   return (
     <>
       <Header t={t} n={3} tl={tl} title={['Como ter a', <span key="a"><Accent>sua</Accent> rotina</span>]} />
@@ -183,32 +182,10 @@ const Story3: React.FC<{t: number}> = ({t}) => {
           );
         })}
       </div>
-      <div
-        style={{
-          position: 'absolute',
-          top: 1190,
-          left: PAD,
-          right: PAD,
-          padding: '30px 0 34px',
-          borderRadius: 44,
-          background: P.white,
-          boxShadow: `0 18px 50px rgba(122,52,70,0.12), inset 0 0 0 3px ${P.rose}`,
-          textAlign: 'center',
-          opacity: Math.min(1, price * 1.5),
-          transform: `scale(${lerp(0.85, 1, price)})`,
-        }}
-      >
-        <div style={{fontFamily: F.serif, fontSize: 112, lineHeight: 1, color: P.wine}}>
-          R$ 29,90 <span style={{fontSize: 60, color: P.roseDeep, fontStyle: 'italic'}}>por ano</span>
-        </div>
-        <div style={{fontFamily: F.sans, fontSize: 34, marginTop: 12, color: P.wineDim, fontWeight: 500}}>
-          ou R$ 2,49 por mês
-        </div>
-      </div>
-      <Footer t={t} at={tl.footer} top={1450}>
+      <Footer t={t} at={tl.footer} top={1250}>
         Toque no link aqui embaixo
       </Footer>
-      <div style={{position: 'absolute', top: 1538, left: PAD, opacity: rise(t, tl.footer + 0.3)}}>
+      <div style={{position: 'absolute', top: 1338, left: PAD, opacity: rise(t, tl.footer + 0.3)}}>
         <span style={{fontFamily: F.sans, fontSize: 36, color: P.wineDim, fontWeight: 500}}>
           ou comente ROTINA em qualquer post
         </span>
