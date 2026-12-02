@@ -5,7 +5,7 @@ import {Face, Mom} from './Mom';
 import {ChairBack, ChairFront, growAt, Plant, Room} from './Scene';
 import {C, clamp, easeIn, easeInOut, easeOut, F, FPS, lerp, prog, rand, sp, TL, win} from './util';
 
-const useFonts = () => {
+export const useFonts = () => {
   const [handle] = useState(() => delayRender('fonts'));
   useEffect(() => {
     Promise.all([
@@ -16,10 +16,10 @@ const useFonts = () => {
   }, [handle]);
 };
 
-const POP = {damping: 11, stiffness: 210, mass: 0.7};
+export const POP = {damping: 11, stiffness: 210, mass: 0.7};
 
 // ---------- face states ----------
-const BASE: Face = {
+export const BASE: Face = {
   open: 1, happy: 0, tired: 0.35, smile: 0.25, brow: 0, blush: 0.2, sweat: 0,
   twitch: 0, babyAwake: 0, babyFuss: 0, hug: 0,
 };
@@ -45,7 +45,7 @@ const faceAt = (t: number): Face => {
   return f;
 };
 
-const blinkAt = (t: number) => {
+export const blinkAt = (t: number) => {
   const period = 3.3;
   const ph = (t + 1.1) % period;
   const d = 0.16;
@@ -53,7 +53,7 @@ const blinkAt = (t: number) => {
 };
 
 // ---------- pieces ----------
-const Heart: React.FC<{size: number; color: string; style?: React.CSSProperties}> = ({size, color, style}) => (
+export const Heart: React.FC<{size: number; color: string; style?: React.CSSProperties}> = ({size, color, style}) => (
   <svg width={size} height={size} viewBox="-12 -11 24 22" style={{display: 'block', overflow: 'visible', ...style}}>
     <path d="M0 9 C-11 2 -11 -9 -4.5 -9 C-1.8 -9 0 -6.5 0 -5 C0 -6.5 1.8 -9 4.5 -9 C11 -9 11 2 0 9 Z" fill={color} />
   </svg>

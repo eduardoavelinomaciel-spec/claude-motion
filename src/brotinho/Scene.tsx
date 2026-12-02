@@ -3,10 +3,16 @@ import {AbsoluteFill} from 'remotion';
 import {C, clamp, easeOut, prog} from './util';
 
 /** Wall with a soft leaf wallpaper, a window at dusk, curtains, a lamp, a frame, the floor and a rug. */
-export const Room: React.FC<{t: number; warm: number; stars: number}> = ({t, warm, stars}) => (
+/**
+ * `day` 0 = dusk (moon, stars), 1 = daytime (sun). `gloom` 0..1 = a rain cloud over the window.
+ * `wall` false leaves the wall to the caller (for layouts that scale the room).
+ */
+export const Room: React.FC<{t: number; warm: number; stars: number; day?: number; gloom?: number; wall?: boolean}> = ({
+  t, warm, stars, day = 0, gloom = 0, wall = true,
+}) => (
   <AbsoluteFill>
-    <AbsoluteFill style={{background: `linear-gradient(180deg, ${C.bgLight} 0%, ${C.bg} 70%)`}} />
-    <svg width={1080} height={1920} style={{position: 'absolute'}}>
+    {wall ? <AbsoluteFill style={{background: `linear-gradient(180deg, ${C.bgLight} 0%, ${C.bg} 70%)`}} /> : null}
+    <svg width={1080} height={1920} style={{position: 'absolute', overflow: 'visible'}}>
       <defs>
         <pattern id="paper" width={120} height={120} patternUnits="userSpaceOnUse">
           <path d="M30 30 q10 -14 20 0 q-10 14 -20 0 z" fill={C.sage} opacity={0.22} />
@@ -21,7 +27,7 @@ export const Room: React.FC<{t: number; warm: number; stars: number}> = ({t, war
           <stop offset="1" stopColor={C.cream} stopOpacity={0} />
         </radialGradient>
       </defs>
-      <rect width={1080} height={1650} fill="url(#paper)" />
+      {wall ? <rect width={1080} height={1650} fill="url(#paper)" /> : null}
 
       <g transform="translate(0 96)">
       {/* window at dusk */}
@@ -29,15 +35,36 @@ export const Room: React.FC<{t: number; warm: number; stars: number}> = ({t, war
       <circle cx={430} cy={1010} r={70} fill={C.cream} opacity={0.5 + 0.3 * warm} />
       <path d="M380 1080 q30 -30 60 -6 q20 -24 50 0 q24 0 24 18 l-150 0 q-6 -12 16 -12 z" fill={C.cream} opacity={0.9} transform={`translate(${Math.sin(t * 0.4) * 10} 0)`} />
       <path d="M620 960 q24 -24 48 -4 q18 -18 40 0 q18 0 18 14 l-120 0 q-4 -10 14 -10 z" fill={C.cream} opacity={0.85} transform={`translate(${Math.sin(t * 0.35 + 2) * 12} 0)`} />
+      {/* daylight: a paler sky and the sun */}
+      <path d="M300 1200 L300 920 A240 240 0 0 1 780 920 L780 1200 Z" fill={C.skyDay} opacity={day * (1 - 0.6 * gloom)} />
+      <g opacity={day} transform={`translate(650 810) scale(${1 + 0.04 * Math.sin(t * 2)})`}>
+        <circle r={62} fill={C.sun} opacity={0.35} />
+        <circle r={44} fill={C.sun} />
+      </g>
       {/* crescent moon and first stars: it's evening */}
-      <path d="M672 800 a44 44 0 1 0 40 62 a36 36 0 1 1 -40 -62 z" fill={C.cream} />
+      <path opacity={1 - day} d="M672 800 a44 44 0 1 0 40 62 a36 36 0 1 1 -40 -62 z" fill={C.cream} />
       {[
         [560, 820], [380, 880], [700, 1000], [470, 760], [610, 1100],
       ].map(([x, y], i) => {
         const tw = 0.55 + 0.45 * Math.sin(t * 2.2 + i * 1.7);
-        const k = i < 2 ? 1 : stars;
+        const k = (i < 2 ? 1 : stars) * (1 - day);
         return <path key={i} d="M0 -12 L3 -3 L12 0 L3 3 L0 12 L-3 3 L-12 0 L-3 -3 Z" fill={C.cream} opacity={tw * k} transform={`translate(${x} ${y}) scale(${(0.7 + 0.3 * tw) * k})`} />;
       })}
+      {/* rain cloud: a heavy day */}
+      {gloom > 0.001 ? (
+        <g>
+          <path d="M300 1200 L300 920 A240 240 0 0 1 780 920 L780 1200 Z" fill={C.cloud} opacity={0.55 * gloom} />
+          <g opacity={gloom} transform={`translate(${(1 - gloom) * 260 + Math.sin(t * 0.8) * 6} 0)`}>
+            <path d="M470 880 q10 -60 80 -56 q30 -50 96 -20 q60 -10 70 46 q50 10 40 56 l-290 0 q-40 -10 4 -26 z" fill={C.cloudDark} />
+            <path d="M380 960 q8 -44 60 -40 q24 -36 72 -14 q44 -6 52 34 q36 8 30 40 l-212 0 q-30 -8 -2 -20 z" fill={C.cloud} />
+          </g>
+          {Array.from({length: 16}).map((_, i) => {
+            const x = 340 + ((i * 53) % 420);
+            const y = 900 + (((t * 520 + i * 97) % 300));
+            return <line key={i} x1={x} y1={y} x2={x - 8} y2={y + 26} stroke={C.rain} strokeWidth={5} strokeLinecap="round" opacity={gloom * 0.9} />;
+          })}
+        </g>
+      ) : null}
       <path d="M300 1200 L300 920 A240 240 0 0 1 780 920 L780 1200 Z" fill="none" stroke={C.cream} strokeWidth={22} />
       <path d="M540 680 L540 1200 M300 960 L780 960" stroke={C.cream} strokeWidth={14} />
       <rect x={270} y={1196} width={540} height={26} rx={10} fill={C.cream} />

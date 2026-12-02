@@ -4,6 +4,7 @@ import {ArticleCover} from './ArticleCover';
 import {EffortVideo} from './EffortVideo';
 import {BrotinhoR01} from './brotinho/BrotinhoR01';
 import * as BR from './brotinho/theme';
+import {S2, StoryS2, StoryS2Poll, StoryS2Text} from './brotinho/StoryS2';
 import {FPS, H, TL, W} from './lib';
 
 export const Root: React.FC = () => (
@@ -24,6 +25,9 @@ export const Root: React.FC = () => (
       width={BR.W}
       height={BR.H}
     />
+    <Composition id="BrotinhoS2" component={StoryS2} durationInFrames={Math.round(S2.duration * S2.fps)} fps={S2.fps} width={1080} height={1920} />
+    <Still id="BrotinhoS2Texto" component={StoryS2Text} width={1080} height={1920} />
+    <Still id="BrotinhoS2Enquete" component={StoryS2Poll} width={1080} height={1920} />
     <Still id="ArticleCover" component={ArticleCover} width={2000} height={800} />
   </>
 );

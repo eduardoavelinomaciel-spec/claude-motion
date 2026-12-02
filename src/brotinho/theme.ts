@@ -38,6 +38,11 @@ export const C = {
   sky: '#FFE9D4',
   skyLow: '#FAC8AC',
   pot: '#C9785C',
+  sun: '#FFD089',
+  skyDay: '#FFF3E4',
+  cloud: '#E6D3CA',
+  cloudDark: '#CDB8AE',
+  rain: '#B9A79E',
   white: '#FFFFFF',
 };
 
