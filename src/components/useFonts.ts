@@ -10,6 +10,9 @@ export const useFonts = () => {
       document.fonts.load('400 20px "JetBrains Mono"'),
       document.fonts.load('600 20px "JetBrains Mono"'),
       document.fonts.load('400 20px "Inter Variable"'),
+      document.fonts.load('500 100px "Cormorant Garamond"'),
+      document.fonts.load('italic 500 100px "Cormorant Garamond"'),
+      document.fonts.load('600 100px "Cormorant Garamond"'),
     ]).then(() => continueRender(handle));
   }, [handle]);
 };
