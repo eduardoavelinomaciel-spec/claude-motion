@@ -2,6 +2,7 @@ import React, {useEffect, useState} from 'react';
 import {AbsoluteFill, continueRender, delayRender, useCurrentFrame} from 'remotion';
 import {Grain, Mask} from '../components/primitives';
 import {Face, Mom} from './Mom';
+import {ChairBack, ChairFront, growAt, Plant, Room} from './Scene';
 import {C, clamp, easeIn, easeInOut, easeOut, F, FPS, lerp, prog, rand, sp, TL, win} from './util';
 
 const useFonts = () => {
@@ -26,7 +27,7 @@ const STATES: Array<[Partial<Face>, (t: number) => number]> = [
   // "Dorme quando o bebê dormir!" — the baby is wide awake
   [{tired: 0.95, open: 0.95, smile: -0.25, brow: -0.7, sweat: 1, babyAwake: 1}, (t) => win(t, TL.p1.react, TL.p1.out + 0.1, 0.35, 0.3)],
   // "Aproveita, que passa rápido!"
-  [{tired: 0.7, smile: 0.1, brow: -0.4, babyAwake: 0.25}, (t) => win(t, TL.p2.react, TL.p2.out + 0.1, 0.35, 0.3)],
+  [{tired: 0.7, smile: 0.1, brow: -0.4}, (t) => win(t, TL.p2.react, TL.p2.out + 0.1, 0.35, 0.3)],
   // "Nossa, mas você está tão calma!" — forced smile, twitching eye
   [{open: 1.2, tired: 0, smile: 1, brow: 0.9, twitch: 1, sweat: 0.7, babyAwake: 1, babyFuss: 1}, (t) => win(t, TL.p3.react, TL.p3.out + 0.05, 0.3, 0.3)],
   // "você está indo bem, mamãe."
@@ -52,27 +53,6 @@ const blinkAt = (t: number) => {
 };
 
 // ---------- pieces ----------
-const Backdrop: React.FC<{t: number; warm: number}> = ({t, warm}) => (
-  <AbsoluteFill>
-    <AbsoluteFill style={{background: `radial-gradient(circle at 50% 40%, ${C.bgLight} 0%, ${C.bg} 62%, ${C.bgDeep} 120%)`}} />
-    <AbsoluteFill style={{background: `radial-gradient(circle at 50% 62%, ${C.cream} 0%, rgba(255,248,242,0) 55%)`, opacity: 0.55 * warm}} />
-    <svg width={1080} height={1920} style={{position: 'absolute'}}>
-      {Array.from({length: 14}).map((_, i) => {
-        const x = 70 + rand(i) * 940;
-        const y = ((rand(i + 40) * 1920 - t * (14 + rand(i + 9) * 16)) % 1920 + 1920) % 1920;
-        const r = 7 + rand(i + 3) * 9;
-        const leaf = i % 3 === 0;
-        const rot = t * 20 * (rand(i + 7) - 0.5) + rand(i) * 360;
-        return leaf ? (
-          <path key={i} d={`M0 ${-r * 1.4} q${r} ${r * 1.4} 0 ${r * 2.8} q${-r} ${-r * 1.4} 0 ${-r * 2.8} z`} fill={C.sage} opacity={0.35} transform={`translate(${x} ${y}) rotate(${rot})`} />
-        ) : (
-          <circle key={i} cx={x} cy={y} r={r * 0.6} fill={C.cream} opacity={0.55} />
-        );
-      })}
-    </svg>
-  </AbsoluteFill>
-);
-
 const Heart: React.FC<{size: number; color: string; style?: React.CSSProperties}> = ({size, color, style}) => (
   <svg width={size} height={size} viewBox="-12 -11 24 22" style={{display: 'block', overflow: 'visible', ...style}}>
     <path d="M0 9 C-11 2 -11 -9 -4.5 -9 C-1.8 -9 0 -6.5 0 -5 C0 -6.5 1.8 -9 4.5 -9 C11 -9 11 2 0 9 Z" fill={color} />
@@ -166,7 +146,7 @@ const Clock: React.FC<{t: number; frame: number}> = ({t, frame}) => {
   if (k <= 0.001) return null;
   const a = (t - TL.p2.react) * 900;
   return (
-    <svg width={170} height={170} viewBox="-50 -50 100 100" style={{position: 'absolute', left: 812, top: 860, transform: `scale(${k}) rotate(${Math.sin(t * 9) * 6}deg)`}}>
+    <svg width={170} height={170} viewBox="-50 -50 100 100" style={{position: 'absolute', left: 742, top: 820, transform: `scale(${k}) rotate(${Math.sin(t * 9) * 6}deg)`}}>
       <circle r={40} fill={C.cream} stroke={C.brown} strokeWidth={6} />
       <line x1={0} y1={0} x2={0} y2={-26} stroke={C.brown} strokeWidth={6} strokeLinecap="round" transform={`rotate(${a})`} />
       <line x1={0} y1={0} x2={0} y2={-17} stroke={C.sageDark} strokeWidth={6} strokeLinecap="round" transform={`rotate(${a / 12})`} />
@@ -182,7 +162,7 @@ const Scribble: React.FC<{t: number; frame: number}> = ({t, frame}) => {
   const k = sp(frame, TL.p3.react + 0.1, POP) * (1 - prog(t, TL.p3.out, TL.p3.out + 0.25, easeIn));
   if (k <= 0.001) return null;
   return (
-    <svg width={200} height={150} viewBox="-60 -45 120 90" style={{position: 'absolute', left: 790, top: 860, transform: `scale(${k}) rotate(${t * 40}deg)`}}>
+    <svg width={200} height={150} viewBox="-60 -45 120 90" style={{position: 'absolute', left: 730, top: 830, transform: `scale(${k}) rotate(${t * 40}deg)`}}>
       <path d="M-40 0 C-40 -30 30 -30 35 -5 C40 20 -25 30 -30 5 C-34 -15 20 -20 22 0 C24 15 -12 18 -14 4 C-15 -6 6 -8 6 2" stroke={C.brown} strokeWidth={5} fill="none" strokeLinecap="round" />
     </svg>
   );
@@ -192,28 +172,10 @@ const Alarm: React.FC<{t: number; frame: number}> = ({t, frame}) => {
   const k = sp(frame, TL.p1.react + 0.15, POP) * (1 - prog(t, TL.p1.out, TL.p1.out + 0.25, easeIn));
   if (k <= 0.001) return null;
   return (
-    <svg width={120} height={120} viewBox="-30 -30 60 60" style={{position: 'absolute', left: 150, top: 1090, transform: `scale(${k}) rotate(-12deg)`}}>
+    <svg width={120} height={120} viewBox="-30 -30 60 60" style={{position: 'absolute', left: 320, top: 1230, transform: `scale(${k}) rotate(-12deg)`}}>
       {[-12, 0, 12].map((x, i) => (
         <line key={i} x1={x * 1.3} y1={-18 + Math.abs(x) * 0.4} x2={x * 1.7} y2={-28 + Math.abs(x) * 0.5} stroke={C.brown} strokeWidth={5} strokeLinecap="round" transform={`translate(0 ${Math.sin(t * 20 + i) * 1.5})`} />
       ))}
-    </svg>
-  );
-};
-
-const Sprout: React.FC<{x: number; t: number; start: number; flip: 1 | -1; h: number}> = ({x, t, start, flip, h}) => {
-  const g = prog(t, start, start + 1.1, easeOut);
-  if (g <= 0) return null;
-  const sway = Math.sin(t * 1.6 + x) * 3;
-  const leaf = (p: number) => clamp((g - p) / 0.3);
-  return (
-    <svg width={240} height={h + 40} viewBox={`-120 ${-h - 20} 240 ${h + 40}`} style={{position: 'absolute', left: x - 120, top: 1620 - h - 20, overflow: 'visible', transform: `rotate(${sway}deg)`, transformOrigin: '50% 100%'}}>
-      <path d={`M0 20 C${flip * 30} ${-h * 0.4} ${-flip * 30} ${-h * 0.7} 0 ${-h}`} stroke={C.sageDark} strokeWidth={10} fill="none" strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - g} />
-      {[0.25, 0.5, 0.75].map((p, i) => {
-        const s = leaf(p);
-        const side = i % 2 === 0 ? 1 : -1;
-        return <path key={i} d="M0 0 q40 -36 80 -8 q-40 30 -80 8 z" fill={i === 1 ? C.sageLight : C.sage} transform={`translate(${(i === 1 ? -flip : flip) * 8} ${-h * p}) scale(${side * s} ${s}) rotate(-12)`} />;
-      })}
-      <circle cx={0} cy={-h} r={14 * leaf(0.85)} fill={C.sageLight} />
     </svg>
   );
 };
@@ -246,10 +208,10 @@ const HeroText: React.FC<{t: number; frame: number}> = ({t, frame}) => {
   const w = TL.turn.words.map((s) => prog(t, s, s + 0.55, easeOut));
   const under = prog(t, TL.turn.words[3] + 0.35, TL.turn.words[3] + 0.9, easeOut);
   const heart = sp(frame, TL.turn.words[4] + 0.3, {damping: 8, stiffness: 200});
-  const big: React.CSSProperties = {fontFamily: F.round, fontWeight: 600, fontSize: 118, lineHeight: 1.04, color: C.brown, letterSpacing: '-0.02em'};
+  const big: React.CSSProperties = {fontFamily: F.round, fontWeight: 600, fontSize: 104, lineHeight: 1.04, color: C.brown, letterSpacing: '-0.02em'};
   return (
-    <div style={{position: 'absolute', left: 60, right: 60, top: 250, textAlign: 'center', opacity: 1 - out, transform: `translateY(${-out * 40}px)`}}>
-      <div style={{fontFamily: F.round, fontWeight: 500, fontSize: 54, lineHeight: 1.18, color: C.brownSoft, marginBottom: 34}}>
+    <div style={{position: 'absolute', left: 60, right: 60, top: 214, textAlign: 'center', opacity: 1 - out, transform: `translateY(${-out * 40}px)`}}>
+      <div style={{fontFamily: F.round, fontWeight: 500, fontSize: 50, lineHeight: 1.18, color: C.brownSoft, marginBottom: 26}}>
         <Mask k={lead}>Mas o que a gente mais</Mask>
         <br />
         <Mask k={prog(t, TL.turn.lead + 0.12, TL.turn.lead + 0.72, easeOut)}>precisa ouvir é:</Mask>
@@ -261,14 +223,14 @@ const HeroText: React.FC<{t: number; frame: number}> = ({t, frame}) => {
         <Mask k={w[2]}>indo</Mask>{' '}
         <span style={{position: 'relative', display: 'inline-block'}}>
           <Mask k={w[3]} style={{color: C.sageDark}}>bem,</Mask>
-          <svg width={230} height={34} viewBox="0 0 230 34" style={{position: 'absolute', left: -6, bottom: -18}}>
+          <svg width={204} height={34} viewBox="0 0 230 34" style={{position: 'absolute', left: -6, bottom: -18}}>
             <path d="M6 20 C60 6 120 30 224 12" stroke={C.sage} strokeWidth={11} fill="none" strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - under} />
           </svg>
         </span>
       </div>
       <div style={{...big, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 22}}>
         <Mask k={w[4]}>mamãe.</Mask>
-        <Heart size={84} color={C.blush} style={{transform: `scale(${heart * (1 + 0.05 * Math.sin(t * 6))})`}} />
+        <Heart size={74} color={C.blush} style={{transform: `scale(${heart * (1 + 0.05 * Math.sin(t * 6))})`}} />
       </div>
     </div>
   );
@@ -308,27 +270,23 @@ export const BrotinhoR01: React.FC = () => {
   const t = frame / FPS;
   const f = faceAt(t);
   const warm = prog(t, TL.turn.calm, TL.turn.hero + 0.5, easeInOut);
-  const halo = 1 + 0.07 * warm + 0.012 * Math.sin(t * 1.4);
-  const rock = Math.sin(t * 1.7) * 1.3 * (1 - 0.5 * f.babyFuss) + f.babyFuss * Math.sin(t * 13) * 0.6;
+    const rock = Math.sin(t * 1.5) * 1.1 * (1 - 0.5 * f.babyFuss) + f.babyFuss * Math.sin(t * 13) * 0.4;
   const breathe = 1 + 0.008 * Math.sin(t * 2.2);
   const blink = f.happy > 0.6 ? 1 : blinkAt(t);
   const momTop = 823;
 
   return (
     <AbsoluteFill style={{background: C.bg, overflow: 'hidden'}}>
-      <Backdrop t={t} warm={warm} />
-      {/* halo behind the character */}
-      <div style={{position: 'absolute', left: 540 - 440, top: 1210 - 440, width: 880, height: 880, borderRadius: 440, background: `radial-gradient(circle, ${C.cream} 0%, ${C.halo} 58%, rgba(252,226,211,0) 72%)`, opacity: 0.75 + 0.25 * warm, transform: `scale(${halo})`}} />
-      <Sprout x={150} t={t} start={TL.turn.sprout} flip={1} h={330} />
-      <Sprout x={930} t={t} start={TL.turn.sprout + 0.2} flip={-1} h={270} />
-      <div style={{position: 'absolute', left: 190, top: momTop, width: 700, height: 817, transform: `rotate(${rock}deg) scaleY(${breathe})`, transformOrigin: '50% 100%'}}>
-        <Mom f={f} t={t} blink={blink} />
+      <Room t={t} warm={warm} stars={prog(t, TL.turn.hero, TL.turn.hero + 1.2, easeOut)} />
+      <Plant t={t} grow={growAt(t, TL.turn.sprout)} />
+      {/* rocking chair: chair and mother rock together around the runners */}
+      <div style={{position: 'absolute', inset: 0, transform: `rotate(${rock}deg)`, transformOrigin: '540px 1770px'}}>
+        <ChairBack />
+        <div style={{position: 'absolute', left: 190, top: momTop, width: 700, height: 817, transform: `scaleY(${breathe})`, transformOrigin: '50% 100%'}}>
+          <Mom f={f} t={t} blink={blink} />
+        </div>
+        <ChairFront />
       </div>
-      {/* floor */}
-      <svg width={1080} height={420} viewBox="0 0 1080 420" style={{position: 'absolute', left: 0, top: 1580}}>
-        <path d="M-40 60 C260 0 820 0 1120 60 L1120 420 L-40 420 Z" fill={C.bgDeep} />
-        <path d="M120 60 C380 28 700 28 960 60" stroke={C.cream} strokeWidth={6} fill="none" strokeLinecap="round" opacity={0.5} />
-      </svg>
       <Alarm t={t} frame={frame} />
       <Clock t={t} frame={frame} />
       <Scribble t={t} frame={frame} />

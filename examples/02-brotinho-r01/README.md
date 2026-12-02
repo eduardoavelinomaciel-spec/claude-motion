@@ -4,8 +4,10 @@
 
 - 17 s, 1080×1920, 30 fps, para Instagram Reels e TikTok.
 - Pilar: Conexão. Orgânico, sem chamada de venda. Ação pedida: comentar e marcar uma mãe.
-- Visual: animação 2D com a mãe morena e o bebê (o topete do bebê é um broto), fundo pêssego, verde-sálvia, texto marrom, fontes Fredoka.
+- Visual: animação 2D com a mãe de pele morena e cabelo cacheado, o bebê no colo (o topete dele é um broto), numa cadeira de balanço num quarto ao entardecer: janela com lua e estrelas, cortinas sálvia, luminária, quadrinho e um vaso que floresce na frase final. Fundo pêssego, verde-sálvia, texto marrom, fontes Fredoka.
+- Som: só samples CC0 do Meta Open Sound (`sfx/samples/meta-open-sound`): "Brilha, brilha, estrelinha" ao piano como trilha, estalos suaves nos balões, relógio acelerado, digitação real, sininhos na frase final.
 - Telas: título → "Dorme quando o bebê dormir!" (bebê acordado) → "Aproveita, que passa rápido!" (relógio correndo) → "Nossa, mas você está tão calma!" (sorriso forçado, olho tremendo) → "Mas o que a gente mais precisa ouvir é: você está indo bem, mamãe." (abraço, brotos, corações) → "Marque uma mãe que precisa ouvir isso hoje." (campo @amiga).
+- Entrega só a versão com som.
 - Texto fora das zonas da interface do Reels (topo ~250 px, rodapé ~330 px).
 
 ```bash

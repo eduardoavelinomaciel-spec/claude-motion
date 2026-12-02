@@ -1,21 +1,30 @@
 """Sound for Brotinho de Mãe, Reel 1 ("Frases que toda mãe de recém-nascido já ouviu").
-Soft and low, in F major. Every time comes from timelines/brotinho-r01.json.
+
+All sounds are CC0 recordings from Meta Open Sound (sfx/samples/meta-open-sound):
+a soft piano lullaby ("Brilha, brilha, estrelinha", public-domain melody) as the bed,
+gentle pops for the speech bubbles, a racing clock, real keystrokes and a bell tree
+on the warm line. Every time comes from timelines/brotinho-r01.json.
 
     python3 -m sfx sfx/cues/brotinho-r01.py
 """
 
-from sfx.synth import blip, chime, click, envelope, pad, pop, scratch, whoosh
+from sfx.samples import load, piano
 
 TIMELINE = "timelines/brotinho-r01.json"
 OUT = "public/brotinho-r01.wav"
 TARGET_LUFS = -14.0
 
-F_MAJ7 = [174.61, 220.0, 261.63, 329.63]
-D_M9 = [146.83, 220.0, 261.63, 349.23, 329.63]
-BB_MAJ7 = [116.54, 174.61, 220.0, 293.66]
-F_ADD9 = [174.61, 261.63, 349.23, 392.0, 440.0, 523.25]
-BB_ADD9 = [116.54, 233.08, 293.66, 349.23, 523.25]
-WORDS = [698.46, 783.99, 880.0, 1046.5, 1396.9]
+# Melody an octave up (music-box register), in F major. Each phrase is 8 beats: 6 quarters + a half note.
+PHRASES = {
+    1: (["F5", "F5", "C6", "C6", "D6", "D6", "C6"], [(0, "F2"), (0, "C4"), (4, "As2"), (4, "D4"), (6, "F2"), (6, "A3")]),
+    2: (["As5", "As5", "A5", "A5", "G5", "G5", "F5"], [(0, "As2"), (0, "D4"), (2, "F2"), (2, "C4"), (4, "C3"), (4, "E3"), (6, "F2"), (6, "A3")]),
+    3: (["C6", "C6", "As5", "As5", "A5", "A5", "G5"], [(0, "F2"), (0, "A3"), (2, "D3"), (2, "F3"), (4, "F2"), (4, "C4"), (6, "C3"), (6, "E3")]),
+}
+FX = "fx/"
+
+
+def fx(name, start=0.0, dur=None, fade_out=0.05):
+    return load(FX + name, start=start, dur=dur, fade_out=fade_out)
 
 
 def score(mix, tl):
@@ -23,48 +32,50 @@ def score(mix, tl):
     dur = tl["duration"]
     put = mix.put
 
-    calm = turn["calm"]
-    volume = envelope([
-        (0, 0.6), (0.8, 1), (calm - 0.2, 1), (calm + 0.15, 0.45),
-        (turn["hero"], 1.2), (dur - 1.0, 1.2), (dur, 0),
-    ])
-    chords = [(0, F_MAJ7), (p2["in"], D_M9), (p3["in"], BB_MAJ7), (turn["hero"], F_ADD9), (cta["in"], BB_ADD9), (cta["typeEnd"], F_ADD9)]
-    mix.put_stereo(0, *pad(dur, chords, volume=volume, tremolo=0.12, detune=0.0), gain=0.03)
+    # --- bed: four phrases fill the video, the last one lands on F and rings out
+    phrase = dur / 4
+    beat = phrase / 8
+    for i, ph in enumerate([1, 2, 3, 2]):
+        t0 = i * phrase
+        melody, bass = PHRASES[ph]
+        warm = 1.0 if t0 + phrase < turn["hero"] else 1.25
+        for k, n in enumerate(melody):
+            put(t0 + k * beat, piano(n, vel=1), 0.55 * warm, 0.15)
+        for b, n in bass:
+            put(t0 + b * beat, piano(n, vel=1), 0.36 * warm, -0.2)
 
-    # hook: the title settles line by line, the underline draws
-    for i, (t, n) in enumerate(zip(hook["lines"], [523.25, 587.33, 698.46])):
-        put(t, blip(n, dur=0.45, tau=0.14), 0.12, -0.2 + i * 0.2)
-    put(hook["lines"][2] + 0.5, scratch(0.6), 0.06, 0.1)
-    put(hook["dock"], whoosh(0.45, 800, 3000, peak=0.4), 0.08)
-    put(hook["dock"] + 0.4, pop(1200, 700), 0.12)
+    # --- hook: the title settles, then docks into the small label
+    for i, t in enumerate(hook["lines"]):
+        put(t - 0.05, fx(f"WHSH_WhooshSmall_OS_0{i + 1}.ogg"), 0.10, -0.3 + i * 0.3)
+    put(hook["dock"] - 0.05, fx("SWSH_Swoosh_OS_01.ogg"), 0.10)
+    put(hook["dock"] + 0.35, fx("UIClick_CasualPopsBack_OS_01.ogg"), 0.18)
 
-    # the three phrases: a bubble pops in from the side it is spoken from
-    for beat, pan, note in ((p1, -0.45, 392.0), (p2, 0.45, 440.0), (p3, -0.45, 349.23)):
-        put(beat["in"], pop(520, 260), 0.26, pan)
-        put(beat["in"] + 0.02, blip(note, dur=0.5, tau=0.16), 0.10, pan)
-        put(beat["out"], whoosh(0.32, 1800, 600, peak=0.35), 0.08, -pan)
-    # reactions: "!!" over the wide-awake baby, a clock racing, a tangle of thoughts
-    put(p1["react"] + 0.15, pop(1500, 1900, dur=0.1), 0.10, -0.5)
-    put(p1["react"] + 0.27, pop(1700, 2100, dur=0.1), 0.09, -0.5)
-    for k in range(14):
-        put(p2["react"] + 0.1 + k * 0.11, click(2400 if k % 2 else 2000, dur=0.03), 0.07, 0.55)
-    put(p3["react"] + 0.1, scratch(1.1), 0.08, 0.5)
+    # --- the three phrases: a bubble pops in from the side it is spoken from, and leaves with a breath
+    for beat_, pan in ((p1, -0.45), (p2, 0.45), (p3, -0.45)):
+        put(beat_["in"], fx("UIClick_CasualPopsConfirm_OS_01.ogg"), 0.2, pan)
+        put(beat_["out"] - 0.04, fx("WHSH_WhooshSmall_OS_02.ogg"), 0.14, -pan)
+    # the baby's eyes pop open
+    put(p1["react"] + 0.15, fx("TOONBoing_BounceCartoony_OS_01.ogg"), 0.16, -0.3)
+    # the clock races: real ticks, cut short and packed tight
+    ticks = [0.6, 1.135, 1.7, 2.235, 2.8, 3.34]
+    for k in range(13):
+        src = ticks[k % len(ticks)]
+        put(p2["react"] + 0.08 + k * 0.13, fx("CLOCKTick_ClockCreepy_OS_01.ogg", start=src - 0.01, dur=0.09, fade_out=0.03), 0.22, 0.5)
+    # tangled thoughts behind the forced smile
+    put(p3["react"] + 0.1, fx("PAPRHndl_PaperCrumple_OS_01.ogg", start=0.2, dur=0.9, fade_out=0.3), 0.18, 0.45)
+    put(p3["react"] + 0.02, fx("UIClick_CasualMusicalBack_OS_01.ogg"), 0.12, 0.1)
 
-    # the turn: everything clears, the warm line arrives word by word
-    put(calm, whoosh(0.6, 2600, 400, peak=0.5), 0.10)
-    put(turn["lead"], blip(523.25, dur=0.6, tau=0.2), 0.08)
-    put(turn["sprout"], whoosh(1.1, 300, 1600, peak=0.8, q=0.6), 0.06)
-    for i, (t, n) in enumerate(zip(turn["words"], WORDS)):
-        put(t, blip(n, dur=0.6, tau=0.2), 0.12, -0.3 + i * 0.15)
-    put(turn["words"][4] + 0.3, chime([698.46, 880.0, 1046.5, 1396.9], dur=2.4, tau=0.9), 0.14)
-    for i in range(6):
-        put(turn["hearts"] + i * 0.38, pop(1800 + i * 90, 1300, dur=0.12), 0.05, -0.5 if i % 2 == 0 else 0.5)
-    put(turn["out"], whoosh(0.4, 600, 2600, peak=0.4), 0.08)
+    # --- the turn: everything clears, she hugs the baby, the warm line arrives
+    put(turn["calm"] - 0.05, fx("SWSH_Swoosh_OS_03.ogg"), 0.16)
+    put(turn["calm"] + 0.3, fx("CLOTHMvmt_ClothingMovement_OS_01.ogg"), 0.18)
+    put(turn["words"][4] + 0.3 - 0.245, fx("UIMisc_BelltreeUp_OS_01.ogg", dur=2.6, fade_out=0.8), 0.20)
+    put(turn["sprout"], fx("MUSCChim_WindChimes_LOOP_01.ogg", start=1.0, dur=3.2, fade_out=1.2), 0.10, 0.5)
+    put(turn["out"] - 0.03, fx("WHSH_WhooshSmall_OS_03.ogg"), 0.12)
 
-    # CTA: lines, the comment pill, "@amiga" typed, a heart
-    for i in range(3):
-        put(cta["in"] + i * 0.12, blip([523.25, 587.33, 698.46][i], dur=0.4, tau=0.12), 0.09)
-    put(cta["pill"], pop(700, 350), 0.2)
-    mix.typing(cta["typeStart"], cta["typeEnd"], 5, gain=(0.08, 0.12))
-    put(cta["typeEnd"] + 0.15, pop(1400, 900), 0.14, 0.3)
-    put(cta["typeEnd"] + 0.17, chime([1046.5, 1396.9, 1760.0], dur=1.8, tau=0.7), 0.08, 0.3)
+    # --- CTA: the comment pill, "@amiga" typed with real keys, a heart
+    put(cta["pill"], fx("UIClick_CasualMusicalOpen_OS_01.ogg"), 0.14)
+    keys = [2.94, 3.03, 3.145, 3.46, 3.55]
+    span = cta["typeEnd"] - cta["typeStart"]
+    for k, src in enumerate(keys):
+        put(cta["typeStart"] + span * k / len(keys), fx("UIClick_KeyboardTyping_OS_01.ogg", start=src - 0.008, dur=0.08, fade_out=0.02), 0.30, -0.2 + k * 0.1)
+    put(cta["typeEnd"] + 0.15, fx("UIClick_CasualMusicalConfirm_OS_01.ogg"), 0.16, 0.3)
