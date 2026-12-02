@@ -4,6 +4,7 @@ import {ArticleCover} from './ArticleCover';
 import {EffortVideo} from './EffortVideo';
 import {FPS, H, TL, W} from './lib';
 import {Reel1} from './caradericaskincare/Reel1';
+import {LANC_TL, StoryLancamento} from './caradericaskincare/StoriesLancamento';
 import {STORY_TL, StoryComeceAqui} from './caradericaskincare/StoriesComeceAqui';
 import * as CDR from './caradericaskincare/theme';
 
@@ -32,6 +33,18 @@ export const Root: React.FC = () => (
         component={StoryComeceAqui}
         defaultProps={{n}}
         durationInFrames={Math.round(STORY_TL[n - 1].duration * CDR.FPS)}
+        fps={CDR.FPS}
+        width={CDR.W}
+        height={CDR.H}
+      />
+    ))}
+    {(['apresentacao', 'convite'] as const).map((kind) => (
+      <Composition
+        key={kind}
+        id={`CaraDeRicaStory-${kind}`}
+        component={StoryLancamento}
+        defaultProps={{kind}}
+        durationInFrames={Math.round(LANC_TL[kind].duration * CDR.FPS)}
         fps={CDR.FPS}
         width={CDR.W}
         height={CDR.H}
