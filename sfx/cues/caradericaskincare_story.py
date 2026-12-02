@@ -20,11 +20,11 @@ def score(mix, tl):
     volume = envelope([(0, 0.4), (0.5, 1), (dur - 0.6, 1), (dur, 0)])
     mix.put_stereo(0, *pad(dur, [(0, BED)], volume=volume), gain=0.036)
 
-    put(tl["title"], whoosh(0.4, 500, 2600, peak=0.5), 0.12)
-    put(tl["title"] + 0.25, blip(349.23, dur=0.4, tau=0.12), 0.14)
+    put(tl.get("title", 0), whoosh(0.4, 500, 2600, peak=0.5), 0.12)
+    put(tl.get("title", 0) + 0.25, blip(349.23, dur=0.4, tau=0.12), 0.14)
     if "line" in tl:
         put(tl["line"], whoosh(1.4, 300, 1200, peak=0.5, q=0.6), 0.05)
-    for i, t in enumerate(tl["items"]):
+    for i, t in enumerate(tl.get("items", [])):
         put(t, pop(900 + i * 140, 450 + i * 60), 0.2, -0.3 + i * 0.2)
         put(t + 0.02, blip(NOTES[i], dur=0.35, tau=0.1), 0.1, -0.3 + i * 0.2)
     if "price" in tl:
