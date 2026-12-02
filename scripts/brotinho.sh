@@ -21,6 +21,5 @@ case "$1" in
     python3 -m sfx "sfx/cues/brotinho-$2.py"
     ffmpeg -loglevel error -y -i "out/$2-silent.mp4" -i "public/brotinho-$2.wav" -map 0:v -map 1:a \
       -c:v copy -c:a aac -b:a 256k -movflags +faststart -shortest "entregas/brotinho-$2.mp4"
-    rm -f "out/$2-silent.mp4"
     echo "entregas/brotinho-$2.mp4" ;;
 esac

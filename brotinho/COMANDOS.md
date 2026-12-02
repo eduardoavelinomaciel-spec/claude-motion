@@ -19,6 +19,8 @@ sh scripts/brotinho.sh --still BrotinhoC01-1 c01-1    # imagem → entregas/c01-
 
 ## 3. Pedidos para colar no Claude (um por mensagem)
 
+Regra fixa: **Nunca excluir nada** (arquivos, componentes, versões, samples, entregas). Versões antigas vão para `entregas/versoes-anteriores/` e o código antigo fica ao lado do novo (ex.: `src/brotinho/v1/`).
+
 Regras que economizam tokens, já embutidas nos pedidos:
 - O roteiro está em `brotinho/ROTEIROS.md`. Não abrir os docs do plano.
 - Copiar a peça mais parecida que já existe, sem reescrever do zero: Reel → `src/brotinho/BrotinhoR01.tsx`, Story → `src/brotinho/StoryS2.tsx`, som → `sfx/cues/brotinho-r01.py` ou `brotinho-s2.py`.

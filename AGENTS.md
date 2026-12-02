@@ -28,6 +28,8 @@ When the idea is a simulation (agents, particles, a machine the camera flies thr
 
 ## Brotinho de Mãe
 
+Never delete anything for Brotinho (files, components, versions, samples, deliverables): keep old versions next to new ones, deliverables in `entregas/versoes-anteriores/`.
+
 For any Brotinho request, read `brotinho/COMANDOS.md` and `brotinho/ROTEIROS.md` first; do not reopen the plan docs.
 
 ## Tools

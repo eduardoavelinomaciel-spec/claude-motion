@@ -4,7 +4,9 @@ import {ArticleCover} from './ArticleCover';
 import {EffortVideo} from './EffortVideo';
 import {BrotinhoR01} from './brotinho/BrotinhoR01';
 import * as BR from './brotinho/theme';
-import {LogoPerfil} from './brotinho/Logo';
+import {LogoHorizontal, LogoPerfil, LogoPerfilAnel, LogoSimbolo, LogoSimboloCereja} from './brotinho/Logo';
+import {BrotinhoR01v1} from './brotinho/v1/BrotinhoR01';
+import * as BRv1 from './brotinho/v1/theme';
 import {S2, StoryS2, StoryS2Poll, StoryS2Text} from './brotinho/StoryS2';
 import {FPS, H, TL, W} from './lib';
 
@@ -30,6 +32,12 @@ export const Root: React.FC = () => (
     <Still id="BrotinhoS2Texto" component={StoryS2Text} width={1080} height={1920} />
     <Still id="BrotinhoS2Enquete" component={StoryS2Poll} width={1080} height={1920} />
     <Still id="BrotinhoPerfil" component={LogoPerfil} width={1080} height={1080} />
+    <Still id="BrotinhoPerfilAnel" component={LogoPerfilAnel} width={1080} height={1080} />
+    <Still id="BrotinhoLogo" component={LogoHorizontal} width={2000} height={800} />
+    <Still id="BrotinhoLogoTransparente" component={LogoHorizontal} defaultProps={{bg: false}} width={2000} height={800} />
+    <Still id="BrotinhoSimbolo" component={LogoSimbolo} width={1080} height={1080} />
+    <Still id="BrotinhoSimboloCereja" component={LogoSimboloCereja} width={1080} height={1080} />
+    <Composition id="BrotinhoR01v1" component={BrotinhoR01v1} durationInFrames={Math.round(BRv1.TL.duration * BRv1.FPS)} fps={BRv1.FPS} width={1080} height={1920} />
     <Still id="ArticleCover" component={ArticleCover} width={2000} height={800} />
   </>
 );
