@@ -132,7 +132,7 @@ const Baby: React.FC<{f: Face; t: number}> = ({f, t}) => {
 };
 
 /** Mãe de pele morena e cabelo cacheado, com o bebê no colo. 600×700 box, bottom cut by the chair. */
-export const Mom: React.FC<{f: Face; t: number; blink: number}> = ({f, t, blink}) => {
+export const Mom: React.FC<{f: Face; t: number; blink: number; headband?: string}> = ({f, t, blink, headband}) => {
   const smileY = 320 + f.smile * 22;
   const mouthW = 30 + 10 * Math.max(0, f.smile);
   const bigSmile = clamp((f.smile - 0.75) * 4);
@@ -156,6 +156,7 @@ export const Mom: React.FC<{f: Face; t: number; blink: number}> = ({f, t, blink}
 
       {/* face */}
       <ellipse cx={300} cy={240} rx={140} ry={150} fill={C.skin} />
+      {headband ? <path d="M178 116 Q300 34 422 116" stroke={headband} strokeWidth={20} fill="none" strokeLinecap="round" /> : null}
       {FRINGE.map(([x, y, r], i) => (
         <circle key={i} cx={x} cy={y} r={r} fill={C.hair} />
       ))}

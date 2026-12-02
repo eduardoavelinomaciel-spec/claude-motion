@@ -4,7 +4,7 @@ import {ArticleCover} from './ArticleCover';
 import {EffortVideo} from './EffortVideo';
 import {BrotinhoR01} from './brotinho/BrotinhoR01';
 import * as BR from './brotinho/theme';
-import {LogoHorizontal, LogoPerfil, LogoSimbolo} from './brotinho/Logo';
+import {LogoPerfil} from './brotinho/Logo';
 import {S2, StoryS2, StoryS2Poll, StoryS2Text} from './brotinho/StoryS2';
 import {FPS, H, TL, W} from './lib';
 
@@ -30,9 +30,6 @@ export const Root: React.FC = () => (
     <Still id="BrotinhoS2Texto" component={StoryS2Text} width={1080} height={1920} />
     <Still id="BrotinhoS2Enquete" component={StoryS2Poll} width={1080} height={1920} />
     <Still id="BrotinhoPerfil" component={LogoPerfil} width={1080} height={1080} />
-    <Still id="BrotinhoLogo" component={LogoHorizontal} width={2000} height={800} />
-    <Still id="BrotinhoLogoTransparente" component={LogoHorizontal} defaultProps={{bg: false}} width={2000} height={800} />
-    <Still id="BrotinhoSimbolo" component={LogoSimbolo} width={1080} height={1080} />
     <Still id="ArticleCover" component={ArticleCover} width={2000} height={800} />
   </>
 );
