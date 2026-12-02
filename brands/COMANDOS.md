@@ -1,0 +1,23 @@
+# Comandos para produzir a semana (copiar e colar)
+
+Troque as datas entre colchetes. Um comando por conversa nova, no repositório claude-motion.
+
+## Cara de Rica — semana completa
+Produza o conteúdo da Cara de Rica de quarta [DD/MM] a quarta [DD/MM]. Siga brands/caraderica/GUIA.md e use só a parte dessas datas em brands/caraderica/plano-compacto.md. Reels, carrosséis (Instagram + TikTok) e só os Stories animados. Sem prévia. No fim, me mande um zip e uma lista curta por dia.
+
+## Cara de Rica — com prévia antes (mais seguro, um pouco mais caro)
+Mesmo pedido acima, mas antes me mande uma prévia de 5 s do primeiro Reel e espere meu ok.
+
+## Ajuste pontual
+Na peça [nome/dia] da Cara de Rica, [mudança]. Refaça só essa peça e me mande o arquivo.
+
+## Brotinho de Mãe — montagem (uma vez só)
+Monte a Brotinho de Mãe seguindo brands/brotinhodemae/GUIA.md, a partir do doc "[nome do plano]". Antes de criar os modelos, me mande 1 quadro parado do Reel e 1 slide para eu aprovar o visual.
+
+## Brotinho de Mãe — semana completa (depois da montagem)
+Produza o conteúdo da Brotinho de Mãe de quarta [DD/MM] a quarta [DD/MM]. Siga brands/brotinhodemae/GUIA.md e use só a parte dessas datas em brands/brotinhodemae/plano-compacto.md. Reels, carrosséis e só os Stories animados. Sem prévia. No fim, me mande um zip e uma lista curta por dia.
+
+## Dicas para gastar menos
+- Uma conversa por marca por semana; não misture as duas marcas na mesma conversa.
+- Peça ajustes juntos numa mensagem só.
+- Stories de enquete, caixinha e repost: faça direto no Instagram, não peça vídeo.
