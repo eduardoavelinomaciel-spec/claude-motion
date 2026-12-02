@@ -166,14 +166,7 @@ const SLIDES: {big: React.ReactNode; size?: number; extra?: React.ReactNode}[] =
   },
   {
     big: <>E o app <I>Cara de Rica:</I></>,
-    extra: (
-      <div>
-        <Checks items={['Rotina personalizada', 'Vídeos explicativos', 'Lista de produtos']} />
-        <div style={{marginTop: 34, fontFamily: F.serif, fontSize: 64, color: P.roseDeep, fontStyle: 'italic'}}>
-          por R$ 29,90 ao ano.
-        </div>
-      </div>
-    ),
+    extra: <Checks items={['Rotina personalizada', 'Vídeos explicativos', 'Lista de produtos']} />,
   },
   {big: <>Segue, salva e <I>comenta:</I></>, size: 130, extra: <CTA />},
 ];
