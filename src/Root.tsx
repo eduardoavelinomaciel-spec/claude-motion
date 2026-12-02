@@ -4,6 +4,7 @@ import {ArticleCover} from './ArticleCover';
 import {EffortVideo} from './EffortVideo';
 import {FPS, H, TL, W} from './lib';
 import {Reel1} from './caradericaskincare/Reel1';
+import {STORY_TL, StoryComeceAqui} from './caradericaskincare/StoriesComeceAqui';
 import * as CDR from './caradericaskincare/theme';
 
 export const Root: React.FC = () => (
@@ -24,6 +25,18 @@ export const Root: React.FC = () => (
       width={CDR.W}
       height={CDR.H}
     />
+    {([1, 2, 3] as const).map((n) => (
+      <Composition
+        key={n}
+        id={`CaraDeRicaComeceAquiStory${n}`}
+        component={StoryComeceAqui}
+        defaultProps={{n}}
+        durationInFrames={Math.round(STORY_TL[n - 1].duration * CDR.FPS)}
+        fps={CDR.FPS}
+        width={CDR.W}
+        height={CDR.H}
+      />
+    ))}
     <Still id="ArticleCover" component={ArticleCover} width={2000} height={800} />
   </>
 );
