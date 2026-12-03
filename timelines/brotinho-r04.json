@@ -99,5 +99,7 @@
   "end": 17.05
  },
  "duration": 17.1,
- "id": "R04"
+ "id": "R04",
+ "layout": "reel",
+ "night": false
 }

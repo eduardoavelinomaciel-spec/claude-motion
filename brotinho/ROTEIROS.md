@@ -9,15 +9,15 @@ Regras fixas: sem promessa de saúde (usar apoiar, organizar, acolher). Peças d
 | Qua 02/12 | dia | Story S2 Rotina real + texto + fundo enquete | BrotinhoS2 | feito |
 | Qui 03/12 | 20:00 | Reel 2 Primeiras semanas | reel r02 | feito |
 | Qui 03/12 | dia | Story S3 Lembrete de cuidado | BrotinhoS3 | a fazer |
-| Sex 04/12 | dia | Story S4 Por dentro do app | BrotinhoS4 | a fazer |
-| Sáb 05/12 | 19:00 | Reel 3 Já cuidou de você hoje? | BrotinhoR03 | a fazer |
-| Sáb 05/12 | dia | Story S5 Mito ou verdade | BrotinhoS5 | a fazer |
-| Dom 06/12 | dia | Story S6 Bastidores | BrotinhoS6 | a fazer |
-| Seg 07/12 | 12:00 | Carrossel 1 Ninguém avisa que amamentar cansa | BrotinhoC01-1..6 | a fazer |
-| Seg 07/12 | dia | Story S7 Carinho da noite | BrotinhoS7 | a fazer |
-| Ter 08/12 | 12:00 | Reel 4 Amamentar cansa assim | reel r04 | roteiro pronto: só rodar |
-| Ter 08/12 | dia | Story S1 (ciclo 2) Apresentação | BrotinhoS1 | a fazer |
-| Qua 09/12 | 20:00 | Carrossel 2 Pausa de 2 minutos | BrotinhoC02-1..6 | a fazer |
+| Sex 04/12 | dia | Story S4 Por dentro do app | stories/s4 | pronto (semana) |
+| Sáb 05/12 | 19:00 | Reel 3 Já cuidou de você hoje? | reels/r03 | pronto (semana) |
+| Sáb 05/12 | dia | Story S5 Mito ou verdade | stories/s5 | pronto (semana) |
+| Dom 06/12 | dia | Story S6 Bastidores | stories/s6 | pronto (semana) |
+| Seg 07/12 | 12:00 | Carrossel 1 Ninguém avisa que amamentar cansa | BrotinhoSlide | pronto (semana) |
+| Seg 07/12 | dia | Story S7 Carinho da noite | stories/s7 | pronto (semana) |
+| Ter 08/12 | 12:00 | Reel 4 Amamentar cansa assim | reels/r04 | pronto (semana) |
+| Ter 08/12 | dia | Story S1 (ciclo 2) Apresentação | stories/s1 | pronto (semana) |
+| Qua 09/12 | 20:00 | Carrossel 2 Pausa de 2 minutos | BrotinhoSlide | pronto (semana) |
 | Qua 09/12 | dia | Story S2 (ciclo 2) | BrotinhoS2 | reusar |
 
 ## Reel 2: "Coisas que ninguém avisa sobre as primeiras semanas" (qui 03/12, 20:00, 18 s)

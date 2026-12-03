@@ -73,16 +73,27 @@ def score(mix, tl):
         pan = 0.45 * b["side"]
         put(b["in"], fx("UIClick_CasualPopsConfirm_OS_01.ogg"), 0.2, pan)
         put(b["out"] - 0.04, fx("WHSH_WhooshSmall_OS_02.ogg"), 0.14, -pan)
+        for k, _ in enumerate(b.get("items", [])):
+            at = b["in"] + 0.5 + k * ((b["out"] - b["in"] - 0.9) / len(b["items"]))
+            put(at, fx("UIClick_CasualMusicalConfirm_OS_01.ogg", dur=0.5, fade_out=0.2), 0.10, 0.2)
+        if b.get("prop") == "celular":
+            put(b["react"] + 0.1, fx("UIClick_CasualMusicalOpen_OS_01.ogg"), 0.12, 0.5)
         if b.get("prop"):
             prop_sound(put, b["prop"], b["react"], b["out"])
 
     put(turn["calm"] - 0.05, fx("SWSH_Swoosh_OS_03.ogg"), 0.16)
     put(turn["calm"] + 0.3, fx("CLOTHMvmt_ClothingMovement_OS_01.ogg"), 0.18)
-    put(turn["words"][-1] + 0.3 - 0.245, fx("UIMisc_BelltreeUp_OS_01.ogg", dur=2.6, fade_out=0.8), 0.20)
-    put(turn["sprout"], fx("MUSCChim_WindChimes_LOOP_01.ogg", start=1.0, dur=3.2, fade_out=1.2), 0.10, 0.5)
+    if turn["words"]:
+        put(turn["words"][-1] + 0.3 - 0.245, fx("UIMisc_BelltreeUp_OS_01.ogg", dur=2.6, fade_out=0.8), 0.20)
+    if turn["words"]:
+        put(turn["sprout"], fx("MUSCChim_WindChimes_LOOP_01.ogg", start=1.0, dur=3.2, fade_out=1.2), 0.10, 0.5)
     put(turn["out"] - 0.03, fx("WHSH_WhooshSmall_OS_03.ogg"), 0.12)
 
-    put(cta["pill"], fx("UIClick_CasualMusicalOpen_OS_01.ogg"), 0.14)
+    if cta.get("sticker"):
+        put(cta["pill"], fx("SWSH_Swoosh_OS_05.ogg"), 0.10, 0.5)
+        put(cta["pill"] + 0.7, fx("UIClick_CasualPopsConfirm_OS_01.ogg"), 0.18, 0.5)
+    else:
+        put(cta["pill"], fx("UIClick_CasualMusicalOpen_OS_01.ogg"), 0.14)
     typed = cta.get("typed", "")
     span = cta["typeEnd"] - cta["typeStart"]
     for k in range(len(typed)):

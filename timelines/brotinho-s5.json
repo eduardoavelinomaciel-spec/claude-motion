@@ -1,0 +1,74 @@
+{
+ "fps": 30,
+ "hook": {
+  "lines": [
+   "Mito ou",
+   "verdade?"
+  ],
+  "accent": 1,
+  "label": "Mito ou verdade",
+  "in": 0.0,
+  "lines_at": [
+   0.12,
+   0.3
+  ],
+  "dock": 2.0
+ },
+ "beats": [
+  {
+   "text": [
+    "“Mãe de verdade",
+    "nasce sabendo.”"
+   ],
+   "style": "bubble",
+   "face": "pensativa",
+   "bebe": "acordado",
+   "prop": "duvida",
+   "side": -1,
+   "in": 2.3,
+   "react": 2.55,
+   "out": 5.65
+  },
+  {
+   "text": [
+    "Mito! Todo mundo aprende",
+    "no dia a dia."
+   ],
+   "style": "card",
+   "face": "sorriso",
+   "bebe": "dormindo",
+   "side": 1,
+   "in": 5.8,
+   "react": 6.05,
+   "out": 9.15
+  }
+ ],
+ "turn": {
+  "big": [],
+  "calm": 9.2,
+  "lead_at": 9.35,
+  "hero": 9.55,
+  "words": [],
+  "sprout": 9.4,
+  "hearts": 10.4,
+  "out": 9.2
+ },
+ "cta": {
+  "lines": [
+   "Vote na enquete:",
+   "qual mito você",
+   "já acreditou?"
+  ],
+  "accent": 2,
+  "sticker": true,
+  "in": 9.4,
+  "pill": 10.0,
+  "typeStart": 10.25,
+  "typeEnd": 10.34,
+  "end": 12.8
+ },
+ "duration": 12.8,
+ "id": "S5",
+ "layout": "story",
+ "night": false
+}

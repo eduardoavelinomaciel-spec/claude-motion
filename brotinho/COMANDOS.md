@@ -2,6 +2,17 @@
 
 Tudo roda no repositório `claude-motion`, branch `ccr-c24b9e7e-azytrr`.
 
+## Semana inteira em 1 comando (sex 04/12 a qua 09/12)
+
+Todas as peças da semana estão descritas em `brotinho/semana-04-09.json`: Reels, clipes de Stories, stories de texto, fundos de enquete e caixinha, e carrosséis. Um script gera tudo em `entregas/<dia>/`, sem trabalho do agente (uns 8 minutos):
+
+```bash
+sh scripts/brotinho-semana.sh brotinho/semana-04-09.json             # semana toda
+sh scripts/brotinho-semana.sh brotinho/semana-04-09.json sab-05-12   # um dia só
+```
+
+Para a próxima semana, copie o arquivo para `semana-<datas>.json`, crie os roteiros em `brotinho/reels/` e `brotinho/stories/` e troque os textos.
+
 ## 0. Reels no modo econômico (use este)
 
 Cada Reel é só um roteiro curto em `brotinho/reels/<nome>.json`. Um comando gera o vídeo com som e a capa:

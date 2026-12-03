@@ -1,0 +1,6 @@
+{
+ "id": "S4", "layout": "story",
+ "hook": {"lines": ["Quer saber o que", "tem no app", "Mamãe Nutre?"], "accent": 2, "label": "Por dentro do app"},
+ "beats": [{"text": ["14 guias, 3 receitas e", "3 chás para a rotina."], "style": "card", "face": "feliz", "bebe": "dormindo", "prop": "celular"}],
+ "cta": {"lines": ["Toque no link", "para conhecer."], "accent": 1, "sticker": true}
+}

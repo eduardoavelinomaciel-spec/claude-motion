@@ -4,18 +4,21 @@ import {Grain, Mask} from '../components/primitives';
 import {BASE, blinkAt, Bubble, Heart, POP, useFonts} from './BrotinhoR01';
 import {Face, Mom} from './Mom';
 import {ChairBack, ChairFront, growAt, Plant, Room} from './Scene';
+import {DownArrow, DY, K, Wall} from './StoryS2';
 import {C, clamp, easeIn, easeInOut, easeOut, F, lerp, prog, rand, sp, win} from './util';
 import example from '../../timelines/brotinho-r02.json';
 
 // A Reel driven entirely by a timeline made by brotinho/plan.py from brotinho/reels/<nome>.json.
-type Beat = {text: string[]; style?: 'card' | 'bubble'; face?: string; bebe?: string; prop?: string; side: number; in: number; react: number; out: number};
+type Beat = {text: string[]; items?: string[]; style?: 'card' | 'bubble' | 'checklist'; face?: string; bebe?: string; prop?: string; side: number; in: number; react: number; out: number};
 export type ReelTL = {
+  layout?: 'reel' | 'story';
+  night?: boolean;
   fps: number;
   duration: number;
   hook: {lines: string[]; accent?: number; label?: string; lines_at: number[]; dock: number};
   beats: Beat[];
   turn: {lead?: string[]; big: string[]; accent?: string; calm: number; lead_at: number; hero: number; words: number[]; sprout: number; hearts: number; out: number};
-  cta: {lines: string[]; accent?: number; icon?: string; typed?: string; in: number; pill: number; typeStart: number; typeEnd: number; end: number};
+  cta: {lines: string[]; accent?: number; icon?: string; typed?: string; sticker?: boolean; aviso?: string; in: number; pill: number; typeStart: number; typeEnd: number; end: number};
 };
 
 export const reelMetadata: CalculateMetadataFunction<{tl: ReelTL}> = ({props}) => ({
@@ -56,16 +59,33 @@ const faceAt = (tl: ReelTL, t: number): Face => {
 
 const big = (size: number): React.CSSProperties => ({fontFamily: F.round, fontWeight: 600, fontSize: size, lineHeight: 1.08, color: C.brown, letterSpacing: '-0.02em'});
 
-const Card: React.FC<{t: number; frame: number; b: Beat}> = ({t, frame, b}) => {
+const Card: React.FC<{t: number; frame: number; b: Beat; top: number}> = ({t, frame, b, top}) => {
   if (t < b.in - 0.05 || t > b.out + 0.4) return null;
   const k = sp(frame, b.in, {damping: 15, stiffness: 170});
   const out = prog(t, b.out, b.out + 0.3, easeIn);
   return (
-    <div style={{position: 'absolute', left: 90, right: 90, top: 410, padding: '44px 40px', borderRadius: 56, background: C.cream, boxShadow: `0 12px 0 ${C.bgDeep}`, textAlign: 'center', ...big(68), lineHeight: 1.12,
+    <div style={{position: 'absolute', left: 90, right: 90, top, padding: '44px 40px', borderRadius: 56, background: C.cream, boxShadow: `0 12px 0 ${C.bgDeep}`, textAlign: 'center', ...big(68), lineHeight: 1.12,
       opacity: clamp(k * 3) * (1 - out), transform: `translateY(${(1 - k) * 50 - out * 30}px) scale(${0.94 + 0.06 * k})`}}>
       {b.text.map((l, i) => (
         <div key={i}><Mask k={prog(t, b.in + 0.05 + i * 0.12, b.in + 0.65 + i * 0.12, easeOut)}>{l}</Mask></div>
       ))}
+      {b.style === 'checklist' && b.items ? (
+        <div style={{display: 'inline-block', textAlign: 'left', marginTop: 18, fontSize: 58, fontWeight: 500}}>
+          {b.items.map((it, i) => {
+            const at = b.in + 0.5 + i * ((b.out - b.in - 0.9) / b.items!.length);
+            const tick = prog(t, at, at + 0.3, easeOut);
+            return (
+              <div key={i} style={{display: 'flex', alignItems: 'center', gap: 22, margin: '8px 0', opacity: 0.35 + 0.65 * tick}}>
+                <svg width={52} height={52} viewBox="0 0 52 52">
+                  <rect x={3} y={3} width={46} height={46} rx={12} fill={tick > 0.5 ? C.sage : C.cream} stroke={C.sage} strokeWidth={5} />
+                  <path d="M14 27 l8 8 l16 -18" stroke={C.cream} strokeWidth={7} fill="none" strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - tick} />
+                </svg>
+                {it}
+              </div>
+            );
+          })}
+        </div>
+      ) : null}
     </div>
   );
 };
@@ -136,6 +156,19 @@ const Prop: React.FC<{kind: string; t: number; frame: number; at: number; until:
           ))}
         </>
       );
+    case 'celular':
+      return (
+        <div style={{...box(770, 760, 230, `rotate(${6 + Math.sin(t * 2) * 2}deg)`), height: 430, borderRadius: 40, background: C.brown, padding: 12, boxSizing: 'border-box'}}>
+          <div style={{width: '100%', height: '100%', borderRadius: 30, background: C.cream, padding: '22px 16px', boxSizing: 'border-box', fontFamily: F.round, color: C.brown}}>
+            <div style={{fontSize: 26, fontWeight: 600, color: C.sageDark, textAlign: 'center', marginBottom: 14}}>Mamãe Nutre</div>
+            {[['14', 'guias'], ['3', 'receitas'], ['3', 'chás']].map(([n, l], i) => (
+              <div key={l} style={{display: 'flex', alignItems: 'center', gap: 10, background: i % 2 ? C.halo : C.bgLight, borderRadius: 16, padding: '12px 12px', marginBottom: 10, fontSize: 26, fontWeight: 600, opacity: clamp((dt - 0.3 - i * 0.25) * 4)}}>
+                <span style={{color: C.sageDark, fontSize: 34}}>{n}</span>{l}
+              </div>
+            ))}
+          </div>
+        </div>
+      );
     case 'zzz':
       return (
         <div style={{position: 'absolute', left: 330, top: 1250, fontFamily: F.round, fontWeight: 600, color: C.brownSoft, transform: `scale(${k}) rotate(-12deg)`, lineHeight: 0.9}}>
@@ -186,11 +219,11 @@ const Label: React.FC<{tl: ReelTL; t: number}> = ({tl, t}) => {
 
 const HeroText: React.FC<{tl: ReelTL; t: number; frame: number}> = ({tl, t, frame}) => {
   const T = tl.turn;
-  if (t < T.lead_at - 0.05) return null;
+  if (!T.big.length || t < T.lead_at - 0.05) return null;
   const out = prog(t, T.out, T.out + 0.35, easeIn);
   if (out >= 1) return null;
   let w = 0;
-  const heart = sp(frame, T.words[T.words.length - 1] + 0.3, {damping: 8, stiffness: 200});
+  const heart = sp(frame, (T.words[T.words.length - 1] ?? T.hero) + 0.3, {damping: 8, stiffness: 200});
   return (
     <div style={{position: 'absolute', left: 60, right: 60, top: T.lead ? 214 : 300, textAlign: 'center', opacity: 1 - out, transform: `translateY(${-out * 40}px)`}}>
       {T.lead ? (
@@ -257,6 +290,7 @@ const CTA: React.FC<{tl: ReelTL; t: number; frame: number}> = ({tl, t, frame}) =
           <Mask k={prog(t, c.in + i * 0.12, c.in + i * 0.12 + 0.6, easeOut)} style={i === acc ? {color: C.sageDark} : undefined}>{l}</Mask>
         </div>
       ))}
+      {c.sticker ? null : (
       <div style={{display: 'flex', justifyContent: 'center', marginTop: 44}}>
         <div style={{display: 'flex', alignItems: 'center', gap: 20, padding: '18px 34px 18px 20px', borderRadius: 80, background: C.cream, boxShadow: `0 10px 0 ${C.bgDeep}`, transform: `scale(${0.5 + 0.5 * pill})`, opacity: clamp(pill * 3), minWidth: 420}}>
           <PillIcon icon={c.icon} />
@@ -267,6 +301,10 @@ const CTA: React.FC<{tl: ReelTL; t: number; frame: number}> = ({tl, t, frame}) =
           <Heart size={58} color={C.blush} style={{transform: `scale(${0.6 + 0.4 * beat})`}} />
         </div>
       </div>
+      )}
+      {c.aviso ? (
+        <div style={{display: 'inline-block', marginTop: 26, padding: '10px 24px', borderRadius: 30, background: C.cream, fontFamily: F.body, fontWeight: 700, fontSize: 30, color: C.brownSoft, opacity: prog(t, c.pill, c.pill + 0.5, easeOut)}}>{c.aviso}</div>
+      ) : null}
     </div>
   );
 };
@@ -298,9 +336,12 @@ export const BrotinhoReel: React.FC<{tl: ReelTL}> = ({tl}) => {
   const rock = Math.sin(t * 1.5) * 1.1 * (1 - 0.5 * f.babyFuss) + f.babyFuss * Math.sin(t * 13) * 0.4;
   const breathe = 1 + 0.008 * Math.sin(t * 2.2);
   const blink = f.happy > 0.6 ? 1 : blinkAt(t);
-  return (
-    <AbsoluteFill style={{background: C.bg, overflow: 'hidden'}}>
-      <Room t={t} warm={warm} stars={prog(t, tl.turn.hero, tl.turn.hero + 1.2, easeOut)} />
+  const story = tl.layout === 'story';
+  const day = story && !tl.night ? 1 : 0;
+  const stars = tl.night ? 1 : prog(t, tl.turn.hero, tl.turn.hero + 1.2, easeOut);
+  const set = (
+    <>
+      <Room t={t} warm={tl.night ? 0.8 : warm} stars={stars} day={day} wall={!story} />
       <Plant t={t} grow={growAt(t, tl.turn.sprout)} />
       <div style={{position: 'absolute', inset: 0, transform: `rotate(${rock}deg)`, transformOrigin: '540px 1770px'}}>
         <ChairBack />
@@ -316,17 +357,38 @@ export const BrotinhoReel: React.FC<{tl: ReelTL}> = ({tl}) => {
         <Prop key={i} kind={b.prop!} t={t} frame={frame} at={b.react} until={b.out} />
       ))}
       <Hearts tl={tl} t={t} />
+      {tl.night ? (
+        <svg width={220} height={200} viewBox="-110 -100 220 200" style={{position: 'absolute', left: 750, top: 590, overflow: 'visible'}}>
+          <path d="M-6 -56 a56 56 0 1 0 52 80 a46 46 0 1 1 -52 -80 z" fill={C.sun} />
+          {[[-80, -60, 1], [70, -70, 0.8], [80, 40, 0.7]].map(([x, y, k], i) => (
+            <path key={i} d="M0 -14 L3.5 -3.5 L14 0 L3.5 3.5 L0 14 L-3.5 3.5 L-14 0 L-3.5 -3.5 Z" fill={C.cream} opacity={0.6 + 0.4 * Math.sin(t * 2.2 + i * 1.7)} transform={`translate(${x} ${y}) scale(${k})`} />
+          ))}
+        </svg>
+      ) : null}
+    </>
+  );
+  return (
+    <AbsoluteFill style={{background: C.bg, overflow: 'hidden'}}>
+      {story ? (
+        <>
+          <Wall />
+          <div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: 1920, transform: `translateY(${DY}px) scale(${K})`, transformOrigin: '540px 0px'}}>{set}</div>
+        </>
+      ) : (
+        set
+      )}
       <HookTitle tl={tl} t={t} />
       <Label tl={tl} t={t} />
       {tl.beats.map((b, i) =>
         b.style === 'bubble' ? (
           <Bubble key={i} t={t} frame={frame} beat={b} side={b.side < 0 ? -1 : 1} lines={b.text} />
         ) : (
-          <Card key={i} t={t} frame={frame} b={b} />
+          <Card key={i} t={t} frame={frame} b={b} top={story ? 350 : 410} />
         ),
       )}
       <HeroText tl={tl} t={t} frame={frame} />
       <CTA tl={tl} t={t} frame={frame} />
+      {story && tl.cta.sticker ? <DownArrow k={prog(t, tl.cta.pill, tl.cta.pill + 0.7, easeOut)} t={t} top={1190} /> : null}
       <Grain frame={frame} opacity={0.06} />
     </AbsoluteFill>
   );

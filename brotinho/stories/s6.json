@@ -1,0 +1,6 @@
+{
+ "id": "S6", "layout": "story",
+ "hook": {"lines": ["Bastidores:", "de onde vêm as", "ideias dos vídeos?"], "accent": 0, "label": "Bastidores"},
+ "beats": [{"text": ["Das dúvidas e das", "histórias de vocês."], "style": "card", "face": "feliz", "bebe": "dormindo", "prop": "rabisco"}],
+ "cta": {"lines": ["Qual vídeo você", "quer ver? Conta", "na caixinha!"], "accent": 2, "sticker": true}
+}

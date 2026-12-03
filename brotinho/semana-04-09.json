@@ -1,0 +1,45 @@
+{
+ "sex-04-12": [
+  {"video": "s4", "nome": "1-story-clipe-por-dentro-do-app"},
+  {"still": "BrotinhoTexto", "nome": "2-story-aviso", "props": {"lines": ["Conteúdo informativo.", "Não substitui", "orientação médica."], "accent": 2, "small": true}},
+  {"still": "BrotinhoFundo", "nome": "3-story-fundo-caixinha-duvidas", "props": {"pre": "Caixinha de dúvidas:", "lines": ["Qual a sua dúvida", "sobre amamentação?"], "accent": 1, "face": "sorriso"}}
+ ],
+ "sab-05-12": [
+  {"video": "r03", "nome": "reel-3-ja-cuidou-de-voce-19h"},
+  {"video": "s5", "nome": "1-story-clipe-mito-ou-verdade"},
+  {"still": "BrotinhoTexto", "nome": "2-story-resposta-mitos", "props": {"lines": ["Os dois são mitos.", "Ninguém nasce sabendo,", "e pedir ajuda", "também é cuidar."], "accent": 0}},
+  {"still": "BrotinhoFundo", "nome": "3-story-fundo-caixinha-mito", "props": {"pre": "Caixinha:", "lines": ["Que mito você quer", "que eu desmonte?"], "accent": 1, "face": "pensativa"}}
+ ],
+ "dom-06-12": [
+  {"video": "s6", "nome": "1-story-clipe-bastidores"},
+  {"still": "BrotinhoFundo", "nome": "2-story-fundo-enquete-dica-ou-acolhimento", "props": {"pre": "Me ajuda a escolher:", "lines": ["Dica ou", "acolhimento?"], "accent": 1, "face": "feliz"}}
+ ],
+ "seg-07-12": [
+  {"slides": "carrossel-1-12h", "total": 6, "cta": "Comente EU", "lista": [
+   {"lines": ["Preciso confessar:", "ninguém me avisou que", "amamentar cansa."], "accent": 2},
+   {"lines": ["Eu achava que ia ser", "só colo e fofura."], "accent": 1},
+   {"lines": ["Aí vieram as madrugadas,", "a dúvida e o corpo", "pedindo pausa."], "accent": 2},
+   {"lines": ["Se essa é a sua rotina,", "você não está fazendo", "nada errado."], "accent": 2},
+   {"lines": ["Cansaço não é falta de amor.", "É sinal de que você está", "dando muito de si."], "accent": 0},
+   {"lines": ["Quer um cantinho de", "apoio todo dia?", "Comente EU e siga o perfil."], "accent": 2}
+  ]},
+  {"video": "s7", "nome": "1-story-clipe-carinho-da-noite"},
+  {"still": "BrotinhoTexto", "nome": "2-story-envie-para-uma-mae", "props": {"lines": ["Se este perfil te ajuda,", "envie para uma mãe", "que precisa."], "accent": 1}}
+ ],
+ "ter-08-12": [
+  {"video": "r04", "nome": "reel-4-amamentar-cansa-assim-12h"},
+  {"video": "s1", "nome": "1-story-clipe-apresentacao"},
+  {"still": "BrotinhoFundo", "nome": "2-story-fundo-caixinha-o-que-quer-ver", "props": {"pre": "Caixinha:", "lines": ["O que você mais", "quer ver por aqui?"], "accent": 1, "face": "feliz"}}
+ ],
+ "qua-09-12": [
+  {"slides": "carrossel-2-20h", "total": 6, "cta": "Conte nos comentários", "lista": [
+   {"lines": ["Descobri que uma pausa", "de 2 minutos já conta."], "accent": 1},
+   {"lines": ["Eu esperava ter uma hora", "livre para cuidar de mim."], "accent": 1},
+   {"lines": ["Essa hora nunca chegava.", "E eu me sentia culpada."], "accent": 1},
+   {"lines": ["Então tentei o pequeno:", "beber água, respirar fundo,", "sentar sem celular."], "accent": 0},
+   {"lines": ["Dois minutos não resolvem tudo,", "mas mudam o tom do dia."], "accent": 1},
+   {"lines": ["Qual pausa de 2 minutos", "você consegue fazer hoje?"], "accent": 1}
+  ]},
+  {"copia": "entregas/stories-qua-02-12", "nome": "stories-rotina-real (reuso do S2)"}
+ ]
+}
