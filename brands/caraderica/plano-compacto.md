@@ -1,9 +1,22 @@
-# Cara de Rica Skincare — plano compacto (semanas 1 a 4)
+# Cara de Rica Skincare — plano compacto (lançamento 2 a 6/dez + semanas 1 a 4)
 
 Extraído do doc "Cara de Rica Skincare — Plano de Posts Atômicos (4 semanas)" em 02/12/2026. Se o doc mudar, atualize este arquivo.
 
 Regras do plano: sem promessa de tratamento; dicas levam na legenda "Conteúdo informativo; não substitui avaliação de dermatologista."; números de enquetes só reais ([X%] = dado real). Reels 1080x1920; carrosséis 1080x1350 (TikTok 1080x1920, modo foto, 19:00).
 
+
+## Lançamento (2 a 6/dez), antes da semana 1
+Já feito em 02/12: Stories de apresentação, 3 Stories "Comece aqui", carrossel "Comece aqui" (fixado), Story de convite.
+- **Qui 03/12**: deixar a resposta da palavra ROTINA pronta no direct (resposta rápida). Texto, SEM preço: "Oi! Aqui está o link do app Cara de Rica Skincare: [LINK]. Ele tem rotina personalizada, vídeos explicativos e lista de indicação de produtos. Se ficar com dúvida, me responde por aqui."
+- **Qui 03/12, 09:00**: Story enquete (ex.: "Você sabe a ordem da sua rotina? Sim ou não") + aviso "amanhã tem Mito ou Verdade".
+- **Sex 04/12, 12:00**: Reel de lançamento "Mito ou Verdade" (e TikTok 19:00). Vídeo JÁ PRONTO do usuário (quiz_mito_ou_verdade_logo_nova.mp4): NÃO produzir o vídeo. Só legenda e Stories de convite ao Reel.
+  Gabarito: 1 mito, 2 verdade, 3 mito, 4 verdade. Ação: comentar número de acertos. Hashtags: conjunto A.
+  Legenda: "Mito ou verdade? 4 afirmações, 3 segundos para pensar em cada uma.\n1. Pele oleosa não precisa de hidratante.\n2. Dormir sem limpar o rosto prejudica a pele.\n3. Água bem quente deixa a pele mais limpa.\n4. Protetor solar também é para dias nublados.\nComente quantas você acertou (0 a 4) e salve para lembrar. Quer uma rotina simples para o seu tipo de pele? Comente ROTINA e eu te envio o link do app.\nConteúdo informativo; não substitui avaliação de dermatologista."
+- **Sex 04/12**: Stories de convite ao Reel (Veja no feed).
+- **Sáb 05/12**: sem peça de feed; só Stories do dia (modelo de sábado).
+- **Dom 06/12, 20:00**: Story caixinha "O que você quer aprender esta semana?" e agendar a semana 1 (07 a 13/12).
+
+OBS: o plano original tem preço em alguns textos (carrossel "Comece aqui", legendas, Post 9 de 26/12 "Quanto custa organizar a sua rotina"). O usuário decidiu: NENHUM preço em nenhuma peça. Post 9 precisa de outro ângulo (ex.: "quanto tempo leva organizar a sua rotina").
 
 ## Semana 1 (7 a 13/dez): Comece certoA semana 1 resolve a dúvida mais comum, 
 - “por onde eu começo?”, com erros ao lavar o rosto, a ordem da rotina e o protetor solar.DiaHoraFormatoPeçaPilarAção pedidaSeg 07/1219:00Reel 1Você lava o rosto errado?AutoridadeSalvar e comentar 1, 2 ou 3Ter 08/1212:00Post 1Preciso confessar uma coisa sobre skincareConexãoROTINAQua 09/1219:00Reel 2POV: a ordem certa da rotinaAutoridadeMarcar uma amigaQui 10/1212:00Post 2O passo que mais falta: protetor solarEngajamento que vendeROTINASex 11/1212:00Reel 3Mito ou Verdade, parte 2Engajamento que vendeComentar acertosSáb 12/1210:00Post 3O que vocês responderam esta semanaConexãoComentar a dúvida
@@ -22,7 +35,7 @@ Telas (18 s)(0 a 2 s)
 - “Salve para lembrar.”
 - “Rotina completa no app, link na bio.” com a logo.
 Animação e áudio: ícones simples (gota quente, mão, lua) entrando em deslizamento, texto grande em vinho suave sobre creme, música instrumental leve.
-Legenda3 erros que quase todo mundo comete ao lavar o rosto:Água muito quente (ela resseca a pele)Esfregar com força ou com toalha ásperaPular a limpeza à noiteQual desses você fazia? Comente 1, 2 ou 3 e salve para lembrar.Quer uma rotina simples, na ordem certa e para o seu tipo de pele? Comente ROTINA e eu te envio o link do app (R$ 29,90 por ano).Conteúdo informativo; não substitui avaliação de dermatologista.
+Legenda3 erros que quase todo mundo comete ao lavar o rosto:Água muito quente (ela resseca a pele)Esfregar com força ou com toalha ásperaPular a limpeza à noiteQual desses você fazia? Comente 1, 2 ou 3 e salve para lembrar.Quer uma rotina simples, na ordem certa e para o seu tipo de pele? Comente ROTINA e eu te envio o link do app.Conteúdo informativo; não substitui avaliação de dermatologista.
 Hashtags: conjunto A.
 
 ### Ter 08/12, 12:00: Post 1 
@@ -103,7 +116,7 @@ Telas (24 s)
 - “Pele mista. Texturas leves, com mais cuidado na região que repuxa.”
 - “Se a pele arde ou fica vermelha com facilidade, vale falar com um dermatologista.”
 - “Comente A, B ou C.”
-LegendaQual é o seu tipo de pele? Responda sem pensar muito:Duas horas depois de lavar o rosto, a sua pele está... (A) brilhando no rosto todo, (B) repuxando ou áspera ou (C) brilho só na testa e no narizComente A, B ou C. Cada tipo pede uma rotina diferente.Quer a rotina certa para o seu? Comente ROTINA e eu te envio o link do app (R$ 29,90 por ano).Conteúdo informativo; não substitui avaliação de dermatologista.
+LegendaQual é o seu tipo de pele? Responda sem pensar muito:Duas horas depois de lavar o rosto, a sua pele está... (A) brilhando no rosto todo, (B) repuxando ou áspera ou (C) brilho só na testa e no narizComente A, B ou C. Cada tipo pede uma rotina diferente.Quer a rotina certa para o seu? Comente ROTINA e eu te envio o link do app.Conteúdo informativo; não substitui avaliação de dermatologista.
 Hashtags: conjunto C.
 
 ### Ter 15/12, 12:00: Post 4 
@@ -207,7 +220,7 @@ Telas (20 s, com um relógio que conta 60 s)
 - “45 a 60 s: protetor solar, se ainda for dia.”
 - “No app tem a rotina completa para o seu tipo de pele.” com a logo.
 - “Comente ROTINA.”
-LegendaSem tempo antes da ceia? Rotina express de 60 segundos: lavar o rosto com água morna e produto suave, hidratar e, se ainda for dia, passar protetor solar.Salve para os dias corridos de fim de ano.Quer a rotina completa para o seu tipo de pele? Comente ROTINA e eu te envio o link do app (R$ 29,90 por ano).
+LegendaSem tempo antes da ceia? Rotina express de 60 segundos: lavar o rosto com água morna e produto suave, hidratar e, se ainda for dia, passar protetor solar.Salve para os dias corridos de fim de ano.Quer a rotina completa para o seu tipo de pele? Comente ROTINA e eu te envio o link do app.
 Hashtags: conjunto A.
 
 ### Qui 24/12, 12:00: Post 8 
@@ -297,7 +310,7 @@ Slides(Atenção)
 - “3 metas para começar: protetor todo dia, limpar à noite, um produto novo por vez.”(Oportunidade) 
 - “O app Cara de Rica organiza isso em uma rotina para o seu tipo de pele.”(Movimento) 
 - “Comece hoje. Comente ROTINA.”Opcional, só se for verdade: uma condição especial de virada, com data e hora de fim reais, no slide 5. Sem isso, o post fica como está.
-LegendaHoje é 31/12 e amanhã começa 2027.Metas de pele que dão certo são pequenas e constantes: protetor solar todo dia, limpar o rosto à noite e um produto novo por vez.Quer começar o ano com uma rotina pronta para o seu tipo de pele? Comente ROTINA e eu te envio o link do app (R$ 29,90 por ano).Feliz virada!
+LegendaHoje é 31/12 e amanhã começa 2027.Metas de pele que dão certo são pequenas e constantes: protetor solar todo dia, limpar o rosto à noite e um produto novo por vez.Quer começar o ano com uma rotina pronta para o seu tipo de pele? Comente ROTINA e eu te envio o link do app.Feliz virada!
 Hashtags: conjunto D.
 
 ### Sex 01/01, 12:00: Reel 12 
