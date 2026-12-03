@@ -3,14 +3,31 @@ import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import {clamp01, easeInOut, easeOut, lerp, prog, sp} from '../lib';
 import {Grain, Mask} from '../components/primitives';
 import {useFonts} from '../components/useFonts';
-import {Backdrop, Label} from './brand';
+import {Backdrop, Label, Ripples} from './brand';
+import {HotDrop, Moon} from './Icons';
 import {F, FPS, P, W} from './theme';
 import ap from '../../timelines/caradericaskincare-story-apresentacao.json';
 import cv from '../../timelines/caradericaskincare-story-convite.json';
+import en from '../../timelines/caradericaskincare-story-enquete-0312.json';
+import av from '../../timelines/caradericaskincare-story-aviso-0312.json';
+import cr from '../../timelines/caradericaskincare-story-convite-0412.json';
+import dc from '../../timelines/caradericaskincare-story-dica-0512.json';
+import cx from '../../timelines/caradericaskincare-story-caixinha-0612.json';
 
 // Stories de 02/12: apresentação (09:00) e convite para o carrossel "Comece aqui" (14:00).
+// Stories de 03 a 06/12: enquete e aviso (03), convite ao Reel Mito ou Verdade (04), dica de sábado (05), caixinha (06).
+// Enquete e caixinha deixam uma área vazia para a figurinha do Instagram.
 
-export const LANC_TL = {apresentacao: ap, convite: cv};
+export const LANC_TL = {
+  apresentacao: ap,
+  convite: cv,
+  'enquete-0312': en,
+  'aviso-0312': av,
+  'convite-0412': cr,
+  'dica-0512': dc,
+  'caixinha-0612': cx,
+};
+export type LancKind = keyof typeof LANC_TL;
 const PAD = 96;
 const CX = W / 2;
 const rise = (t: number, at: number, d = 0.8) => prog(t, at, at + d, easeOut);
@@ -230,14 +247,329 @@ const Convite: React.FC<{t: number; frame: number}> = ({t, frame}) => {
   );
 };
 
-export const StoryLancamento: React.FC<{kind: 'apresentacao' | 'convite'}> = ({kind}) => {
+/** Círculo rosé da marca com o anel tracejado; as ondas saem dele. */
+const Medal: React.FC<{t: number; frame: number; at: number; y: number; r: number; ripples: number[]; children?: React.ReactNode}> = ({
+  t,
+  frame,
+  at,
+  y,
+  r,
+  ripples,
+  children,
+}) => {
+  const k = sp(frame, at, {damping: 15, stiffness: 140});
+  const rr = (r + 4 * Math.sin(t * 1.6)) * lerp(0.7, 1, k);
+  return (
+    <>
+      <Ripples t={t} x={CX} y={y} r0={rr} times={ripples} />
+      <svg width={W} height={1920} style={{position: 'absolute', inset: 0}}>
+        <circle cx={CX} cy={y} r={rr} fill={P.blush} opacity={k} />
+        <circle
+          cx={CX}
+          cy={y}
+          r={rr + 18}
+          fill="none"
+          stroke={P.gold}
+          strokeWidth={2.5}
+          strokeDasharray="2 14"
+          strokeLinecap="round"
+          opacity={0.9 * k}
+          transform={`rotate(${t * 6} ${CX} ${y})`}
+        />
+        <g transform={`translate(${CX} ${y}) scale(${k})`} opacity={k}>
+          {children}
+        </g>
+      </svg>
+    </>
+  );
+};
+
+const Lines: React.FC<{t: number; at: number; top: number; size: number; lines: React.ReactNode[]}> = ({t, at, top, size, lines}) => (
+  <div style={{position: 'absolute', top, width: W, textAlign: 'center'}}>
+    {lines.map((l, j) => (
+      <div key={j}>
+        <Mask k={rise(t, at + j * 0.12)}>
+          <Serif size={size}>{l}</Serif>
+        </Mask>
+      </div>
+    ))}
+  </div>
+);
+
+const Note: React.FC<{t: number; at: number; top: number; children: React.ReactNode}> = ({t, at, top, children}) => (
+  <div style={{position: 'absolute', top, width: W, textAlign: 'center', opacity: rise(t, at), transform: `translateY(${(1 - rise(t, at)) * 16}px)`}}>
+    <span style={{fontFamily: F.sans, fontSize: 38, color: P.wineDim, fontWeight: 500}}>{children}</span>
+  </div>
+);
+
+const Rose: React.FC<{children: React.ReactNode}> = ({children}) => <i style={{color: P.roseDeep}}>{children}</i>;
+
+const Enquete: React.FC<{t: number; frame: number}> = ({t, frame}) => {
+  const tl = en;
+  return (
+    <>
+      <Medal t={t} frame={frame} at={tl.circle} y={570} r={170} ripples={tl.ripples}>
+        <g transform="scale(1.1)">
+          <HotDrop t={t} fix={0} />
+        </g>
+      </Medal>
+      <div style={{position: 'absolute', top: 800, width: W, textAlign: 'center', opacity: rise(t, tl.label, 0.5)}}>
+        <Label color={P.goldDeep}>Enquete</Label>
+      </div>
+      <Lines t={t} at={tl.title} top={860} size={116} lines={['Água bem quente', 'deixa a pele', <Rose key="r">mais limpa?</Rose>]} />
+      <Note t={t} at={tl.footer} top={1540}>
+        Resposta amanhã, no Mito ou Verdade.
+      </Note>
+    </>
+  );
+};
+
+const Aviso: React.FC<{t: number; frame: number}> = ({t, frame}) => {
+  const tl = av;
+  return (
+    <>
+      <div style={{position: 'absolute', top: 330, width: W, textAlign: 'center', opacity: rise(t, tl.label, 0.5)}}>
+        <Label color={P.goldDeep} style={{fontSize: 38}}>
+          Amanhã · 12h
+        </Label>
+      </div>
+      <Medal t={t} frame={frame} at={tl.circle} y={860} r={370} ripples={tl.ripples} />
+      <div style={{position: 'absolute', top: 690, width: W, textAlign: 'center'}}>
+        <Mask k={rise(t, tl.title, 0.9)}>
+          <Serif size={156}>Mito ou</Serif>
+        </Mask>
+        <br />
+        <Mask k={rise(t, tl.title + 0.12, 0.9)}>
+          <Serif size={180} italic color={P.roseDeep}>
+            verdade?
+          </Serif>
+        </Mask>
+      </div>
+      <div style={{position: 'absolute', top: 1330, width: W, display: 'flex', justifyContent: 'center', gap: 26}}>
+        {tl.items.map((at, i) => {
+          const k = sp(frame, at, {damping: 10, stiffness: 220, mass: 0.7});
+          return (
+            <div
+              key={i}
+              style={{
+                width: 130,
+                height: 150,
+                borderRadius: 28,
+                background: P.white,
+                boxShadow: `inset 0 0 0 3px ${P.rose}, 0 14px 30px rgba(122,52,70,0.10)`,
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                transform: `scale(${k}) rotate(${(i - 1.5) * 4 * k}deg)`,
+              }}
+            >
+              <Serif size={96} italic color={P.roseDeep}>
+                ?
+              </Serif>
+            </div>
+          );
+        })}
+      </div>
+      <Note t={t} at={tl.footer} top={1545}>
+        4 afirmações, 3 segundos para cada.
+      </Note>
+    </>
+  );
+};
+
+/** Miniatura do Reel: a primeira afirmação com a contagem, sem revelar a resposta. */
+const ReelCard: React.FC<{t: number; frame: number}> = ({t, frame}) => {
+  const tl = cr;
+  const k = sp(frame, tl.card, {damping: 14, stiffness: 120, mass: 0.9});
+  const cw = 470;
+  const ch = 836;
+  const left = clamp01((t - tl.count) / 3);
+  const n = t < tl.count ? null : t < tl.count + 3 ? 3 - Math.floor(t - tl.count) : '?';
+  const pop = sp(frame, t < tl.count ? tl.count : tl.count + Math.min(3, Math.floor(t - tl.count)), {damping: 9, stiffness: 220});
+  const C = 2 * Math.PI * 104;
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        left: CX - cw / 2,
+        top: 560,
+        width: cw,
+        height: ch,
+        borderRadius: 36,
+        overflow: 'hidden',
+        background: P.cream,
+        boxShadow: '0 30px 70px rgba(122,52,70,0.18), 0 0 0 3px rgba(198,164,106,0.55)',
+        opacity: clamp01(k * 1.5),
+        transform: `translateY(${(1 - k) * 160}px) rotate(${(1 - k) * -6 + Math.sin(t * 0.9) * 0.6}deg)`,
+      }}
+    >
+      <div style={{position: 'absolute', top: 70, width: cw, textAlign: 'center'}}>
+        <Label color={P.goldDeep} style={{fontSize: 18}}>
+          Afirmação 1 de 4
+        </Label>
+      </div>
+      <svg width={cw} height={ch} style={{position: 'absolute', inset: 0}}>
+        <circle cx={cw / 2} cy={270} r={92} fill={P.blush} />
+        {n !== null && n !== '?' && (
+          <circle
+            cx={cw / 2}
+            cy={270}
+            r={104}
+            fill="none"
+            stroke={P.gold}
+            strokeWidth={6}
+            strokeLinecap="round"
+            strokeDasharray={C}
+            strokeDashoffset={C * left}
+            transform={`rotate(-90 ${cw / 2} 270)`}
+          />
+        )}
+        <g transform={`translate(${cw / 2} 270) scale(${n === null ? 1 : lerp(0.6, 1, pop)})`}>
+          <text
+            y={40}
+            textAnchor="middle"
+            fontFamily={F.serif}
+            fontStyle={n === null || n === '?' ? 'italic' : 'normal'}
+            fontSize={120}
+            fill={n === null || n === '?' ? P.roseDeep : P.wine}
+          >
+            {n === null ? '?' : n}
+          </text>
+        </g>
+      </svg>
+      <div style={{position: 'absolute', top: 420, width: cw, textAlign: 'center'}}>
+        <Label color={P.roseDeep} style={{fontSize: 16}}>
+          Mito ou verdade?
+        </Label>
+        <div style={{marginTop: 12, fontFamily: F.serif, fontSize: 50, lineHeight: 1.04, color: P.wine}}>
+          Pele oleosa
+          <br />
+          não precisa de
+          <br />
+          hidratante.
+        </div>
+      </div>
+      <div style={{position: 'absolute', bottom: 40, width: cw, textAlign: 'center'}}>
+        <span style={{fontFamily: F.serif, fontSize: 32, color: P.wine}}>
+          Cara de <i>Rica</i>
+        </span>
+      </div>
+    </div>
+  );
+};
+
+const ConviteReel: React.FC<{t: number; frame: number}> = ({t, frame}) => {
+  const tl = cr;
+  return (
+    <>
+      <Ripples t={t} x={CX} y={980} r0={360} times={tl.ripples} />
+      <div style={{position: 'absolute', top: 300, left: PAD, right: PAD, textAlign: 'center'}}>
+        <div style={{opacity: rise(t, tl.label, 0.5)}}>
+          <Label color={P.goldDeep}>Saiu no feed · Reel</Label>
+        </div>
+        <div style={{marginTop: 24}}>
+          <Mask k={rise(t, tl.title, 0.85)}>
+            <Serif size={124}>
+              Mito ou <i style={{color: P.roseDeep}}>verdade?</i>
+            </Serif>
+          </Mask>
+        </div>
+      </div>
+      <ReelCard t={t} frame={frame} />
+      <div style={{position: 'absolute', top: 1450, width: W, textAlign: 'center'}}>
+        <Mask k={rise(t, tl.footer)}>
+          <Serif size={84}>
+            Quantas você <i style={{color: P.roseDeep}}>acerta?</i>
+          </Serif>
+        </Mask>
+        <div style={{marginTop: 18, opacity: rise(t, tl.footer + 0.3)}}>
+          <Label color={P.sageDeep} style={{fontSize: 32}}>
+            Veja no feed{' '}
+            <span style={{display: 'inline-block', transform: `translateX(${Math.max(0, Math.sin(t * 5)) * 10}px)`}}>→</span>
+          </Label>
+        </div>
+      </div>
+    </>
+  );
+};
+
+const DicaSabado: React.FC<{t: number; frame: number}> = ({t, frame}) => {
+  const tl = dc;
+  const fix = prog(t, tl.fix, tl.fix + 1.2, easeInOut);
+  return (
+    <>
+      <div style={{position: 'absolute', top: 300, width: W, textAlign: 'center', opacity: rise(t, tl.label, 0.5)}}>
+        <Label color={P.goldDeep}>Sábado de skincare</Label>
+      </div>
+      <Medal t={t} frame={frame} at={tl.circle} y={620} r={190} ripples={tl.ripples}>
+        <g transform="scale(1.2)">
+          <Moon t={t} fix={fix} />
+        </g>
+      </Medal>
+      <Lines t={t} at={tl.title} top={900} size={124} lines={['Antes de dormir,', <Rose key="r">limpe o rosto.</Rose>]} />
+      <div style={{position: 'absolute', top: 1210, width: W, textAlign: 'center', opacity: rise(t, tl.sub)}}>
+        <div style={{fontFamily: F.sans, fontSize: 42, lineHeight: 1.35, color: P.wine, fontWeight: 500}}>
+          Mesmo cansada: maquiagem e oleosidade
+          <br />
+          não devem passar a noite na pele.
+        </div>
+      </div>
+      <div style={{position: 'absolute', top: 1450, width: W, textAlign: 'center'}}>
+        <Mask k={rise(t, tl.footer)}>
+          <Serif size={70} italic color={P.roseDeep}>
+            Salve para lembrar.
+          </Serif>
+        </Mask>
+      </div>
+    </>
+  );
+};
+
+const Caixinha: React.FC<{t: number; frame: number}> = ({t, frame}) => {
+  const tl = cx;
+  return (
+    <>
+      <div style={{position: 'absolute', top: 300, width: W, textAlign: 'center', opacity: rise(t, tl.label, 0.5)}}>
+        <Label color={P.goldDeep}>Domingo de skincare</Label>
+      </div>
+      <Medal t={t} frame={frame} at={tl.circle} y={560} r={150} ripples={tl.ripples}>
+        <text y={70} textAnchor="middle" fontFamily={F.serif} fontStyle="italic" fontSize={220} fill={P.roseDeep}>
+          ?
+        </text>
+      </Medal>
+      <Lines
+        t={t}
+        at={tl.title}
+        top={780}
+        size={116}
+        lines={['O que você quer', <Rose key="r">aprender</Rose>, 'esta semana?']}
+      />
+      <Note t={t} at={tl.footer} top={1545}>
+        Sua dúvida pode virar o próximo post.
+      </Note>
+    </>
+  );
+};
+
+const BODIES: Record<LancKind, React.FC<{t: number; frame: number}>> = {
+  apresentacao: Apresentacao,
+  convite: Convite,
+  'enquete-0312': Enquete,
+  'aviso-0312': Aviso,
+  'convite-0412': ConviteReel,
+  'dica-0512': DicaSabado,
+  'caixinha-0612': Caixinha,
+};
+
+export const StoryLancamento: React.FC<{kind: LancKind}> = ({kind}) => {
   useFonts();
   const frame = useCurrentFrame();
   const t = frame / FPS;
+  const Body = BODIES[kind];
   return (
     <AbsoluteFill style={{background: P.cream}}>
-      <Backdrop t={t + (kind === 'convite' ? 11 : 0)} />
-      {kind === 'apresentacao' ? <Apresentacao t={t} frame={frame} /> : <Convite t={t} frame={frame} />}
+      <Backdrop t={t + (kind === 'apresentacao' ? 0 : 11)} />
+      <Body t={t} frame={frame} />
       <Grain frame={frame} opacity={0.07} />
     </AbsoluteFill>
   );

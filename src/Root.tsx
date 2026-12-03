@@ -5,11 +5,13 @@ import {EffortVideo} from './EffortVideo';
 import {FPS, H, TL, W} from './lib';
 import {Reel1} from './caradericaskincare/Reel1';
 import {CAPA_TL, CarrosselComeceAqui} from './caradericaskincare/CarrosselComeceAqui';
-import {LANC_TL, StoryLancamento} from './caradericaskincare/StoriesLancamento';
+import {LANC_TL, LancKind, StoryLancamento} from './caradericaskincare/StoriesLancamento';
 import {STORY_TL, StoryComeceAqui} from './caradericaskincare/StoriesComeceAqui';
 import {CONF_TL, CarrosselConfessar} from './caradericaskincare/CarrosselConfessar';
 import {REEL2_TL, Reel2} from './caradericaskincare/Reel2';
 import {DICA_TL, StoryDica} from './caradericaskincare/StoryDica';
+import {MitoTimeline, MitoVerdade} from './caradericaskincare/MitoVerdade';
+import mito1 from '../timelines/caradericaskincare-mito-parte1.json';
 import * as CDR from './caradericaskincare/theme';
 
 export const Root: React.FC = () => (
@@ -42,7 +44,7 @@ export const Root: React.FC = () => (
         height={CDR.H}
       />
     ))}
-    {(['apresentacao', 'convite'] as const).map((kind) => (
+    {(Object.keys(LANC_TL) as LancKind[]).map((kind) => (
       <Composition
         key={kind}
         id={`CaraDeRicaStory-${kind}`}
@@ -92,6 +94,18 @@ export const Root: React.FC = () => (
         fps={CDR.FPS}
         width={CDR.W}
         height={fmt === 'tt' ? 1920 : 1350}
+      />
+    ))}
+    {([['parte1', mito1]] as [string, MitoTimeline][]).map(([name, tl]) => (
+      <Composition
+        key={name}
+        id={`CaraDeRicaMito-${name}`}
+        component={MitoVerdade}
+        defaultProps={{tl}}
+        durationInFrames={Math.round(tl.duration * tl.fps)}
+        fps={tl.fps}
+        width={CDR.W}
+        height={CDR.H}
       />
     ))}
     <Still id="ArticleCover" component={ArticleCover} width={2000} height={800} />
