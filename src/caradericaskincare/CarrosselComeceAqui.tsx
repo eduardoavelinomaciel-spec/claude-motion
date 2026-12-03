@@ -14,22 +14,22 @@ import capa from '../../timelines/caradericaskincare-carrossel-capa.json';
 export const CAPA_TL = capa;
 const PAD = 100;
 
-const I: React.FC<{children: React.ReactNode}> = ({children}) => <i style={{color: P.roseDeep}}>{children}</i>;
+export const I: React.FC<{children: React.ReactNode}> = ({children}) => <i style={{color: P.roseDeep}}>{children}</i>;
 
-const Big: React.FC<{size?: number; children: React.ReactNode}> = ({size = 108, children}) => (
+export const Big: React.FC<{size?: number; children: React.ReactNode}> = ({size = 108, children}) => (
   <div style={{fontFamily: F.serif, fontSize: size, lineHeight: 1.06, letterSpacing: '-0.018em', color: P.wine}}>
     {children}
   </div>
 );
 
-const Wordmark: React.FC<{size?: number}> = ({size = 46}) => (
+export const Wordmark: React.FC<{size?: number}> = ({size = 46}) => (
   <span style={{fontFamily: F.serif, fontSize: size, color: P.wine}}>
     Cara de <i>Rica</i>
   </span>
 );
 
 /** Frascos fora de ordem (slide 2). */
-const Bottles: React.FC = () => (
+export const Bottles: React.FC = () => (
   <svg width={880} height={250} viewBox="0 0 880 250">
     {Array.from({length: 10}, (_, i) => {
       const x = 40 + i * 82;
@@ -46,7 +46,7 @@ const Bottles: React.FC = () => (
   </svg>
 );
 
-const Steps: React.FC = () => (
+export const Steps: React.FC = () => (
   <div style={{display: 'flex', gap: 22}}>
     {['Limpar', 'Tratar', 'Hidratar', 'Proteger'].map((s, i) => (
       <div
@@ -69,7 +69,7 @@ const Steps: React.FC = () => (
   </div>
 );
 
-const Chips: React.FC<{items: string[]}> = ({items}) => (
+export const Chips: React.FC<{items: string[]}> = ({items}) => (
   <div style={{display: 'flex', flexWrap: 'wrap', gap: 24}}>
     {items.map((s, i) => (
       <div
@@ -90,7 +90,7 @@ const Chips: React.FC<{items: string[]}> = ({items}) => (
   </div>
 );
 
-const Checks: React.FC<{items: string[]}> = ({items}) => (
+export const Checks: React.FC<{items: string[]}> = ({items}) => (
   <div style={{display: 'flex', flexDirection: 'column', gap: 26}}>
     {items.map((s) => (
       <div key={s} style={{display: 'flex', alignItems: 'center', gap: 26}}>
@@ -103,7 +103,7 @@ const Checks: React.FC<{items: string[]}> = ({items}) => (
   </div>
 );
 
-const Bad: React.FC<{items: string[]}> = ({items}) => (
+export const Bad: React.FC<{items: string[]}> = ({items}) => (
   <div style={{display: 'flex', flexDirection: 'column', gap: 24}}>
     {items.map((s) => (
       <div key={s} style={{display: 'flex', alignItems: 'center', gap: 26}}>
@@ -130,7 +130,7 @@ const Bad: React.FC<{items: string[]}> = ({items}) => (
   </div>
 );
 
-const CTA: React.FC = () => (
+export const CTA: React.FC = () => (
   <div style={{display: 'flex', flexDirection: 'column', gap: 26, alignItems: 'flex-start'}}>
     <div
       style={{

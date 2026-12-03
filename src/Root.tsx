@@ -7,6 +7,9 @@ import {Reel1} from './caradericaskincare/Reel1';
 import {CAPA_TL, CarrosselComeceAqui} from './caradericaskincare/CarrosselComeceAqui';
 import {LANC_TL, StoryLancamento} from './caradericaskincare/StoriesLancamento';
 import {STORY_TL, StoryComeceAqui} from './caradericaskincare/StoriesComeceAqui';
+import {CONF_TL, CarrosselConfessar} from './caradericaskincare/CarrosselConfessar';
+import {REEL2_TL, Reel2} from './caradericaskincare/Reel2';
+import {DICA_TL, StoryDica} from './caradericaskincare/StoryDica';
 import * as CDR from './caradericaskincare/theme';
 
 export const Root: React.FC = () => (
@@ -58,6 +61,34 @@ export const Root: React.FC = () => (
         component={CarrosselComeceAqui}
         defaultProps={{slide: 1, tall: fmt === 'tt'}}
         durationInFrames={Math.round(CAPA_TL.duration * CDR.FPS)}
+        fps={CDR.FPS}
+        width={CDR.W}
+        height={fmt === 'tt' ? 1920 : 1350}
+      />
+    ))}
+    <Composition
+      id="CaraDeRicaReel2"
+      component={Reel2}
+      durationInFrames={Math.round(REEL2_TL.duration * CDR.FPS)}
+      fps={CDR.FPS}
+      width={CDR.W}
+      height={CDR.H}
+    />
+    <Composition
+      id="CaraDeRicaStory-dica-0812"
+      component={StoryDica}
+      durationInFrames={Math.round(DICA_TL.duration * CDR.FPS)}
+      fps={CDR.FPS}
+      width={CDR.W}
+      height={CDR.H}
+    />
+    {(['ig', 'tt'] as const).map((fmt) => (
+      <Composition
+        key={fmt}
+        id={`CaraDeRicaPost1-${fmt}`}
+        component={CarrosselConfessar}
+        defaultProps={{slide: 1, tall: fmt === 'tt'}}
+        durationInFrames={Math.round(CONF_TL.duration * CDR.FPS)}
         fps={CDR.FPS}
         width={CDR.W}
         height={fmt === 'tt' ? 1920 : 1350}
