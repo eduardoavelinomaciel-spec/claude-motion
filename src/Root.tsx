@@ -4,6 +4,7 @@ import {ArticleCover} from './ArticleCover';
 import {EffortVideo} from './EffortVideo';
 import {BrotinhoR01} from './brotinho/BrotinhoR01';
 import * as BR from './brotinho/theme';
+import {BrotinhoReel, exampleReel, reelMetadata} from './brotinho/BrotinhoReel';
 import {LogoHorizontal, LogoPerfil, LogoPerfilAnel, LogoSimbolo, LogoSimboloCereja} from './brotinho/Logo';
 import {BrotinhoR01v1} from './brotinho/v1/BrotinhoR01';
 import * as BRv1 from './brotinho/v1/theme';
@@ -38,6 +39,7 @@ export const Root: React.FC = () => (
     <Still id="BrotinhoSimbolo" component={LogoSimbolo} width={1080} height={1080} />
     <Still id="BrotinhoSimboloCereja" component={LogoSimboloCereja} width={1080} height={1080} />
     <Composition id="BrotinhoR01v1" component={BrotinhoR01v1} durationInFrames={Math.round(BRv1.TL.duration * BRv1.FPS)} fps={BRv1.FPS} width={1080} height={1920} />
+    <Composition id="BrotinhoReel" component={BrotinhoReel} defaultProps={{tl: exampleReel}} calculateMetadata={reelMetadata} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Still id="ArticleCover" component={ArticleCover} width={2000} height={800} />
   </>
 );

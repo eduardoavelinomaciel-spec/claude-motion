@@ -59,7 +59,7 @@ export const Heart: React.FC<{size: number; color: string; style?: React.CSSProp
   </svg>
 );
 
-const Bubble: React.FC<{t: number; frame: number; beat: {in: number; out: number}; side: -1 | 1; lines: string[]}> = ({
+export const Bubble: React.FC<{t: number; frame: number; beat: {in: number; out: number}; side: -1 | 1; lines: string[]}> = ({
   t, frame, beat, side, lines,
 }) => {
   if (t < beat.in - 0.05 || t > beat.out + 0.4) return null;

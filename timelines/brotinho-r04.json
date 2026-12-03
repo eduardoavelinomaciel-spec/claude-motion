@@ -1,0 +1,103 @@
+{
+ "fps": 30,
+ "hook": {
+  "lines": [
+   "Ninguém te avisa",
+   "que amamentar",
+   "cansa assim."
+  ],
+  "accent": 2,
+  "label": "Amamentar cansa",
+  "in": 0.0,
+  "lines_at": [
+   0.12,
+   0.3,
+   0.48
+  ],
+  "dock": 2.0
+ },
+ "beats": [
+  {
+   "text": [
+    "Cansa o corpo, a cabeça",
+    "e o coração."
+   ],
+   "style": "card",
+   "face": "exausta",
+   "bebe": "acordado",
+   "prop": "relogio",
+   "side": -1,
+   "in": 2.3,
+   "react": 2.55,
+   "out": 4.75
+  },
+  {
+   "text": [
+    "Tem dia que a única pausa",
+    "é o cochilo do bebê."
+   ],
+   "style": "card",
+   "face": "cansada",
+   "bebe": "dormindo",
+   "prop": "zzz",
+   "side": 1,
+   "in": 4.9,
+   "react": 5.15,
+   "out": 7.95
+  },
+  {
+   "text": [
+    "Mas tem aquele olhar",
+    "que faz tudo valer a pena."
+   ],
+   "style": "card",
+   "face": "emocionada",
+   "bebe": "acordado",
+   "prop": "lagrima",
+   "side": -1,
+   "in": 8.1,
+   "react": 8.35,
+   "out": 10.95
+  }
+ ],
+ "turn": {
+  "big": [
+   "Você está fazendo",
+   "o seu melhor,",
+   "mamãe."
+  ],
+  "accent": "melhor,",
+  "calm": 11.0,
+  "lead_at": 11.15,
+  "hero": 11.35,
+  "words": [
+   11.35,
+   11.49,
+   11.63,
+   11.77,
+   11.91,
+   12.05,
+   12.19
+  ],
+  "sprout": 11.2,
+  "hearts": 12.2,
+  "out": 14.25
+ },
+ "cta": {
+  "lines": [
+   "Marque uma mãe",
+   "que sente isso",
+   "também."
+  ],
+  "accent": 2,
+  "icon": "@",
+  "typed": "amiga",
+  "in": 14.45,
+  "pill": 15.05,
+  "typeStart": 15.3,
+  "typeEnd": 15.75,
+  "end": 17.05
+ },
+ "duration": 17.1,
+ "id": "R04"
+}

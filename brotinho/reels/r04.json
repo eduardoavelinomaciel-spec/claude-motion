@@ -1,0 +1,11 @@
+{
+ "id": "R04",
+ "hook": {"lines": ["Ninguém te avisa", "que amamentar", "cansa assim."], "accent": 2, "label": "Amamentar cansa"},
+ "beats": [
+  {"text": ["Cansa o corpo, a cabeça", "e o coração."], "style": "card", "face": "exausta", "bebe": "acordado", "prop": "relogio"},
+  {"text": ["Tem dia que a única pausa", "é o cochilo do bebê."], "style": "card", "face": "cansada", "bebe": "dormindo", "prop": "zzz"},
+  {"text": ["Mas tem aquele olhar", "que faz tudo valer a pena."], "style": "card", "face": "emocionada", "bebe": "acordado", "prop": "lagrima"}
+ ],
+ "hero": {"big": ["Você está fazendo", "o seu melhor,", "mamãe."], "accent": "melhor,"},
+ "cta": {"lines": ["Marque uma mãe", "que sente isso", "também."], "accent": 2, "icon": "@", "typed": "amiga"}
+}

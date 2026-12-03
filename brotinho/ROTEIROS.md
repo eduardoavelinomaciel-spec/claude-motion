@@ -7,7 +7,7 @@ Regras fixas: sem promessa de saúde (usar apoiar, organizar, acolher). Peças d
 | Dia | Hora | Peça | Id Remotion | Status |
 |---|---|---|---|---|
 | Qua 02/12 | dia | Story S2 Rotina real + texto + fundo enquete | BrotinhoS2 | feito |
-| Qui 03/12 | 20:00 | Reel 2 Primeiras semanas | BrotinhoR02 | a fazer |
+| Qui 03/12 | 20:00 | Reel 2 Primeiras semanas | reel r02 | feito |
 | Qui 03/12 | dia | Story S3 Lembrete de cuidado | BrotinhoS3 | a fazer |
 | Sex 04/12 | dia | Story S4 Por dentro do app | BrotinhoS4 | a fazer |
 | Sáb 05/12 | 19:00 | Reel 3 Já cuidou de você hoje? | BrotinhoR03 | a fazer |
@@ -15,7 +15,7 @@ Regras fixas: sem promessa de saúde (usar apoiar, organizar, acolher). Peças d
 | Dom 06/12 | dia | Story S6 Bastidores | BrotinhoS6 | a fazer |
 | Seg 07/12 | 12:00 | Carrossel 1 Ninguém avisa que amamentar cansa | BrotinhoC01-1..6 | a fazer |
 | Seg 07/12 | dia | Story S7 Carinho da noite | BrotinhoS7 | a fazer |
-| Ter 08/12 | 12:00 | Reel 4 Amamentar cansa assim | BrotinhoR04 | a fazer |
+| Ter 08/12 | 12:00 | Reel 4 Amamentar cansa assim | reel r04 | roteiro pronto: só rodar |
 | Ter 08/12 | dia | Story S1 (ciclo 2) Apresentação | BrotinhoS1 | a fazer |
 | Qua 09/12 | 20:00 | Carrossel 2 Pausa de 2 minutos | BrotinhoC02-1..6 | a fazer |
 | Qua 09/12 | dia | Story S2 (ciclo 2) | BrotinhoS2 | reusar |

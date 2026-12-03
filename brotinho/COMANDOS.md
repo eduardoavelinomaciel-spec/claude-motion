@@ -2,6 +2,37 @@
 
 Tudo roda no repositório `claude-motion`, branch `ccr-c24b9e7e-azytrr`.
 
+## 0. Reels no modo econômico (use este)
+
+Cada Reel é só um roteiro curto em `brotinho/reels/<nome>.json`. Um comando gera o vídeo com som e a capa:
+
+```bash
+sh scripts/brotinho.sh reel r04 --draft   # opcional: rascunho + 8 quadros em out/sheets/
+sh scripts/brotinho.sh reel r04           # final → entregas/brotinho-r04.mp4 + capa
+```
+
+Prontos: `r02.json` (feito, em entregas/) e `r04.json` (só rodar o comando). Para um Reel novo, copie um deles e troque os textos. Você pode editar sem o Claude.
+
+Campos de cada tela (`beats`):
+- `text`: 2 linhas.
+- `style`: `card` (afirmação) ou `bubble` (frase que alguém diz).
+- `face`: neutra, cansada, exausta, forcado, sorriso, feliz, emocionada, pensativa.
+- `bebe`: dormindo, acordado, agitado.
+- `prop`: relogio, rabisco, susto, lagrima, tempo (sol → chuva), duvida, zzz.
+
+`hero.big` é a frase principal (`accent` é a palavra em verde). `cta.icon` pode ser `@`, `salvar` ou `comentar`, e `typed` é o texto digitado na pílula.
+
+Pedido curto para o Claude (gasta pouco):
+```
+Brotinho: escreva brotinho/reels/r05.json no formato de r04.json com o roteiro do Reel 5 de brotinho/ROTEIROS.md. Rode sh scripts/brotinho.sh reel r05. Não leia outros arquivos nem abra imagens; só me mande entregas/brotinho-r05.mp4 e faça commit.
+```
+
+Para gastar ainda menos tokens:
+- Abra a sessão só com o repositório `claude-motion`. Cada repositório a mais carrega as instruções dele em toda mensagem.
+- Para peças repetitivas, use um modelo mais leve (Sonnet ou Haiku) e esforço baixo.
+- Peça "sem revisar imagens": cada imagem lida custa caro. Revise você mesmo o rascunho em `out/sheets/`.
+- O Reel 3 (checklist + celular do app) ainda não cabe no modelo econômico: peça "adicione os props checklist e celular ao BrotinhoReel" uma vez, e depois ele vira só um roteiro também.
+
 ## 1. Preparar (uma vez por sessão)
 
 ```bash
@@ -17,7 +48,7 @@ sh scripts/brotinho.sh BrotinhoR02 r02                # vídeo final com som →
 sh scripts/brotinho.sh --still BrotinhoC01-1 c01-1    # imagem → entregas/c01-1.png
 ```
 
-## 3. Pedidos para colar no Claude (um por mensagem)
+## 3. Pedidos para colar no Claude (modo antigo, mais caro; mantido para referência)
 
 Regra fixa: **Nunca excluir nada** (arquivos, componentes, versões, samples, entregas). Versões antigas vão para `entregas/versoes-anteriores/` e o código antigo fica ao lado do novo (ex.: `src/brotinho/v1/`).
 
