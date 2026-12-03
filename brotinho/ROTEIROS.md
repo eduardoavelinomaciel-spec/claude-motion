@@ -7,8 +7,8 @@ Regras fixas: sem promessa de saúde (usar apoiar, organizar, acolher). Peças d
 | Dia | Hora | Peça | Id Remotion | Status |
 |---|---|---|---|---|
 | Qua 02/12 | dia | Story S2 Rotina real + texto + fundo enquete | BrotinhoS2 | feito |
-| Qui 03/12 | 20:00 | Reel 2 Primeiras semanas | BrotinhoR02 | a fazer |
-| Qui 03/12 | dia | Story S3 Lembrete de cuidado | BrotinhoS3 | a fazer |
+| Qui 03/12 | 20:00 | Reel 2 Primeiras semanas | BrotinhoR02 | feito |
+| Qui 03/12 | dia | Story S3 Lembrete de cuidado | BrotinhoS3 | feito |
 | Sex 04/12 | dia | Story S4 Por dentro do app | BrotinhoS4 | a fazer |
 | Sáb 05/12 | 19:00 | Reel 3 Já cuidou de você hoje? | BrotinhoR03 | a fazer |
 | Sáb 05/12 | dia | Story S5 Mito ou verdade | BrotinhoS5 | a fazer |
