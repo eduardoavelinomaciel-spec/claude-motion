@@ -6,7 +6,7 @@ Troque as datas entre colchetes. Um comando por conversa nova, no repositório c
 Produza o conteúdo da Cara de Rica de quarta [DD/MM] a quarta [DD/MM]. Siga brands/caraderica/GUIA.md e use só a parte dessas datas em brands/caraderica/plano-compacto.md. Reels, carrosséis (Instagram + TikTok) e só os Stories animados. Sem prévia. No fim, me mande um zip e uma lista curta por dia.
 
 ## Cara de Rica — lançamento (3 a 6/12)
-Produza as peças da Cara de Rica de 03/12 a 06/12. Siga brands/caraderica/GUIA.md e a seção "Lançamento (2 a 6/dez)" de brands/caraderica/plano-compacto.md. NÃO produza o Reel de 04/12 (já está pronto, só preciso da legenda dele). Faça só os Stories animados desses dias (03/12 enquete + aviso, 04/12 convite ao Reel, 05/12 dica de sábado, 06/12 caixinha), reaproveitando src/caradericaskincare/StoriesLancamento.tsx, sem música (só efeitos), sem preço. Sem prévia. No fim, me mande um zip, a legenda do Reel de 04/12 em texto e uma lista curta por dia.
+Produza as peças da Cara de Rica de 03/12 a 06/12. Siga brands/caraderica/GUIA.md e a seção "Lançamento (2 a 6/dez)" de brands/caraderica/plano-compacto.md. Faça: (1) o Reel "Mito ou Verdade" de 04/12 no formato novo, como composição reutilizável (vai servir de modelo para a parte 2 de 11/12), com a legenda em texto; (2) os Stories animados (03/12 enquete + aviso, 04/12 convite ao Reel, 05/12 dica de sábado, 06/12 caixinha), reaproveitando src/caradericaskincare/StoriesLancamento.tsx. Sem música (só efeitos), sem preço. Sem prévia. No fim, me mande um zip e uma lista curta por dia.
 
 ## Cara de Rica — com prévia antes (mais seguro, um pouco mais caro)
 Mesmo pedido acima, mas antes me mande uma prévia de 5 s do primeiro Reel e espere meu ok.
