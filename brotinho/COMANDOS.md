@@ -14,7 +14,7 @@ cd claude-motion && npm ci
 ## 2. Gerar o dia (sem o Claude, sem gastar tokens)
 
 ```bash
-sh scripts/brotinho-semana.sh brotinho/semana-04-09.json sab-05-12   # um dia → entregas/sab-05-12/
+sh scripts/brotinho-semana.sh brotinho/semana-04-09.json sab-05-12   # um dia → entregas/sab-05-12/brotinho.sab5-...
 sh scripts/brotinho-semana.sh brotinho/semana-04-09.json             # semana toda
 ```
 
