@@ -62,14 +62,14 @@ const Cup = () => (
   </svg>
 );
 
-const CARDS: Array<{n: number; label: string; icon: React.ReactNode; bg: string}> = [
+const CARDS: Array<{n: number | null; label: string; icon: React.ReactNode; bg: string}> = [
   {n: 14, label: 'guias', icon: <Book />, bg: C.sage},
-  {n: 3, label: 'receitas', icon: <Bowl />, bg: C.blush},
-  {n: 3, label: 'chás', icon: <Cup />, bg: C.sageDark},
+  {n: null, label: 'receitas', icon: <Bowl />, bg: C.blush},
+  {n: null, label: 'chás', icon: <Cup />, bg: C.sageDark},
 ];
 
 /** A phone with the Mamãe Nutre app: splash, then the guide/recipe/tea cards, then the link button. */
-const Phone: React.FC<{t: number; frame: number}> = ({t, frame}) => {
+const Phone: React.FC<{t: number; frame: number; v1: boolean}> = ({t, frame, v1}) => {
   const enter = sp(frame, S4.ask.phone, {damping: 14, stiffness: 140});
   const head = prog(t, S4.items.in, S4.items.in + 0.5, easeInOut); // splash logo docks into the header
   const button = sp(frame, S4.link.button, POP);
@@ -106,7 +106,8 @@ const Phone: React.FC<{t: number; frame: number}> = ({t, frame}) => {
         ) : null}
         {CARDS.map((c, i) => {
           const k = sp(frame, S4.items.cards[i], POP);
-          const n = Math.round(c.n * prog(t, S4.items.cards[i], S4.items.cards[i] + 0.5, easeOut));
+          const total = c.n ?? (v1 ? 3 : null);
+          const n = total === null ? null : Math.round(total * prog(t, S4.items.cards[i], S4.items.cards[i] + 0.5, easeOut));
           return k > 0.001 ? (
             <div
               key={c.label}
@@ -117,7 +118,7 @@ const Phone: React.FC<{t: number; frame: number}> = ({t, frame}) => {
               }}
             >
               {c.icon}
-              <div style={{fontFamily: F.round, fontWeight: 600, fontSize: 44, color: C.cream, minWidth: 54, textAlign: 'right'}}>{n}</div>
+              {n === null ? null : <div style={{fontFamily: F.round, fontWeight: 600, fontSize: 44, color: C.cream, minWidth: 54, textAlign: 'right'}}>{n}</div>}
               <div style={{fontFamily: F.round, fontWeight: 500, fontSize: 30, color: C.cream}}>{c.label}</div>
             </div>
           ) : null;
@@ -173,7 +174,8 @@ const Aviso: React.FC<{k?: number}> = ({k = 1}) => (
   </div>
 );
 
-export const StoryS4: React.FC = () => {
+/** `v1`: first version (sex 04/12), with "3 receitas e 3 chás". */
+export const StoryS4: React.FC<{v1?: boolean}> = ({v1 = false}) => {
   useFonts();
   const frame = useCurrentFrame();
   const t = frame / FPS;
@@ -213,8 +215,8 @@ export const StoryS4: React.FC = () => {
 
       {t > S4.items.in - 0.05 && itemsOut < 1 ? (
         <div style={{position: 'absolute', left: 60, right: 60, top: 372, textAlign: 'center', ...big, fontSize: 84, opacity: 1 - itemsOut}}>
-          <div><Mask k={items[0]}><span style={{color: C.sageDark}}>14 guias,</span> 3 receitas</Mask></div>
-          <div><Mask k={items[1]}>e 3 chás para</Mask></div>
+          <div><Mask k={items[0]}><span style={{color: C.sageDark}}>14 guias,</span> {v1 ? '3 ' : ''}receitas</Mask></div>
+          <div><Mask k={items[1]}>{v1 ? 'e 3 chás para' : 'e chás para'}</Mask></div>
           <div><Mask k={items[2]}>a rotina.</Mask></div>
         </div>
       ) : null}
@@ -233,7 +235,7 @@ export const StoryS4: React.FC = () => {
         </div>
       ) : null}
 
-      <Phone t={t} frame={frame} />
+      <Phone t={t} frame={frame} v1={v1} />
       <Bubble t={t} frame={frame} />
       <DownArrow k={arrow} t={t} top={1250} />
       <Aviso />

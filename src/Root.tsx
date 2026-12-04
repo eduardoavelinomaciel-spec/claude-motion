@@ -39,6 +39,7 @@ export const Root: React.FC = () => (
     <Composition id="BrotinhoS3" component={StoryS3} durationInFrames={Math.round(S3.duration * S3.fps)} fps={S3.fps} width={1080} height={1920} />
     <Still id="BrotinhoS3Enquete" component={StoryS3Poll} width={1080} height={1920} />
     <Composition id="BrotinhoS4" component={StoryS4} durationInFrames={Math.round(S4.duration * S4.fps)} fps={S4.fps} width={1080} height={1920} />
+    <Composition id="BrotinhoS4v1" component={StoryS4} defaultProps={{v1: true}} durationInFrames={Math.round(S4.duration * S4.fps)} fps={S4.fps} width={1080} height={1920} />
     <Still id="BrotinhoS4Aviso" component={StoryS4Aviso} width={1080} height={1920} />
     {HIGHLIGHTS.map((h) => (
       <Still key={h} id={`BrotinhoDestaque-${h}`} component={HighlightCover} defaultProps={{icon: h}} width={1080} height={1920} />
