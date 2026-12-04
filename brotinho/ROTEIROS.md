@@ -25,8 +25,8 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 | Seg 07/12 | dia | Story S6 Bastidores + fundo enquete | `stories/s6.json` + still | feito (`entregas/seg-07-12/`) |
 | Ter 08/12 | 12:00 | Reel 4 | `reels/r04.json` | feito (`entregas/ter-08-12/`) |
 | Ter 08/12 | dia | Story S7 Carinho da noite + story final | `stories/s7.json` + still | feito (`entregas/ter-08-12/`) |
-| Qua 09/12 | 20:00 | Carrossel 2 | BrotinhoSlide ×6 | a renderizar |
-| Qua 09/12 | dia | Story S1 Apresentação (ciclo 2) + caixinha | `stories/s1.json` + still | a renderizar |
+| Qua 09/12 | 20:00 | Carrossel 2 | BrotinhoSlide ×6 | feito (`entregas/qua-09-12/`) |
+| Qua 09/12 | dia | Story S1 Apresentação (ciclo 2) + caixinha | `stories/s1.json` + still | feito (`entregas/qua-09-12/`) |
 | Qui 10/12 em diante | | Reel 5 a Carrossel 12; Story S2 na qui 10 | ainda sem roteiro no repositório | a fazer |
 
 "a renderizar" = textos prontos em `brotinho/semana-04-09.json`, `brotinho/reels/` e `brotinho/stories/`; falta rodar o comando de `COMANDOS.md`.
@@ -761,8 +761,13 @@ Os Stories ocorrem todos os dias, de 3 a 5 por dia: manhã (08h às 10h), começ
 | Sáb 05/12 | S3 | Lembrete de cuidado | Enquete: já bebeu água hoje | feito |
 | Dom 06/12 | S5 | Mito ou verdade | Enquete: qual mito já acreditou | feito |
 | Seg 07/12 | S6 | Bastidores | Caixinha: qual vídeo quer ver | feito |
+<<<<<<< HEAD
 | Ter 08/12 | S7 | Carinho da noite | Caixinha: palavra de carinho | feito |
 | Qua 09/12 | S1 | Apresentação (ciclo 2) | Enquete: gestante ou já sou mãe | a renderizar |
+=======
+| Ter 08/12 | S7 | Carinho da noite | Caixinha: palavra de carinho | a renderizar |
+| Qua 09/12 | S1 | Apresentação (ciclo 2) | Enquete: gestante ou já sou mãe | feito |
+>>>>>>> 879273a827cb0b52ad153b71266421e26252b83b
 | Qui 10/12 | S2 | Rotina real (estreia) | Controle deslizante: como está o seu dia | feito (BrotinhoS2) |
 
 - [ ] Depois de 08/12, repetir o ciclo todas as semanas como no doc (qua S1, qui S2, sex S3, sáb S4, dom S5, seg S6, ter S7), com os mesmos clipes e stickers novos.
