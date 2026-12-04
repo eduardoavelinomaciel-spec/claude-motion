@@ -2,7 +2,7 @@
 
 Tudo da Brotinho vive numa branch só: `ccr-f85833bc-8b2src` do repositório `claude-motion`. O plano único é `brotinho/ROTEIROS.md` (as 5 semanas do doc, com os ajustes de 04/12: textos, datas, horários, legendas, hashtags, status). Os mesmos textos, já prontos para render, estão em `brotinho/semana-04-09.json`, `brotinho/reels/` e `brotinho/stories/`. Não existe outro plano: não abrir docs antigos nem outras branches.
 
-Ao entregar as peças, sempre dizer o horário de postagem no Instagram e no TikTok de cada uma (horário de Brasília, tirado de `brotinho/ROTEIROS.md`; se a peça não vai para uma das redes, dizer isso).
+Ao entregar as peças, sempre dizer o horário de postagem no Instagram e no TikTok de cada uma (horário de Brasília, tirado de `brotinho/ROTEIROS.md`; se a peça não vai para uma das redes, dizer isso). Mandar também, na mensagem, as legendas de cada peça (Instagram e TikTok), com hashtags, capa e comentário fixado/primeiro comentário, copiadas de `brotinho/ROTEIROS.md`; Stories sem legenda: dizer o texto/sticker.
 
 Regra fixa: **nunca excluir nada** (arquivos, componentes, versões, samples, entregas). Versão antiga vai para `entregas/versoes-anteriores/` e o código antigo fica ao lado do novo.
 
