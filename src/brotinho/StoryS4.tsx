@@ -69,7 +69,7 @@ const CARDS: Array<{n: number | null; label: string; icon: React.ReactNode; bg: 
 ];
 
 /** A phone with the Mamãe Nutre app: splash, then the guide/recipe/tea cards, then the link button. */
-const Phone: React.FC<{t: number; frame: number; v1: boolean}> = ({t, frame, v1}) => {
+const Phone: React.FC<{t: number; frame: number; v1: boolean; leite: boolean}> = ({t, frame, v1, leite}) => {
   const enter = sp(frame, S4.ask.phone, {damping: 14, stiffness: 140});
   const head = prog(t, S4.items.in, S4.items.in + 0.5, easeInOut); // splash logo docks into the header
   const button = sp(frame, S4.link.button, POP);
@@ -101,7 +101,7 @@ const Phone: React.FC<{t: number; frame: number; v1: boolean}> = ({t, frame, v1}
         </div>
         {head < 1 ? (
           <div style={{position: 'absolute', left: 0, right: 0, top: 360, textAlign: 'center', fontFamily: F.body, fontWeight: 700, fontSize: 21, color: C.brownSoft, opacity: 1 - head * 2}}>
-            guias · receitas · chás
+            {leite ? <>para aumentar a<br />produção de leite</> : 'guias · receitas · chás'}
           </div>
         ) : null}
         {CARDS.map((c, i) => {
@@ -174,8 +174,8 @@ const Aviso: React.FC<{k?: number}> = ({k = 1}) => (
   </div>
 );
 
-/** `v1`: first version (sex 04/12), with "3 receitas e 3 chás". */
-export const StoryS4: React.FC<{v1?: boolean}> = ({v1 = false}) => {
+/** `v1`: first version, with "3 receitas e 3 chás". `leite`: the app is about increasing milk supply (v3, the default). */
+export const StoryS4: React.FC<{v1?: boolean; leite?: boolean}> = ({v1 = false, leite = true}) => {
   useFonts();
   const frame = useCurrentFrame();
   const t = frame / FPS;
@@ -216,8 +216,8 @@ export const StoryS4: React.FC<{v1?: boolean}> = ({v1 = false}) => {
       {t > S4.items.in - 0.05 && itemsOut < 1 ? (
         <div style={{position: 'absolute', left: 60, right: 60, top: 372, textAlign: 'center', ...big, fontSize: 84, opacity: 1 - itemsOut}}>
           <div><Mask k={items[0]}><span style={{color: C.sageDark}}>14 guias,</span> {v1 ? '3 ' : ''}receitas</Mask></div>
-          <div><Mask k={items[1]}>{v1 ? 'e 3 chás para' : 'e chás para'}</Mask></div>
-          <div><Mask k={items[2]}>a rotina.</Mask></div>
+          <div><Mask k={items[1]}>{v1 ? 'e 3 chás para' : leite ? 'e chás para aumentar' : 'e chás para'}</Mask></div>
+          <div><Mask k={items[2]}>{leite ? <>a <span style={{color: C.sageDark}}>produção de leite.</span></> : 'a rotina.'}</Mask></div>
         </div>
       ) : null}
 
@@ -235,7 +235,7 @@ export const StoryS4: React.FC<{v1?: boolean}> = ({v1 = false}) => {
         </div>
       ) : null}
 
-      <Phone t={t} frame={frame} v1={v1} />
+      <Phone t={t} frame={frame} v1={v1} leite={leite} />
       <Bubble t={t} frame={frame} />
       <DownArrow k={arrow} t={t} top={1250} />
       <Aviso />
@@ -245,7 +245,7 @@ export const StoryS4: React.FC<{v1?: boolean}> = ({v1 = false}) => {
 };
 
 /** Story 2 of the day: the medical notice as plain text over the peach wall. */
-export const StoryS4Aviso: React.FC = () => {
+export const StoryS4Aviso: React.FC<{leite?: boolean}> = ({leite = true}) => {
   useFonts();
   return (
     <AbsoluteFill style={{background: C.bg}}>
@@ -260,7 +260,9 @@ export const StoryS4Aviso: React.FC = () => {
           Não substitui <span style={{color: C.sageDark}}>orientação médica.</span>
         </div>
         <div style={{marginTop: 40, fontFamily: F.body, fontWeight: 600, fontSize: 40, lineHeight: 1.35, color: C.brownSoft}}>
-          O app Mamãe Nutre é um apoio para organizar a sua rotina. Na dúvida, converse com o seu médico ou profissional de saúde.
+          {leite
+            ? 'O app Mamãe Nutre traz guias, receitas e chás para aumentar a produção de leite. Na dúvida, converse com o seu médico ou consultora de amamentação.'
+            : 'O app Mamãe Nutre é um apoio para organizar a sua rotina. Na dúvida, converse com o seu médico ou profissional de saúde.'}
         </div>
         <Heart size={64} color={C.blush} style={{margin: '40px auto 0'}} />
       </div>

@@ -2,7 +2,7 @@
 
 Fonte: doc "Plano de Posts Atômicos e Reels (5 semanas)" e "Plano de Stories". Copiado aqui para não reabrir os docs.
 
-Regras fixas: sem promessa de saúde (usar apoiar, organizar, acolher). Peças do app levam "Conteúdo informativo. Não substitui orientação médica." Reels 1080×1920, 14–18 s, com som. Stories 1080×1920, 9–13 s, base livre para o sticker. Carrossel 1080×1350, 6 slides. Zonas livres: topo 250 px, rodapé 340 px. Só versão com som.
+Regras fixas: o app Mamãe Nutre é sobre aumentar a produção de leite, e as peças do app dizem isso com clareza (decisão de 04/12). Fora isso, sem promessa de saúde (usar apoiar, organizar, acolher). Peças do app levam "Conteúdo informativo. Não substitui orientação médica." Reels 1080×1920, 14–18 s, com som. Stories 1080×1920, 9–13 s, base livre para o sticker. Carrossel 1080×1350, 6 slides. Zonas livres: topo 250 px, rodapé 340 px. Só versão com som.
 
 | Dia | Hora | Peça | Id Remotion | Status |
 |---|---|---|---|---|
@@ -30,8 +30,8 @@ Primeiro comentário: Qual dessas foi a mais verdadeira para você? 👇 · Stor
 
 ## Reel 3: "E você, mamãe? Já cuidou de você hoje?" (sáb 05/12, 19:00, 15 s)
 Pilar Autoridade, apresentação leve do app (celular + "Comente APP" no fim). Aviso médico na tela final.
-Telas: "E você, mamãe? Já cuidou de você hoje?" / "Cuidar de você também faz parte da rotina." / checklist: bebi água, descansei 10 minutos, pedi ajuda, comi bem / "No Mamãe Nutre tem guias, receitas e chás para a sua rotina." / "Quer conhecer? É só comentar APP."
-Legenda IG: E você, mamãe? Já cuidou de você hoje? 💛 Salva este checklist e conta nos comentários quantos itens você já fez. Quer conhecer o Mamãe Nutre, um app com guias, receitas e chás para apoiar a rotina de quem amamenta? Comente APP.
+Telas: "E você, mamãe? Já cuidou de você hoje?" / "Cuidar de você também faz parte da rotina." / checklist: bebi água, descansei 10 minutos, pedi ajuda, comi bem / "No Mamãe Nutre tem guias, receitas e chás para aumentar a produção de leite." / "Quer conhecer? É só comentar APP."
+Legenda IG: E você, mamãe? Já cuidou de você hoje? 💛 Salva este checklist e conta nos comentários quantos itens você já fez. Quer conhecer o Mamãe Nutre, um app com guias, receitas e chás para aumentar a produção de leite? Comente APP.
 Hashtags IG: #maternidade #autocuidado #maedeprimeiraviagem #amamentacao #rotinademae #maesdeinstagram
 TikTok: E você, mamãe? Já cuidou de você hoje? 💛 Quantos itens do checklist você já fez? Conta aqui! (link só pelo direct)
 Primeiro comentário: Quantos itens você já fez hoje? 👇
@@ -56,7 +56,7 @@ Hashtags: #autocuidadomaterno #maternidade #mãedeprimeiraviagem #puerpério #ma
 ## Stories (1 sticker interativo por dia; sticker posto no app, na base livre)
 - S1 Apresentação: "Oi, mamãe! Aqui é o Brotinho de Mãe." / "Um cantinho de apoio e carinho para a sua maternidade." / "Em que fase você está? Responda na enquete!" · Enquete: Gestante / Já sou mãe · depois compartilhar o Reel do dia · Caixinha "O que você mais quer ver por aqui?"
 - S3 Lembrete: "Lembrete rápido da mamãe:" / "Já bebeu água hoje?" / "Dois minutos de pausa também contam." / "Toque na enquete e me conta." · Enquete: Já / Vou beber agora · Quiz "Quantos minutos de pausa você já teve hoje?" · Resposta: "Isso! Um passo de cada vez 💛"
-- S4 Por dentro do app: "Quer saber o que tem no app Mamãe Nutre?" / "14 guias, receitas e chás para a rotina." / "Toque no link para conhecer." / "Dúvidas? Me manda uma mensagem." · Link "Conhecer o app" · Story de texto com o aviso médico · Caixinha "Qual dúvida você tem sobre amamentação?"
+- S4 Por dentro do app: "Quer saber o que tem no app Mamãe Nutre?" / "14 guias, receitas e chás para aumentar a produção de leite." / "Toque no link para conhecer." / "Dúvidas? Me manda uma mensagem." · Link "Conhecer o app" · Story de texto com o aviso médico · Caixinha "Qual dúvida você tem sobre amamentação?"
 - S5 Mito ou verdade: "Mãe de verdade nasce sabendo." / "Mito! Todo mundo aprende no dia a dia." / "Vote na enquete: qual mito você já acreditou?" · Enquete: Mãe nasce sabendo / Pedir ajuda é fraqueza · Texto: "Os dois são mitos. Ninguém nasce sabendo, e pedir ajuda também é cuidar." · Caixinha "Que mito você quer que eu desmonte?"
 - S6 Bastidores: "Bastidores: de onde vêm as ideias dos vídeos?" / "Das dúvidas e das histórias de vocês." / "Qual vídeo você quer ver? Conta na caixinha!" · Enquete: Dica / Acolhimento
 - S7 Carinho da noite (cenário de noite): "Mamãe, hoje você deu conta." / "Mesmo cansada, você fez muito." / "Escreva na caixinha uma palavra de carinho para outra mãe." · Story final: "Se este perfil te ajuda, envie para uma mãe que precisa."
