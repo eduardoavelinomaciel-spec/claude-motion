@@ -18,8 +18,8 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 | Até 04/12 | dia | Story S4 Por dentro do app | BrotinhoS4 | postado |
 | Sex 04/12 | 20:00 | Reel 2 Primeiras semanas | BrotinhoR02 | feito (`entregas/sex-04-12/`), postar hoje |
 | Sex 04/12 | dia | Fundo da caixinha de dúvidas (S4) + aviso | BrotinhoFundo, BrotinhoS4Aviso | feito (fundo em `entregas/sex-04-12/`, aviso em `entregas/brotinho-s4-aviso.png`) |
-| Sáb 05/12 | 19:00 | Reel 3 Já cuidou de você hoje? | `reels/r03.json` | a renderizar |
-| Sáb 05/12 | dia | Story S3 Lembrete de cuidado + fundo enquete | BrotinhoS3, BrotinhoS3Enquete | feito (`entregas/brotinho-s3*`) |
+| Sáb 05/12 | 19:00 | Reel 3 Já cuidou de você hoje? | `reels/r03.json` | feito (`entregas/sab-05-12/`) |
+| Sáb 05/12 | dia | Story S3 Lembrete de cuidado + fundo enquete | BrotinhoS3, BrotinhoS3Enquete | feito (`entregas/sab-05-12/`) |
 | Dom 06/12 | dia | Story S5 Mito ou verdade + resposta + caixinha | `stories/s5.json` + stills | a renderizar |
 | Seg 07/12 | 12:00 | Carrossel 1 | BrotinhoSlide ×6 | a renderizar |
 | Seg 07/12 | dia | Story S6 Bastidores + fundo enquete | `stories/s6.json` + still | a renderizar |
