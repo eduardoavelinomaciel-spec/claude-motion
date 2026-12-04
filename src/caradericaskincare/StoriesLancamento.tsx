@@ -14,6 +14,7 @@ import av from '../../timelines/caradericaskincare-story-aviso-0312.json';
 import cr from '../../timelines/caradericaskincare-story-convite-0412.json';
 import dc from '../../timelines/caradericaskincare-story-dica-0512.json';
 import cx from '../../timelines/caradericaskincare-story-caixinha-0612.json';
+import cx8 from '../../timelines/caradericaskincare-story-caixinha-0812.json';
 import e7 from '../../timelines/caradericaskincare-story-enquete-0712.json';
 import a7 from '../../timelines/caradericaskincare-story-aviso-0712.json';
 import q9 from '../../timelines/caradericaskincare-story-quiz-0912.json';
@@ -35,6 +36,7 @@ export const LANC_TL = {
   'aviso-0712': a7,
   'quiz-0912': q9,
   'aviso-0912': a9,
+  'caixinha-0812': cx8,
 };
 export type LancKind = keyof typeof LANC_TL;
 const PAD = 96;
@@ -534,31 +536,37 @@ const DicaSabado: React.FC<{t: number; frame: number}> = ({t, frame}) => {
   );
 };
 
-const Caixinha: React.FC<{t: number; frame: number}> = ({t, frame}) => {
-  const tl = cx;
-  return (
-    <>
-      <div style={{position: 'absolute', top: 300, width: W, textAlign: 'center', opacity: rise(t, tl.label, 0.5)}}>
-        <Label color={P.goldDeep}>Domingo de skincare</Label>
-      </div>
-      <Medal t={t} frame={frame} at={tl.circle} y={560} r={150} ripples={tl.ripples}>
-        <text y={70} textAnchor="middle" fontFamily={F.serif} fontStyle="italic" fontSize={220} fill={P.roseDeep}>
-          ?
-        </text>
-      </Medal>
-      <Lines
-        t={t}
-        at={tl.title}
-        top={780}
-        size={116}
-        lines={['O que você quer', <Rose key="r">aprender</Rose>, 'esta semana?']}
-      />
-      <Note t={t} at={tl.footer} top={1545}>
-        Sua dúvida pode virar o próximo post.
-      </Note>
-    </>
-  );
-};
+const CaixinhaBody: React.FC<{t: number; frame: number; tl: typeof cx; label: string; lines: React.ReactNode[]}> = ({
+  t,
+  frame,
+  tl,
+  label,
+  lines,
+}) => (
+  <>
+    <div style={{position: 'absolute', top: 300, width: W, textAlign: 'center', opacity: rise(t, tl.label, 0.5)}}>
+      <Label color={P.goldDeep}>{label}</Label>
+    </div>
+    <Medal t={t} frame={frame} at={tl.circle} y={560} r={150} ripples={tl.ripples}>
+      <text y={70} textAnchor="middle" fontFamily={F.serif} fontStyle="italic" fontSize={220} fill={P.roseDeep}>
+        ?
+      </text>
+    </Medal>
+    <Lines t={t} at={tl.title} top={780} size={116} lines={lines} />
+    <Note t={t} at={tl.footer} top={1545}>
+      Sua dúvida pode virar o próximo post.
+    </Note>
+  </>
+);
+
+const Caixinha: React.FC<{t: number; frame: number}> = (p) => (
+  <CaixinhaBody {...p} tl={cx} label="Domingo de skincare" lines={['O que você quer', <Rose key="r">aprender</Rose>, 'esta semana?']} />
+);
+
+// Terça 08/12, 14:00: caixinha do modelo de terça.
+const Caixinha0812: React.FC<{t: number; frame: number}> = (p) => (
+  <CaixinhaBody {...p} tl={cx8} label="Caixinha" lines={['Qual é a sua', <Rose key="r">dúvida</Rose>, 'de skincare?']} />
+);
 
 // Semana 1, modelo de Stories por dia: segunda 09:00 enquete e 20:00 Reel no ar; quarta 09:00 quiz e 20:00 Reel no ar.
 
@@ -757,6 +765,7 @@ const BODIES: Record<LancKind, React.FC<{t: number; frame: number}>> = {
   'aviso-0712': Aviso0712,
   'quiz-0912': Quiz0912,
   'aviso-0912': Aviso0912,
+  'caixinha-0812': Caixinha0812,
 };
 
 export const StoryLancamento: React.FC<{kind: LancKind}> = ({kind}) => {
