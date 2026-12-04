@@ -4,7 +4,7 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 
 ## Ajustes de 04/12 (decididos pela dona do perfil)
 
-1. O que já foi postado até 04/12 fica como está: Reel 1 (qua 02/12), Reel 2 (qui 03/12, um dia antes do doc), Stories S2 (qua 02), S3 (qui 03) e S4 (sex 04). Na sex 04/12 à noite não há Reel: o Reel 2 já saiu.
+1. Até 04/12 só o Reel 1 (qua 02/12) foi postado. O Reel 2 sai na sex 04/12 às 20:00, como no doc.
 2. Do sáb 05/12 em diante, Reels e carrosséis seguem as datas e horários do doc sem mudança.
 3. Stories: o ciclo continua de onde parou, um clipe por dia, sem repetir nem pular: sáb 05 S5, dom 06 S6, seg 07 S7, ter 08 S1, e depois o ciclo se repete toda semana na mesma ordem (qua S2, qui S3, sex S4, sáb S5, dom S6, seg S7, ter S1).
 4. Mensagem do app: o Mamãe Nutre é sobre aumentar a produção de leite, e as peças do app dizem isso: "14 guias, receitas e chás para aumentar a produção de leite" (sem o número de receitas e chás). Continua proibido prometer cura, prazo ou resultado garantido, e toda peça do app leva o aviso médico.
@@ -14,9 +14,9 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 | Data | Hora | Peça | Como gerar | Status |
 |---|---|---|---|---|
 | Qua 02/12 | 19:00 | Reel 1 | BrotinhoR01 | postado |
-| Qua 02/12 | dia | Story S2 Rotina real | BrotinhoS2 (+Texto, +Enquete) | postado |
-| Qui 03/12 | 20:00 | Reel 2 | BrotinhoR02 | postado |
-| Qui 03/12 | dia | Story S3 Lembrete de cuidado | BrotinhoS3 (+Enquete) | postado |
+| Qua 02/12 | dia | Story S2 Rotina real | BrotinhoS2 (+Texto, +Enquete) | feito |
+| Qui 03/12 | dia | Story S3 Lembrete de cuidado | BrotinhoS3 (+Enquete) | feito (`entregas/brotinho-s3*`) |
+| Sex 04/12 | 20:00 | Reel 2 Primeiras semanas | BrotinhoR02 | feito (`entregas/brotinho-r02.mp4`), postar hoje |
 | Sex 04/12 | dia | Story S4 Por dentro do app + aviso | BrotinhoS4, BrotinhoS4Aviso | feito (`entregas/brotinho-s4*`) |
 | Sáb 05/12 | 19:00 | Reel 3 Já cuidou de você hoje? | `reels/r03.json` | a renderizar |
 | Sáb 05/12 | dia | Story S5 Mito ou verdade | `stories/s5.json` + stills | a renderizar |
@@ -120,7 +120,7 @@ O Mamãe Nutre é um app de apoio e informação para a rotina de quem amamenta.
 | Dia | Hora | Formato | Peça | Pilar | Ação pedida |
 |---|---|---|---|---|---|
 | Qua 02/12 | 19:00 | Reel 1 | Frases que toda mãe de recém-nascido já ouviu | Conexão | Comentar e marcar uma mãe |
-| Qui 03/12 (postado) | 20:00 | Reel 2 | Coisas que ninguém avisa sobre as primeiras semanas | Conexão | Salvar |
+| Sex 04/12 | 20:00 | Reel 2 | Coisas que ninguém avisa sobre as primeiras semanas | Conexão | Salvar |
 | Sáb 05/12 | 19:00 | Reel 3 | E você, mamãe? Já cuidou de você hoje? | Autoridade | Contar o checklist e comentar APP |
 
 ### Qua 02/12, 19:00: Reel 1 “Frases que toda mãe de recém-nascido já ouviu”
@@ -153,7 +153,7 @@ Qual dessas você mais ouviu? 😅 Marca aqui nos comentários uma mãe que prec
 
 Hashtags Instagram: #maternidade #maedeprimeiraviagem #recemnascido #maternidadereal #maesdeinstagram. Primeiro comentário: Qual foi a frase que mais te marcou? 👇
 
-### Qui 03/12, 20:00 (postado; no doc era sex 04/12): Reel 2 “Coisas que ninguém avisa sobre as primeiras semanas”
+### Sex 04/12, 20:00: Reel 2 “Coisas que ninguém avisa sobre as primeiras semanas”
 
 - [ ] Postado no TikTok
 - [ ] Postado no Instagram
