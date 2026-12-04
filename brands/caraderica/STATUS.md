@@ -19,7 +19,7 @@ Fontes (decisão da usuária em 04/12: seguir SOMENTE o plano completo):
 | 04/12 | Story convite ao Reel 14h | `CaraDeRicaStory-convite-0412` | **postado 04/12** |
 | 05/12 | Story 20h dica de sábado | `CaraDeRicaStory-dica-0512` | pronto (falta o mp4 final com som) |
 | 06/12 | Story caixinha 20h | `CaraDeRicaStory-caixinha-0612` | pronto |
-| 07/12 | Reel 1 + Stories 09h enquete, 14h bastidor, 20h no ar | `CaraDeRicaReel1`, `-enquete-0712`, `-aviso-0712` | pronto |
+| 07/12 | Reel 1 + Stories 09h enquete, 14h bastidor, 20h no ar | `CaraDeRicaReel1`, `-enquete-0712`, `-bastidor-0712`, `-aviso-0712` | pronto (bastidor 14h feito em 04/12: quadros reais do Reel 1) |
 | 08/12 | Post 1 (IG + TikTok) + Story dica 09h | `CaraDeRicaPost1-ig/tt`, `CaraDeRicaStory-dica-0812` | pronto |
 | 09/12 | Reel 2 + Stories 09h quiz, 14h bastidor, 20h no ar | `CaraDeRicaReel2`, `-quiz-0912`, `-aviso-0912` | pronto (20h corrigido em 04/12) |
 | — | Capas de destaque: Comece aqui, Quiz, Mitos, Rotina, Dúvidas, App | `CaraDeRicaDestaque-*` | pronto |

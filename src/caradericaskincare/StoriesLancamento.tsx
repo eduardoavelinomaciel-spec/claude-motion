@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Img, staticFile, useCurrentFrame} from 'remotion';
 import {clamp01, easeInOut, easeOut, lerp, prog, sp} from '../lib';
 import {Grain, Mask} from '../components/primitives';
 import {useFonts} from '../components/useFonts';
@@ -16,6 +16,8 @@ import dc from '../../timelines/caradericaskincare-story-dica-0512.json';
 import cx from '../../timelines/caradericaskincare-story-caixinha-0612.json';
 import e7 from '../../timelines/caradericaskincare-story-enquete-0712.json';
 import a7 from '../../timelines/caradericaskincare-story-aviso-0712.json';
+import b7 from '../../timelines/caradericaskincare-story-bastidor-0712.json';
+import r1 from '../../timelines/caradericaskincare-reel1.json';
 import q9 from '../../timelines/caradericaskincare-story-quiz-0912.json';
 import a9 from '../../timelines/caradericaskincare-story-aviso-0912.json';
 
@@ -32,6 +34,7 @@ export const LANC_TL = {
   'dica-0512': dc,
   'caixinha-0612': cx,
   'enquete-0712': e7,
+  'bastidor-0712': b7,
   'aviso-0712': a7,
   'quiz-0912': q9,
   'aviso-0912': a9,
@@ -692,6 +695,103 @@ const Aviso0712: React.FC<{t: number; frame: number}> = ({t, frame}) => {
   );
 };
 
+// Bastidor 14h: "print do processo". Quadros reais do Reel 1 (renderizados do CaraDeRicaReel1) numa janela de editor,
+// com a régua de tempo do Reel e as marcas de cada erro.
+const SHOTS = [5, 9, 13];
+const Bastidor0712: React.FC<{t: number; frame: number}> = ({t, frame}) => {
+  const tl = b7;
+  const k = sp(frame, tl.card, {damping: 14, stiffness: 120, mass: 0.9});
+  const cw = 900;
+  const ch = 760;
+  const tw = 252;
+  const th = 448;
+  const gap = (cw - 3 * tw) / 4;
+  const ruler = rise(t, tl.line, 1.0);
+  const dur = r1.duration;
+  const head = lerp(SHOTS[0], dur - 2, clamp01((t - tl.line - 0.4) / 4.2));
+  const beats = [r1.hook.title, ...r1.errors.map((e) => e.enter), r1.save.pop, r1.end.logo];
+  const rx = (s: number) => gap + (s / dur) * (cw - 2 * gap);
+  return (
+    <>
+      <div style={{position: 'absolute', top: 250, width: W, textAlign: 'center', opacity: rise(t, tl.label, 0.5)}}>
+        <Label color={P.goldDeep}>Bastidor</Label>
+      </div>
+      <Lines t={t} at={tl.title} top={310} size={104} lines={['O Reel de hoje,', <Rose key="r">quadro a quadro</Rose>]} />
+      <div
+        style={{
+          position: 'absolute',
+          left: CX - cw / 2,
+          top: 600,
+          width: cw,
+          height: ch,
+          borderRadius: 28,
+          overflow: 'hidden',
+          background: P.white,
+          boxShadow: '0 30px 70px rgba(122,52,70,0.18), 0 0 0 3px rgba(198,164,106,0.55)',
+          opacity: clamp01(k * 1.5),
+          transform: `translateY(${(1 - k) * 160}px) rotate(${(1 - k) * -5 + Math.sin(t * 0.9) * 0.5}deg)`,
+        }}
+      >
+        <div style={{height: 64, background: P.creamDeep, display: 'flex', alignItems: 'center', padding: '0 26px', gap: 12}}>
+          {[P.rose, P.gold, P.sage].map((c) => (
+            <div key={c} style={{width: 18, height: 18, borderRadius: 9, background: c}} />
+          ))}
+          <span style={{marginLeft: 18, fontFamily: F.sans, fontSize: 24, fontWeight: 500, color: P.wineDim}}>reel-1.mp4</span>
+        </div>
+        {SHOTS.map((s, i) => {
+          const a = rise(t, tl.items[i], 0.6);
+          const on = clamp01((1.6 - Math.abs(head - s)) / 0.6) * clamp01((t - tl.line - 0.3) * 3);
+          return (
+            <div
+              key={s}
+              style={{
+                position: 'absolute',
+                left: gap + i * (tw + gap),
+                top: 100,
+                width: tw,
+                height: th,
+                borderRadius: 14,
+                overflow: 'hidden',
+                opacity: a,
+                transform: `translateY(${(1 - a) * 30}px)`,
+                boxShadow: `0 0 0 2px rgba(198,164,106,0.5), 0 0 0 ${on * 5}px ${P.roseDeep}`,
+              }}
+            >
+              <Img src={staticFile(`caradericaskincare-bastidor-0712/reel1-${s}s.jpg`)} style={{width: tw, height: th, objectFit: 'cover'}} />
+            </div>
+          );
+        })}
+        <svg width={cw} height={ch} style={{position: 'absolute', inset: 0}}>
+          <line x1={gap} x2={gap + (cw - 2 * gap) * ruler} y1={640} y2={640} stroke={P.creamDeep} strokeWidth={10} strokeLinecap="round" />
+          {beats.map((b) => (
+            <circle key={b} cx={rx(b)} cy={640} r={7} fill={P.gold} opacity={ruler > 0 ? clamp01((ruler - b / dur) * 8 + 0.01) : 0} />
+          ))}
+          <g opacity={clamp01((t - tl.line - 0.3) * 3)}>
+            <line x1={rx(head)} x2={rx(head)} y1={604} y2={676} stroke={P.roseDeep} strokeWidth={4} strokeLinecap="round" />
+            <circle cx={rx(head)} cy={604} r={9} fill={P.roseDeep} />
+          </g>
+          <text x={gap} y={712} fontFamily={F.sans} fontSize={22} fill={P.wineDim}>
+            0:00
+          </text>
+          <text x={cw - gap} y={712} textAnchor="end" fontFamily={F.sans} fontSize={22} fill={P.wineDim}>
+            0:{String(dur).padStart(2, '0')}
+          </text>
+        </svg>
+      </div>
+      <Note t={t} at={tl.footer} top={1430}>
+        3 erros em 19 segundos.
+      </Note>
+      <div style={{position: 'absolute', top: 1500, width: W, textAlign: 'center'}}>
+        <Mask k={rise(t, tl.footer + 0.2)}>
+          <Serif size={84}>
+            Hoje às <Rose>19h</Rose> no feed.
+          </Serif>
+        </Mask>
+      </div>
+    </>
+  );
+};
+
 const Quiz0912: React.FC<{t: number; frame: number}> = ({t, frame}) => {
   const tl = q9;
   return (
@@ -754,6 +854,7 @@ const BODIES: Record<LancKind, React.FC<{t: number; frame: number}>> = {
   'dica-0512': DicaSabado,
   'caixinha-0612': Caixinha,
   'enquete-0712': Enquete0712,
+  'bastidor-0712': Bastidor0712,
   'aviso-0712': Aviso0712,
   'quiz-0912': Quiz0912,
   'aviso-0912': Aviso0912,
