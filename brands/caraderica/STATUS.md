@@ -1,10 +1,9 @@
 # Cara de Rica — status (atualizado em 04/12/2026)
 
-Fontes, em ordem de prioridade:
+Fontes (decisão da usuária em 04/12: seguir SOMENTE o plano completo):
 1. Este arquivo (decisões da usuária + o que já existe).
-2. `plano-original.md`: O QUE sai em cada dia (cópia do doc original).
-3. `plano-compacto.md`: resumo para produzir rápido.
-4. `guia-postagem-original.md`: horários e textos de Stories de 02 a 13/12 (arquivos antigos, não usar).
+2. `plano-original.md`: o plano completo. Única fonte do que sai em cada dia, horários e Stories.
+3. `plano-compacto.md` e `guia-postagem-original.md`: não usar.
 
 ## Decisões da usuária (valem por cima do plano)
 - Visual v1 (theme.ts, Backdrop + Ripples, Icons.tsx, estrutura do Reel1.tsx). Sem bolhas.
@@ -18,12 +17,21 @@ Fontes, em ordem de prioridade:
 | 03/12 | Stories enquete 09h + aviso 20h | `CaraDeRicaStory-enquete-0312`, `-aviso-0312` | pronto |
 | 04/12 | Reel Mito ou Verdade parte 1 | `CaraDeRicaMito-parte1` + `timelines/caradericaskincare-mito-parte1.json` | **postado 04/12 12h** |
 | 04/12 | Story convite ao Reel 14h | `CaraDeRicaStory-convite-0412` | pronto |
-| 05/12 | Story dica de sábado | `CaraDeRicaStory-dica-0512` | pronto |
+| 05/12 | Story 20h dica de sábado | `CaraDeRicaStory-dica-0512` | pronto (falta o mp4 final com som) |
 | 06/12 | Story caixinha 20h | `CaraDeRicaStory-caixinha-0612` | pronto |
 | 07/12 | Reel 1 + Stories 09h enquete, 14h bastidor, 20h no ar | `CaraDeRicaReel1`, `-enquete-0712`, `-aviso-0712` | pronto |
 | 08/12 | Post 1 (IG + TikTok) + Story dica 09h | `CaraDeRicaPost1-ig/tt`, `CaraDeRicaStory-dica-0812` | pronto |
 | 09/12 | Reel 2 + Stories 09h quiz, 14h bastidor, 20h no ar | `CaraDeRicaReel2`, `-quiz-0912`, `-aviso-0912` | pronto (20h corrigido em 04/12) |
 | — | Capas de destaque: Comece aqui, Quiz, Mitos, Rotina, Dúvidas, App | `CaraDeRicaDestaque-*` | pronto |
+
+## Sáb 05/12 pelo plano completo
+Sem peça de feed (Semana 0: "sem peça de feed neste dia; poste só os Stories do dia"). TikTok: nada (Stories não vão para o TikTok).
+
+| Hora | Rede | Peça | Situação |
+|---|---|---|---|
+| 09:00 | Instagram Stories | Resultado parcial da enquete (a de 03/12: "Você já comprou skincare sem saber como usar?") | falta produzir; precisa do número real |
+| 14:00 | Instagram Stories | Repost do carrossel "Comece aqui" | repost nativo do Instagram, sem animação |
+| 20:00 | Instagram Stories | Sábado de skincare: "Antes de dormir, limpe o rosto." | pronto (`CaraDeRicaStory-dica-0512`) |
 
 ## Conflitos resolvidos em 04/12
 - **09/12 20h**: a enquete "Você sabia que a rotina tem ordem?" repetia a enquete de 10/12 09h ("Você sabe a ordem da sua rotina?"), que é o dado do Post 3. Trocada por "Você sabia? Um produto novo por vez." (figurinha Sabia / Não sabia), que é a regra de ouro do Reel 2.
