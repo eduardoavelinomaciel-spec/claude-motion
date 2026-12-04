@@ -8,6 +8,41 @@ Produza o conteúdo da Cara de Rica de quarta [DD/MM] a quarta [DD/MM]. Siga bra
 ## Cara de Rica — lançamento (3 a 6/12)
 Produza as peças da Cara de Rica de 03/12 a 06/12. Siga brands/caraderica/GUIA.md e a seção "Lançamento (2 a 6/dez)" de brands/caraderica/plano-compacto.md. O visual é SÓ o aprovado no Reel 1: copie as cores e fontes de src/caradericaskincare/theme.ts, o fundo e as ondas de água (Ripples) de src/caradericaskincare/brand.tsx, os ícones de Icons.tsx e a estrutura de Reel1.tsx. Sem bolhas. Som: só efeitos, sem música, no estilo de sfx/cues/caradericaskincare_reel1.py (use os samples de public/audio/mixkit). Sem preço em nenhuma peça. Faça: (1) o Reel "Mito ou Verdade" de 04/12 (1080x1920, cerca de 32 s: título, 4 afirmações com contagem de 3 s, gabarito com explicação curta, placar, logo), como composição reutilizável por JSON (vai ser o modelo da parte 2 de 11/12), e a legenda em texto; (2) os Stories animados 03/12 (enquete + aviso), 04/12 (convite ao Reel), 05/12 (dica de sábado), 06/12 (caixinha), reaproveitando StoriesLancamento.tsx, com as ondas de água e o som só de efeitos (tirar o pad de sfx/cues/caradericaskincare_story.py). Sem prévia. No fim, me mande um zip e uma lista curta por dia.
 
+## Cara de Rica — um comando por dia (10 a 20/12)
+Base comum já está no GUIA.md e no STATUS.md; cada comando produz só o dia pedido.
+
+**Qui 10/12**
+Produza o dia 10/12 da Cara de Rica: Post 2 "O passo que mais falta na rotina" (carrossel Instagram + TikTok, hashtags B) e os Stories animados 09h enquete "Você sabe a ordem da sua rotina?", 14h dica "2 dedos de protetor" e 20h convite do carrossel. Siga brands/caraderica/GUIA.md, STATUS.md e plano-original.md. Sem prévia. No fim, zip e lista curta.
+
+**Sex 11/12**
+Produza o dia 11/12 da Cara de Rica: Reel 3 "Mito ou Verdade, parte 2" com o mesmo modelo da parte 1 (MitoVerdade.tsx, JSON novo com a tabela do plano-original.md) e os Stories animados 09h quiz "Esfoliar todo dia deixa a pele mais lisa?", 14h dica "teste no antebraço, 24 a 48 h" e 20h "Quantas você acertou?". Siga GUIA.md e STATUS.md. Sem prévia. No fim, zip e lista curta.
+
+**Sáb 12/12** (mande os números antes)
+Produza o dia 12/12 da Cara de Rica: Post 3 "O que vocês responderam esta semana" (Instagram + TikTok) com estes dados reais: enquete de 10/12 = [N] respostas, [X%] não sabem a ordem; perguntas da caixinha = [1], [2], [3]. E os Stories animados 09h enquete "Qual passo você mais pula?" e 14h dica "limpe antes de dormir". Siga GUIA.md e STATUS.md. Sem prévia. No fim, zip e lista curta.
+
+**Dom 13/12**
+Produza o Story de 13/12 da Cara de Rica: 20h enquete "Qual é o seu tipo de pele? Oleosa, seca, mista ou não sei". Siga GUIA.md e STATUS.md. Sem prévia. No fim, zip.
+
+**Seg 14/12**
+Produza o dia 14/12 da Cara de Rica: Reel 4 "Quiz: qual é o seu tipo de pele?" (A, B ou C, contagem de 3 s, reaproveitando MitoVerdade.tsx) e os Stories animados do dia pelo modelo de Stories do plano-original.md. Siga GUIA.md e STATUS.md. Sem prévia. No fim, zip e lista curta.
+
+**Ter 15/12**
+Produza o dia 15/12 da Cara de Rica: Post 4 "Antes e depois da sua rotina" (Instagram + TikTok) e os Stories animados do dia. Siga GUIA.md, STATUS.md e plano-original.md. Sem prévia. No fim, zip e lista curta.
+
+**Qua 16/12**
+Produza o dia 16/12 da Cara de Rica: Reel 5 "Isso ou Aquilo: rotina" e os Stories animados do dia. Siga GUIA.md, STATUS.md e plano-original.md. Sem prévia. No fim, zip e lista curta.
+
+**Qui 17/12**
+Produza o dia 17/12 da Cara de Rica: Post 5 "O verão começa em 21/12" (Instagram + TikTok) e os Stories animados do dia, incluindo a contagem regressiva para 21/12. Siga GUIA.md, STATUS.md e plano-original.md. Sem prévia. No fim, zip e lista curta.
+
+**Sex 18/12**
+Produza o dia 18/12 da Cara de Rica: Reel 6 "Ingrediente em foco: niacinamida" e os Stories animados do dia. Siga GUIA.md, STATUS.md e plano-original.md. Sem prévia. No fim, zip e lista curta.
+
+**Sáb 19/12** (mande os números antes)
+Produza o dia 19/12 da Cara de Rica: Post 6 "Resultado do quiz de tipo de pele" (Instagram + TikTok) com os comentários reais do Reel 4: A = [N], B = [N], C = [N]. E os Stories animados do dia. Siga GUIA.md, STATUS.md e plano-original.md. Sem prévia. No fim, zip e lista curta.
+
+Ao terminar cada dia, atualize a tabela "Ainda falta produzir" de brands/caraderica/STATUS.md.
+
 ## Cara de Rica — com prévia antes (mais seguro, um pouco mais caro)
 Mesmo pedido acima, mas antes me mande uma prévia de 5 s do primeiro Reel e espere meu ok.
 

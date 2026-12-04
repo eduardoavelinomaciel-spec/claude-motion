@@ -1,0 +1,45 @@
+# Cara de Rica — status (atualizado em 04/12/2026)
+
+Fontes, em ordem de prioridade:
+1. Este arquivo (decisões da usuária + o que já existe).
+2. `plano-original.md`: O QUE sai em cada dia (cópia do doc original).
+3. `plano-compacto.md`: resumo para produzir rápido.
+4. `guia-postagem-original.md`: horários e textos de Stories de 02 a 13/12 (arquivos antigos, não usar).
+
+## Decisões da usuária (valem por cima do plano)
+- Visual v1 (theme.ts, Backdrop + Ripples, Icons.tsx, estrutura do Reel1.tsx). Sem bolhas.
+- Só efeitos sonoros, sem música. Sem preço (R$) em nenhuma peça. Entrega só com som. Sem prévia.
+- Arquivos do "guia de postagem por dia" e do vídeo de teste antigo: visual anterior, não usar.
+
+## O que já existe (visual v1)
+| Dia | Peça | Arquivo / composição | Situação |
+|---|---|---|---|
+| 02/12 | Story apresentação, convite, Comece aqui (3), carrossel | `StoriesLancamento`, `StoriesComeceAqui`, `CarrosselComeceAqui` | pronto |
+| 03/12 | Stories enquete 09h + aviso 20h | `CaraDeRicaStory-enquete-0312`, `-aviso-0312` | pronto |
+| 04/12 | Reel Mito ou Verdade parte 1 | `CaraDeRicaMito-parte1` + `timelines/caradericaskincare-mito-parte1.json` | **postado 04/12 12h** |
+| 04/12 | Story convite ao Reel 14h | `CaraDeRicaStory-convite-0412` | pronto |
+| 05/12 | Story dica de sábado | `CaraDeRicaStory-dica-0512` | pronto |
+| 06/12 | Story caixinha 20h | `CaraDeRicaStory-caixinha-0612` | pronto |
+| 07/12 | Reel 1 + Stories 09h enquete, 14h bastidor, 20h no ar | `CaraDeRicaReel1`, `-enquete-0712`, `-aviso-0712` | pronto |
+| 08/12 | Post 1 (IG + TikTok) + Story dica 09h | `CaraDeRicaPost1-ig/tt`, `CaraDeRicaStory-dica-0812` | pronto |
+| 09/12 | Reel 2 + Stories 09h quiz, 14h bastidor, 20h no ar | `CaraDeRicaReel2`, `-quiz-0912`, `-aviso-0912` | pronto (20h corrigido em 04/12) |
+| — | Capas de destaque: Comece aqui, Quiz, Mitos, Rotina, Dúvidas, App | `CaraDeRicaDestaque-*` | pronto |
+
+## Conflitos resolvidos em 04/12
+- **09/12 20h**: a enquete "Você sabia que a rotina tem ordem?" repetia a enquete de 10/12 09h ("Você sabe a ordem da sua rotina?"), que é o dado do Post 3. Trocada por "Você sabia? Um produto novo por vez." (figurinha Sabia / Não sabia), que é a regra de ouro do Reel 2.
+- **11/12 09h**: o guia antigo usa o quiz "Pele oleosa não precisa de hidratante?", que é a afirmação 1 da parte 1, já postada. Trocar por uma pergunta nova que não entregue as respostas da parte 2 (sugestão: "Esfoliar todo dia deixa a pele mais lisa?" → Mito).
+- **Reel 3 (11/12)**: usar o mesmo modelo da parte 1 postada (`MitoVerdade.tsx`), só com o JSON novo. Afirmações da tabela do plano original (quanto mais produtos / oleosa desidratada / uma aplicação de protetor / teste em área pequena), gabarito mito, verdade, mito, verdade.
+- **Destaques**: o plano tem 6 (Comece aqui, Quiz, Mitos, Rotina, Dúvidas, App). Faltavam Rotina e App; feitos. App só entra quando a página de vendas estiver pronta.
+- **Preço e música** do plano original: ignorados (decisão da usuária). Post 9 (26/12, "Quanto custa...") precisa de outro ângulo.
+
+## Ainda falta produzir
+Stories de 10 a 13/12: horários e textos do guia de postagem (`guia-postagem-original.md`), refeitos no visual v1.
+
+| Dia | Peça | Depende de |
+|---|---|---|
+| Qui 10/12 | Post 2 protetor solar (IG + TikTok); Stories 09h enquete "Você sabe a ordem da sua rotina?", 14h dica "2 dedos de protetor", 20h convite do carrossel | — |
+| Sex 11/12 | Reel 3 Mito ou Verdade parte 2; Stories 09h quiz novo, 14h dica teste no antebraço, 20h "quantas você acertou?" | — |
+| Sáb 12/12 | Post 3 resultado da semana (IG + TikTok); Stories 09h enquete "Qual passo você mais pula?", 14h dica "limpe antes de dormir" | Post 3: número real da enquete de 10/12 e 3 perguntas da caixinha |
+| Dom 13/12 | Story 20h enquete tipo de pele | — |
+| 14 a 20/12 | Semana 2: Reel 4, Post 4, Reel 5, Post 5, Reel 6, Post 6 + Stories | Post 6: comentários A/B/C do Reel 4 |
+| 21/12 a 02/01 | Semanas 3 e 4 | — |

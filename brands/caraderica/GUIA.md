@@ -1,6 +1,6 @@
 # Cara de Rica Skincare — guia de produção
 
-Leia só este arquivo e `plano-compacto.md` (a semana pedida). Não abra o doc original do plano, a não ser que o pedido mande.
+Leia este arquivo, `STATUS.md` (o que já existe e o que falta) e `plano-compacto.md` (a semana pedida). Em dúvida sobre o conteúdo de um dia, vale `plano-original.md` (cópia do doc original), com as decisões de `STATUS.md` por cima. Não use os arquivos do guia de postagem antigo (visual anterior).
 
 ## Decisões já aprovadas (não mudar sem pedido)
 - Visual: identidade v1 (creme, rosé, sálvia, dourado, vinho; Instrument Serif + Inter). Paleta e fontes em `src/caradericaskincare/theme.ts`.
@@ -15,6 +15,8 @@ Leia só este arquivo e `plano-compacto.md` (a semana pedida). Não abra o doc o
 |---|---|---|---|
 | Reel (lista de itens, erro → jeito certo) | `src/caradericaskincare/Reel1.tsx` | `timelines/caradericaskincare-reel1.json` | `sfx/cues/caradericaskincare_reel1.py` |
 | Carrossel (7 slides, capa animada) | `src/caradericaskincare/CarrosselComeceAqui.tsx` | `timelines/caradericaskincare-carrossel-capa.json` | `sfx/cues/caradericaskincare_carrossel_capa.py` |
+| Reel Mito ou Verdade (4 afirmações, contagem, placar) | `src/caradericaskincare/MitoVerdade.tsx` (só trocar o JSON) | `timelines/caradericaskincare-mito-parte1.json` | `sfx/cues/caradericaskincare_mito.py --timeline <json>` |
+| Carrossel com capa digitada | `src/caradericaskincare/CarrosselConfessar.tsx` | `timelines/caradericaskincare-post1-capa.json` | — |
 | Stories 7 s | `src/caradericaskincare/StoriesComeceAqui.tsx`, `StoriesLancamento.tsx` | `timelines/caradericaskincare-story*.json` | `sfx/cues/caradericaskincare_story.py` |
 
 Peça nova = arquivo novo em `src/caradericaskincare/`, timeline nova em `timelines/`, composição registrada em `src/Root.tsx`.

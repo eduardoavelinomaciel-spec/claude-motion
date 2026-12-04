@@ -733,7 +733,7 @@ const Aviso0912: React.FC<{t: number; frame: number}> = ({t, frame}) => {
         at={tl.sub}
         top={990}
         size={96}
-        lines={['Você sabia que', <span key="r">a rotina <Rose>tem ordem?</Rose></span>]}
+        lines={['Você sabia?', 'Um produto novo', <Rose key="r">por vez.</Rose>]}
       />
       <div style={{position: 'absolute', top: 1530, width: W, textAlign: 'center', opacity: rise(t, tl.footer + 0.3)}}>
         <Label color={P.sageDeep} style={{fontSize: 32}}>

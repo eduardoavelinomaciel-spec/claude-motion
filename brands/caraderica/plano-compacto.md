@@ -1,5 +1,7 @@
 # Cara de Rica Skincare — plano compacto (lançamento 2 a 6/dez + semanas 1 a 4)
 
+> Fonte da verdade: `plano-original.md`. O que já foi feito/postado e os conflitos resolvidos: `STATUS.md`.
+
 Extraído do doc "Cara de Rica Skincare — Plano de Posts Atômicos (4 semanas)" em 02/12/2026. Se o doc mudar, atualize este arquivo.
 
 Regras do plano: sem promessa de tratamento; dicas levam na legenda "Conteúdo informativo; não substitui avaliação de dermatologista."; números de enquetes só reais ([X%] = dado real). Reels 1080x1920; carrosséis 1080x1350 (TikTok 1080x1920, modo foto, 19:00).

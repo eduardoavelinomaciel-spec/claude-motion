@@ -7,7 +7,7 @@ import {F, P, W} from './theme';
 // Capas dos Destaques do Instagram (1080x1920). O Instagram recorta um círculo no centro:
 // tudo o que importa fica dentro de r ≈ 400 a partir do meio. Sem texto: o nome vai no Instagram.
 
-export const DESTAQUES = ['comece', 'quiz', 'mitos', 'duvidas'] as const;
+export const DESTAQUES = ['comece', 'quiz', 'mitos', 'rotina', 'duvidas', 'app'] as const;
 export type Destaque = (typeof DESTAQUES)[number];
 
 const CY = 960;
@@ -77,7 +77,45 @@ const Duvidas = () => (
   </g>
 );
 
-const ICON: Record<Destaque, React.FC> = {comece: Comece, quiz: Quiz, mitos: Mitos, duvidas: Duvidas};
+/** Rotina: sol (manhã) e lua (noite) lado a lado. */
+const Rotina = () => (
+  <g>
+    <circle cx={-125} cy={0} r={78} fill={P.gold} />
+    {Array.from({length: 8}, (_, i) => {
+      const a = (i / 8) * Math.PI * 2;
+      return (
+        <line
+          key={i}
+          x1={-125 + Math.cos(a) * 112}
+          y1={Math.sin(a) * 112}
+          x2={-125 + Math.cos(a) * 146}
+          y2={Math.sin(a) * 146}
+          {...STROKE}
+          stroke={P.gold}
+        />
+      );
+    })}
+    <path d="M 175 -110 A 112 112 0 1 0 175 110 A 86 86 0 1 1 175 -110 Z" fill={P.wine} />
+  </g>
+);
+
+/** App: celular com a rotina marcada. */
+const App = () => (
+  <g>
+    <rect x={-130} y={-215} width={260} height={430} rx={46} {...STROKE} fill={P.white} stroke={P.wine} />
+    <line x1={-34} x2={34} y1={-182} y2={-182} {...STROKE} strokeWidth={10} stroke={P.rose} />
+    {[-100, -10, 80].map((y, i) => (
+      <g key={y}>
+        <circle cx={-66} cy={y} r={26} fill={i < 2 ? P.sageDeep : 'none'} stroke={i < 2 ? 'none' : P.rose} strokeWidth={8} />
+        {i < 2 && <path d={`M -78 ${y} l 9 10 l 17 -19`} {...STROKE} strokeWidth={8} stroke={P.white} />}
+        <line x1={-20} x2={82} y1={y} y2={y} {...STROKE} strokeWidth={12} stroke={i < 2 ? P.roseDeep : P.rose} />
+      </g>
+    ))}
+    <path d={star(118, -200, 44)} fill={P.gold} />
+  </g>
+);
+
+const ICON: Record<Destaque, React.FC> = {comece: Comece, quiz: Quiz, mitos: Mitos, rotina: Rotina, duvidas: Duvidas, app: App};
 
 export const DestaqueCover: React.FC<{kind: Destaque}> = ({kind}) => {
   useFonts();
