@@ -37,6 +37,16 @@ Brotinho: gere o dia <dia> com sh scripts/brotinho-semana.sh brotinho/semana-04-
 
 Para mudar um texto: edite `brotinho/ROTEIROS.md` e o mesmo texto em `semana-04-09.json` (stills e carrosséis) ou em `reels/`/`stories/` (vídeos).
 
+## Postar sem perder qualidade
+
+Os vídeos saem de `scripts/brotinho.sh` prontos para upload (H.264 1080x1920, cor padrão BT.709). A perda que sobra acontece no caminho e no app:
+
+- Passar o arquivo para o celular sem recompressão: AirDrop, cabo, Google Drive/Dropbox (baixar o arquivo, não a prévia) ou WhatsApp como **documento**. Nunca como vídeo comum no WhatsApp/Telegram.
+- TikTok: ligar "Permitir uploads em alta qualidade" (Configurações e privacidade › Economia de dados/Uso de dados, e também no botão de qualidade na tela de postar, quando aparecer). Postar no Wi-Fi.
+- Instagram: ligar "Fazer upload na qualidade mais alta" (Configurações › Uso de dados e qualidade de mídia). Postar no Wi-Fi.
+- Não editar nem cortar no editor do app (cada edição recomprime); usar o arquivo como está.
+- Nos primeiros minutos o TikTok pode mostrar uma versão mais leve; a definição melhora depois do processamento.
+
 ## Como os arquivos se ligam
 
 - `brotinho/reels/<nome>.json` e `brotinho/stories/<nome>.json`: roteiro curto (telas, rosto, bebê, prop). `brotinho/plan.py` vira timeline em `timelines/auto/`; `src/brotinho/BrotinhoReel.tsx` desenha e `sfx/cues/brotinho-reel.py` faz o som.
