@@ -16,7 +16,7 @@ Fontes (decisão da usuária em 04/12: seguir SOMENTE o plano completo):
 | 02/12 | Story apresentação, convite, Comece aqui (3), carrossel | `StoriesLancamento`, `StoriesComeceAqui`, `CarrosselComeceAqui` | pronto |
 | 03/12 | Stories enquete 09h + aviso 20h | `CaraDeRicaStory-enquete-0312`, `-aviso-0312` | pronto |
 | 04/12 | Reel Mito ou Verdade parte 1 | `CaraDeRicaMito-parte1` + `timelines/caradericaskincare-mito-parte1.json` | **postado 04/12 12h** |
-| 04/12 | Story convite ao Reel 14h | `CaraDeRicaStory-convite-0412` | pronto |
+| 04/12 | Story convite ao Reel 14h | `CaraDeRicaStory-convite-0412` | **postado 04/12** |
 | 05/12 | Story 20h dica de sábado | `CaraDeRicaStory-dica-0512` | pronto (falta o mp4 final com som) |
 | 06/12 | Story caixinha 20h | `CaraDeRicaStory-caixinha-0612` | pronto |
 | 07/12 | Reel 1 + Stories 09h enquete, 14h bastidor, 20h no ar | `CaraDeRicaReel1`, `-enquete-0712`, `-aviso-0712` | pronto |

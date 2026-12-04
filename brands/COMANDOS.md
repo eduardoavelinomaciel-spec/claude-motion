@@ -8,6 +8,24 @@ Produza o conteúdo da Cara de Rica de quarta [DD/MM] a quarta [DD/MM]. Siga bra
 ## Cara de Rica — lançamento (3 a 6/12)
 Produza as peças da Cara de Rica de 03/12 a 06/12. Siga brands/caraderica/GUIA.md e a seção "Lançamento (2 a 6/dez)" de brands/caraderica/plano-compacto.md. O visual é SÓ o aprovado no Reel 1: copie as cores e fontes de src/caradericaskincare/theme.ts, o fundo e as ondas de água (Ripples) de src/caradericaskincare/brand.tsx, os ícones de Icons.tsx e a estrutura de Reel1.tsx. Sem bolhas. Som: só efeitos, sem música, no estilo de sfx/cues/caradericaskincare_reel1.py (use os samples de public/audio/mixkit). Sem preço em nenhuma peça. Faça: (1) o Reel "Mito ou Verdade" de 04/12 (1080x1920, cerca de 32 s: título, 4 afirmações com contagem de 3 s, gabarito com explicação curta, placar, logo), como composição reutilizável por JSON (vai ser o modelo da parte 2 de 11/12), e a legenda em texto; (2) os Stories animados 03/12 (enquete + aviso), 04/12 (convite ao Reel), 05/12 (dica de sábado), 06/12 (caixinha), reaproveitando StoriesLancamento.tsx, com as ondas de água e o som só de efeitos (tirar o pad de sfx/cues/caradericaskincare_story.py). Sem prévia. No fim, me mande um zip e uma lista curta por dia.
 
+## Cara de Rica — envio por dia (05 a 09/12): só o que está pronto
+Regra comum: siga SOMENTE brands/caraderica/plano-original.md e STATUS.md. Envie só o que já existe; se o mp4 não estiver em out/, renderize a composição pronta com o som de public/ e faça o mux (isso não é peça nova). Se o plano pedir uma peça que não está pronta, NÃO produza: me diga qual é e espere eu autorizar.
+
+**Sáb 05/12**
+Me envie os arquivos prontos da Cara de Rica para sábado 05/12, seguindo SOMENTE brands/caraderica/plano-original.md e STATUS.md. Pronto: Story 20h dica de sábado (CaraDeRicaStory-dica-0512); se não houver mp4 em out/, renderize com o som de public/ e faça o mux. Não produza nada novo: se o plano pedir peça que não está pronta (ex.: Story 09h resultado parcial da enquete), me avise e espere minha autorização. 14h é repost do carrossel, feito por mim no Instagram. No fim, zip e lista curta com horário, rede e arquivo.
+
+**Dom 06/12**
+Me envie os arquivos prontos da Cara de Rica para domingo 06/12, seguindo SOMENTE brands/caraderica/plano-original.md e STATUS.md. Pronto: Story 20h caixinha "O que você quer aprender esta semana?" (CaraDeRicaStory-caixinha-0612); se não houver mp4 em out/, renderize com o som de public/ e faça o mux. Não produza nada novo: se faltar alguma peça do plano, me avise e espere minha autorização. No fim, zip e lista curta com horário, rede e arquivo.
+
+**Seg 07/12**
+Me envie os arquivos prontos da Cara de Rica para segunda 07/12, seguindo SOMENTE brands/caraderica/plano-original.md e STATUS.md. Prontos: Reel 1 "Você lava o rosto errado?" (CaraDeRicaReel1, Instagram 19h e TikTok 19h) com a legenda do plano em texto, Stories 09h enquete (CaraDeRicaStory-enquete-0712) e 20h aviso Reel no ar (CaraDeRicaStory-aviso-0712); se não houver mp4 em out/, renderize com o som de public/ e faça o mux. Não produza nada novo: se faltar alguma peça do plano (ex.: 14h bastidor), me avise e espere minha autorização. No fim, zip e lista curta com horário, rede e arquivo.
+
+**Ter 08/12**
+Me envie os arquivos prontos da Cara de Rica para terça 08/12, seguindo SOMENTE brands/caraderica/plano-original.md e STATUS.md. Prontos: Post 1 "Preciso confessar uma coisa sobre skincare" (CaraDeRicaPost1-ig para Instagram 12h e CaraDeRicaPost1-tt para TikTok 19h) com a legenda do plano em texto, Story 09h dica (CaraDeRicaStory-dica-0812) e as capas dos destaques Rotina e Dúvidas (CaraDeRicaDestaque-*); se não houver arquivo em out/, renderize com o som de public/ e faça o mux. Não produza nada novo: se faltar alguma peça do plano (ex.: 14h caixinha), me avise e espere minha autorização. 20h é repost do carrossel, feito por mim. No fim, zip e lista curta com horário, rede e arquivo.
+
+**Qua 09/12**
+Me envie os arquivos prontos da Cara de Rica para quarta 09/12, seguindo SOMENTE brands/caraderica/plano-original.md e STATUS.md. Prontos: Reel 2 "POV: a ordem certa da rotina" (CaraDeRicaReel2, Instagram 19h e TikTok 19h) com a legenda do plano em texto, Stories 09h quiz (CaraDeRicaStory-quiz-0912) e 20h aviso Reel no ar + "Você sabia?" (CaraDeRicaStory-aviso-0912); se não houver mp4 em out/, renderize com o som de public/ e faça o mux. Não produza nada novo: se faltar alguma peça do plano (ex.: 14h bastidor), me avise e espere minha autorização. No fim, zip e lista curta com horário, rede e arquivo.
+
 ## Cara de Rica — um comando por dia (10 a 20/12)
 Base comum já está no GUIA.md e no STATUS.md; cada comando produz só o dia pedido.
 
