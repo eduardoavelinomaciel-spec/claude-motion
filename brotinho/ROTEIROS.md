@@ -1,64 +1,834 @@
-# Brotinho de Mãe: roteiros de qua 02/12 a qua 09/12
+# Brotinho de Mãe — Plano de Posts Atômicos e Reels (5 semanas)
 
-Plano único da Brotinho de Mãe. Fica só na branch `ccr-f85833bc-8b2src`; não há outro plano válido (nem nos docs originais, nem em outras branches). Se um texto aqui divergir de qualquer outro lugar, vale este arquivo.
+Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Reels (5 semanas)" com os ajustes de 04/12 (abaixo). Fica só na branch `ccr-f85833bc-8b2src`. Não abrir o doc original nem outras branches: se algo divergir, vale este arquivo. Como produzir: `brotinho/COMANDOS.md`.
 
-Regras fixas: o app Mamãe Nutre é sobre aumentar a produção de leite, e as peças do app dizem isso com clareza (decisão de 04/12). Fora isso, sem promessa de saúde (usar apoiar, organizar, acolher). Peças do app levam "Conteúdo informativo. Não substitui orientação médica." Reels 1080×1920, 14–18 s, com som. Stories 1080×1920, 9–13 s, base livre para o sticker. Carrossel 1080×1350, 6 slides. Zonas livres: topo 250 px, rodapé 340 px. Só versão com som.
+## Ajustes de 04/12 (decididos pela dona do perfil)
 
-| Dia | Hora | Peça | Como gerar | Status |
+1. O que já foi postado até 04/12 fica como está: Reel 1 (qua 02/12), Reel 2 (qui 03/12, um dia antes do doc), Stories S2 (qua 02), S3 (qui 03) e S4 (sex 04). Na sex 04/12 à noite não há Reel: o Reel 2 já saiu.
+2. Do sáb 05/12 em diante, Reels e carrosséis seguem as datas e horários do doc sem mudança.
+3. Stories: o ciclo continua de onde parou, um clipe por dia, sem repetir nem pular: sáb 05 S5, dom 06 S6, seg 07 S7, ter 08 S1, e depois o ciclo se repete toda semana na mesma ordem (qua S2, qui S3, sex S4, sáb S5, dom S6, seg S7, ter S1).
+4. Mensagem do app: o Mamãe Nutre é sobre aumentar a produção de leite, e as peças do app dizem isso: "14 guias, receitas e chás para aumentar a produção de leite" (sem o número de receitas e chás). Continua proibido prometer cura, prazo ou resultado garantido, e toda peça do app leva o aviso médico.
+
+## Status de produção (atualize ao entregar)
+
+| Data | Hora | Peça | Como gerar | Status |
 |---|---|---|---|---|
-| Qua 02/12 | dia | Story S2 Rotina real + texto + fundo enquete | BrotinhoS2, BrotinhoS2Texto, BrotinhoS2Enquete | feito |
-| Qui 03/12 | 20:00 | Reel 2 Primeiras semanas | BrotinhoR02 | feito (`entregas/brotinho-r02.mp4`) |
-| Qui 03/12 | dia | Story S3 Lembrete de cuidado | BrotinhoS3, BrotinhoS3Enquete | feito (`entregas/brotinho-s3*`) |
+| Qua 02/12 | 19:00 | Reel 1 | BrotinhoR01 | postado |
+| Qua 02/12 | dia | Story S2 Rotina real | BrotinhoS2 (+Texto, +Enquete) | postado |
+| Qui 03/12 | 20:00 | Reel 2 | BrotinhoR02 | postado |
+| Qui 03/12 | dia | Story S3 Lembrete de cuidado | BrotinhoS3 (+Enquete) | postado |
 | Sex 04/12 | dia | Story S4 Por dentro do app + aviso | BrotinhoS4, BrotinhoS4Aviso | feito (`entregas/brotinho-s4*`) |
 | Sáb 05/12 | 19:00 | Reel 3 Já cuidou de você hoje? | `reels/r03.json` | a renderizar |
-| Sáb 05/12 | dia | Story S5 Mito ou verdade + resposta + caixinha | `stories/s5.json` + stills | a renderizar |
-| Dom 06/12 | dia | Story S6 Bastidores + fundo enquete | `stories/s6.json` + still | a renderizar |
-| Seg 07/12 | 12:00 | Carrossel 1 Ninguém avisa que amamentar cansa | BrotinhoSlide ×6 | a renderizar |
-| Seg 07/12 | dia | Story S7 Carinho da noite + story final | `stories/s7.json` + still | a renderizar |
-| Ter 08/12 | 12:00 | Reel 4 Amamentar cansa assim | `reels/r04.json` | a renderizar |
-| Ter 08/12 | dia | Story S1 (ciclo 2) Apresentação + caixinha | `stories/s1.json` + still | a renderizar |
-| Qua 09/12 | 20:00 | Carrossel 2 Pausa de 2 minutos | BrotinhoSlide ×6 | a renderizar |
-| Qua 09/12 | dia | Story S2 (ciclo 2) | BrotinhoS2 (reuso) | a renderizar |
+| Sáb 05/12 | dia | Story S5 Mito ou verdade | `stories/s5.json` + stills | a renderizar |
+| Dom 06/12 | dia | Story S6 Bastidores | `stories/s6.json` + still | a renderizar |
+| Seg 07/12 | 12:00 | Carrossel 1 | BrotinhoSlide ×6 | a renderizar |
+| Seg 07/12 | dia | Story S7 Carinho da noite | `stories/s7.json` + still | a renderizar |
+| Ter 08/12 | 12:00 | Reel 4 | `reels/r04.json` | a renderizar |
+| Ter 08/12 | dia | Story S1 Apresentação | `stories/s1.json` + still | a renderizar |
+| Qua 09/12 | 20:00 | Carrossel 2 | BrotinhoSlide ×6 | a renderizar |
+| Qua 09/12 | dia | Story S2 (ciclo 2) | BrotinhoS2 | a renderizar |
+| Qui 10/12 em diante | | Reel 5 a Carrossel 12 | ainda sem roteiro no repositório | a fazer |
 
-"a renderizar" = textos e roteiros prontos em `brotinho/semana-04-09.json`; falta só rodar o comando de `COMANDOS.md`. Ao entregar, troque o status para "feito".
+"a renderizar" = textos prontos em `brotinho/semana-04-09.json`, `brotinho/reels/` e `brotinho/stories/`; falta rodar o comando de `COMANDOS.md`.
 
-## Reel 2: "Coisas que ninguém avisa sobre as primeiras semanas" (qui 03/12, 20:00, 18 s)
-Pilar Conexão. Ação: salvar.
-Telas: "Coisas que ninguém avisa sobre as primeiras semanas:" / "Você vai se sentir cansada e emocionada ao mesmo tempo." / "O dia vira mamadas, fraldas e cochilos." / "Nenhum dia é igual ao outro." / "Ninguém nasce sabendo. Todo mundo está aprendendo." / "Você está indo bem, mamãe. Salve para lembrar nos dias difíceis."
-Legenda IG: O que ninguém avisa sobre as primeiras semanas 💛 Se você está nessa fase, saiba que cada dia é um aprendizado. Salva este Reels para os dias difíceis e envia para uma mãe que precisa ouvir isso.
-Hashtags IG: #maternidade #primeirassemanas #maedeprimeiraviagem #recemnascido #maternidadereal #maesdeinstagram
-TikTok: O que ninguém te conta sobre as primeiras semanas 💛 Salva para lembrar nos dias difíceis. Qual dessas você mais sentiu? #maternidade #primeirassemanas #maedeprimeiraviagem #recemnascido #maternidadereal
-Primeiro comentário: Qual dessas foi a mais verdadeira para você? 👇 · Stories: caixa "O que você queria ter sabido antes?"
+## Visão geral
 
-## Reel 3: "E você, mamãe? Já cuidou de você hoje?" (sáb 05/12, 19:00, 15 s)
-Pilar Autoridade, apresentação leve do app (celular + "Comente APP" no fim). Aviso médico na tela final.
-Telas: "E você, mamãe? Já cuidou de você hoje?" / "Cuidar de você também faz parte da rotina." / checklist: bebi água, descansei 10 minutos, pedi ajuda, comi bem / "No Mamãe Nutre tem guias, receitas e chás para aumentar a produção de leite." / "Quer conhecer? É só comentar APP."
-Legenda IG: E você, mamãe? Já cuidou de você hoje? 💛 Salva este checklist e conta nos comentários quantos itens você já fez. Quer conhecer o Mamãe Nutre, um app com guias, receitas e chás para aumentar a produção de leite? Comente APP.
-Hashtags IG: #maternidade #autocuidado #maedeprimeiraviagem #amamentacao #rotinademae #maesdeinstagram
-TikTok: E você, mamãe? Já cuidou de você hoje? 💛 Quantos itens do checklist você já fez? Conta aqui! (link só pelo direct)
-Primeiro comentário: Quantos itens você já fez hoje? 👇
+O plano publica 12 carrosséis atômicos e 10 Reels animados, mais 4 reciclagens dos Reels que mais funcionarem, de 2/dez/2026 a 1/jan/2027, para levar as seguidoras ao app Mamãe Nutre. Cada peça é produzida neste repositório (status acima).
 
-## Reel 4: "Ninguém te avisa que amamentar cansa assim" (ter 08/12, 12:00, 18 s)
-Pilar Conexão. Ação: marcar uma mãe.
-Telas: "Ninguém te avisa que amamentar cansa assim." / "Cansa o corpo, a cabeça e o coração." / "Tem dia que a única pausa é o cochilo do bebê." / "Mas tem aquele olhar que faz tudo valer a pena." / "Você está fazendo o seu melhor, mamãe." / "Marque uma mãe que sente isso também."
-Legenda IG: Ninguém te avisa que amamentar cansa assim 💛 Se você se identificou, marque uma mãe que precisa ouvir hoje que está fazendo o seu melhor. Salva este Reels para os dias difíceis.
-Hashtags IG: #amamentacao #maternidade #maedeprimeiraviagem #maternidadereal #rotinademae #maesdeinstagram
-Primeiro comentário: Qual parte mais pesa na sua rotina? 👇 · Stories: enquete "Você se identificou?"
+- Objetivo: vender o Mamãe Nutre construindo confiança antes do pedido de venda. De cada 5 peças, 1 fala do produto.
+- Público: mães e gestantes que se sentem cansadas, com dúvidas e sozinhas na rotina da amamentação.
+- O que o app entrega: 14 guias, receitas e chás para aumentar a produção de leite.
+- Ação principal: comentar APP (ou RECEITAS, no post 10) para receber o link no direct.
+- Visual: animação 2D fofa com a personagem morena e o bebê, fundo pêssego, detalhes verde-sálvia e texto marrom.
 
-## Carrossel 1: "Ninguém avisa que amamentar cansa" (seg 07/12, 12:00, 6 slides)
-Slides: "Preciso confessar: ninguém me avisou que amamentar cansa." / "Eu achava que ia ser só colo e fofura." / "Aí vieram as madrugadas, a dúvida e o corpo pedindo pausa." / "Se essa é a sua rotina, você não está fazendo nada errado." / "Cansaço não é falta de amor. É sinal de que você está dando muito de si." / "Quer um cantinho de apoio todo dia? Comente EU e siga o perfil."
-Legenda: Preciso confessar uma coisa: ninguém me avisou que amamentar cansa tanto. 💛 Tem dia leve e tem dia que pesa. E os dois fazem parte. Se você se identificou, comente EU aqui embaixo. Quero saber que você está por aqui. E se conhece uma mãe que precisa ouvir isso hoje, envie este post para ela. 🤍
-Hashtags: #maternidadereal #amamentação #puerpério #mãe #mamãe #dicasdemãe #bebê · Resposta: "Que bom ter você aqui, mamãe! 💛"
+Os PDFs do projeto viraram a estrutura do plano:
 
-## Carrossel 2: "Pausa de 2 minutos" (qua 09/12, 20:00, 6 slides)
-Slides: "Descobri que uma pausa de 2 minutos já conta." / "Eu esperava ter uma hora livre para cuidar de mim." / "Essa hora nunca chegava. E eu me sentia culpada." / "Então tentei o pequeno: beber água, respirar fundo, sentar sem celular." / "Dois minutos não resolvem tudo, mas mudam o tom do dia." / "Qual pausa de 2 minutos você consegue fazer hoje? Conte nos comentários."
-Legenda: Nem sempre dá para ter uma hora só para você. Mas dois minutos às vezes dá. ☕ Beber água, respirar fundo, sentar sem pressa. Pequeno, e já é cuidado. Qual pausa de 2 minutos você vai fazer hoje? Me conta aqui. 👇 Salve este post para lembrar nos dias corridos.
-Hashtags: #autocuidadomaterno #maternidade #mãedeprimeiraviagem #puerpério #mamãe #rotinademãe
+| Método dos PDFs | Para que serve | Onde aparece aqui |
+|---|---|---|
+| T.R.V.L (Tráfego, Relacionamento, Vendas, Lucro) | Ordem do funil | Reels atraem, Stories e comentários criam relacionamento, posts com APP vendem, métricas mostram o resultado |
+| Fórmula dos 3 Formatos | Feed, Stories e Reels juntos | 3 carrosséis e 3 Reels por semana, mais Stories todo dia |
+| Método A.C.E | Autoridade, Conexão, Engajamento que vende | Cada peça traz um pilar marcado |
+| Fórmula A.T.O.M | Atenção, Tensão, Oportunidade, Movimento | Todos os carrosséis |
+| Fórmula V.E.N.D.A | Verdade, Exemplo, Nova solução, Desejo, Ação | Roteiro dos Reels, adaptada à maternidade |
+| Checklists | Hook, história, prova social, CTA, música e legenda na tela | Seção final do documento |
 
-## Stories (1 sticker interativo por dia; sticker posto no app, na base livre)
-- S1 Apresentação: "Oi, mamãe! Aqui é o Brotinho de Mãe." / "Um cantinho de apoio e carinho para a sua maternidade." / "Em que fase você está? Responda na enquete!" · Enquete: Gestante / Já sou mãe · depois compartilhar o Reel do dia · Caixinha "O que você mais quer ver por aqui?"
-- S3 Lembrete: "Lembrete rápido da mamãe:" / "Já bebeu água hoje?" / "Dois minutos de pausa também contam." / "Toque na enquete e me conta." · Enquete: Já / Vou beber agora · Quiz "Quantos minutos de pausa você já teve hoje?" · Resposta: "Isso! Um passo de cada vez 💛"
-- S4 Por dentro do app: "Quer saber o que tem no app Mamãe Nutre?" / "14 guias, receitas e chás para aumentar a produção de leite." / "Toque no link para conhecer." / "Dúvidas? Me manda uma mensagem." · Link "Conhecer o app" · Story de texto com o aviso médico · Caixinha "Qual dúvida você tem sobre amamentação?"
-- S5 Mito ou verdade: "Mãe de verdade nasce sabendo." / "Mito! Todo mundo aprende no dia a dia." / "Vote na enquete: qual mito você já acreditou?" · Enquete: Mãe nasce sabendo / Pedir ajuda é fraqueza · Texto: "Os dois são mitos. Ninguém nasce sabendo, e pedir ajuda também é cuidar." · Caixinha "Que mito você quer que eu desmonte?"
-- S6 Bastidores: "Bastidores: de onde vêm as ideias dos vídeos?" / "Das dúvidas e das histórias de vocês." / "Qual vídeo você quer ver? Conta na caixinha!" · Enquete: Dica / Acolhimento
-- S7 Carinho da noite (cenário de noite): "Mamãe, hoje você deu conta." / "Mesmo cansada, você fez muito." / "Escreva na caixinha uma palavra de carinho para outra mãe." · Story final: "Se este perfil te ajuda, envie para uma mãe que precisa."
+## Regras de ouro: o que manter e o que não usar
+
+Mantive a estrutura dos PDFs e troquei tudo o que dependia de promessa de ganho, prova inventada ou escassez falsa, porque isso derruba a conta e a confiança.
+
+| O que os PDFs sugerem | O que o plano faz no lugar |
+|---|---|
+| “Imagina fazer R$ 3.000 assim” e prints de ganhos | Sem promessa de renda. O desejo vira “uma rotina com mais apoio e menos culpa” |
+| Prova social com nomes como Maria, Ana e Júlia | Só prova real: o que existe no app (14 guias, receitas e chás para a produção de leite), perguntas reais que chegam e depoimentos com autorização |
+| “Valor real R$ 997, hoje R$ 397” e “só até hoje” | Urgência só quando for verdadeira: uma promoção com data real que você definir. Sem isso, o plano usa “Momento” (hoje à noite, antes da próxima mamada) |
+| “Resultados em 7 dias” e “vendas automáticas” | Sem prazo de resultado. A meta é constância e aprender com os números toda semana |
+| “Só fica com 100% quem é sócia” | Vender o seu próprio app, o Mamãe Nutre |
+| “3 meses atrás eu estava assim” | Transformação de olhar (antes: dar conta de tudo sozinha; depois: pedir ajuda), sem números |
+
+Três regras valem para todas as peças:
+
+- Mensagem do app: “guias, receitas e chás para aumentar a produção de leite” (ajuste de 04/12). Fora isso, sem promessa de saúde: não falar em curar, resolver, prazo ou resultado garantido. Usar “apoiar”, “organizar” e “acolher”.
+- Aviso nas peças de produto. Posts e vídeos do app levam: “Conteúdo informativo. Não substitui orientação médica.”
+- Números e depoimentos reais. Quando o plano pedir uma pergunta ou depoimento, use os que realmente chegaram, com autorização e sem nome.
+
+## Ritmo semanal e horários
+
+São 6 publicações por semana (3 Reels e 3 carrosséis) mais Stories todos os dias, sempre no horário de Brasília. Os horários são um ponto de partida para testar.
+
+| Dia | Hora | Formato |
+|---|---|---|
+| Segunda | 12:00 | Carrossel |
+| Terça | 12:00 a 22:00 (varia por vídeo) | Reels |
+| Quarta | 20:00 | Carrossel |
+| Quinta | 20:00 a 21:00 | Reels |
+| Sexta | 13:30 | Carrossel |
+| Sábado | 19:00 ou 20:00 | Reels |
+| Domingo | Só Stories | Stories leves |
+| Todos os dias | 08h às 10h, 13h às 15h e 20h às 22h | Stories |
+
+- Pedido de venda: as peças de produto pedem APP ou RECEITAS. As outras pedem uma ação simples: comentar, salvar, marcar ou enviar.
+- Reels: 14 a 18 segundos, vertical 1080x1920, legenda na tela, personagem animada.
+- Carrosséis: 1080x1350, de 5 a 7 slides, ou imagem única nos posts 8 e 9.
+- Áudio dos Reels: som baixo e suave. No TikTok (conta pessoal) use a biblioteca completa. No Instagram, o áudio original ou da biblioteca de Reels.
+- Depois de 2 semanas, abra as estatísticas do perfil, veja os horários mais ativos e mova as publicações para os picos reais.
+- Feriados: 24/12, 25/12 e 1/1 têm menos alcance. Essas peças são mais leves.
+
+## Semana 0 (2 a 6/dez): preparação e primeiros Reels
+
+Os 3 primeiros Reels entram já nesta semana. Os carrosséis começam na segunda, 7/dez.
+
+- [x] Qua 02/12: nome do perfil “Brotinho de Mãe | Maternidade”, @brotinhodemae, foto de perfil .
+- [ ] Qua 02/12: bio em 4 linhas (modelo abaixo) e link do app na bio do Instagram.
+- [x] Qua 02/12: cadastrar o Mamãe Nutre na Kiwify e ter o link de venda (sem ele o APP não converte).
+- [ ] Qui 03/12: criar os Destaques: Comece aqui, Dicas, Mitos, App, Perguntas e Carinho.
+- [ ] Qui 03/12: deixar a resposta da palavra APP pronta no direct (modelo abaixo).
+- [ ] Sex 04/12: separar as hashtags e as legendas da semana .
+- [ ] Dom 06/12, 20:00: Stories leves e agendar a semana 1.
+
+### Modelo de bio
+
+Apoio e carinho para a sua maternidade Dicas, acolhimento e rotina de quem amamenta App Mamãe Nutre: guias, receitas e chás para aumentar a produção de leite Comente APP nos posts
+
+### Resposta automática para APP
+
+Oi, mamãe! Que bom que você comentou 💛 O Mamãe Nutre é um app de apoio e informação para quem amamenta, com 14 guias, receitas e chás para aumentar a produção de leite. Não substitui orientação médica. Aqui está o link: [LINK]. Se ficar com dúvida, me responde por aqui.
+
+### Resposta para “funciona?”
+
+O Mamãe Nutre é um app de apoio e informação para a rotina de quem amamenta. Ele não substitui o acompanhamento de um profissional de saúde 💛
+
+| Dia | Hora | Formato | Peça | Pilar | Ação pedida |
+|---|---|---|---|---|---|
+| Qua 02/12 | 19:00 | Reel 1 | Frases que toda mãe de recém-nascido já ouviu | Conexão | Comentar e marcar uma mãe |
+| Qui 03/12 (postado) | 20:00 | Reel 2 | Coisas que ninguém avisa sobre as primeiras semanas | Conexão | Salvar |
+| Sáb 05/12 | 19:00 | Reel 3 | E você, mamãe? Já cuidou de você hoje? | Autoridade | Contar o checklist e comentar APP |
+
+### Qua 02/12, 19:00: Reel 1 “Frases que toda mãe de recém-nascido já ouviu”
+
+- [x] Postado no TikTok
+- [x] Postado no Instagram
+- [x] Comentários respondidos na primeira hora
+- [ ] Compartilhado nos Stories com enquete “Você já ouviu isso?”
+
+Pilar: Conexão. Tipo: orgânico, sem chamada de venda. Objetivo: identificação, comentários e compartilhamento. (17 s).
+
+Telas
+
+- “Frases que toda mãe de recém-nascido já ouviu:”
+- “Dorme quando o bebê dormir!”
+- “Aproveita, que passa rápido!”
+- “Nossa, mas você está tão calma!”
+- “Mas o que a gente mais precisa ouvir é: você está indo bem, mamãe.”
+- “Marque uma mãe que precisa ouvir isso hoje.”
+
+Legenda TikTok
+
+Qual dessas você mais ouviu? 😅 Conta aqui e marca uma mãe que precisa ouvir que está indo bem 💛
+
+Hashtags TikTok: #maternidade #maedeprimeiraviagem #recemnascido #maternidadereal #mamae. Capa: Frases que toda mãe já ouviu. Comentário fixado: Qual dessas você mais ouviu? Conta pra gente 👇
+
+Legenda Instagram
+
+Qual dessas você mais ouviu? 😅 Marca aqui nos comentários uma mãe que precisa ouvir hoje que está indo bem 💛 Salva este Reels para lembrar nos dias difíceis.
+
+Hashtags Instagram: #maternidade #maedeprimeiraviagem #recemnascido #maternidadereal #maesdeinstagram. Primeiro comentário: Qual foi a frase que mais te marcou? 👇
+
+### Qui 03/12, 20:00 (postado; no doc era sex 04/12): Reel 2 “Coisas que ninguém avisa sobre as primeiras semanas”
+
+- [ ] Postado no TikTok
+- [ ] Postado no Instagram
+- [ ] Comentários respondidos na primeira hora
+- [ ] Compartilhado nos Stories com a caixa “O que você queria ter sabido antes?”
+
+Pilar: Conexão. Tipo: orgânico. Objetivo: acolhimento e salvamentos. (18 s).
+
+Telas
+
+- “Coisas que ninguém avisa sobre as primeiras semanas:”
+- “Você vai se sentir cansada e emocionada ao mesmo tempo.”
+- “O dia vira mamadas, fraldas e cochilos.”
+- “Nenhum dia é igual ao outro.”
+- “Ninguém nasce sabendo. Todo mundo está aprendendo.”
+- “Você está indo bem, mamãe. Salve para lembrar nos dias difíceis.”
+
+Legenda TikTok
+
+O que ninguém te conta sobre as primeiras semanas 💛 Salva para lembrar nos dias difíceis. Qual dessas você mais sentiu?
+
+Hashtags TikTok: #maternidade #primeirassemanas #maedeprimeiraviagem #recemnascido #maternidadereal. Capa: O que ninguém avisa sobre as primeiras semanas. Comentário fixado: Qual dessas você mais sentiu? Conta aqui 👇
+
+Legenda Instagram
+
+O que ninguém avisa sobre as primeiras semanas 💛 Se você está nessa fase, saiba que cada dia é um aprendizado. Salva este Reels para os dias difíceis e envia para uma mãe que precisa ouvir isso.
+
+Hashtags Instagram: #maternidade #primeirassemanas #maedeprimeiraviagem #recemnascido #maternidadereal #maesdeinstagram. Primeiro comentário: Qual dessas foi a mais verdadeira para você? 👇
+
+### Sáb 05/12, 19:00: Reel 3 “E você, mamãe? Já cuidou de você hoje?”
+
+- [ ] Link do app pronto antes de postar
+- [ ] Postado no TikTok
+- [ ] Postado no Instagram
+- [ ] Comentários respondidos na primeira hora (quem comentou APP recebe o link no direct)
+
+Pilar: Autoridade. Tipo: orgânico com apresentação leve do app (aparece o celular e o “Comente APP” no final). Objetivo: salvamentos e primeiros interessados. (15 s). No TikTok o link em comentário não é clicável e a bio só libera link com 1.000 seguidores: envie pelo direct.
+
+Telas
+
+- “E você, mamãe? Já cuidou de você hoje?”
+- “Cuidar de você também faz parte da rotina.” Checklist: bebi água, descansei 10 minutos, pedi ajuda, comi bem.
+- “No Mamãe Nutre tem guias, receitas e chás para aumentar a produção de leite.”
+- “Quer conhecer? É só comentar APP.”
+
+Legenda TikTok
+
+E você, mamãe? Já cuidou de você hoje? 💛 Quantos itens do checklist você já fez? Conta aqui!
+
+Hashtags TikTok: #maternidade #autocuidado #maedeprimeiraviagem #amamentacao #rotinademae. Capa: Você já cuidou de você hoje? Comentário fixado: Quantos itens você já fez hoje? 👇
+
+Legenda Instagram
+
+E você, mamãe? Já cuidou de você hoje? 💛 Salva este checklist e conta nos comentários quantos itens você já fez. Quer conhecer o Mamãe Nutre, um app com guias, receitas e chás para aumentar a produção de leite? Comente APP.
+
+Hashtags Instagram: #maternidade #autocuidado #maedeprimeiraviagem #amamentacao #rotinademae #maesdeinstagram. Primeiro comentário: Quantos itens você já fez hoje? 👇
+
+## Semana 1 (7 a 13/dez): Comece com acolhimento
+
+A semana 1 abre os carrosséis e fala do cansaço, da pausa e da culpa, as dores mais comuns de quem está começando.
+
+| Dia | Hora | Formato | Peça | Pilar | Ação pedida |
+|---|---|---|---|---|---|
+| Seg 07/12 | 12:00 | Carrossel 1 | Ninguém avisa que amamentar cansa | Conexão | Comentar EU |
+| Ter 08/12 | 12:00 | Reel 4 | Ninguém te avisa que amamentar cansa assim | Conexão | Marcar uma mãe |
+| Qua 09/12 | 20:00 | Carrossel 2 | Pausa de 2 minutos | Conexão | Contar a pausa e salvar |
+| Qui 10/12 | 21:00 | Reel 5 | 3h da manhã (produto) | Engajamento que vende | APP |
+| Sex 11/12 | 13:30 | Carrossel 3 | 3 mitos que dão culpa | Autoridade | Comentar 1, 2 ou 3 |
+| Sáb 12/12 | 19:00 | Reel 6 | 3 coisas antes de amamentar | Autoridade | Salvar |
+
+### Seg 07/12, 12:00: Carrossel 1 “Ninguém avisa que amamentar cansa”
+
+- [ ] Postado
+- [ ] Comentários respondidos na primeira hora
+- [ ] Compartilhado nos Stories
+- [ ] Postado no TikTok em modo foto (teste)
+
+Pilar: Conexão. Modelo: Desabafo. Fórmula: A.T.O.M. Ação: comentar EU. (6 slides).
+
+Slides
+
+- (Atenção) “Preciso confessar: ninguém me avisou que amamentar cansa.”
+- (Tensão) “Eu achava que ia ser só colo e fofura.”
+- (Tensão) “Aí vieram as madrugadas, a dúvida e o corpo pedindo pausa.”
+- (Oportunidade) “Se essa é a sua rotina, você não está fazendo nada errado.”
+- (Oportunidade) “Cansaço não é falta de amor. É sinal de que você está dando muito de si.”
+- (Movimento) “Quer um cantinho de apoio todo dia? Comente EU e siga o perfil.”
+
+Legenda
+
+Preciso confessar uma coisa: ninguém me avisou que amamentar cansa tanto. 💛 Tem dia leve e tem dia que pesa. E os dois fazem parte. Se você se identificou, comente EU aqui embaixo. Quero saber que você está por aqui. E se conhece uma mãe que precisa ouvir isso hoje, envie este post para ela. 🤍 Hashtags: #maternidadereal #amamentação #puerpério #mãe #mamãe #dicasdemãe #bebê Resposta aos comentários: “Que bom ter você aqui, mamãe! 💛”
+
+### Ter 08/12, 12:00: Reel 4 “Ninguém te avisa que amamentar cansa assim”
+
+- [ ] Postado no TikTok
+- [ ] Postado no Instagram
+- [ ] Comentários respondidos na primeira hora
+- [ ] Compartilhado nos Stories com enquete “Você se identificou?”
+
+Pilar: Conexão. Tipo: orgânico. Objetivo: identificação, comentários e marcações. (18 s).
+
+Telas
+
+- “Ninguém te avisa que amamentar cansa assim.”
+- “Cansa o corpo, a cabeça e o coração.”
+- “Tem dia que a única pausa é o cochilo do bebê.”
+- “Mas tem aquele olhar que faz tudo valer a pena.”
+- “Você está fazendo o seu melhor, mamãe.”
+- “Marque uma mãe que sente isso também.”
+
+Legenda TikTok
+
+Ninguém te avisa que amamentar cansa assim 💛 Marque uma mãe que sente isso também.
+
+Hashtags TikTok: #amamentacao #maternidade #maedeprimeiraviagem #maternidadereal #rotinademae. Capa: Ninguém avisa que amamentar cansa. Comentário fixado: Quem aí se identificou? Conta aqui 👇
+
+Legenda Instagram
+
+Ninguém te avisa que amamentar cansa assim 💛 Se você se identificou, marque uma mãe que precisa ouvir hoje que está fazendo o seu melhor. Salva este Reels para os dias difíceis.
+
+Hashtags Instagram: #amamentacao #maternidade #maedeprimeiraviagem #maternidadereal #rotinademae #maesdeinstagram. Primeiro comentário: Qual parte mais pesa na sua rotina? 👇
+
+### Qua 09/12, 20:00: Carrossel 2 “Pausa de 2 minutos”
+
+- [ ] Postado
+- [ ] Comentários respondidos na primeira hora
+- [ ] Compartilhado nos Stories
+
+Pilar: Conexão. Modelo: Descoberta. Fórmula: A.T.O.M. Ação: contar a pausa e salvar. (6 slides).
+
+Slides
+
+- (Atenção) “Descobri que uma pausa de 2 minutos já conta.”
+- (Tensão) “Eu esperava ter uma hora livre para cuidar de mim.”
+- (Tensão) “Essa hora nunca chegava. E eu me sentia culpada.”
+- (Oportunidade) “Então tentei o pequeno: beber água, respirar fundo, sentar sem celular.”
+- (Oportunidade) “Dois minutos não resolvem tudo, mas mudam o tom do dia.”
+- (Movimento) “Qual pausa de 2 minutos você consegue fazer hoje? Conte nos comentários.”
+
+Legenda
+
+Nem sempre dá para ter uma hora só para você. Mas dois minutos às vezes dá. ☕ Beber água, respirar fundo, sentar sem pressa. Pequeno, e já é cuidado. Qual pausa de 2 minutos você vai fazer hoje? Me conta aqui. 👇 Salve este post para lembrar nos dias corridos. Hashtags: #autocuidadomaterno #maternidade #mãedeprimeiraviagem #puerpério #mamãe #rotinademãe
+
+### Qui 10/12, 21:00: Reel 5 “3h da manhã”
+
+- [ ] Postado no TikTok
+- [ ] Postado no Instagram
+- [ ] Comentários respondidos na primeira hora (quem comentou APP recebe o link no direct)
+- [ ] Compartilhado nos Stories
+
+Pilar: Engajamento que vende. Tipo: produto. Objetivo: apresentar o app para quem se identificou com a rotina. (15 s).
+
+Telas
+
+- “3h da manhã… será que estou fazendo certo?”
+- “Respira. Tudo bem se for difícil. Você está aprendendo.”
+- “Eu uso um app com guias, receitas e chás para aumentar a produção de leite.”
+- “Quer conhecer? É só comentar APP.”
+
+Legenda TikTok
+
+3h da manhã e a dúvida de sempre: será que estou fazendo certo? 🌙 Você não está sozinha. Comenta APP que eu te conto como organizo minha rotina.
+
+Hashtags TikTok: #amamentacao #maternidade #maedeprimeiraviagem #rotinademae #appparamaes. Capa: 3h da manhã e a dúvida. Comentário fixado: Comenta APP que eu te envio as informações 💛
+
+Legenda Instagram
+
+3h da manhã e a dúvida de sempre: será que estou fazendo certo? 🌙 Se você se identificou, saiba que não está sozinha. O Mamãe Nutre é um app com guias, receitas e chás para aumentar a produção de leite. Comente APP para conhecer.
+
+Hashtags Instagram: #amamentacao #maternidade #maedeprimeiraviagem #rotinademae #maesdeinstagram. Primeiro comentário: Se você já passou por isso, conta aqui 👇
+
+### Sex 11/12, 13:30: Carrossel 3 “3 mitos que dão culpa”
+
+- [ ] Postado
+- [ ] Comentários respondidos na primeira hora
+- [ ] Compartilhado nos Stories
+- [ ] Postado no TikTok em modo foto (teste)
+
+Pilar: Autoridade. Modelo: Descoberta (mitos). Fórmula: A.T.O.M. Ação: comentar 1, 2 ou 3 e enviar a uma amiga. (6 slides).
+
+Slides
+
+- (Atenção) “3 mitos que fazem muita mãe se sentir culpada.”
+- (Tensão) Mito 1: “Mãe de verdade nasce sabendo.” Ninguém nasce sabendo. Aprende-se todo dia.
+- (Tensão) Mito 2: “Pedir ajuda é fraqueza.” Pedir ajuda também é cuidar do seu bebê.
+- (Tensão) Mito 3: “Se está difícil, estou fazendo errado.” Difícil não quer dizer errado.
+- (Oportunidade) “Você não precisa dar conta de tudo sozinha.”
+- (Movimento) “Qual mito você já acreditou? Comente o número 1, 2 ou 3.”
+
+Legenda
+
+Quantas vezes você já se sentiu culpada por algo que ninguém te ensinou? 🤍 São 3 mitos que pesam muito: mãe nasce sabendo, pedir ajuda é fraqueza e difícil é sinônimo de errado. Qual deles você já acreditou? Comente 1, 2 ou 3. Envie para uma amiga que está passando por isso. Hashtags: #mitosdamaternidade #maternidadereal #culpamaterna #mamãe #amamentação #apoioàmãe
+
+### Sáb 12/12, 19:00: Reel 6 “3 coisas que eu queria ter sabido antes de amamentar”
+
+- [ ] Postado no TikTok
+- [ ] Postado no Instagram
+- [ ] Comentários respondidos na primeira hora
+- [ ] Compartilhado nos Stories com a caixa “O que você acrescentaria?”
+
+Pilar: Autoridade. Tipo: orgânico (dica). Objetivo: salvamentos e comentários. (18 s).
+
+Telas
+
+- “3 coisas que eu queria ter sabido antes de amamentar:”
+- “1. Cada mamada é diferente da outra.”
+- “2. Pedir ajuda faz parte do caminho.”
+- “3. Você não precisa ser perfeita.”
+- “Você está aprendendo junto com o bebê.”
+- “Salve para lembrar. Qual você acrescentaria?”
+
+Legenda TikTok
+
+3 coisas que eu queria ter sabido antes de amamentar 💛 Qual você acrescentaria? Salva para lembrar.
+
+Hashtags TikTok: #amamentacao #maternidade #maedeprimeiraviagem #dicasdemae #primeirassemanas. Capa: 3 coisas que eu queria ter sabido. Comentário fixado: Qual você acrescentaria na lista? 👇
+
+Legenda Instagram
+
+3 coisas que eu queria ter sabido antes de amamentar 💛 Salva este Reels para lembrar e conta nos comentários o que você acrescentaria. Se conhece uma gestante ou mãe de primeira viagem, envie para ela.
+
+Hashtags Instagram: #amamentacao #maternidade #maedeprimeiraviagem #dicasdemae #primeirassemanas #maesdeinstagram. Primeiro comentário: O que você queria ter sabido antes? 👇
+
+## Semana 2 (14 a 20/dez): O app e a rotina
+
+A semana 2 apresenta o conteúdo do Mamãe Nutre com leveza e mostra a mudança de olhar de quem aprende a pedir ajuda.
+
+| Dia | Hora | Formato | Peça | Pilar | Ação pedida |
+|---|---|---|---|---|---|
+| Seg 14/12 | 12:00 | Carrossel 4 | Por dentro do app Mamãe Nutre | Engajamento que vende | APP |
+| Ter 15/12 | 15:00 | Reel 7 | Um chá simples para a sua rotina | Conexão | Contar a pausa favorita |
+| Qua 16/12 | 20:00 | Carrossel 5 | Do “dou conta de tudo” ao “peço ajuda” | Conexão | Contar o que mudou |
+| Qui 17/12 | 21:00 | Reel 8 | Por dentro do app (produto) | Engajamento que vende | APP |
+| Sex 18/12 | 13:30 | Carrossel 6 | 3 coisas antes de amamentar (para salvar) | Autoridade | Salvar e enviar |
+| Sáb 19/12 | 20:00 | Reel 9 | Você não precisa passar por isso sozinha | Conexão | Enviar a uma mãe |
+
+### Seg 14/12, 12:00: Carrossel 4 “Por dentro do app Mamãe Nutre”
+
+- [ ] Link do app pronto antes de postar
+- [ ] Postado
+- [ ] Comentários respondidos na primeira hora (quem comentou APP recebe o link no direct)
+- [ ] Compartilhado nos Stories com sticker de link
+
+Pilar: Engajamento que vende. Modelo: Prova social honesta (conteúdo real do app). Fórmula: A.T.O.M. Ação: comentar APP. (7 slides).
+
+Slides
+
+- (Atenção) “Quer saber o que tem dentro do app Mamãe Nutre?”
+- (Tensão) “A rotina de quem amamenta tem muita dúvida e pouco tempo.”
+- (Oportunidade) “Por isso reunimos tudo em um lugar só, no celular.”
+- (Oportunidade) “14 guias para consultar quando a dúvida aparecer.”
+- (Oportunidade) “Receitas e chás para aumentar a produção de leite.”
+- (Oportunidade) “Conteúdo informativo. Não substitui orientação médica.”
+- (Movimento) “Quer conhecer? Comente APP e eu te mando o link.”
+
+Legenda
+
+Por dentro do Mamãe Nutre. 🍼 Um app para quem amamenta: 14 guias, receitas e chás para aumentar a produção de leite, tudo reunido para você consultar com calma. Quer conhecer? Comente APP e eu te envio o link por mensagem. ⚠️ Conteúdo informativo. Não substitui orientação médica. Em caso de dúvida de saúde, procure seu médico ou uma consultora de amamentação. Hashtags: #mamaenutre #amamentação #maternidade #appparamães #mamãe #puerpério
+
+### Ter 15/12, 15:00: Reel 7 “Um chá simples para a sua rotina de mãe”
+
+- [ ] Postado no TikTok
+- [ ] Postado no Instagram
+- [ ] Comentários respondidos na primeira hora (quem comentou APP recebe o link no direct)
+- [ ] Compartilhado nos Stories
+
+Pilar: Conexão. Tipo: orgânico com menção leve ao app (no final aparece “Comente APP”). Objetivo: autocuidado e primeiros interessados. Atenção: o vídeo fala do momento de pausa, sem prometer efeito do chá. (18 s).
+
+Telas
+
+- “Um chá simples para a sua rotina de mãe.”
+- “Sem pressa: ferva a água e escolha uma xícara bonita.”
+- “Sente, respire fundo e tome devagar.”
+- “Dois minutos só seus também contam.”
+- “No Mamãe Nutre tem chás para aumentar a produção de leite.”
+- “Quer conhecer? É só comentar APP.”
+
+Legenda TikTok
+
+Um chá simples e dois minutos só seus 🍵💛 Que horas é a sua pausa do dia?
+
+Hashtags TikTok: #maternidade #autocuidado #maedeprimeiraviagem #amamentacao #rotinademae. Capa: Dois minutos só seus. Comentário fixado: Qual é a sua pausa favorita do dia? 👇
+
+Legenda Instagram
+
+Um chá simples e dois minutos só seus 🍵💛 O Mamãe Nutre é um app com guias, receitas e chás para aumentar a produção de leite. Comente APP para conhecer.
+
+Hashtags Instagram: #maternidade #autocuidado #maedeprimeiraviagem #amamentacao #rotinademae #maesdeinstagram. Primeiro comentário: Qual é a sua pausa favorita do dia? 👇
+
+### Qua 16/12, 20:00: Carrossel 5 “Do ‘dou conta de tudo’ ao ‘peço ajuda’”
+
+- [ ] Postado
+- [ ] Comentários respondidos na primeira hora
+- [ ] Compartilhado nos Stories
+
+Pilar: Conexão. Modelo: Transformação (de olhar). Fórmula: A.T.O.M. Ação: contar o que mudou. (6 slides).
+
+Slides
+
+- (Atenção) “Antes eu achava que mãe boa dá conta de tudo sozinha.”
+- (Tensão) “Eu recusava ajuda para não parecer fraca.”
+- (Tensão) “Terminava o dia exausta e dizendo ‘estou bem’.”
+- (Oportunidade) “Hoje eu entendo que pedir ajuda não tira nada de mim.”
+- (Oportunidade) “Hoje eu divido, descanso e peço colo também.”
+- (Movimento) “E você, o que mudou no seu olhar desde que virou mãe? Conte aqui.”
+
+Legenda
+
+O que mudou no meu jeito de ver a maternidade: eu parei de tentar dar conta de tudo sozinha. 💛 Aprender a pedir ajuda foi uma das partes mais difíceis. E uma das mais importantes. E você? O que mudou no seu olhar? Escreva nos comentários, vou ler todos. Hashtags: #maternidadereal #mãe #aprendizadomaterno #mamãe #apoioàmãe #maternidade
+
+### Qui 17/12, 21:00: Reel 8 “Por dentro do app”
+
+- [ ] Postado no TikTok
+- [ ] Postado no Instagram
+- [ ] Comentários respondidos na primeira hora (quem comentou APP recebe o link no direct)
+- [ ] Compartilhado nos Stories
+
+Pilar: Engajamento que vende. Tipo: produto (com “Comente APP” e o aviso “Informativo. Não substitui orientação médica.”). Objetivo: mostrar o que tem dentro do Mamãe Nutre. (15 s).
+
+Telas
+
+- “Quer saber o que tem dentro do app?”
+- “São 14 guias de apoio à amamentação.”
+- “Mais receitas e chás para aumentar a produção de leite.”
+- “Quer conhecer? É só comentar APP.”
+
+Legenda TikTok
+
+O que tem dentro do Mamãe Nutre? 14 guias, receitas e chás para aumentar a produção de leite 💛 Comenta APP que eu te conto como acessar.
+
+Hashtags TikTok: #amamentacao #maternidade #maedeprimeiraviagem #appparamaes #rotinademae. Capa: O que tem dentro do app. Comentário fixado: Comenta APP que eu te envio as informações 💛
+
+Legenda Instagram
+
+O que tem dentro do Mamãe Nutre? 14 guias de apoio à amamentação, receitas e chás para aumentar a produção de leite. É um conteúdo informativo e não substitui orientação médica. Comente APP para conhecer.
+
+Hashtags Instagram: #amamentacao #maternidade #maedeprimeiraviagem #appparamaes #rotinademae #maesdeinstagram. Primeiro comentário: Qual parte você quer ver primeiro: guias, receitas ou chás? 👇
+
+### Sex 18/12, 13:30: Carrossel 6 “3 coisas que eu queria ter sabido antes de amamentar”
+
+- [ ] Postado
+- [ ] Comentários respondidos na primeira hora
+- [ ] Compartilhado nos Stories
+- [ ] Postado no TikTok em modo foto (teste)
+
+Pilar: Autoridade. Modelo: Descoberta (lista para salvar). Fórmula: A.T.O.M. Ação: salvar e enviar. (6 slides).
+
+Slides
+
+- (Atenção) “3 coisas que eu queria ter sabido antes de amamentar.”
+- (Tensão) 1: “É normal ter dúvida. Quase toda mãe tem.”
+- (Tensão) 2: “Descanso e água fazem parte da sua rotina também, não só a do bebê.”
+- (Oportunidade) 3: “Procurar ajuda profissional (médico ou consultora de amamentação) é sinal de cuidado.”
+- (Oportunidade) “Salve este post para voltar quando a dúvida bater.”
+- (Movimento) “Quer mais conteúdo assim? Siga @brotinhodemae.”
+
+Legenda
+
+Se eu pudesse voltar no tempo, leria isto antes de começar. 📌 As três coisas que eu queria ter sabido antes de amamentar. Salve para consultar depois e envie para uma gestante ou mãe de primeira viagem. Hashtags: #amamentação #gestante #mãedeprimeiraviagem #dicasdemãe #maternidade #bebê
+
+### Sáb 19/12, 20:00: Reel 9 “Você não precisa passar por isso sozinha”
+
+- [ ] Postado no TikTok
+- [ ] Postado no Instagram
+- [ ] Comentários respondidos na primeira hora (se alguém relatar tristeza forte, sugerir conversar com o médico ou um profissional de saúde)
+- [ ] Compartilhado nos Stories com o botão “Enviar”
+
+Pilar: Conexão. Tipo: orgânico (acolhimento). Objetivo: compartilhamentos e envios para outras mães. (18 s).
+
+Telas
+
+- “Você não precisa passar por isso sozinha.”
+- “Tem dia que pesa. E tudo bem.”
+- “Conversar com outra mãe lembra que você não está só.”
+- “Aceitar ajuda não é fraqueza.”
+- “Você é a mãe que o seu bebê precisa.”
+- “Envie para uma mãe que precisa ouvir isso.”
+
+Legenda TikTok
+
+Você não precisa passar por isso sozinha 💛 Envie para uma mãe que precisa ouvir hoje.
+
+Hashtags TikTok: #maternidade #maternidadereal #maedeprimeiraviagem #puerperio #maes. Capa: Você não está sozinha. Comentário fixado: Para quem você enviaria este vídeo? 👇
+
+Legenda Instagram
+
+Você não precisa passar por isso sozinha 💛 Envie este Reels para uma mãe que precisa ouvir hoje e salve para os dias mais pesados.
+
+Hashtags Instagram: #maternidade #maternidadereal #maedeprimeiraviagem #puerperio #maes #maesdeinstagram. Primeiro comentário: Marque aqui uma mãe que merece ouvir isso 👇
+
+## Semana 3 (21 a 27/dez): Perguntas reais e Natal
+
+A semana 3 usa as perguntas reais que chegaram e traz peças mais leves para o Natal.
+
+| Dia | Hora | Formato | Peça | Pilar | Ação pedida |
+|---|---|---|---|---|---|
+| Seg 21/12 | 12:00 | Carrossel 7 | As perguntas que mais chegam aqui | Engajamento que vende | Mandar a pergunta |
+| Ter 22/12 | 22:00 | Reel 10 | Mensagem para a mãe acordada de madrugada | Conexão | Enviar a uma mãe |
+| Qua 23/12 | 20:00 | Carrossel 8 | Mamãe, hoje você deu conta | Conexão | Palavra de carinho |
+| Qui 24/12 | 12:00 | Reciclagem | Repostar o Reels com mais salvamentos e envios | Engajamento | A do Reels original |
+| Sex 25/12 | 13:30 | Carrossel 9 | Um minuto de colo para você (Natal) | Conexão | Contar como está o dia |
+| Sáb 26/12 | 20:00 | Reciclagem | Repostar o segundo melhor Reels, com nova capa e legenda | Engajamento | A do Reels original |
+
+### Seg 21/12, 12:00: Carrossel 7 “As perguntas que mais chegam aqui”
+
+- [ ] Já chegaram pelo menos 3 perguntas reais (sem elas, adie o post e antecipe o Carrossel 9 ou 11)
+- [ ] Slides 2 a 4 trocados pelas perguntas reais, sem nome nem foto
+- [ ] Postado
+- [ ] Comentários respondidos na primeira hora
+
+Pilar: Engajamento que vende. Modelo: Prova social honesta. Fórmula: A.T.O.M. Ação: mandar a pergunta. (6 slides). Os slides 2 a 4 têm perguntas de exemplo e devem ser trocados.
+
+Slides
+
+- (Atenção) “As perguntas que mais chegam aqui.”
+- (Tensão) “Isso é normal?” (troque por pergunta real)
+- (Tensão) “Estou fazendo certo?” (troque por pergunta real)
+- (Tensão) “Como organizo a minha rotina?” (troque por pergunta real)
+- (Oportunidade) “Eu respondo o que posso e indico profissional quando for o caso.”
+- (Movimento) “Qual é a sua pergunta? Mande na caixinha dos Stories ou nos comentários.”
+
+Legenda
+
+As perguntas de vocês viram conteúdo aqui. 💛 Separei as que mais chegaram. Qual é a sua? Deixe nos comentários ou na caixinha dos Stories. Se a dúvida for de saúde, indico procurar seu médico ou uma consultora de amamentação. Hashtags: #dúvidasdemãe #maternidadereal #amamentação #mamãe #apoioàmãe
+
+### Ter 22/12, 22:00: Reel 10 “Mensagem para a mãe acordada de madrugada”
+
+- [ ] Postado no TikTok
+- [ ] Postado no Instagram
+- [ ] Comentários respondidos na primeira hora
+- [ ] Compartilhado nos Stories à noite com o adesivo de horário
+
+Pilar: Conexão. Tipo: orgânico (frase animada, cenário de noite). Objetivo: acolhimento, salvamentos e envios. (18 s).
+
+Telas
+
+- “Se você está acordada agora, essa mensagem é para você.”
+- “Você está cuidando de uma vida inteira.”
+- “Ninguém vê o quanto você faz. Mas eu vejo.”
+- “Respira. Seu melhor de hoje já é suficiente.”
+- “Amanhã tem mais um dia. E você não está sozinha.”
+- “Envie para uma mãe que precisa ouvir isso.”
+
+Legenda TikTok
+
+Se você está acordada agora, essa mensagem é para você 🌙💛 Envie para uma mãe que precisa ouvir.
+
+Hashtags TikTok: #maternidade #madrugada #maedeprimeiraviagem #maternidadereal #recemnascido. Capa: Para a mãe acordada agora. Comentário fixado: Quem está acordada agora? Conta aqui 👇
+
+Legenda Instagram
+
+Se você está acordada agora, essa mensagem é para você 🌙💛 Salva este Reels para as madrugadas difíceis e envie para uma mãe que precisa ouvir.
+
+Hashtags Instagram: #maternidade #madrugada #maedeprimeiraviagem #maternidadereal #recemnascido #maesdeinstagram. Primeiro comentário: Que horas são aí e você está acordada? 👇
+
+### Qua 23/12, 20:00: Carrossel 8 “Mamãe, hoje você deu conta”
+
+- [ ] Postado
+- [ ] Comentários respondidos na primeira hora
+- [ ] Compartilhado nos Stories
+
+Pilar: Conexão. Modelo: Desabafo (imagem única, cenário de noite). Ação: deixar uma palavra de carinho. (1 imagem).
+
+Texto na imagem: “Mamãe, hoje você deu conta. Mesmo cansada, você fez muito.”
+
+Legenda
+
+Mamãe, se hoje foi corrido, cansativo ou bagunçado, leia isto: você deu conta do jeito que dava. 🤍 Escreva nos comentários uma palavra de carinho para outra mãe. Hashtags: #mamãe #maternidadereal #acolhimento #mãe #puerpério
+
+### Qui 24/12, 12:00: Reciclagem de Reels (véspera de Natal)
+
+- [ ] Escolhi o Reels com mais salvamentos e envios nas estatísticas
+- [ ] Troquei a capa e a primeira frase da legenda
+- [ ] Postado no TikTok e no Instagram
+- [ ] Comentários respondidos na primeira hora
+
+Pilar: Engajamento. Use o vídeo campeão das semanas 0 a 2, sem arquivo novo. Se o campeão for de produto (Reel 5 ou 8), mantenha o aviso e o pedido de APP.
+
+### Sex 25/12, 13:30: Carrossel 9 “Um minuto de colo para você”
+
+- [ ] Postado (dia de menor alcance, peça leve, sem venda)
+- [ ] Comentários respondidos
+- [ ] Compartilhado nos Stories
+
+Pilar: Conexão. Modelo: Momento (Natal, imagem única). Ação: contar como está o dia. (1 imagem).
+
+Texto na imagem: “O melhor presente de hoje: um minuto de colo para você também. Feliz Natal, mamãe.”
+
+Legenda
+
+No meio da correria do Natal, não esqueça de você. 🎄 Respire um minuto, beba água, receba um abraço. Você também é parte da festa. Feliz Natal, mamãe! Conte aqui como está sendo o seu dia. 💛 Hashtags: #natal #mamãe #maternidade #feliznatal #maternidadereal
+
+### Sáb 26/12, 20:00: Reciclagem de Reels
+
+- [ ] Escolhi o segundo melhor Reels pelas estatísticas
+- [ ] Troquei a capa e a legenda
+- [ ] Postado no TikTok e no Instagram
+- [ ] Comentários respondidos na primeira hora
+
+Pilar: Engajamento. Repita o segundo melhor Reels, com capa e legenda novas.
+
+## Semana 4 (28/dez a 1/jan): Receitas, retrospectiva e ano novo
+
+A semana 4 fecha o plano com receitas e chás, a retrospectiva do ano e o convite para começar 2027 com um hábito pequeno.
+
+| Dia | Hora | Formato | Peça | Pilar | Ação pedida |
+|---|---|---|---|---|---|
+| Seg 28/12 | 12:00 | Carrossel 10 | Receitas e chás: o que tem no app | Engajamento que vende | RECEITAS |
+| Ter 29/12 | 19:00 | Reciclagem | Repostar o terceiro melhor Reels | Engajamento | A do Reels original |
+| Qua 30/12 | 20:00 | Carrossel 11 | O que a maternidade me ensinou neste ano | Conexão | Comentar a lição |
+| Qui 31/12 | 20:00 | Reciclagem | Reels de fim de ano (repostar o melhor) | Engajamento | A do Reels original |
+| Sex 01/01 | 13:30 | Carrossel 12 | Um pequeno hábito para começar o ano | Engajamento que vende | APP |
+
+### Seg 28/12, 12:00: Carrossel 10 “Receitas e chás: o que tem no app”
+
+- [ ] Link do app pronto antes de postar
+- [ ] Postado
+- [ ] Comentários respondidos na primeira hora (quem comentou RECEITAS recebe o link no direct)
+- [ ] Compartilhado nos Stories
+
+Pilar: Engajamento que vende. Modelo: Prova social honesta (conteúdo real do app). Fórmula: A.T.O.M. Ação: comentar RECEITAS. (7 slides).
+
+Slides
+
+- (Atenção) “Receitas e chás para a rotina de quem amamenta: o que tem no app.”
+- (Tensão) “Muita mãe quer ideias práticas, mas não tem tempo para pesquisar.”
+- (Oportunidade) “No Mamãe Nutre há receitas e chás para aumentar a produção de leite, para consultar na hora.”
+- (Oportunidade) “São ideias de rotina, feitas para facilitar o seu dia.”
+- (Oportunidade) “Sem promessas milagrosas: cada corpo é único.”
+- (Oportunidade) “Conteúdo informativo. Não substitui orientação médica ou de nutricionista.”
+- (Movimento) “Quer conhecer? Comente RECEITAS e eu te envio o link.”
+
+Legenda
+
+Ideias práticas para a rotina, reunidas num lugar só. 🍵 No Mamãe Nutre há receitas e chás para aumentar a produção de leite, para consultar no dia a dia, sem promessa de resultado: cada corpo é único. Comente RECEITAS e eu te envio o link. ⚠️ Conteúdo informativo. Não substitui orientação médica ou de nutricionista. Se você tem alergia, condição de saúde ou toma medicamentos, converse com seu médico antes de usar qualquer chá. Hashtags: #mamaenutre #amamentação #receitasfáceis #maternidade #mamãe
+
+### Ter 29/12, 19:00: Reciclagem de Reels
+
+- [ ] Escolhi o terceiro melhor Reels pelas estatísticas
+- [ ] Troquei a capa e a legenda
+- [ ] Postado no TikTok e no Instagram
+- [ ] Comentários respondidos na primeira hora
+
+Pilar: Engajamento. Se já houver números suficientes, peça a mim um vídeo novo no tema campeão.
+
+### Qua 30/12, 20:00: Carrossel 11 “O que a maternidade me ensinou neste ano”
+
+- [ ] Postado
+- [ ] Comentários respondidos na primeira hora
+- [ ] Compartilhado nos Stories
+
+Pilar: Conexão. Modelo: Transformação (retrospectiva). Fórmula: A.T.O.M. Ação: comentar a lição. (6 slides).
+
+Slides
+
+- (Atenção) “O que a maternidade me ensinou neste ano.”
+- (Tensão) “Que o descanso também é trabalho.”
+- (Tensão) “Que comparar a minha rotina com a dos outros só pesa.”
+- (Oportunidade) “Que pedir ajuda é força, não fraqueza.”
+- (Oportunidade) “Que dia difícil não apaga o amor que eu dou.”
+- (Movimento) “E você, o que aprendeu? Comente a sua lição.”
+
+Legenda
+
+O ano está acabando e eu quis parar para agradecer. 🤍 A maternidade me ensinou muito: descansar, pedir ajuda, ter paciência comigo. E você? Qual foi a sua maior lição? Comente aqui e vamos fazer disso um cantinho de apoio. Hashtags: #retrospectiva #maternidadereal #aprendizados #mamãe #apoioàmãe
+
+### Qui 31/12, 20:00: Reciclagem de Reels de fim de ano
+
+- [ ] Escolhi o Reels pelas estatísticas
+- [ ] Troquei a capa e a legenda, com um desejo de feliz ano novo
+- [ ] Postado no TikTok e no Instagram
+- [ ] Comentários respondidos na primeira hora
+
+Pilar: Engajamento. Repita um Reels de acolhimento (Reel 2, 9 ou 10) com a legenda “Feliz virada, mamãe 💛”.
+
+### Sex 01/01, 13:30: Carrossel 12 “Um pequeno hábito para começar o ano”
+
+- [ ] Link do app pronto antes de postar
+- [ ] Postado
+- [ ] Comentários respondidos na primeira hora (quem comentou APP recebe o link no direct)
+- [ ] Compartilhado nos Stories
+
+Pilar: Engajamento que vende. Modelo: Momento (começo de ano). Fórmula: A.T.O.M. Ação: comentar APP. (5 slides). Só use preço, bônus ou prazo se existirem de verdade.
+
+Slides
+
+- (Atenção) “Um pequeno hábito para começar o ano com mais leveza.”
+- (Tensão) “Escolha uma pausa de 2 minutos por dia.”
+- (Oportunidade) “Escolha também uma hora para pedir ajuda.”
+- (Oportunidade) “Pequeno hábito, repetido, vira rotina.”
+- (Movimento) “Quer apoio no começo do ano? Comente APP e eu te envio o link do Mamãe Nutre.”
+
+Legenda
+
+Não precisa de lista gigante de metas. Um pequeno hábito já muda o ano. ✨ Escolha uma pausa por dia e uma hora para pedir ajuda. Se quiser conhecer o Mamãe Nutre, comente APP e eu te envio o link. ⚠️ Conteúdo informativo. Não substitui orientação médica. Hashtags: #anonovo #maternidade #mamãe #hábitos #autocuidadomaterno
+
+## Stories: rotina diária e ciclo de 7 dias
+
+Os Stories ocorrem todos os dias, de 3 a 5 por dia: manhã (08h às 10h), começo da tarde (13h às 15h) e noite (20h às 22h). Fazem o papel de relacionamento do método T.R.V.L: bastidores, dúvidas e depoimentos reais. Cada clipe é o story principal do dia e o sticker interativo é colocado no app, na parte de baixo da tela. Regra: 1 sticker interativo por dia.
+
+| Dia | Peça | Tema | Sticker | Status |
+|---|---|---|---|---|
+| Qua 02/12 | S2 | Rotina real | Controle deslizante: como está o seu dia | postado |
+| Qui 03/12 | S3 | Lembrete de cuidado | Enquete: já bebeu água hoje | postado |
+| Sex 04/12 | S4 | Por dentro do app | Link do app e caixinha de dúvidas | feito |
+| Sáb 05/12 | S5 | Mito ou verdade | Enquete: qual mito já acreditou | a renderizar |
+| Dom 06/12 | S6 | Bastidores | Caixinha: qual vídeo quer ver | a renderizar |
+| Seg 07/12 | S7 | Carinho da noite | Caixinha: palavra de carinho | a renderizar |
+| Ter 08/12 | S1 | Apresentação | Enquete: gestante ou já sou mãe | a renderizar |
+
+- [ ] Depois de 08/12, repetir o ciclo todas as semanas na mesma ordem (qua S2, qui S3, sex S4, sáb S5, dom S6, seg S7, ter S1), com os mesmos clipes e stickers novos.
+- [ ] Compartilhar todo Reels e todo carrossel nos Stories no mesmo dia, com enquete ou caixinha.
+- [ ] Guardar os melhores nos Destaques.
+
+Textos dos clipes
+
+- S1: “Oi, mamãe! Aqui é o Brotinho de Mãe.” “Um cantinho de apoio e carinho para a sua maternidade.” “Em que fase você está? Responda na enquete!”
+- S2: “Como está o seu dia hoje, mamãe?” “Tem dia leve. Tem dia que pesa.” “Arraste o emoji e me conta.”
+- S3: “Lembrete rápido da mamãe:” “Já bebeu água hoje?” “Dois minutos de pausa também contam.” “Toque na enquete e me conta.”
+- S4: “Quer saber o que tem no app Mamãe Nutre?” “14 guias, receitas e chás para aumentar a produção de leite.” “Toque no link para conhecer.” “Dúvidas? Me manda uma mensagem.”
+- S5: Mito ou verdade? “Mãe de verdade nasce sabendo.” “Mito! Todo mundo aprende no dia a dia.” “Vote na enquete: qual mito você já acreditou?”
+- S6: “Bastidores: de onde vêm as ideias dos vídeos?” “Das dúvidas e das histórias de vocês.” “Qual vídeo você quer ver? Conta na caixinha!”
+- S7: “Mamãe, hoje você deu conta.” “Mesmo cansada, você fez muito.” “Escreva na caixinha uma palavra de carinho para outra mãe.”
+
+## Modelos, hashtags e checklists
+
+Use estes modelos e checklists em todas as peças.
+
+### Checklist de cada Reels
+
+- [ ] Hook nos 3 primeiros segundos
+- [ ] História ou situação real da mãe
+- [ ] Chamada para ação clara e única
+- [ ] Música adequada, em volume baixo
+- [ ] Legenda na tela, sem ficar atrás dos botões do app
+- [ ] Capa definida (texto sugerido na ficha)
+- [ ] Legenda da plataforma colada (não a mesma nas duas) e hashtags no final
+
+### Checklist de cada carrossel
+
+- [ ] Gancho no slide 1, com no máximo 12 palavras
+- [ ] História ou situação real da mãe
+- [ ] Prova social verdadeira (conteúdo do app, pergunta real ou depoimento autorizado)
+- [ ] Chamada para ação única e simples no último slide
+- [ ] Formatação atraente: texto grande, no máximo 20 palavras por slide
+- [ ] Nenhuma promessa de resultado, ganho ou saúde
+- [ ] Aviso de orientação médica nas peças de produto
+
+### Checklist diário
+
+- [ ] Postar no horário do calendário
+- [ ] Responder todos os comentários na primeira hora
+- [ ] Enviar o link no direct para quem comentou APP ou RECEITAS
+- [ ] Postar os Stories do dia e colocar o sticker
+- [ ] Anotar as perguntas que se repetem (viram o Carrossel 7 e novos vídeos)
+
+### Respostas prontas para comentários
+
+- “Como compro?” ou “Quanto custa?”: “Oi! Te mando as informações agora por mensagem 💛”
+- “Funciona?”: “O Mamãe Nutre é um app de apoio e informação para a rotina de quem amamenta. Ele não substitui o acompanhamento de um profissional de saúde 💛”
+- Pergunta sobre saúde, dúvida de produção de leite, dor ou problema com o bebê: “Que bom que você trouxe isso. Para esse caso, o melhor é conversar com o seu médico ou uma consultora de amamentação 💛”
+
+## Métricas e ajustes
+
+Todo domingo, gaste 15 minutos anotando os números da semana e decidindo o que repetir. Compare as peças entre si, não com números de internet.
+
+| O que anotar | Onde ver | O que decidir |
+|---|---|---|
+| Visualizações, seguidores novos e envios dos Reels | Estatísticas do Reels | Quais Reels repostar e quais temas pedir em vídeos novos |
+| Salvamentos e compartilhamentos dos carrosséis | Estatísticas do post | Quais temas viram novos carrosséis |
+| Comentários APP e RECEITAS | Comentários e direct | Se a chamada funciona. Se não, teste “Link na bio” ou uma pergunta antes do APP |
+| Cliques no link e vendas | Link da bio e Kiwify | Se a mensagem do direct e a página de vendas precisam de ajuste |
+| Horários mais ativos | Estatísticas > Público | Mover as publicações para os picos reais depois de 2 semanas |
+
+- [ ] Domingo da semana 1 (13/12): anotar os números e ver quais horários funcionaram.
+- [ ] Domingo da semana 2 (20/12): manter só os 2 melhores horários e repetir os temas das 3 peças com mais salvamentos e envios.
+- [ ] Domingo da semana 3 (27/12): escolher os Reels das reciclagens e pedir novos vídeos nos temas campeões.
+- [ ] Domingo da semana 4 (3/01): balanço do mês e planejamento de janeiro.
