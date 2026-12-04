@@ -16,7 +16,7 @@ const K = 0.72;
 const DY = 140;
 const FLOOR_Y = Math.round(1640 * K + DY);
 
-const Wall: React.FC = () => (
+export const Wall: React.FC = () => (
   <AbsoluteFill>
     <AbsoluteFill style={{background: `linear-gradient(180deg, ${C.bgLight} 0%, ${C.bg} 60%)`}} />
     <svg width={1080} height={1920} style={{position: 'absolute'}}>
