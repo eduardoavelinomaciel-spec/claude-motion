@@ -1,0 +1,10 @@
+{
+ "id": "R03",
+ "hook": {"lines": ["E você, mamãe?", "Já cuidou de", "você hoje?"], "accent": 2, "label": "Cuidar de você"},
+ "beats": [
+  {"text": ["Cuidar de você também", "faz parte da rotina."], "style": "card", "face": "sorriso", "bebe": "dormindo"},
+  {"text": ["Checklist de hoje:"], "style": "checklist", "items": ["Bebi água", "Descansei 10 minutos", "Pedi ajuda", "Comi bem"], "face": "pensativa", "bebe": "dormindo"},
+  {"text": ["No Mamãe Nutre tem", "guias, receitas e chás", "para aumentar a", "produção de leite."], "style": "card", "face": "feliz", "bebe": "dormindo", "prop": "celular"}
+ ],
+ "cta": {"lines": ["Quer conhecer?", "É só comentar APP."], "accent": 1, "icon": "comentar", "typed": "APP", "aviso": "Conteúdo informativo. Não substitui orientação médica."}
+}

@@ -1,0 +1,63 @@
+{
+ "fps": 30,
+ "hook": {
+  "lines": [
+   "Oi, mamãe!",
+   "Aqui é o",
+   "Brotinho de Mãe."
+  ],
+  "accent": 2,
+  "label": "Comece aqui",
+  "in": 0.0,
+  "lines_at": [
+   0.12,
+   0.3,
+   0.48
+  ],
+  "dock": 2.2
+ },
+ "beats": [
+  {
+   "text": [
+    "Um cantinho de apoio",
+    "e carinho para a",
+    "sua maternidade."
+   ],
+   "style": "card",
+   "face": "feliz",
+   "bebe": "dormindo",
+   "side": -1,
+   "in": 2.5,
+   "react": 2.75,
+   "out": 5.85
+  }
+ ],
+ "turn": {
+  "big": [],
+  "calm": 5.9,
+  "lead_at": 6.05,
+  "hero": 6.25,
+  "words": [],
+  "sprout": 6.1,
+  "hearts": 7.1,
+  "out": 5.9
+ },
+ "cta": {
+  "lines": [
+   "Em que fase",
+   "você está?",
+   "Responda na enquete!"
+  ],
+  "accent": 2,
+  "sticker": true,
+  "in": 6.1,
+  "pill": 6.7,
+  "typeStart": 6.95,
+  "typeEnd": 7.04,
+  "end": 9.5
+ },
+ "duration": 9.5,
+ "id": "S1",
+ "layout": "story",
+ "night": false
+}

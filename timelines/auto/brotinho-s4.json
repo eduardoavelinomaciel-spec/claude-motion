@@ -1,0 +1,62 @@
+{
+ "fps": 30,
+ "hook": {
+  "lines": [
+   "Quer saber o que",
+   "tem no app",
+   "Mamãe Nutre?"
+  ],
+  "accent": 2,
+  "label": "Por dentro do app",
+  "in": 0.0,
+  "lines_at": [
+   0.12,
+   0.3,
+   0.48
+  ],
+  "dock": 2.4
+ },
+ "beats": [
+  {
+   "text": [
+    "14 guias, 3 receitas e",
+    "3 chás para a rotina."
+   ],
+   "style": "card",
+   "face": "feliz",
+   "bebe": "dormindo",
+   "prop": "celular",
+   "side": -1,
+   "in": 2.7,
+   "react": 2.95,
+   "out": 6.05
+  }
+ ],
+ "turn": {
+  "big": [],
+  "calm": 6.1,
+  "lead_at": 6.25,
+  "hero": 6.45,
+  "words": [],
+  "sprout": 6.3,
+  "hearts": 7.3,
+  "out": 6.1
+ },
+ "cta": {
+  "lines": [
+   "Toque no link",
+   "para conhecer."
+  ],
+  "accent": 1,
+  "sticker": true,
+  "in": 6.3,
+  "pill": 6.9,
+  "typeStart": 7.15,
+  "typeEnd": 7.24,
+  "end": 9.7
+ },
+ "duration": 9.7,
+ "id": "S4",
+ "layout": "story",
+ "night": false
+}

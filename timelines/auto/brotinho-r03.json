@@ -1,0 +1,97 @@
+{
+ "fps": 30,
+ "hook": {
+  "lines": [
+   "E você, mamãe?",
+   "Já cuidou de",
+   "você hoje?"
+  ],
+  "accent": 2,
+  "label": "Cuidar de você",
+  "in": 0.0,
+  "lines_at": [
+   0.12,
+   0.3,
+   0.48
+  ],
+  "dock": 2.2
+ },
+ "beats": [
+  {
+   "text": [
+    "Cuidar de você também",
+    "faz parte da rotina."
+   ],
+   "style": "card",
+   "face": "sorriso",
+   "bebe": "dormindo",
+   "side": -1,
+   "in": 2.5,
+   "react": 2.75,
+   "out": 4.95
+  },
+  {
+   "text": [
+    "Checklist de hoje:"
+   ],
+   "style": "checklist",
+   "items": [
+    "Bebi água",
+    "Descansei 10 minutos",
+    "Pedi ajuda",
+    "Comi bem"
+   ],
+   "face": "pensativa",
+   "bebe": "dormindo",
+   "side": 1,
+   "in": 5.1,
+   "react": 5.35,
+   "out": 9.75
+  },
+  {
+   "text": [
+    "No Mamãe Nutre tem",
+    "guias, receitas e chás",
+    "para aumentar a",
+    "produção de leite."
+   ],
+   "style": "card",
+   "face": "feliz",
+   "bebe": "dormindo",
+   "prop": "celular",
+   "side": -1,
+   "in": 9.9,
+   "react": 10.15,
+   "out": 13.55
+  }
+ ],
+ "turn": {
+  "big": [],
+  "calm": 13.6,
+  "lead_at": 13.75,
+  "hero": 13.95,
+  "words": [],
+  "sprout": 13.8,
+  "hearts": 14.8,
+  "out": 13.6
+ },
+ "cta": {
+  "lines": [
+   "Quer conhecer?",
+   "É só comentar APP."
+  ],
+  "accent": 1,
+  "icon": "comentar",
+  "typed": "APP",
+  "aviso": "Conteúdo informativo. Não substitui orientação médica.",
+  "in": 13.8,
+  "pill": 14.4,
+  "typeStart": 14.65,
+  "typeEnd": 14.92,
+  "end": 16.22
+ },
+ "duration": 16.3,
+ "id": "R03",
+ "layout": "reel",
+ "night": false
+}

@@ -12,8 +12,8 @@ const FPS = S2.fps;
 
 // Story layout: the room is scaled down and lifted so the bottom of the frame stays free for the
 // interactive sticker (slider, poll) that is added in the Instagram app.
-const K = 0.72;
-const DY = 140;
+export const K = 0.72;
+export const DY = 140;
 const FLOOR_Y = Math.round(1640 * K + DY);
 
 export const Wall: React.FC = () => (

@@ -1,24 +1,26 @@
 # Brotinho de Mãe: roteiros de qua 02/12 a qua 09/12
 
-Fonte: doc "Plano de Posts Atômicos e Reels (5 semanas)" e "Plano de Stories". Copiado aqui para não reabrir os docs.
+Plano único da Brotinho de Mãe. Fica só na branch `ccr-f85833bc-8b2src`; não há outro plano válido (nem nos docs originais, nem em outras branches). Se um texto aqui divergir de qualquer outro lugar, vale este arquivo.
 
 Regras fixas: o app Mamãe Nutre é sobre aumentar a produção de leite, e as peças do app dizem isso com clareza (decisão de 04/12). Fora isso, sem promessa de saúde (usar apoiar, organizar, acolher). Peças do app levam "Conteúdo informativo. Não substitui orientação médica." Reels 1080×1920, 14–18 s, com som. Stories 1080×1920, 9–13 s, base livre para o sticker. Carrossel 1080×1350, 6 slides. Zonas livres: topo 250 px, rodapé 340 px. Só versão com som.
 
-| Dia | Hora | Peça | Id Remotion | Status |
+| Dia | Hora | Peça | Como gerar | Status |
 |---|---|---|---|---|
-| Qua 02/12 | dia | Story S2 Rotina real + texto + fundo enquete | BrotinhoS2 | feito |
-| Qui 03/12 | 20:00 | Reel 2 Primeiras semanas | BrotinhoR02 | feito |
-| Qui 03/12 | dia | Story S3 Lembrete de cuidado | BrotinhoS3 | feito |
-| Sex 04/12 | dia | Story S4 Por dentro do app | BrotinhoS4 | feito |
-| Sáb 05/12 | 19:00 | Reel 3 Já cuidou de você hoje? | BrotinhoR03 | a fazer |
-| Sáb 05/12 | dia | Story S5 Mito ou verdade | BrotinhoS5 | a fazer |
-| Dom 06/12 | dia | Story S6 Bastidores | BrotinhoS6 | a fazer |
-| Seg 07/12 | 12:00 | Carrossel 1 Ninguém avisa que amamentar cansa | BrotinhoC01-1..6 | a fazer |
-| Seg 07/12 | dia | Story S7 Carinho da noite | BrotinhoS7 | a fazer |
-| Ter 08/12 | 12:00 | Reel 4 Amamentar cansa assim | BrotinhoR04 | a fazer |
-| Ter 08/12 | dia | Story S1 (ciclo 2) Apresentação | BrotinhoS1 | a fazer |
-| Qua 09/12 | 20:00 | Carrossel 2 Pausa de 2 minutos | BrotinhoC02-1..6 | a fazer |
-| Qua 09/12 | dia | Story S2 (ciclo 2) | BrotinhoS2 | reusar |
+| Qua 02/12 | dia | Story S2 Rotina real + texto + fundo enquete | BrotinhoS2, BrotinhoS2Texto, BrotinhoS2Enquete | feito |
+| Qui 03/12 | 20:00 | Reel 2 Primeiras semanas | BrotinhoR02 | feito (`entregas/brotinho-r02.mp4`) |
+| Qui 03/12 | dia | Story S3 Lembrete de cuidado | BrotinhoS3, BrotinhoS3Enquete | feito (`entregas/brotinho-s3*`) |
+| Sex 04/12 | dia | Story S4 Por dentro do app + aviso | BrotinhoS4, BrotinhoS4Aviso | feito (`entregas/brotinho-s4*`) |
+| Sáb 05/12 | 19:00 | Reel 3 Já cuidou de você hoje? | `reels/r03.json` | a renderizar |
+| Sáb 05/12 | dia | Story S5 Mito ou verdade + resposta + caixinha | `stories/s5.json` + stills | a renderizar |
+| Dom 06/12 | dia | Story S6 Bastidores + fundo enquete | `stories/s6.json` + still | a renderizar |
+| Seg 07/12 | 12:00 | Carrossel 1 Ninguém avisa que amamentar cansa | BrotinhoSlide ×6 | a renderizar |
+| Seg 07/12 | dia | Story S7 Carinho da noite + story final | `stories/s7.json` + still | a renderizar |
+| Ter 08/12 | 12:00 | Reel 4 Amamentar cansa assim | `reels/r04.json` | a renderizar |
+| Ter 08/12 | dia | Story S1 (ciclo 2) Apresentação + caixinha | `stories/s1.json` + still | a renderizar |
+| Qua 09/12 | 20:00 | Carrossel 2 Pausa de 2 minutos | BrotinhoSlide ×6 | a renderizar |
+| Qua 09/12 | dia | Story S2 (ciclo 2) | BrotinhoS2 (reuso) | a renderizar |
+
+"a renderizar" = textos e roteiros prontos em `brotinho/semana-04-09.json`; falta só rodar o comando de `COMANDOS.md`. Ao entregar, troque o status para "feito".
 
 ## Reel 2: "Coisas que ninguém avisa sobre as primeiras semanas" (qui 03/12, 20:00, 18 s)
 Pilar Conexão. Ação: salvar.
