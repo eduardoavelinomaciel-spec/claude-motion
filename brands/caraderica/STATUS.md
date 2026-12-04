@@ -8,6 +8,7 @@ Fontes (decisão da usuária em 04/12: seguir SOMENTE o plano completo):
 ## Decisões da usuária (valem por cima do plano)
 - Visual v1 (theme.ts, Backdrop + Ripples, Icons.tsx, estrutura do Reel1.tsx). Sem bolhas.
 - Só efeitos sonoros, sem música. Sem preço (R$) em nenhuma peça. Entrega só com som. Sem prévia.
+- Toda entrega leva as legendas (`brands/caraderica/legendas/<AAAA-MM-DD>.txt`, também dentro do zip), inclusive Stories.
 - Arquivos do "guia de postagem por dia" e do vídeo de teste antigo: visual anterior, não usar.
 
 ## O que já existe (visual v1)
@@ -17,7 +18,7 @@ Fontes (decisão da usuária em 04/12: seguir SOMENTE o plano completo):
 | 03/12 | Stories enquete 09h + aviso 20h | `CaraDeRicaStory-enquete-0312`, `-aviso-0312` | pronto |
 | 04/12 | Reel Mito ou Verdade parte 1 | `CaraDeRicaMito-parte1` + `timelines/caradericaskincare-mito-parte1.json` | **postado 04/12 12h** |
 | 04/12 | Story convite ao Reel 14h | `CaraDeRicaStory-convite-0412` | **postado 04/12** |
-| 05/12 | Story 20h dica de sábado | `CaraDeRicaStory-dica-0512` | pronto (falta o mp4 final com som) |
+| 05/12 | Story 20h dica de sábado | `CaraDeRicaStory-dica-0512` | pronto, entregue em 04/12 (mp4 com som + `legendas/2026-12-05.txt`) |
 | 06/12 | Story caixinha 20h | `CaraDeRicaStory-caixinha-0612` | pronto |
 | 07/12 | Reel 1 + Stories 09h enquete, 14h bastidor, 20h no ar | `CaraDeRicaReel1`, `-enquete-0712`, `-aviso-0712` | pronto |
 | 08/12 | Post 1 (IG + TikTok) + Story dica 09h | `CaraDeRicaPost1-ig/tt`, `CaraDeRicaStory-dica-0812` | pronto |
@@ -29,7 +30,7 @@ Sem peça de feed (Semana 0: "sem peça de feed neste dia; poste só os Stories 
 
 | Hora | Rede | Peça | Situação |
 |---|---|---|---|
-| 09:00 | Instagram Stories | Resultado parcial da enquete (a de 03/12: "Você já comprou skincare sem saber como usar?") | falta produzir; precisa do número real |
+| 09:00 | Instagram Stories | Resultado parcial da enquete de 03/12 | **cancelado** (decisão da usuária em 04/12: a enquete saiu fora de ordem) |
 | 14:00 | Instagram Stories | Repost do carrossel "Comece aqui" | repost nativo do Instagram, sem animação |
 | 20:00 | Instagram Stories | Sábado de skincare: "Antes de dormir, limpe o rosto." | pronto (`CaraDeRicaStory-dica-0512`) |
 
