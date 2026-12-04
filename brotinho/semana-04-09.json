@@ -1,12 +1,8 @@
 {
  "sex-04-12": [
   {
-   "arquivo": "entregas/brotinho-s4.mp4",
-   "nome": "1-story-clipe-por-dentro-do-app.mp4"
-  },
-  {
-   "arquivo": "entregas/brotinho-s4-aviso.png",
-   "nome": "2-story-aviso.png"
+   "arquivo": "entregas/brotinho-r02.mp4",
+   "nome": "reel-2-primeiras-semanas-20h.mp4"
   },
   {
    "still": "BrotinhoFundo",
@@ -27,6 +23,16 @@
    "video": "r03",
    "nome": "reel-3-ja-cuidou-de-voce-19h"
   },
+  {
+   "arquivo": "entregas/brotinho-s3.mp4",
+   "nome": "1-story-clipe-lembrete-de-cuidado.mp4"
+  },
+  {
+   "arquivo": "entregas/brotinho-s3-enquete.png",
+   "nome": "2-story-fundo-enquete-ja-bebeu-agua.png"
+  }
+ ],
+ "dom-06-12": [
   {
    "video": "s5",
    "nome": "1-story-clipe-mito-ou-verdade"
@@ -55,25 +61,6 @@
     ],
     "accent": 1,
     "face": "pensativa"
-   }
-  }
- ],
- "dom-06-12": [
-  {
-   "video": "s6",
-   "nome": "1-story-clipe-bastidores"
-  },
-  {
-   "still": "BrotinhoFundo",
-   "nome": "2-story-fundo-enquete-dica-ou-acolhimento",
-   "props": {
-    "pre": "Me ajuda a escolher:",
-    "lines": [
-     "Dica ou",
-     "acolhimento?"
-    ],
-    "accent": 1,
-    "face": "feliz"
    }
   }
  ],
@@ -133,6 +120,29 @@
    ]
   },
   {
+   "video": "s6",
+   "nome": "1-story-clipe-bastidores"
+  },
+  {
+   "still": "BrotinhoFundo",
+   "nome": "2-story-fundo-enquete-dica-ou-acolhimento",
+   "props": {
+    "pre": "Me ajuda a escolher:",
+    "lines": [
+     "Dica ou",
+     "acolhimento?"
+    ],
+    "accent": 1,
+    "face": "feliz"
+   }
+  }
+ ],
+ "ter-08-12": [
+  {
+   "video": "r04",
+   "nome": "reel-4-amamentar-cansa-assim-12h"
+  },
+  {
    "video": "s7",
    "nome": "1-story-clipe-carinho-da-noite"
   },
@@ -146,29 +156,6 @@
      "que precisa."
     ],
     "accent": 1
-   }
-  }
- ],
- "ter-08-12": [
-  {
-   "video": "r04",
-   "nome": "reel-4-amamentar-cansa-assim-12h"
-  },
-  {
-   "video": "s1",
-   "nome": "1-story-clipe-apresentacao"
-  },
-  {
-   "still": "BrotinhoFundo",
-   "nome": "2-story-fundo-caixinha-o-que-quer-ver",
-   "props": {
-    "pre": "Caixinha:",
-    "lines": [
-     "O que você mais",
-     "quer ver por aqui?"
-    ],
-    "accent": 1,
-    "face": "feliz"
    }
   }
  ],
@@ -224,19 +211,21 @@
    ]
   },
   {
-   "comp": "BrotinhoS2",
-   "som": "s2",
-   "nome": "1-story-clipe-rotina-real"
+   "video": "s1",
+   "nome": "1-story-clipe-apresentacao"
   },
   {
-   "still": "BrotinhoS2Texto",
-   "nome": "2-story-texto-rotina-real",
-   "props": {}
-  },
-  {
-   "still": "BrotinhoS2Enquete",
-   "nome": "3-story-fundo-enquete-rotina-real",
-   "props": {}
+   "still": "BrotinhoFundo",
+   "nome": "2-story-fundo-caixinha-o-que-quer-ver",
+   "props": {
+    "pre": "Caixinha:",
+    "lines": [
+     "O que você mais",
+     "quer ver por aqui?"
+    ],
+    "accent": 1,
+    "face": "feliz"
+   }
   }
  ]
 }

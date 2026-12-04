@@ -6,7 +6,7 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 
 1. Até 04/12 só o Reel 1 (qua 02/12) foi postado. O Reel 2 sai na sex 04/12 às 20:00, como no doc.
 2. Do sáb 05/12 em diante, Reels e carrosséis seguem as datas e horários do doc sem mudança.
-3. Stories: o ciclo continua de onde parou, um clipe por dia, sem repetir nem pular: sáb 05 S5, dom 06 S6, seg 07 S7, ter 08 S1, e depois o ciclo se repete toda semana na mesma ordem (qua S2, qui S3, sex S4, sáb S5, dom S6, seg S7, ter S1).
+3. Stories: já foram postados o S1 Apresentação e o S4 Por dentro do app. Para mudar o mínimo, o sáb 05/12 (que era do S4) recebe o S3 Lembrete de cuidado, e o resto segue o doc: dom 06 S5, seg 07 S6, ter 08 S7. Depois o ciclo recomeça toda semana como no doc (qua S1, qui S2, sex S3, sáb S4, dom S5, seg S6, ter S7). O S2 Rotina real estreia na qui 10/12.
 4. Mensagem do app: o Mamãe Nutre é sobre aumentar a produção de leite, e as peças do app dizem isso: "14 guias, receitas e chás para aumentar a produção de leite" (sem o número de receitas e chás). Continua proibido prometer cura, prazo ou resultado garantido, e toda peça do app leva o aviso médico.
 
 ## Status de produção (atualize ao entregar)
@@ -14,20 +14,20 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 | Data | Hora | Peça | Como gerar | Status |
 |---|---|---|---|---|
 | Qua 02/12 | 19:00 | Reel 1 | BrotinhoR01 | postado |
-| Qua 02/12 | dia | Story S2 Rotina real | BrotinhoS2 (+Texto, +Enquete) | feito |
-| Qui 03/12 | dia | Story S3 Lembrete de cuidado | BrotinhoS3 (+Enquete) | feito (`entregas/brotinho-s3*`) |
+| Até 04/12 | dia | Story S1 Apresentação | — | postado |
+| Até 04/12 | dia | Story S4 Por dentro do app | BrotinhoS4 | postado |
 | Sex 04/12 | 20:00 | Reel 2 Primeiras semanas | BrotinhoR02 | feito (`entregas/brotinho-r02.mp4`), postar hoje |
-| Sex 04/12 | dia | Story S4 Por dentro do app + aviso | BrotinhoS4, BrotinhoS4Aviso | feito (`entregas/brotinho-s4*`) |
+| Sex 04/12 | dia | Fundo da caixinha de dúvidas (S4) + aviso | BrotinhoFundo, BrotinhoS4Aviso | aviso feito; fundo a renderizar |
 | Sáb 05/12 | 19:00 | Reel 3 Já cuidou de você hoje? | `reels/r03.json` | a renderizar |
-| Sáb 05/12 | dia | Story S5 Mito ou verdade | `stories/s5.json` + stills | a renderizar |
-| Dom 06/12 | dia | Story S6 Bastidores | `stories/s6.json` + still | a renderizar |
+| Sáb 05/12 | dia | Story S3 Lembrete de cuidado + fundo enquete | BrotinhoS3, BrotinhoS3Enquete | feito (`entregas/brotinho-s3*`) |
+| Dom 06/12 | dia | Story S5 Mito ou verdade + resposta + caixinha | `stories/s5.json` + stills | a renderizar |
 | Seg 07/12 | 12:00 | Carrossel 1 | BrotinhoSlide ×6 | a renderizar |
-| Seg 07/12 | dia | Story S7 Carinho da noite | `stories/s7.json` + still | a renderizar |
+| Seg 07/12 | dia | Story S6 Bastidores + fundo enquete | `stories/s6.json` + still | a renderizar |
 | Ter 08/12 | 12:00 | Reel 4 | `reels/r04.json` | a renderizar |
-| Ter 08/12 | dia | Story S1 Apresentação | `stories/s1.json` + still | a renderizar |
+| Ter 08/12 | dia | Story S7 Carinho da noite + story final | `stories/s7.json` + still | a renderizar |
 | Qua 09/12 | 20:00 | Carrossel 2 | BrotinhoSlide ×6 | a renderizar |
-| Qua 09/12 | dia | Story S2 (ciclo 2) | BrotinhoS2 | a renderizar |
-| Qui 10/12 em diante | | Reel 5 a Carrossel 12 | ainda sem roteiro no repositório | a fazer |
+| Qua 09/12 | dia | Story S1 Apresentação (ciclo 2) + caixinha | `stories/s1.json` + still | a renderizar |
+| Qui 10/12 em diante | | Reel 5 a Carrossel 12; Story S2 na qui 10 | ainda sem roteiro no repositório | a fazer |
 
 "a renderizar" = textos prontos em `brotinho/semana-04-09.json`, `brotinho/reels/` e `brotinho/stories/`; falta rodar o comando de `COMANDOS.md`.
 
@@ -756,15 +756,16 @@ Os Stories ocorrem todos os dias, de 3 a 5 por dia: manhã (08h às 10h), começ
 
 | Dia | Peça | Tema | Sticker | Status |
 |---|---|---|---|---|
-| Qua 02/12 | S2 | Rotina real | Controle deslizante: como está o seu dia | postado |
-| Qui 03/12 | S3 | Lembrete de cuidado | Enquete: já bebeu água hoje | postado |
-| Sex 04/12 | S4 | Por dentro do app | Link do app e caixinha de dúvidas | feito |
-| Sáb 05/12 | S5 | Mito ou verdade | Enquete: qual mito já acreditou | a renderizar |
-| Dom 06/12 | S6 | Bastidores | Caixinha: qual vídeo quer ver | a renderizar |
-| Seg 07/12 | S7 | Carinho da noite | Caixinha: palavra de carinho | a renderizar |
-| Ter 08/12 | S1 | Apresentação | Enquete: gestante ou já sou mãe | a renderizar |
+| Até 04/12 | S1 | Apresentação | Enquete: gestante ou já sou mãe | postado |
+| Até 04/12 | S4 | Por dentro do app | Link do app e caixinha de dúvidas | postado |
+| Sáb 05/12 | S3 | Lembrete de cuidado | Enquete: já bebeu água hoje | feito |
+| Dom 06/12 | S5 | Mito ou verdade | Enquete: qual mito já acreditou | a renderizar |
+| Seg 07/12 | S6 | Bastidores | Caixinha: qual vídeo quer ver | a renderizar |
+| Ter 08/12 | S7 | Carinho da noite | Caixinha: palavra de carinho | a renderizar |
+| Qua 09/12 | S1 | Apresentação (ciclo 2) | Enquete: gestante ou já sou mãe | a renderizar |
+| Qui 10/12 | S2 | Rotina real (estreia) | Controle deslizante: como está o seu dia | feito (BrotinhoS2) |
 
-- [ ] Depois de 08/12, repetir o ciclo todas as semanas na mesma ordem (qua S2, qui S3, sex S4, sáb S5, dom S6, seg S7, ter S1), com os mesmos clipes e stickers novos.
+- [ ] Depois de 08/12, repetir o ciclo todas as semanas como no doc (qua S1, qui S2, sex S3, sáb S4, dom S5, seg S6, ter S7), com os mesmos clipes e stickers novos.
 - [ ] Compartilhar todo Reels e todo carrossel nos Stories no mesmo dia, com enquete ou caixinha.
 - [ ] Guardar os melhores nos Destaques.
 
