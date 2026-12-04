@@ -59,7 +59,7 @@ export const Sun: React.FC<{t: number}> = ({t}) => (
 );
 
 /** Frasco simples; `fill` 0→1 enche de dourado, senão fica só o contorno tracejado. */
-const Bottle: React.FC<{fill: number; dashed?: boolean}> = ({fill, dashed}) => (
+export const Bottle: React.FC<{fill: number; dashed?: boolean}> = ({fill, dashed}) => (
   <g>
     <defs>
       <clipPath id="r2bottle">

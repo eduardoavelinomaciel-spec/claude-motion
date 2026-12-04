@@ -52,6 +52,8 @@ def score(mix, tl):
         put(t + 0.02, blip(NOTES[i % 4], dur=0.35, tau=0.1), 0.1, -0.3 + i * 0.2)
     if "sub" in tl:
         put(tl["sub"], whoosh(0.3, 800, 2600, peak=0.4), 0.06)
+    for i, t in enumerate(tl.get("checks", [])):
+        put(t, check, 0.2, -0.3 + i * 0.2)
     if "fix" in tl:
         put(tl["fix"] + 0.2, sparkle, 0.28, 0.3)
     put(tl["footer"], whoosh(0.35, 600, 2400, peak=0.45), 0.09)

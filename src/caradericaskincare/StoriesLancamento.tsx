@@ -4,8 +4,8 @@ import {clamp01, easeInOut, easeOut, lerp, prog, sp} from '../lib';
 import {Grain, Mask} from '../components/primitives';
 import {useFonts} from '../components/useFonts';
 import {Backdrop, Label, Ripples} from './brand';
-import {HotDrop, Moon} from './Icons';
-import {Sun} from './Reel2';
+import {Check, HotDrop, Moon} from './Icons';
+import {Bottle, Sun} from './Reel2';
 import {F, FPS, P, W} from './theme';
 import ap from '../../timelines/caradericaskincare-story-apresentacao.json';
 import cv from '../../timelines/caradericaskincare-story-convite.json';
@@ -18,6 +18,7 @@ import e7 from '../../timelines/caradericaskincare-story-enquete-0712.json';
 import a7 from '../../timelines/caradericaskincare-story-aviso-0712.json';
 import q9 from '../../timelines/caradericaskincare-story-quiz-0912.json';
 import a9 from '../../timelines/caradericaskincare-story-aviso-0912.json';
+import b9 from '../../timelines/caradericaskincare-story-bastidor-0912.json';
 
 // Stories de 02/12: apresentação (09:00) e convite para o carrossel "Comece aqui" (14:00).
 // Stories de 03 a 06/12: enquete e aviso (03), convite ao Reel Mito ou Verdade (04), dica de sábado (05), caixinha (06).
@@ -34,6 +35,7 @@ export const LANC_TL = {
   'enquete-0712': e7,
   'aviso-0712': a7,
   'quiz-0912': q9,
+  'bastidor-0912': b9,
   'aviso-0912': a9,
 };
 export type LancKind = keyof typeof LANC_TL;
@@ -712,6 +714,88 @@ const Quiz0912: React.FC<{t: number; frame: number}> = ({t, frame}) => {
   );
 };
 
+// Bastidor 09/12 14h: as 4 cenas do Reel 2 entram como cartões de storyboard e cada uma recebe o selo de escolhida.
+const SCENES: {name: string; icon: (t: number) => React.ReactNode}[] = [
+  {
+    name: 'POV',
+    icon: () => (
+      <>
+        <rect x={-74} y={-34} width={148} height={68} rx={34} fill={P.wine} />
+        <text y={14} textAnchor="middle" fill={P.white} style={{fontFamily: F.sans, fontWeight: 700, fontSize: 38, letterSpacing: '0.12em'}}>
+          POV
+        </text>
+      </>
+    ),
+  },
+  {name: 'Manhã', icon: (t) => <g transform="scale(0.62)"><Sun t={t} /></g>},
+  {name: 'Noite', icon: (t) => <g transform="scale(0.7)"><Moon t={t} fix={1} /></g>},
+  {name: 'Regra de ouro', icon: () => <g transform="translate(0 8) scale(0.9)"><Bottle fill={1} /></g>},
+];
+
+const Bastidor0912: React.FC<{t: number; frame: number}> = ({t, frame}) => {
+  const tl = b9;
+  const cw = 380;
+  const ch = 400;
+  const gap = 40;
+  const left = CX - cw - gap / 2;
+  const top = 650;
+  return (
+    <>
+      <Ripples t={t} x={CX} y={top + ch + gap / 2} r0={300} times={tl.ripples} />
+      <div style={{position: 'absolute', top: 300, width: W, textAlign: 'center', opacity: rise(t, tl.label, 0.5)}}>
+        <Label color={P.goldDeep}>Bastidores</Label>
+      </div>
+      <Lines t={t} at={tl.title} top={370} size={112} lines={['Escolhendo', <Rose key="r">as cenas</Rose>]} />
+      {SCENES.map((s, i) => {
+        const k = sp(frame, tl.items[i], {damping: 14, stiffness: 130});
+        const c = sp(frame, tl.checks[i], {damping: 11, stiffness: 180});
+        const x = left + (i % 2) * (cw + gap);
+        const y = top + Math.floor(i / 2) * (ch + gap);
+        return (
+          <div
+            key={s.name}
+            style={{
+              position: 'absolute',
+              left: x,
+              top: y,
+              width: cw,
+              height: ch,
+              borderRadius: 36,
+              background: P.white,
+              boxShadow: '0 22px 50px rgba(122,52,70,0.12), 0 0 0 3px rgba(198,164,106,0.5)',
+              opacity: clamp01(k * 1.5),
+              transform: `translateY(${(1 - k) * 90}px) rotate(${(1 - k) * (i % 2 ? 5 : -5) + Math.sin(t * 0.9 + i) * 0.5}deg)`,
+            }}
+          >
+            <div style={{position: 'absolute', top: 26, left: 30}}>
+              <Label color={P.wineDim} style={{fontSize: 24, letterSpacing: '0.18em'}}>
+                Cena {i + 1}
+              </Label>
+            </div>
+            <svg width={cw} height={ch} style={{position: 'absolute', inset: 0, overflow: 'visible'}}>
+              <circle cx={cw / 2} cy={188} r={104} fill={P.blush} />
+              <g transform={`translate(${cw / 2} 188)`}>{s.icon(t)}</g>
+              <g transform={`translate(${cw - 34} 34)`}>
+                <Check k={c} />
+              </g>
+            </svg>
+            <div style={{position: 'absolute', top: 318, width: cw, textAlign: 'center'}}>
+              <Serif size={52}>{s.name}</Serif>
+            </div>
+          </div>
+        );
+      })}
+      <div style={{position: 'absolute', top: 1560, width: W, textAlign: 'center'}}>
+        <Mask k={rise(t, tl.footer)}>
+          <Serif size={80}>
+            O Reel sai <Rose>hoje às 19h.</Rose>
+          </Serif>
+        </Mask>
+      </div>
+    </>
+  );
+};
+
 const Aviso0912: React.FC<{t: number; frame: number}> = ({t, frame}) => {
   const tl = a9;
   return (
@@ -756,6 +840,7 @@ const BODIES: Record<LancKind, React.FC<{t: number; frame: number}>> = {
   'enquete-0712': Enquete0712,
   'aviso-0712': Aviso0712,
   'quiz-0912': Quiz0912,
+  'bastidor-0912': Bastidor0912,
   'aviso-0912': Aviso0912,
 };
 
