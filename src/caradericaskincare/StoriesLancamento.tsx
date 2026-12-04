@@ -5,6 +5,7 @@ import {Grain, Mask} from '../components/primitives';
 import {useFonts} from '../components/useFonts';
 import {Backdrop, Label, Ripples} from './brand';
 import {HotDrop, Moon} from './Icons';
+import {Sun} from './Reel2';
 import {F, FPS, P, W} from './theme';
 import ap from '../../timelines/caradericaskincare-story-apresentacao.json';
 import cv from '../../timelines/caradericaskincare-story-convite.json';
@@ -13,6 +14,10 @@ import av from '../../timelines/caradericaskincare-story-aviso-0312.json';
 import cr from '../../timelines/caradericaskincare-story-convite-0412.json';
 import dc from '../../timelines/caradericaskincare-story-dica-0512.json';
 import cx from '../../timelines/caradericaskincare-story-caixinha-0612.json';
+import e7 from '../../timelines/caradericaskincare-story-enquete-0712.json';
+import a7 from '../../timelines/caradericaskincare-story-aviso-0712.json';
+import q9 from '../../timelines/caradericaskincare-story-quiz-0912.json';
+import a9 from '../../timelines/caradericaskincare-story-aviso-0912.json';
 
 // Stories de 02/12: apresentação (09:00) e convite para o carrossel "Comece aqui" (14:00).
 // Stories de 03 a 06/12: enquete e aviso (03), convite ao Reel Mito ou Verdade (04), dica de sábado (05), caixinha (06).
@@ -26,6 +31,10 @@ export const LANC_TL = {
   'convite-0412': cr,
   'dica-0512': dc,
   'caixinha-0612': cx,
+  'enquete-0712': e7,
+  'aviso-0712': a7,
+  'quiz-0912': q9,
+  'aviso-0912': a9,
 };
 export type LancKind = keyof typeof LANC_TL;
 const PAD = 96;
@@ -551,6 +560,191 @@ const Caixinha: React.FC<{t: number; frame: number}> = ({t, frame}) => {
   );
 };
 
+// Semana 1, modelo de Stories por dia: segunda 09:00 enquete e 20:00 Reel no ar; quarta 09:00 quiz e 20:00 Reel no ar.
+
+const Enquete0712: React.FC<{t: number; frame: number}> = ({t, frame}) => {
+  const tl = e7;
+  return (
+    <>
+      <Medal t={t} frame={frame} at={tl.circle} y={570} r={170} ripples={tl.ripples}>
+        <g transform="scale(1.1)">
+          <Moon t={t} fix={0} />
+        </g>
+      </Medal>
+      <div style={{position: 'absolute', top: 800, width: W, textAlign: 'center', opacity: rise(t, tl.label, 0.5)}}>
+        <Label color={P.goldDeep}>Enquete</Label>
+      </div>
+      <Lines t={t} at={tl.title} top={860} size={116} lines={['Você lava o rosto', 'antes de', <Rose key="r">dormir?</Rose>]} />
+      <Note t={t} at={tl.footer} top={1540}>
+        Hoje às 19h: 3 erros ao lavar o rosto.
+      </Note>
+    </>
+  );
+};
+
+/** Miniatura de um Reel já no feed: capa com o ícone e o título. */
+const FeedCard: React.FC<{t: number; frame: number; at: number; icon: React.ReactNode; title: React.ReactNode}> = ({
+  t,
+  frame,
+  at,
+  icon,
+  title,
+}) => {
+  const k = sp(frame, at, {damping: 14, stiffness: 120, mass: 0.9});
+  const cw = 470;
+  const ch = 836;
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        left: CX - cw / 2,
+        top: 560,
+        width: cw,
+        height: ch,
+        borderRadius: 36,
+        overflow: 'hidden',
+        background: P.cream,
+        boxShadow: '0 30px 70px rgba(122,52,70,0.18), 0 0 0 3px rgba(198,164,106,0.55)',
+        opacity: clamp01(k * 1.5),
+        transform: `translateY(${(1 - k) * 160}px) rotate(${(1 - k) * -6 + Math.sin(t * 0.9) * 0.6}deg)`,
+      }}
+    >
+      <svg width={cw} height={ch} style={{position: 'absolute', inset: 0}}>
+        <circle cx={cw / 2} cy={250} r={120} fill={P.blush} />
+        <circle cx={cw / 2} cy={250} r={132} fill="none" stroke={P.gold} strokeWidth={2} strokeDasharray="2 10" strokeLinecap="round" />
+        <g transform={`translate(${cw / 2} 250) scale(0.85)`}>{icon}</g>
+      </svg>
+      <div style={{position: 'absolute', top: 430, width: cw, textAlign: 'center', fontFamily: F.serif, fontSize: 70, lineHeight: 1.02, color: P.wine}}>
+        {title}
+      </div>
+      <div style={{position: 'absolute', bottom: 40, width: cw, textAlign: 'center'}}>
+        <span style={{fontFamily: F.serif, fontSize: 32, color: P.wine}}>
+          Cara de <i>Rica</i>
+        </span>
+      </div>
+      <div
+        style={{
+          position: 'absolute',
+          top: 26,
+          right: 26,
+          width: 54,
+          height: 54,
+          borderRadius: 27,
+          background: 'rgba(122,52,70,0.75)',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+        }}
+      >
+        <svg width={22} height={24} viewBox="0 0 22 24">
+          <path d="M 3 2 L 20 12 L 3 22 Z" fill={P.white} />
+        </svg>
+      </div>
+    </div>
+  );
+};
+
+const Aviso0712: React.FC<{t: number; frame: number}> = ({t, frame}) => {
+  const tl = a7;
+  return (
+    <>
+      <Ripples t={t} x={CX} y={980} r0={360} times={tl.ripples} />
+      <div style={{position: 'absolute', top: 300, left: PAD, right: PAD, textAlign: 'center'}}>
+        <div style={{opacity: rise(t, tl.label, 0.5)}}>
+          <Label color={P.goldDeep}>Reel novo no feed</Label>
+        </div>
+        <div style={{marginTop: 24}}>
+          <Mask k={rise(t, tl.title, 0.85)}>
+            <Serif size={120}>
+              Já está <i style={{color: P.roseDeep}}>no ar</i>
+            </Serif>
+          </Mask>
+        </div>
+      </div>
+      <FeedCard
+        t={t}
+        frame={frame}
+        at={tl.card}
+        icon={<HotDrop t={t} fix={0} />}
+        title={
+          <>
+            Você lava
+            <br />o rosto
+            <br />
+            <i style={{color: P.roseDeep}}>errado?</i>
+          </>
+        }
+      />
+      <div style={{position: 'absolute', top: 1450, width: W, textAlign: 'center'}}>
+        <Mask k={rise(t, tl.footer)}>
+          <Serif size={80}>
+            Qual erro você <i style={{color: P.roseDeep}}>fazia?</i>
+          </Serif>
+        </Mask>
+        <div style={{marginTop: 18, opacity: rise(t, tl.footer + 0.3)}}>
+          <Label color={P.sageDeep} style={{fontSize: 32}}>
+            Veja no feed{' '}
+            <span style={{display: 'inline-block', transform: `translateX(${Math.max(0, Math.sin(t * 5)) * 10}px)`}}>→</span>
+          </Label>
+        </div>
+      </div>
+    </>
+  );
+};
+
+const Quiz0912: React.FC<{t: number; frame: number}> = ({t, frame}) => {
+  const tl = q9;
+  return (
+    <>
+      <Medal t={t} frame={frame} at={tl.circle} y={570} r={170} ripples={tl.ripples}>
+        <g transform="scale(0.95)">
+          <Sun t={t} />
+        </g>
+      </Medal>
+      <div style={{position: 'absolute', top: 800, width: W, textAlign: 'center', opacity: rise(t, tl.label, 0.5)}}>
+        <Label color={P.goldDeep}>Quiz</Label>
+      </div>
+      <Lines t={t} at={tl.title} top={860} size={116} lines={['De manhã, qual', 'passo vem', <Rose key="r">por último?</Rose>]} />
+      <Note t={t} at={tl.footer} top={1540}>
+        Resposta hoje às 19h, no Reel.
+      </Note>
+    </>
+  );
+};
+
+const Aviso0912: React.FC<{t: number; frame: number}> = ({t, frame}) => {
+  const tl = a9;
+  return (
+    <>
+      <div style={{position: 'absolute', top: 300, width: W, textAlign: 'center', opacity: rise(t, tl.label, 0.5)}}>
+        <Label color={P.goldDeep}>Reel novo no feed</Label>
+      </div>
+      <Lines t={t} at={tl.title} top={370} size={104} lines={['POV: a ordem', <Rose key="r">certa da rotina</Rose>]} />
+      <Medal t={t} frame={frame} at={tl.circle} y={800} r={120} ripples={tl.ripples}>
+        <g transform="translate(-58 0) scale(0.55)">
+          <Sun t={t} />
+        </g>
+        <g transform="translate(62 6) scale(0.55)">
+          <Moon t={t} fix={1} />
+        </g>
+      </Medal>
+      <Lines
+        t={t}
+        at={tl.sub}
+        top={990}
+        size={96}
+        lines={['Você sabia que', <span key="r">a rotina <Rose>tem ordem?</Rose></span>]}
+      />
+      <div style={{position: 'absolute', top: 1530, width: W, textAlign: 'center', opacity: rise(t, tl.footer + 0.3)}}>
+        <Label color={P.sageDeep} style={{fontSize: 32}}>
+          Veja o Reel no feed{' '}
+          <span style={{display: 'inline-block', transform: `translateX(${Math.max(0, Math.sin(t * 5)) * 10}px)`}}>→</span>
+        </Label>
+      </div>
+    </>
+  );
+};
+
 const BODIES: Record<LancKind, React.FC<{t: number; frame: number}>> = {
   apresentacao: Apresentacao,
   convite: Convite,
@@ -559,6 +753,10 @@ const BODIES: Record<LancKind, React.FC<{t: number; frame: number}>> = {
   'convite-0412': ConviteReel,
   'dica-0512': DicaSabado,
   'caixinha-0612': Caixinha,
+  'enquete-0712': Enquete0712,
+  'aviso-0712': Aviso0712,
+  'quiz-0912': Quiz0912,
+  'aviso-0912': Aviso0912,
 };
 
 export const StoryLancamento: React.FC<{kind: LancKind}> = ({kind}) => {

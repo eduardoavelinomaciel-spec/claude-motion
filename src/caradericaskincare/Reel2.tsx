@@ -37,7 +37,7 @@ const NIGHT: Step[] = [
   {n: 3, title: 'Hidratar', color: P.wine},
 ];
 
-const Sun: React.FC<{t: number}> = ({t}) => (
+export const Sun: React.FC<{t: number}> = ({t}) => (
   <g>
     {Array.from({length: 8}, (_, i) => {
       const a = (i / 8) * Math.PI * 2 + t * 0.4;
