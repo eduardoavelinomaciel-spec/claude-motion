@@ -23,8 +23,8 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 | Dom 06/12 | dia | Story S5 Mito ou verdade + resposta + caixinha | `stories/s5.json` + stills | feito (`entregas/dom-06-12/`) |
 | Seg 07/12 | 12:00 | Carrossel 1 | BrotinhoSlide ×6 | feito (`entregas/seg-07-12/`) |
 | Seg 07/12 | dia | Story S6 Bastidores + fundo enquete | `stories/s6.json` + still | feito (`entregas/seg-07-12/`) |
-| Ter 08/12 | 12:00 | Reel 4 | `reels/r04.json` | a renderizar |
-| Ter 08/12 | dia | Story S7 Carinho da noite + story final | `stories/s7.json` + still | a renderizar |
+| Ter 08/12 | 12:00 | Reel 4 | `reels/r04.json` | feito (`entregas/ter-08-12/`) |
+| Ter 08/12 | dia | Story S7 Carinho da noite + story final | `stories/s7.json` + still | feito (`entregas/ter-08-12/`) |
 | Qua 09/12 | 20:00 | Carrossel 2 | BrotinhoSlide ×6 | a renderizar |
 | Qua 09/12 | dia | Story S1 Apresentação (ciclo 2) + caixinha | `stories/s1.json` + still | a renderizar |
 | Qui 10/12 em diante | | Reel 5 a Carrossel 12; Story S2 na qui 10 | ainda sem roteiro no repositório | a fazer |
@@ -761,7 +761,7 @@ Os Stories ocorrem todos os dias, de 3 a 5 por dia: manhã (08h às 10h), começ
 | Sáb 05/12 | S3 | Lembrete de cuidado | Enquete: já bebeu água hoje | feito |
 | Dom 06/12 | S5 | Mito ou verdade | Enquete: qual mito já acreditou | feito |
 | Seg 07/12 | S6 | Bastidores | Caixinha: qual vídeo quer ver | feito |
-| Ter 08/12 | S7 | Carinho da noite | Caixinha: palavra de carinho | a renderizar |
+| Ter 08/12 | S7 | Carinho da noite | Caixinha: palavra de carinho | feito |
 | Qua 09/12 | S1 | Apresentação (ciclo 2) | Enquete: gestante ou já sou mãe | a renderizar |
 | Qui 10/12 | S2 | Rotina real (estreia) | Controle deslizante: como está o seu dia | feito (BrotinhoS2) |
 
