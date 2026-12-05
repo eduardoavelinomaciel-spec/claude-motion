@@ -69,7 +69,7 @@ Mantive a estrutura dos PDFs e troquei tudo o que dependia de promessa de ganho,
 Três regras valem para todas as peças:
 
 - Mensagem do app: “guias, receitas e chás para aumentar a produção de leite” (ajuste de 04/12). Fora isso, sem promessa de saúde: não falar em curar, resolver, prazo ou resultado garantido. Usar “apoiar”, “organizar” e “acolher”.
-- Aviso nas peças de produto. Posts e vídeos do app levam: “Conteúdo informativo. Não substitui orientação médica.”
+- Aviso nas peças de produto. Posts e vídeos do app levam “Conteúdo informativo. Não substitui orientação médica.” **na legenda, não na tela** (ajuste de 05/12). Telas ou slides do plano que só traziam o aviso saem da peça.
 - Números e depoimentos reais. Quando o plano pedir uma pergunta ou depoimento, use os que realmente chegaram, com autorização e sem nome.
 
 ## Ritmo semanal e horários
@@ -202,13 +202,13 @@ Telas
 
 Legenda TikTok
 
-E você, mamãe? Já cuidou de você hoje? 💛 Quantos itens do checklist você já fez? Conta aqui!
+E você, mamãe? Já cuidou de você hoje? 💛 Quantos itens do checklist você já fez? Conta aqui! ⚠️ Conteúdo informativo. Não substitui orientação médica.
 
 Hashtags TikTok: #maternidade #autocuidado #maedeprimeiraviagem #amamentacao #rotinademae. Capa: Você já cuidou de você hoje? Comentário fixado: Quantos itens você já fez hoje? 👇
 
 Legenda Instagram
 
-E você, mamãe? Já cuidou de você hoje? 💛 Salva este checklist e conta nos comentários quantos itens você já fez. Quer conhecer o Mamãe Nutre, um app com guias, receitas e chás para aumentar a produção de leite? Comente APP.
+E você, mamãe? Já cuidou de você hoje? 💛 Salva este checklist e conta nos comentários quantos itens você já fez. Quer conhecer o Mamãe Nutre, um app com guias, receitas e chás para aumentar a produção de leite? Comente APP. ⚠️ Conteúdo informativo. Não substitui orientação médica.
 
 Hashtags Instagram: #maternidade #autocuidado #maedeprimeiraviagem #amamentacao #rotinademae #maesdeinstagram. Primeiro comentário: Quantos itens você já fez hoje? 👇
 
