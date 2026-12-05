@@ -28,8 +28,18 @@
    "nome": "1-story-clipe-lembrete-de-cuidado.mp4"
   },
   {
-   "arquivo": "entregas/brotinho-s3-enquete.png",
-   "nome": "2-story-fundo-enquete-ja-bebeu-agua.png"
+   "still": "BrotinhoFundo",
+   "nome": "2-story-noite-compartilhar-reel-3",
+   "props": {
+    "pre": "Saiu vídeo novo:",
+    "lines": [
+     "Um checklist de",
+     "cuidado para você"
+    ],
+    "accent": 1,
+    "night": true,
+    "face": "feliz"
+   }
   }
  ],
  "dom-06-12": [

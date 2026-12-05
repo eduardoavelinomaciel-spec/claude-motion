@@ -19,7 +19,8 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 | Sex 04/12 | 20:00 | Reel 2 Primeiras semanas | BrotinhoR02 | feito (`entregas/sex-04-12/`), postar hoje |
 | Sex 04/12 | dia | Fundo da caixinha de dúvidas (S4) + aviso | BrotinhoFundo, BrotinhoS4Aviso | feito (fundo em `entregas/sex-04-12/`, aviso em `entregas/brotinho-s4-aviso.png`) |
 | Sáb 05/12 | 19:00 | Reel 3 Já cuidou de você hoje? | `reels/r03.json` | feito (`entregas/sab-05-12/`) |
-| Sáb 05/12 | dia | Story S3 Lembrete de cuidado + fundo enquete | BrotinhoS3, BrotinhoS3Enquete | feito (`entregas/sab-05-12/`) |
+| Sáb 05/12 | manhã | Story S3 Lembrete de cuidado, com a enquete no próprio clipe | BrotinhoS3 | feito (`entregas/sab-05-12/`; o fundo de enquete parado era repetido e foi para `entregas/versoes-anteriores/`) |
+| Sáb 05/12 | noite | Story: compartilhar o Reel 3 (fundo noturno “Saiu vídeo novo”) | BrotinhoFundo | feito (`entregas/sab-05-12/`) |
 | Dom 06/12 | dia | Story S5 Mito ou verdade + resposta + caixinha | `stories/s5.json` + stills | a renderizar |
 | Seg 07/12 | 12:00 | Carrossel 1 | BrotinhoSlide ×6 | a renderizar |
 | Seg 07/12 | dia | Story S6 Bastidores + fundo enquete | `stories/s6.json` + still | a renderizar |
@@ -758,7 +759,7 @@ Os Stories ocorrem todos os dias, de 3 a 5 por dia: manhã (08h às 10h), começ
 |---|---|---|---|---|
 | Até 04/12 | S1 | Apresentação | Enquete: gestante ou já sou mãe | postado |
 | Até 04/12 | S4 | Por dentro do app | Link do app e caixinha de dúvidas | postado |
-| Sáb 05/12 | S3 | Lembrete de cuidado | Enquete: já bebeu água hoje | feito |
+| Sáb 05/12 | S3 | Lembrete de cuidado | Enquete: já bebeu água hoje (no próprio clipe) | feito |
 | Dom 06/12 | S5 | Mito ou verdade | Enquete: qual mito já acreditou | a renderizar |
 | Seg 07/12 | S6 | Bastidores | Caixinha: qual vídeo quer ver | a renderizar |
 | Ter 08/12 | S7 | Carinho da noite | Caixinha: palavra de carinho | a renderizar |
