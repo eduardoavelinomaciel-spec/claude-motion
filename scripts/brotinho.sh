@@ -9,6 +9,15 @@ set -e
 cd "$(dirname "$0")/.."
 [ -e /opt/pw-browsers/chromium ] && export REMOTION_BROWSER=${REMOTION_BROWSER:-/opt/pw-browsers/chromium}
 mkdir -p out entregas
+# Upload master for Instagram/TikTok: standard-range BT.709 (Remotion writes untagged full-range yuvj420p, which apps
+# misread and recompress harder), ~15-25 Mbps so the platforms' own re-encode starts from a clean source.
+mux() {  # mux <silent.mp4> <sound.wav> <out.mp4>
+  ffmpeg -loglevel error -y -i "$1" -i "$2" -map 0:v -map 1:a \
+    -vf scale=in_range=full:in_color_matrix=bt601,format=gbrp,scale=out_range=tv:out_color_matrix=bt709,format=yuv420p \
+    -c:v libx264 -preset slow -crf 15 -tune animation -profile:v high -level 4.2 -maxrate 25M -bufsize 50M \
+    -force_key_frames 'expr:gte(t,n_forced*2)' -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 \
+    -c:a aac -b:a 256k -ar 48000 -movflags +faststart -shortest "$3"
+}
 case "$1" in
   reel)
     python3 brotinho/plan.py "$2"
@@ -20,10 +29,9 @@ case "$1" in
       T=$(python3 -c "d=$D; print(' '.join(f'{d*k/8+0.6:.2f}' for k in range(8)))")
       node scripts/sheet.mjs --video "out/$2-draft.mp4" --size 300 --name "$2" $T | tail -1
     else
-      npx remotion render BrotinhoReel "out/$2-silent.mp4" --props="out/props-$2.json" --log=error
+      npx remotion render BrotinhoReel "out/$2-silent.mp4" --props="out/props-$2.json" --crf=8 --log=error
       python3 -m sfx sfx/cues/brotinho-reel.py --timeline "$TL" --out "public/brotinho-$2.wav"
-      ffmpeg -loglevel error -y -i "out/$2-silent.mp4" -i "public/brotinho-$2.wav" -map 0:v -map 1:a \
-        -c:v copy -c:a aac -b:a 256k -movflags +faststart -shortest "entregas/brotinho-$2.mp4"
+      mux "out/$2-silent.mp4" "public/brotinho-$2.wav" "entregas/brotinho-$2.mp4"
       ffmpeg -loglevel error -y -i "out/$2-silent.mp4" -frames:v 1 "entregas/brotinho-$2-capa.png"
       echo "entregas/brotinho-$2.mp4"
     fi ;;
@@ -36,9 +44,8 @@ case "$1" in
     T=$(python3 -c "d=$D; print(' '.join(f'{d*k/8+0.15:.2f}' for k in range(8)))")
     node scripts/sheet.mjs --video "out/$2-draft.mp4" --size 300 --name "$2" $T | tail -1 ;;
   *)
-    npx remotion render "$1" "out/$2-silent.mp4" --log=error
+    npx remotion render "$1" "out/$2-silent.mp4" --crf=8 --log=error
     python3 -m sfx "sfx/cues/brotinho-$2.py"
-    ffmpeg -loglevel error -y -i "out/$2-silent.mp4" -i "public/brotinho-$2.wav" -map 0:v -map 1:a \
-      -c:v copy -c:a aac -b:a 256k -movflags +faststart -shortest "entregas/brotinho-$2.mp4"
+    mux "out/$2-silent.mp4" "public/brotinho-$2.wav" "entregas/brotinho-$2.mp4"
     echo "entregas/brotinho-$2.mp4" ;;
 esac

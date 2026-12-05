@@ -283,10 +283,12 @@ const CTA: React.FC<{tl: ReelTL; t: number; frame: number}> = ({tl, t, frame}) =
   const caret = t > c.typeEnd ? (Math.floor(t * 2.4) % 2 === 0 ? 1 : 0) : 1;
   const beat = sp(frame, c.typeEnd + 0.15, {damping: 8, stiffness: 200});
   const acc = c.accent ?? c.lines.length - 1;
+  // long lines shrink instead of wrapping into the scene below (960 px wide, ~0.5 em per glyph)
+  const size = Math.min(c.lines.length > 2 ? 96 : 104, Math.floor(960 / (Math.max(...c.lines.map((l) => l.length)) * 0.5)));
   return (
     <div style={{position: 'absolute', left: 60, right: 60, top: 300, textAlign: 'center'}}>
       {c.lines.map((l, i) => (
-        <div key={i} style={big(c.lines.length > 2 ? 96 : 104)}>
+        <div key={i} style={{...big(size), whiteSpace: 'nowrap'}}>
           <Mask k={prog(t, c.in + i * 0.12, c.in + i * 0.12 + 0.6, easeOut)} style={i === acc ? {color: C.sageDark} : undefined}>{l}</Mask>
         </div>
       ))}

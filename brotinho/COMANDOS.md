@@ -2,6 +2,8 @@
 
 Tudo da Brotinho vive numa branch só: `ccr-f85833bc-8b2src` do repositório `claude-motion`. O plano único é `brotinho/ROTEIROS.md` (as 5 semanas do doc, com os ajustes de 04/12: textos, datas, horários, legendas, hashtags, status). Os mesmos textos, já prontos para render, estão em `brotinho/semana-04-09.json`, `brotinho/reels/` e `brotinho/stories/`. Não existe outro plano: não abrir docs antigos nem outras branches.
 
+Ao entregar as peças, sempre dizer o horário de postagem no Instagram e no TikTok de cada uma (horário de Brasília, tirado de `brotinho/ROTEIROS.md`; se a peça não vai para uma das redes, dizer isso). Mandar também, na mensagem, as legendas de cada peça (Instagram e TikTok), com hashtags, capa e comentário fixado/primeiro comentário, copiadas de `brotinho/ROTEIROS.md`; Stories sem legenda: dizer o texto/sticker.
+
 Regra fixa: **nunca excluir nada** (arquivos, componentes, versões, samples, entregas). Versão antiga vai para `entregas/versoes-anteriores/` e o código antigo fica ao lado do novo.
 
 ## 1. Preparar (uma vez por sessão)
@@ -34,6 +36,16 @@ Brotinho: gere o dia <dia> com sh scripts/brotinho-semana.sh brotinho/semana-04-
 ```
 
 Para mudar um texto: edite `brotinho/ROTEIROS.md` e o mesmo texto em `semana-04-09.json` (stills e carrosséis) ou em `reels/`/`stories/` (vídeos).
+
+## Postar sem perder qualidade
+
+Os vídeos saem de `scripts/brotinho.sh` prontos para upload (H.264 1080x1920, cor padrão BT.709). A perda que sobra acontece no caminho e no app:
+
+- Passar o arquivo para o celular sem recompressão: AirDrop, cabo, Google Drive/Dropbox (baixar o arquivo, não a prévia) ou WhatsApp como **documento**. Nunca como vídeo comum no WhatsApp/Telegram.
+- TikTok: ligar "Permitir uploads em alta qualidade" (Configurações e privacidade › Economia de dados/Uso de dados, e também no botão de qualidade na tela de postar, quando aparecer). Postar no Wi-Fi.
+- Instagram: ligar "Fazer upload na qualidade mais alta" (Configurações › Uso de dados e qualidade de mídia). Postar no Wi-Fi.
+- Não editar nem cortar no editor do app (cada edição recomprime); usar o arquivo como está.
+- Nos primeiros minutos o TikTok pode mostrar uma versão mais leve; a definição melhora depois do processamento.
 
 ## Como os arquivos se ligam
 
