@@ -31,11 +31,11 @@
   },
   {
    "text": [
-    "Mito! Todo mundo aprende",
-    "no dia a dia."
+    "Você já ouviu isso?",
+    "O que você acha?"
    ],
    "style": "card",
-   "face": "sorriso",
+   "face": "pensativa",
    "bebe": "dormindo",
    "side": 1,
    "in": 5.8,
@@ -56,8 +56,8 @@
  "cta": {
   "lines": [
    "Vote na enquete:",
-   "qual mito você",
-   "já acreditou?"
+   "mito ou",
+   "verdade?"
   ],
   "accent": 2,
   "sticker": true,

@@ -52,10 +52,10 @@
    "nome": "2-story-resposta-mitos",
    "props": {
     "lines": [
-     "Os dois são mitos.",
-     "Ninguém nasce sabendo,",
-     "e pedir ajuda",
-     "também é cuidar."
+     "É mito!",
+     "Ninguém nasce sabendo.",
+     "Toda mãe aprende",
+     "no dia a dia."
     ],
     "accent": 0
    }
@@ -66,8 +66,8 @@
    "props": {
     "pre": "Caixinha:",
     "lines": [
-     "Que mito você quer",
-     "que eu desmonte?"
+     "Que outro mito você",
+     "quer que eu desmonte?"
     ],
     "accent": 1,
     "face": "pensativa"

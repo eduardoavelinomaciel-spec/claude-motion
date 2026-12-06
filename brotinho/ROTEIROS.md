@@ -760,7 +760,7 @@ Os Stories ocorrem todos os dias, de 3 a 5 por dia: manhã (08h às 10h), começ
 | Até 04/12 | S1 | Apresentação | Enquete: gestante ou já sou mãe | postado |
 | Até 04/12 | S4 | Por dentro do app | Link do app e caixinha de dúvidas | postado |
 | Sáb 05/12 | S3 | Lembrete de cuidado | Enquete: já bebeu água hoje (no próprio clipe) | feito |
-| Dom 06/12 | S5 | Mito ou verdade | Enquete: qual mito já acreditou | feito |
+| Dom 06/12 | S5 | Mito ou verdade | Enquete: mito ou verdade (resposta à tarde) | feito (v2) |
 | Seg 07/12 | S6 | Bastidores | Caixinha: qual vídeo quer ver | feito |
 | Ter 08/12 | S7 | Carinho da noite | Caixinha: palavra de carinho | feito |
 | Qua 09/12 | S1 | Apresentação (ciclo 2) | Enquete: gestante ou já sou mãe | feito |
@@ -776,7 +776,7 @@ Textos dos clipes
 - S2: “Como está o seu dia hoje, mamãe?” “Tem dia leve. Tem dia que pesa.” “Arraste o emoji e me conta.”
 - S3: “Lembrete rápido da mamãe:” “Já bebeu água hoje?” “Dois minutos de pausa também contam.” “Toque na enquete e me conta.”
 - S4: “Quer saber o que tem no app Mamãe Nutre?” “14 guias, receitas e chás para aumentar a produção de leite.” “Toque no link para conhecer.” “Dúvidas? Me manda uma mensagem.”
-- S5: Mito ou verdade? “Mãe de verdade nasce sabendo.” “Mito! Todo mundo aprende no dia a dia.” “Vote na enquete: qual mito você já acreditou?”
+- S5: Mito ou verdade? “Mãe de verdade nasce sabendo.” “Você já ouviu isso? O que você acha?” “Vote na enquete: mito ou verdade?” (o clipe só pergunta; a resposta vem num story à tarde: “É mito! Ninguém nasce sabendo. Toda mãe aprende no dia a dia.”, e à noite a caixinha “Que outro mito você quer que eu desmonte?”. Versão anterior, que já respondia no próprio clipe: `stories/s5-v1.json`.)
 - S6: “Bastidores: de onde vêm as ideias dos vídeos?” “Das dúvidas e das histórias de vocês.” “Qual vídeo você quer ver? Conta na caixinha!”
 - S7: “Mamãe, hoje você deu conta.” “Mesmo cansada, você fez muito.” “Escreva na caixinha uma palavra de carinho para outra mãe.”
 

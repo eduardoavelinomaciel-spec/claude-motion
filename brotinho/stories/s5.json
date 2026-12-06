@@ -3,7 +3,7 @@
  "hook": {"lines": ["Mito ou", "verdade?"], "accent": 1, "label": "Mito ou verdade"},
  "beats": [
   {"text": ["“Mãe de verdade", "nasce sabendo.”"], "style": "bubble", "face": "pensativa", "bebe": "acordado", "prop": "duvida"},
-  {"text": ["Mito! Todo mundo aprende", "no dia a dia."], "style": "card", "face": "sorriso", "bebe": "dormindo"}
+  {"text": ["Você já ouviu isso?", "O que você acha?"], "style": "card", "face": "pensativa", "bebe": "dormindo"}
  ],
- "cta": {"lines": ["Vote na enquete:", "qual mito você", "já acreditou?"], "accent": 2, "sticker": true}
+ "cta": {"lines": ["Vote na enquete:", "mito ou", "verdade?"], "accent": 2, "sticker": true}
 }
