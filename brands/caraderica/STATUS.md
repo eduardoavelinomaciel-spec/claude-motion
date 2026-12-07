@@ -9,6 +9,10 @@ Fontes (decisão da usuária em 04/12: seguir SOMENTE o plano completo):
 - Visual v1 (theme.ts, Backdrop + Ripples, Icons.tsx, estrutura do Reel1.tsx). Sem bolhas.
 - Só efeitos sonoros, sem música. Sem preço (R$) em nenhuma peça. Entrega só com som. Sem prévia.
 - Arquivos do "guia de postagem por dia" e do vídeo de teste antigo: visual anterior, não usar.
+- Entrega (07/12): em um ajuste, enviar só o arquivo ajustado, não o pacote inteiro de novo.
+- Legenda do TikTok (07/12): versão curta, diferente da do Instagram. Só o pedido de ação do plano (salvar e comentar) e o aviso de dermatologista; sem a lista que já aparece no vídeo e sem o convite ROTINA. Reel 1:
+  > 3 erros que quase todo mundo comete ao lavar o rosto. Qual você fazia? Comente 1, 2 ou 3 e salve para lembrar.
+  > Conteúdo informativo; não substitui avaliação de dermatologista.
 
 ## O que já existe (visual v1)
 | Dia | Peça | Arquivo / composição | Situação |
