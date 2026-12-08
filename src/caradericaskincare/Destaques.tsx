@@ -77,9 +77,9 @@ const Duvidas = () => (
   </g>
 );
 
-/** Rotina: sol (manhã) e lua (noite) lado a lado. */
+/** Rotina: sol (manhã) e lua (noite) lado a lado, o par centrado no círculo. */
 const Rotina = () => (
-  <g>
+  <g transform="scale(0.88) translate(52 0)">
     <circle cx={-125} cy={0} r={78} fill={P.gold} />
     {Array.from({length: 8}, (_, i) => {
       const a = (i / 8) * Math.PI * 2;
