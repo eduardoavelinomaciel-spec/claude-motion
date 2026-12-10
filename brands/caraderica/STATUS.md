@@ -10,6 +10,7 @@ Fontes (decisão da usuária em 04/12: seguir SOMENTE o plano completo):
 - Só efeitos sonoros, sem música. Sem preço (R$) em nenhuma peça. Entrega só com som. Sem prévia.
 - Legenda do TikTok sempre curta: gancho + 1 linha + pedido de ação, aviso de dermatologista quando for dica, 3 hashtags. Instagram usa a legenda completa do plano.
 - Coerência: antes de cada peça, veja o que já foi postado (tabela abaixo). A peça nova retoma o que já saiu ("como no Reel de quarta..."), nunca contradiz nem repete como se fosse novidade.
+- Entrega: cada arquivo enviado direto no chat, um por um, sem zip. Não reenviar arquivo que já foi enviado; quando uma peça muda, enviar só o arquivo alterado.
 - Na resposta final, mande sempre a legenda de cada peça de feed (Instagram e TikTok) no próprio chat, em bloco pronto para copiar, além do `legendas.txt` no zip.
 - Arquivos do "guia de postagem por dia" e do vídeo de teste antigo: visual anterior, não usar.
 
