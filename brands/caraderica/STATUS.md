@@ -9,6 +9,7 @@ Fontes (decisão da usuária em 04/12: seguir SOMENTE o plano completo):
 - Visual v1 (theme.ts, Backdrop + Ripples, Icons.tsx, estrutura do Reel1.tsx). Sem bolhas.
 - Só efeitos sonoros, sem música. Sem preço (R$) em nenhuma peça. Entrega só com som. Sem prévia.
 - Legenda do TikTok sempre curta: gancho + 1 linha + pedido de ação, aviso de dermatologista quando for dica, 3 hashtags. Instagram usa a legenda completa do plano.
+- Na resposta final, mande sempre a legenda de cada peça de feed (Instagram e TikTok) no próprio chat, em bloco pronto para copiar, além do `legendas.txt` no zip.
 - Arquivos do "guia de postagem por dia" e do vídeo de teste antigo: visual anterior, não usar.
 
 ## O que já existe (visual v1)
