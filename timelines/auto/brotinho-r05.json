@@ -1,0 +1,101 @@
+{
+ "fps": 30,
+ "hook": {
+  "lines": [
+   "3h da manhã…",
+   "será que estou",
+   "fazendo certo?"
+  ],
+  "accent": 2,
+  "label": "3h da manhã",
+  "in": 0.0,
+  "lines_at": [
+   0.12,
+   0.3,
+   0.48
+  ],
+  "dock": 2.2
+ },
+ "beats": [
+  {
+   "text": [
+    "Respira. Tudo bem",
+    "se for difícil."
+   ],
+   "style": "card",
+   "face": "cansada",
+   "bebe": "acordado",
+   "prop": "relogio",
+   "side": -1,
+   "in": 2.5,
+   "react": 2.75,
+   "out": 4.55
+  },
+  {
+   "text": [
+    "Você está aprendendo."
+   ],
+   "style": "card",
+   "face": "sorriso",
+   "bebe": "dormindo",
+   "prop": "zzz",
+   "side": 1,
+   "in": 4.7,
+   "react": 4.95,
+   "out": 6.55
+  },
+  {
+   "text": [
+    "Eu uso um app com guias,",
+    "receitas e chás para",
+    "aumentar a produção",
+    "de leite."
+   ],
+   "style": "card",
+   "face": "feliz",
+   "bebe": "dormindo",
+   "prop": "celular",
+   "side": -1,
+   "in": 6.7,
+   "react": 6.95,
+   "out": 10.55
+  }
+ ],
+ "turn": {
+  "big": [
+   "Você não",
+   "está sozinha."
+  ],
+  "accent": "sozinha.",
+  "calm": 10.6,
+  "lead_at": 10.75,
+  "hero": 10.95,
+  "words": [
+   10.95,
+   11.09,
+   11.23,
+   11.37
+  ],
+  "sprout": 10.8,
+  "hearts": 11.8,
+  "out": 12.97
+ },
+ "cta": {
+  "lines": [
+   "Quer conhecer?",
+   "É só comentar APP."
+  ],
+  "accent": 1,
+  "icon": "comentar",
+  "typed": "APP",
+  "in": 13.17,
+  "pill": 13.77,
+  "typeStart": 14.02,
+  "typeEnd": 14.29,
+  "end": 15.59
+ },
+ "duration": 15.6,
+ "id": "R05",
+ "layout": "reel",
+ "night": true
+}

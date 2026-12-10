@@ -28,7 +28,9 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 | Ter 08/12 | dia | Story S7 Carinho da noite + story final | `stories/s7.json` + still | feito (`entregas/ter-08-12/`) |
 | Qua 09/12 | 20:00 | Carrossel 2 | BrotinhoSlide ×6 | feito (`entregas/qua-09-12/`) |
 | Qua 09/12 | dia | Story S1 Apresentação (ciclo 2) + caixinha | `stories/s1.json` + still | feito (`entregas/qua-09-12/`) |
-| Qui 10/12 em diante | | Reel 5 a Carrossel 12; Story S2 na qui 10 | ainda sem roteiro no repositório | a fazer |
+| Qui 10/12 | 21:00 | Reel 5 3h da manhã | `reels/r05.json` | feito (`entregas/qui-10-12/`) |
+| Qui 10/12 | dia | Story S2 Rotina real (estreia) | BrotinhoS2 | feito (`entregas/qui-10-12/`) |
+| Sex 11/12 em diante | | Carrossel 3 a Carrossel 12 e Reel 6 em diante | ainda sem roteiro no repositório | a fazer |
 
 "a renderizar" = textos prontos em `brotinho/semana-04-09.json`, `brotinho/reels/` e `brotinho/stories/`; falta rodar o comando de `COMANDOS.md`.
 
@@ -764,7 +766,7 @@ Os Stories ocorrem todos os dias, de 3 a 5 por dia: manhã (08h às 10h), começ
 | Seg 07/12 | S6 | Bastidores | Caixinha: qual vídeo quer ver | feito |
 | Ter 08/12 | S7 | Carinho da noite | Caixinha: palavra de carinho | feito |
 | Qua 09/12 | S1 | Apresentação (ciclo 2) | Enquete: gestante ou já sou mãe | feito |
-| Qui 10/12 | S2 | Rotina real (estreia) | Controle deslizante: como está o seu dia | feito (BrotinhoS2) |
+| Qui 10/12 | S2 | Rotina real (estreia) | Controle deslizante: como está o seu dia | feito (BrotinhoS2, `entregas/qui-10-12/`) |
 
 - [ ] Depois de 08/12, repetir o ciclo todas as semanas como no doc (qua S1, qui S2, sex S3, sáb S4, dom S5, seg S6, ter S7), com os mesmos clipes e stickers novos.
 - [ ] Compartilhar todo Reels e todo carrossel nos Stories no mesmo dia, com enquete ou caixinha.
