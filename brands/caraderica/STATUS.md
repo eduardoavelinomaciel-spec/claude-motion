@@ -9,6 +9,7 @@ Fontes (decisão da usuária em 04/12: seguir SOMENTE o plano completo):
 - Visual v1 (theme.ts, Backdrop + Ripples, Icons.tsx, estrutura do Reel1.tsx). Sem bolhas.
 - Só efeitos sonoros, sem música. Sem preço (R$) em nenhuma peça. Entrega só com som. Sem prévia.
 - Legenda do TikTok sempre curta: gancho + 1 linha + pedido de ação, aviso de dermatologista quando for dica, 3 hashtags. Instagram usa a legenda completa do plano.
+- Coerência: antes de cada peça, veja o que já foi postado (tabela abaixo). A peça nova retoma o que já saiu ("como no Reel de quarta..."), nunca contradiz nem repete como se fosse novidade.
 - Na resposta final, mande sempre a legenda de cada peça de feed (Instagram e TikTok) no próprio chat, em bloco pronto para copiar, além do `legendas.txt` no zip.
 - Arquivos do "guia de postagem por dia" e do vídeo de teste antigo: visual anterior, não usar.
 
@@ -23,8 +24,8 @@ Fontes (decisão da usuária em 04/12: seguir SOMENTE o plano completo):
 | 06/12 | Story caixinha 20h | `CaraDeRicaStory-caixinha-0612` | pronto |
 | 07/12 | Reel 1 + Stories 09h enquete, 14h bastidor, 20h no ar | `CaraDeRicaReel1`, `-enquete-0712`, `-aviso-0712` | pronto |
 | 08/12 | Post 1 (IG + TikTok) + Story dica 09h | `CaraDeRicaPost1-ig/tt`, `CaraDeRicaStory-dica-0812` | pronto |
-| 09/12 | Reel 2 + Stories 09h quiz, 14h bastidor, 20h no ar | `CaraDeRicaReel2`, `-quiz-0912`, `-bastidor-0912`, `-aviso-0912` | pronto (20h corrigido e 14h bastidor feito em 04/12) |
-| 10/12 | Post 2 protetor solar (IG + TikTok) + Stories 09h enquete "Você sabe a ordem da sua rotina?", 14h 2 dúvidas comuns | `CaraDeRicaPost2-ig/tt`, `CaraDeRicaStory-enquete-1012`, `-duvidas-1012` | pronto em 10/12. 14h: não houve pergunta real na caixinha; a usuária pediu 2 perguntas criadas, com o rótulo "Dúvidas comuns". 20h = repost nativo do carrossel (plano) |
+| 09/12 | Reel 2 + Stories 09h quiz, 14h bastidor, 20h no ar | `CaraDeRicaReel2`, `-quiz-0912`, `-bastidor-0912`, `-aviso-0912` | **Reel 2 "a ordem certa da rotina" postado 09/12** (manhã: limpar, hidratar, protetor; noite: limpar, tratar, hidratar) |
+| 10/12 | Post 2 protetor solar (IG + TikTok) + Stories 09h enquete "Você sabe a ordem da sua rotina?", 14h 2 dúvidas comuns | `CaraDeRicaPost2-ig/tt`, `CaraDeRicaStory-enquete-1012`, `-duvidas-1012` | pronto em 10/12; 09h e 14h retomam o Reel 2 de quarta. 14h: não houve pergunta real na caixinha; a usuária pediu 2 perguntas criadas, com o rótulo "Dúvidas comuns". 20h = repost nativo do carrossel (plano) |
 | — | Capas de destaque: Comece aqui, Quiz, Mitos, Rotina, Dúvidas, App | `CaraDeRicaDestaque-*` | pronto |
 
 ## Sáb 05/12 pelo plano completo

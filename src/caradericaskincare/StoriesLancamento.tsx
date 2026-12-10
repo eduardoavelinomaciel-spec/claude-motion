@@ -851,15 +851,20 @@ const Enquete1012: React.FC<{t: number; frame: number}> = ({t, frame}) => {
       </div>
       <Lines t={t} at={tl.title} top={860} size={116} lines={['Você sabe a ordem', 'da sua', <Rose key="r">rotina?</Rose>]} />
       <Note t={t} at={tl.footer} top={1540}>
-        O resultado sai no sábado, no feed.
+        Viu o Reel de quarta? Resultado no sábado.
       </Note>
     </>
   );
 };
 
 // As perguntas não vieram da caixinha (não houve respostas reais): o rótulo diz "dúvidas comuns", nunca "vocês perguntaram".
-const QA: {q: string; a: React.ReactNode}[] = [
-  {q: 'Protetor vai antes ou depois do hidratante?', a: <>Depois. É o <Rose>último passo</Rose> da manhã.</>},
+// A primeira retoma o Reel 2 (09/12, a ordem certa da rotina), já postado.
+const QA: {q: string; a: React.ReactNode; note?: string}[] = [
+  {
+    q: 'Protetor vai antes ou depois do hidratante?',
+    a: <>Depois. É o <Rose>último passo</Rose> da manhã.</>,
+    note: 'Como no Reel de quarta: limpar, hidratar, protetor solar.',
+  },
   {q: 'Pele oleosa pode usar protetor?', a: <>Pode e deve. Prefira textura em <Rose>gel ou toque seco.</Rose></>},
 ];
 
@@ -871,7 +876,7 @@ const Duvidas1012: React.FC<{t: number; frame: number}> = ({t, frame}) => {
         <Label color={P.goldDeep}>Dúvidas comuns</Label>
       </div>
       {QA.map((x, i) => {
-        const top = 420 + i * 520;
+        const top = 420 + i * 580;
         const k = sp(frame, tl.items[i], {damping: 14, stiffness: 160});
         const ck = sp(frame, tl.checks[i], {damping: 10, stiffness: 220, mass: 0.7});
         return (
@@ -898,9 +903,26 @@ const Duvidas1012: React.FC<{t: number; frame: number}> = ({t, frame}) => {
               <svg width={76} height={76} viewBox="-38 -38 76 76" style={{flexShrink: 0, marginTop: 6}}>
                 <Check k={ck} />
               </svg>
-              <Mask k={rise(t, tl.checks[i] + 0.05)}>
-                <Serif size={80}>{x.a}</Serif>
-              </Mask>
+              <div>
+                <Mask k={rise(t, tl.checks[i] + 0.05)}>
+                  <Serif size={80}>{x.a}</Serif>
+                </Mask>
+                {x.note && (
+                  <div
+                    style={{
+                      marginTop: 22,
+                      fontFamily: F.sans,
+                      fontWeight: 500,
+                      fontSize: 34,
+                      lineHeight: 1.3,
+                      color: P.sageDeep,
+                      opacity: rise(t, tl.checks[i] + 0.45),
+                    }}
+                  >
+                    {x.note}
+                  </div>
+                )}
+              </div>
             </div>
           </div>
         );
