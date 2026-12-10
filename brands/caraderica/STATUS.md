@@ -8,6 +8,7 @@ Fontes (decisão da usuária em 04/12: seguir SOMENTE o plano completo):
 ## Decisões da usuária (valem por cima do plano)
 - Visual v1 (theme.ts, Backdrop + Ripples, Icons.tsx, estrutura do Reel1.tsx). Sem bolhas.
 - Só efeitos sonoros, sem música. Sem preço (R$) em nenhuma peça. Entrega só com som. Sem prévia.
+- Legenda do TikTok sempre curta: gancho + 1 linha + pedido de ação, aviso de dermatologista quando for dica, 3 hashtags. Instagram usa a legenda completa do plano.
 - Arquivos do "guia de postagem por dia" e do vídeo de teste antigo: visual anterior, não usar.
 
 ## O que já existe (visual v1)
