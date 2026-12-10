@@ -19,6 +19,8 @@ import a7 from '../../timelines/caradericaskincare-story-aviso-0712.json';
 import q9 from '../../timelines/caradericaskincare-story-quiz-0912.json';
 import a9 from '../../timelines/caradericaskincare-story-aviso-0912.json';
 import b9 from '../../timelines/caradericaskincare-story-bastidor-0912.json';
+import e10 from '../../timelines/caradericaskincare-story-enquete-1012.json';
+import d10 from '../../timelines/caradericaskincare-story-duvidas-1012.json';
 
 // Stories de 02/12: apresentação (09:00) e convite para o carrossel "Comece aqui" (14:00).
 // Stories de 03 a 06/12: enquete e aviso (03), convite ao Reel Mito ou Verdade (04), dica de sábado (05), caixinha (06).
@@ -37,6 +39,8 @@ export const LANC_TL = {
   'quiz-0912': q9,
   'bastidor-0912': b9,
   'aviso-0912': a9,
+  'enquete-1012': e10,
+  'duvidas-1012': d10,
 };
 export type LancKind = keyof typeof LANC_TL;
 const PAD = 96;
@@ -829,6 +833,85 @@ const Aviso0912: React.FC<{t: number; frame: number}> = ({t, frame}) => {
   );
 };
 
+// Quinta 10/12: 09:00 enquete que vira o dado do Post 3 (12/12); 14:00 duas dúvidas respondidas em animação curta.
+const Enquete1012: React.FC<{t: number; frame: number}> = ({t, frame}) => {
+  const tl = e10;
+  return (
+    <>
+      <Medal t={t} frame={frame} at={tl.circle} y={570} r={170} ripples={tl.ripples}>
+        <g transform="translate(-70 0) scale(0.7)">
+          <Sun t={t} />
+        </g>
+        <g transform="translate(74 6) scale(0.7)">
+          <Moon t={t} fix={1} />
+        </g>
+      </Medal>
+      <div style={{position: 'absolute', top: 800, width: W, textAlign: 'center', opacity: rise(t, tl.label, 0.5)}}>
+        <Label color={P.goldDeep}>Enquete</Label>
+      </div>
+      <Lines t={t} at={tl.title} top={860} size={116} lines={['Você sabe a ordem', 'da sua', <Rose key="r">rotina?</Rose>]} />
+      <Note t={t} at={tl.footer} top={1540}>
+        O resultado sai no sábado, no feed.
+      </Note>
+    </>
+  );
+};
+
+// As perguntas não vieram da caixinha (não houve respostas reais): o rótulo diz "dúvidas comuns", nunca "vocês perguntaram".
+const QA: {q: string; a: React.ReactNode}[] = [
+  {q: 'Protetor vai antes ou depois do hidratante?', a: <>Depois. É o <Rose>último passo</Rose> da manhã.</>},
+  {q: 'Pele oleosa pode usar protetor?', a: <>Pode e deve. Prefira textura em <Rose>gel ou toque seco.</Rose></>},
+];
+
+const Duvidas1012: React.FC<{t: number; frame: number}> = ({t, frame}) => {
+  const tl = d10;
+  return (
+    <>
+      <div style={{position: 'absolute', top: 300, width: W, textAlign: 'center', opacity: rise(t, tl.label, 0.5)}}>
+        <Label color={P.goldDeep}>Dúvidas comuns</Label>
+      </div>
+      {QA.map((x, i) => {
+        const top = 420 + i * 520;
+        const k = sp(frame, tl.items[i], {damping: 14, stiffness: 160});
+        const ck = sp(frame, tl.checks[i], {damping: 10, stiffness: 220, mass: 0.7});
+        return (
+          <div key={i} style={{position: 'absolute', top, left: PAD, right: PAD}}>
+            <div
+              style={{
+                padding: '34px 44px',
+                borderRadius: '40px 40px 40px 10px',
+                background: P.white,
+                boxShadow: `inset 0 0 0 3px ${P.rose}, 0 18px 40px rgba(122,52,70,0.10)`,
+                fontFamily: F.sans,
+                fontWeight: 600,
+                fontSize: 46,
+                lineHeight: 1.25,
+                color: P.wine,
+                opacity: k,
+                transform: `translateY(${(1 - k) * 30}px) scale(${lerp(0.92, 1, k)})`,
+                transformOrigin: 'left bottom',
+              }}
+            >
+              {x.q}
+            </div>
+            <div style={{display: 'flex', alignItems: 'flex-start', gap: 26, marginTop: 40}}>
+              <svg width={76} height={76} viewBox="-38 -38 76 76" style={{flexShrink: 0, marginTop: 6}}>
+                <Check k={ck} />
+              </svg>
+              <Mask k={rise(t, tl.checks[i] + 0.05)}>
+                <Serif size={80}>{x.a}</Serif>
+              </Mask>
+            </div>
+          </div>
+        );
+      })}
+      <Note t={t} at={tl.footer} top={1545}>
+        Sua dúvida pode virar o próximo post.
+      </Note>
+    </>
+  );
+};
+
 const BODIES: Record<LancKind, React.FC<{t: number; frame: number}>> = {
   apresentacao: Apresentacao,
   convite: Convite,
@@ -842,6 +925,8 @@ const BODIES: Record<LancKind, React.FC<{t: number; frame: number}>> = {
   'quiz-0912': Quiz0912,
   'bastidor-0912': Bastidor0912,
   'aviso-0912': Aviso0912,
+  'enquete-1012': Enquete1012,
+  'duvidas-1012': Duvidas1012,
 };
 
 export const StoryLancamento: React.FC<{kind: LancKind}> = ({kind}) => {

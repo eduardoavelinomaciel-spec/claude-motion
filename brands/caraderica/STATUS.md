@@ -1,4 +1,4 @@
-# Cara de Rica — status (atualizado em 04/12/2026)
+# Cara de Rica — status (atualizado em 10/12/2026)
 
 Fontes (decisão da usuária em 04/12: seguir SOMENTE o plano completo):
 1. Este arquivo (decisões da usuária + o que já existe).
@@ -23,6 +23,7 @@ Fontes (decisão da usuária em 04/12: seguir SOMENTE o plano completo):
 | 07/12 | Reel 1 + Stories 09h enquete, 14h bastidor, 20h no ar | `CaraDeRicaReel1`, `-enquete-0712`, `-aviso-0712` | pronto |
 | 08/12 | Post 1 (IG + TikTok) + Story dica 09h | `CaraDeRicaPost1-ig/tt`, `CaraDeRicaStory-dica-0812` | pronto |
 | 09/12 | Reel 2 + Stories 09h quiz, 14h bastidor, 20h no ar | `CaraDeRicaReel2`, `-quiz-0912`, `-bastidor-0912`, `-aviso-0912` | pronto (20h corrigido e 14h bastidor feito em 04/12) |
+| 10/12 | Post 2 protetor solar (IG + TikTok) + Stories 09h enquete "Você sabe a ordem da sua rotina?", 14h 2 dúvidas comuns | `CaraDeRicaPost2-ig/tt`, `CaraDeRicaStory-enquete-1012`, `-duvidas-1012` | pronto em 10/12. 14h: não houve pergunta real na caixinha; a usuária pediu 2 perguntas criadas, com o rótulo "Dúvidas comuns". 20h = repost nativo do carrossel (plano) |
 | — | Capas de destaque: Comece aqui, Quiz, Mitos, Rotina, Dúvidas, App | `CaraDeRicaDestaque-*` | pronto |
 
 ## Sáb 05/12 pelo plano completo
@@ -42,11 +43,10 @@ Sem peça de feed (Semana 0: "sem peça de feed neste dia; poste só os Stories 
 - **Preço e música** do plano original: ignorados (decisão da usuária). Post 9 (26/12, "Quanto custa...") precisa de outro ângulo.
 
 ## Ainda falta produzir
-Stories de 10 a 13/12: horários e textos do guia de postagem (`guia-postagem-original.md`), refeitos no visual v1.
+Stories de 11 a 13/12: seguir o modelo de Stories do `plano-original.md` (o guia de postagem antigo não vale).
 
 | Dia | Peça | Depende de |
 |---|---|---|
-| Qui 10/12 | Post 2 protetor solar (IG + TikTok); Stories 09h enquete "Você sabe a ordem da sua rotina?", 14h dica "2 dedos de protetor", 20h convite do carrossel | — |
 | Sex 11/12 | Reel 3 Mito ou Verdade parte 2; Stories 09h quiz novo, 14h dica teste no antebraço, 20h "quantas você acertou?" | — |
 | Sáb 12/12 | Post 3 resultado da semana (IG + TikTok); Stories 09h enquete "Qual passo você mais pula?", 14h dica "limpe antes de dormir" | Post 3: número real da enquete de 10/12 e 3 perguntas da caixinha |
 | Dom 13/12 | Story 20h enquete tipo de pele | — |
