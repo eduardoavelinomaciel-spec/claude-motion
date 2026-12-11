@@ -3,7 +3,7 @@ import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import {clamp01, easeIn, easeInOut, easeOut, lerp, prog, sp} from '../lib';
 import {Grain, Mask} from '../components/primitives';
 import {useFonts} from '../components/useFonts';
-import {Bookmark, Check, HotDrop, Moon, Towel} from './Icons';
+import {Bookmark, Bottles, Check, HotDrop, Moon, Patch, SunClock, Towel} from './Icons';
 import {Backdrop, Label, Ripples} from './brand';
 import {F, FPS, H, P, W} from './theme';
 
@@ -124,7 +124,7 @@ const CloudSun: React.FC<{t: number; fix: number}> = ({t, fix}) => (
   </g>
 );
 
-const ICONS = {drop: Drop, moon: Moon, hotdrop: HotDrop, cloudsun: CloudSun, towel: Towel};
+const ICONS = {drop: Drop, moon: Moon, hotdrop: HotDrop, cloudsun: CloudSun, towel: Towel, bottles: Bottles, sunclock: SunClock, patch: Patch};
 
 const XBadge: React.FC<{k: number}> = ({k}) => (
   <g transform={`scale(${k})`}>

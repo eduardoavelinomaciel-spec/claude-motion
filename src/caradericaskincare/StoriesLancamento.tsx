@@ -4,7 +4,7 @@ import {clamp01, easeInOut, easeOut, lerp, prog, sp} from '../lib';
 import {Grain, Mask} from '../components/primitives';
 import {useFonts} from '../components/useFonts';
 import {Backdrop, Label, Ripples} from './brand';
-import {HotDrop, Moon} from './Icons';
+import {HotDrop, Moon, Patch, Towel} from './Icons';
 import {Sun} from './Reel2';
 import {F, FPS, P, W} from './theme';
 import ap from '../../timelines/caradericaskincare-story-apresentacao.json';
@@ -18,6 +18,9 @@ import e7 from '../../timelines/caradericaskincare-story-enquete-0712.json';
 import a7 from '../../timelines/caradericaskincare-story-aviso-0712.json';
 import q9 from '../../timelines/caradericaskincare-story-quiz-0912.json';
 import a9 from '../../timelines/caradericaskincare-story-aviso-0912.json';
+import q11 from '../../timelines/caradericaskincare-story-quiz-1112.json';
+import d11 from '../../timelines/caradericaskincare-story-dica-1112.json';
+import a11 from '../../timelines/caradericaskincare-story-aviso-1112.json';
 
 // Stories de 02/12: apresentação (09:00) e convite para o carrossel "Comece aqui" (14:00).
 // Stories de 03 a 06/12: enquete e aviso (03), convite ao Reel Mito ou Verdade (04), dica de sábado (05), caixinha (06).
@@ -35,6 +38,9 @@ export const LANC_TL = {
   'aviso-0712': a7,
   'quiz-0912': q9,
   'aviso-0912': a9,
+  'quiz-1112': q11,
+  'dica-1112': d11,
+  'aviso-1112': a11,
 };
 export type LancKind = keyof typeof LANC_TL;
 const PAD = 96;
@@ -745,6 +751,112 @@ const Aviso0912: React.FC<{t: number; frame: number}> = ({t, frame}) => {
   );
 };
 
+
+// 11/12: quiz novo 09h (não entrega respostas da parte 2), dica do teste 14h, "quantas você acertou?" 20h.
+const Quiz1112: React.FC<{t: number; frame: number}> = ({t, frame}) => {
+  const tl = q11;
+  return (
+    <>
+      <Medal t={t} frame={frame} at={tl.circle} y={570} r={170} ripples={tl.ripples}>
+        <g transform="scale(1.05)">
+          <Towel t={t} fix={0} />
+        </g>
+      </Medal>
+      <div style={{position: 'absolute', top: 800, width: W, textAlign: 'center', opacity: rise(t, tl.label, 0.5)}}>
+        <Label color={P.goldDeep}>Quiz</Label>
+      </div>
+      <Lines t={t} at={tl.title} top={860} size={116} lines={['Esfoliar todo dia', 'deixa a pele', <Rose key="r">mais lisa?</Rose>]} />
+      <Note t={t} at={tl.footer} top={1540}>
+        Mais mitos hoje às 12h, no Reel.
+      </Note>
+    </>
+  );
+};
+
+const Dica1112: React.FC<{t: number; frame: number}> = ({t, frame}) => {
+  const tl = d11;
+  const fix = prog(t, tl.fix, tl.fix + 1.2, easeInOut);
+  return (
+    <>
+      <div style={{position: 'absolute', top: 300, width: W, textAlign: 'center', opacity: rise(t, tl.label, 0.5)}}>
+        <Label color={P.goldDeep}>Dica</Label>
+      </div>
+      <Medal t={t} frame={frame} at={tl.circle} y={620} r={190} ripples={tl.ripples}>
+        <g transform="scale(1.2)">
+          <Patch t={t} fix={fix} />
+        </g>
+      </Medal>
+      <Lines t={t} at={tl.title} top={900} size={124} lines={['Produto novo?', <Rose key="r">Teste antes.</Rose>]} />
+      <div style={{position: 'absolute', top: 1210, width: W, textAlign: 'center', opacity: rise(t, tl.sub)}}>
+        <div style={{fontFamily: F.sans, fontSize: 42, lineHeight: 1.35, color: P.wine, fontWeight: 500}}>
+          Passe um pouco no antebraço ou atrás
+          <br />
+          da orelha e observe por 24 a 48 horas.
+        </div>
+      </div>
+      <div style={{position: 'absolute', top: 1470, width: W, textAlign: 'center', opacity: rise(t, tl.footer)}}>
+        <Label color={P.sageDeep} style={{fontSize: 32}}>
+          Está no Reel de hoje{' '}
+          <span style={{display: 'inline-block', transform: `translateX(${Math.max(0, Math.sin(t * 5)) * 10}px)`}}>→</span>
+        </Label>
+      </div>
+    </>
+  );
+};
+
+const Aviso1112: React.FC<{t: number; frame: number}> = ({t, frame}) => {
+  const tl = a11;
+  return (
+    <>
+      <Ripples t={t} x={CX} y={980} r0={360} times={tl.ripples} />
+      <div style={{position: 'absolute', top: 300, left: PAD, right: PAD, textAlign: 'center'}}>
+        <div style={{opacity: rise(t, tl.label, 0.5)}}>
+          <Label color={P.goldDeep}>Mito ou verdade · parte 2</Label>
+        </div>
+        <div style={{marginTop: 24}}>
+          <Mask k={rise(t, tl.title, 0.85)}>
+            <Serif size={110}>
+              Quantas você <i style={{color: P.roseDeep}}>acertou?</i>
+            </Serif>
+          </Mask>
+        </div>
+      </div>
+      <FeedCard
+        t={t}
+        frame={frame}
+        at={tl.card}
+        icon={
+          <text y={78} textAnchor="middle" fontFamily={F.serif} fontStyle="italic" fontSize={230} fill={P.roseDeep}>
+            ?
+          </text>
+        }
+        title={
+          <>
+            Mito ou
+            <br />
+            <i style={{color: P.roseDeep}}>verdade?</i>
+            <br />
+            <span style={{fontSize: 44}}>parte 2</span>
+          </>
+        }
+      />
+      <div style={{position: 'absolute', top: 1450, width: W, textAlign: 'center'}}>
+        <Mask k={rise(t, tl.footer)}>
+          <Serif size={80}>
+            Comente de <i style={{color: P.roseDeep}}>0 a 4</i>
+          </Serif>
+        </Mask>
+        <div style={{marginTop: 18, opacity: rise(t, tl.footer + 0.3)}}>
+          <Label color={P.sageDeep} style={{fontSize: 32}}>
+            Veja no feed{' '}
+            <span style={{display: 'inline-block', transform: `translateX(${Math.max(0, Math.sin(t * 5)) * 10}px)`}}>→</span>
+          </Label>
+        </div>
+      </div>
+    </>
+  );
+};
+
 const BODIES: Record<LancKind, React.FC<{t: number; frame: number}>> = {
   apresentacao: Apresentacao,
   convite: Convite,
@@ -757,6 +869,9 @@ const BODIES: Record<LancKind, React.FC<{t: number; frame: number}>> = {
   'aviso-0712': Aviso0712,
   'quiz-0912': Quiz0912,
   'aviso-0912': Aviso0912,
+  'quiz-1112': Quiz1112,
+  'dica-1112': Dica1112,
+  'aviso-1112': Aviso1112,
 };
 
 export const StoryLancamento: React.FC<{kind: LancKind}> = ({kind}) => {

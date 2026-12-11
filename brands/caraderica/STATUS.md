@@ -23,6 +23,7 @@ Fontes, em ordem de prioridade:
 | 07/12 | Reel 1 + Stories 09h enquete, 14h bastidor, 20h no ar | `CaraDeRicaReel1`, `-enquete-0712`, `-aviso-0712` | pronto |
 | 08/12 | Post 1 (IG + TikTok) + Story dica 09h | `CaraDeRicaPost1-ig/tt`, `CaraDeRicaStory-dica-0812` | pronto |
 | 09/12 | Reel 2 + Stories 09h quiz, 14h bastidor, 20h no ar | `CaraDeRicaReel2`, `-quiz-0912`, `-aviso-0912` | pronto (20h corrigido em 04/12) |
+| 11/12 | Reel 3 Mito ou Verdade parte 2 + Stories 09h quiz "Esfoliar todo dia...", 14h dica teste, 20h "Quantas você acertou?" | `CaraDeRicaMito-parte2` + `timelines/caradericaskincare-mito-parte2.json`, `CaraDeRicaStory-quiz-1112`, `-dica-1112`, `-aviso-1112` | pronto (11/12) |
 | — | Capas de destaque: Comece aqui, Quiz, Mitos, Rotina, Dúvidas, App | `CaraDeRicaDestaque-*` | pronto |
 
 ## Conflitos resolvidos em 04/12
@@ -38,7 +39,6 @@ Stories de 10 a 13/12: horários e textos do guia de postagem (`guia-postagem-or
 | Dia | Peça | Depende de |
 |---|---|---|
 | Qui 10/12 | Post 2 protetor solar (IG + TikTok); Stories 09h enquete "Você sabe a ordem da sua rotina?", 14h dica "2 dedos de protetor", 20h convite do carrossel | — |
-| Sex 11/12 | Reel 3 Mito ou Verdade parte 2; Stories 09h quiz novo, 14h dica teste no antebraço, 20h "quantas você acertou?" | — |
 | Sáb 12/12 | Post 3 resultado da semana (IG + TikTok); Stories 09h enquete "Qual passo você mais pula?", 14h dica "limpe antes de dormir" | Post 3: número real da enquete de 10/12 e 3 perguntas da caixinha |
 | Dom 13/12 | Story 20h enquete tipo de pele | — |
 | 14 a 20/12 | Semana 2: Reel 4, Post 4, Reel 5, Post 5, Reel 6, Post 6 + Stories | Post 6: comentários A/B/C do Reel 4 |
