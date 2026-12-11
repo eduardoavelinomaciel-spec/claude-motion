@@ -9,7 +9,7 @@ import {C, clamp, easeIn, easeInOut, easeOut, F, lerp, prog, rand, sp, win} from
 import example from '../../timelines/auto/brotinho-r02.json';
 
 // A Reel driven entirely by a timeline made by brotinho/plan.py from brotinho/reels/<nome>.json.
-type Beat = {text: string[]; items?: string[]; style?: 'card' | 'bubble' | 'checklist'; face?: string; bebe?: string; prop?: string; side: number; in: number; react: number; out: number};
+type Beat = {text: string[]; items?: string[]; style?: 'card' | 'bubble' | 'checklist'; face?: string; bebe?: string; prop?: string; propDy?: number; side: number; in: number; react: number; out: number};
 export type ReelTL = {
   layout?: 'reel' | 'story';
   night?: boolean;
@@ -356,7 +356,10 @@ export const BrotinhoReel: React.FC<{tl: ReelTL}> = ({tl}) => {
         ))}
       </div>
       {tl.beats.filter((b) => b.prop && b.prop !== 'lagrima').map((b, i) => (
-        <Prop key={i} kind={b.prop!} t={t} frame={frame} at={b.react} until={b.out} />
+        // propDy: per-beat vertical nudge, for a prop that a tall card would cover
+        <div key={i} style={{position: 'absolute', inset: 0, transform: `translateY(${b.propDy ?? 0}px)`}}>
+          <Prop kind={b.prop!} t={t} frame={frame} at={b.react} until={b.out} />
+        </div>
       ))}
       <Hearts tl={tl} t={t} />
       {tl.night ? (
