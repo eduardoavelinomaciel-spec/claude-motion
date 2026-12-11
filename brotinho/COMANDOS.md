@@ -51,5 +51,6 @@ Os vídeos saem de `scripts/brotinho.sh` prontos para upload (H.264 1080x1920, c
 
 - `brotinho/reels/<nome>.json` e `brotinho/stories/<nome>.json`: roteiro curto (telas, rosto, bebê, prop). `brotinho/plan.py` vira timeline em `timelines/auto/`; `src/brotinho/BrotinhoReel.tsx` desenha e `sfx/cues/brotinho-reel.py` faz o som.
 - Campos de cada tela: `text` (2 linhas), `style` (`card`, `bubble`, `checklist`), `face` (neutra, cansada, exausta, forcado, sorriso, feliz, emocionada, pensativa), `bebe` (dormindo, acordado, agitado), `prop` (relogio, rabisco, susto, lagrima, tempo, duvida, zzz, celular).
+- Última tela (`cta`): nos Reels fica 3 s a mais por padrão (pedido de 11/12); `"hold": <segundos>` no `cta` muda isso numa peça. Stories não ganham tempo extra. `propDy` numa tela desce o prop quando o card é alto (Reel 5).
 - Stills: `BrotinhoTexto` (story de texto), `BrotinhoFundo` (fundo de enquete/caixinha), `BrotinhoSlide` (carrossel), em `src/brotinho/Stills.tsx`.
 - Peças feitas à mão antes do modo econômico (não mexer, só reusar): BrotinhoR01, BrotinhoR02, BrotinhoS2, BrotinhoS3, BrotinhoS4, destaques (`entregas/destaques/`).

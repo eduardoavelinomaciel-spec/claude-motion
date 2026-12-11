@@ -49,7 +49,8 @@ def plan(s):
     pill = cin + 0.6
     ts = pill + 0.25
     te = ts + 0.09 * max(1, len(cta.get("typed", "")))
-    end = max(te + 1.3, cin + 2.2) + cta.get("hold", 0)  # hold: extra seconds on the last screen
+    # hold: extra seconds on the last screen; Reels hold 3 s by default (decided 11/12), Stories none
+    end = max(te + 1.3, cin + 2.2) + cta.get("hold", 0 if s.get("layout") == "story" else 3)
     if s.get("layout") == "story":
         end = max(end, cin + 3.4)
     t["cta"] = {**cta, "in": round(cin, 2), "pill": round(pill, 2), "typeStart": round(ts, 2), "typeEnd": round(te, 2), "end": round(end, 2)}

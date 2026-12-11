@@ -7,5 +7,5 @@
   {"text": ["Eu uso um app com guias,", "receitas e chás para", "aumentar a produção", "de leite."], "style": "card", "face": "feliz", "bebe": "dormindo", "prop": "celular", "propDy": 140}
  ],
  "hero": {"big": ["Um apoio", "para as noites", "de dúvida."], "accent": "apoio"},
- "cta": {"lines": ["Quer conhecer?", "É só comentar APP."], "accent": 1, "icon": "comentar", "typed": "APP", "hold": 3}
+ "cta": {"lines": ["Quer conhecer?", "É só comentar APP."], "accent": 1, "icon": "comentar", "typed": "APP"}
 }
