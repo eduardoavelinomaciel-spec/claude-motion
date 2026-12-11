@@ -248,5 +248,82 @@
    "som": "s2",
    "nome": "1-story-clipe-rotina-real"
   }
+ ],
+ "sex-11-12": [
+  {
+   "slides": "carrossel-3-13h30",
+   "total": 6,
+   "cta": "Comente 1, 2 ou 3",
+   "lista": [
+    {
+     "lines": [
+      "3 mitos que fazem",
+      "muita mãe se sentir",
+      "culpada."
+     ],
+     "accent": 2
+    },
+    {
+     "lines": [
+      "Mito 1: “Mãe de verdade",
+      "nasce sabendo.”",
+      "Ninguém nasce sabendo.",
+      "Aprende-se todo dia."
+     ],
+     "accent": 3
+    },
+    {
+     "lines": [
+      "Mito 2: “Pedir ajuda",
+      "é fraqueza.”",
+      "Pedir ajuda também é",
+      "cuidar do seu bebê."
+     ],
+     "accent": 3
+    },
+    {
+     "lines": [
+      "Mito 3: “Se está difícil,",
+      "estou fazendo errado.”",
+      "Difícil não quer",
+      "dizer errado."
+     ],
+     "accent": 3
+    },
+    {
+     "lines": [
+      "Você não precisa",
+      "dar conta de tudo",
+      "sozinha."
+     ],
+     "accent": 2
+    },
+    {
+     "lines": [
+      "Qual mito você",
+      "já acreditou?"
+     ],
+     "accent": 1
+    }
+   ]
+  },
+  {
+   "comp": "BrotinhoS3",
+   "som": "s3",
+   "nome": "1-story-clipe-lembrete-de-cuidado"
+  },
+  {
+   "still": "BrotinhoFundo",
+   "nome": "2-story-tarde-compartilhar-carrossel-3",
+   "props": {
+    "pre": "Saiu post novo:",
+    "lines": [
+     "3 mitos que",
+     "dão culpa"
+    ],
+    "accent": 1,
+    "face": "sorriso"
+   }
+  }
  ]
 }

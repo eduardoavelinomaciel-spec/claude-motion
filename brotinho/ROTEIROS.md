@@ -30,7 +30,9 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 | Qua 09/12 | dia | Story S1 Apresentação (ciclo 2) + caixinha | `stories/s1.json` + still | feito (`entregas/qua-09-12/`) |
 | Qui 10/12 | 21:00 | Reel 5 3h da manhã | `reels/r05.json` | feito v3 (`entregas/qui-10-12/`: celular inteiro na tela, frase “Um apoio para as noites de dúvida.”, última tela “É só comentar APP” 3 s mais longa, 19,5 s no total; v1 e v2 em `entregas/versoes-anteriores/` e `reels/r05-v1.json`, `reels/r05-v2.json`) |
 | Qui 10/12 | dia | Story S2 Rotina real (estreia) | BrotinhoS2 | feito (`entregas/qui-10-12/`) |
-| Sex 11/12 em diante | | Carrossel 3 a Carrossel 12 e Reel 6 em diante | ainda sem roteiro no repositório | a fazer |
+| Sex 11/12 | 13:30 | Carrossel 3 3 mitos que dão culpa | BrotinhoSlide ×6 | feito (`entregas/sex-11-12/`) |
+| Sex 11/12 | dia | Story S3 Lembrete de cuidado (ciclo 2) + story “Saiu post novo” do Carrossel 3 | BrotinhoS3 + BrotinhoFundo | feito (`entregas/sex-11-12/`; S3 re-renderizado como master de upload, v1 em `entregas/versoes-anteriores/brotinho-s3-v1-ate-10-12.mp4`) |
+| Sáb 12/12 em diante | | Carrossel 4 a Carrossel 12 e Reel 6 em diante | ainda sem roteiro no repositório | a fazer |
 
 "a renderizar" = textos prontos em `brotinho/semana-04-09.json`, `brotinho/reels/` e `brotinho/stories/`; falta rodar o comando de `COMANDOS.md`.
 
@@ -767,6 +769,7 @@ Os Stories ocorrem todos os dias, de 3 a 5 por dia: manhã (08h às 10h), começ
 | Ter 08/12 | S7 | Carinho da noite | Caixinha: palavra de carinho | feito |
 | Qua 09/12 | S1 | Apresentação (ciclo 2) | Enquete: gestante ou já sou mãe | feito |
 | Qui 10/12 | S2 | Rotina real (estreia) | Controle deslizante: como está o seu dia | feito (BrotinhoS2, `entregas/qui-10-12/`) |
+| Sex 11/12 | S3 | Lembrete de cuidado (ciclo 2) | Enquete: já bebeu água hoje (no próprio clipe) | feito (`entregas/sex-11-12/`) |
 
 - [ ] Depois de 08/12, repetir o ciclo todas as semanas como no doc (qua S1, qui S2, sex S3, sáb S4, dom S5, seg S6, ter S7), com os mesmos clipes e stickers novos.
 - [ ] Compartilhar todo Reels e todo carrossel nos Stories no mesmo dia, com enquete ou caixinha.
