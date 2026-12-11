@@ -28,7 +28,7 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 | Ter 08/12 | dia | Story S7 Carinho da noite + story final | `stories/s7.json` + still | feito (`entregas/ter-08-12/`) |
 | Qua 09/12 | 20:00 | Carrossel 2 | BrotinhoSlide ×6 | feito (`entregas/qua-09-12/`) |
 | Qua 09/12 | dia | Story S1 Apresentação (ciclo 2) + caixinha | `stories/s1.json` + still | feito (`entregas/qua-09-12/`) |
-| Qui 10/12 | 21:00 | Reel 5 3h da manhã | `reels/r05.json` | feito v2 (`entregas/qui-10-12/`: celular inteiro na tela, frase “Um apoio para as noites de dúvida.”; v1 em `entregas/versoes-anteriores/` e `reels/r05-v1.json`) |
+| Qui 10/12 | 21:00 | Reel 5 3h da manhã | `reels/r05.json` | feito v3 (`entregas/qui-10-12/`: celular inteiro na tela, frase “Um apoio para as noites de dúvida.”, última tela “É só comentar APP” 3 s mais longa, 19,5 s no total; v1 e v2 em `entregas/versoes-anteriores/` e `reels/r05-v1.json`, `reels/r05-v2.json`) |
 | Qui 10/12 | dia | Story S2 Rotina real (estreia) | BrotinhoS2 | feito (`entregas/qui-10-12/`) |
 | Sex 11/12 em diante | | Carrossel 3 a Carrossel 12 e Reel 6 em diante | ainda sem roteiro no repositório | a fazer |
 
