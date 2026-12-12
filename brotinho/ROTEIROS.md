@@ -9,6 +9,11 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 3. Stories: já foram postados o S1 Apresentação e o S4 Por dentro do app. Para mudar o mínimo, o sáb 05/12 (que era do S4) recebe o S3 Lembrete de cuidado, e o resto segue o doc: dom 06 S5, seg 07 S6, ter 08 S7. Depois o ciclo recomeça toda semana como no doc (qua S1, qui S2, sex S3, sáb S4, dom S5, seg S6, ter S7). O S2 Rotina real estreia na qui 10/12.
 4. Mensagem do app: o Mamãe Nutre é sobre aumentar a produção de leite, e as peças do app dizem isso: "14 guias, receitas e chás para aumentar a produção de leite" (sem o número de receitas e chás). Continua proibido prometer cura, prazo ou resultado garantido, e toda peça do app leva o aviso médico.
 
+## Ajustes de 12/12 (decididos pela dona do perfil)
+
+1. A sex 11/12 não foi postada. Do conteúdo de sex 11/12 em diante, tudo passa um dia para frente, sem mudar texto, peça, legenda nem horário: o que era de sex 11/12 sai no sáb 12/12, o de sáb 12/12 no dom 13/12, e assim por diante até o Carrossel 12, que sai no sáb 02/01. Os Stories seguem a mesma regra.
+2. As datas abaixo já estão com o ajuste. As peças de feriado mantêm o conteúdo e o dia novo (a reciclagem da véspera de Natal sai na sex 25/12, o Carrossel 9 de Natal no sáb 26/12, o Carrossel 12 de ano novo no sáb 02/01).
+
 ## Status de produção (atualize ao entregar)
 
 | Data | Hora | Peça | Como gerar | Status |
@@ -30,15 +35,15 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 | Qua 09/12 | dia | Story S1 Apresentação (ciclo 2) + caixinha | `stories/s1.json` + still | feito (`entregas/qua-09-12/`) |
 | Qui 10/12 | 21:00 | Reel 5 3h da manhã | `reels/r05.json` | feito v3 (`entregas/qui-10-12/`: celular inteiro na tela, frase “Um apoio para as noites de dúvida.”, última tela “É só comentar APP” 3 s mais longa, 19,5 s no total; v1 e v2 em `entregas/versoes-anteriores/` e `reels/r05-v1.json`, `reels/r05-v2.json`) |
 | Qui 10/12 | dia | Story S2 Rotina real (estreia) | BrotinhoS2 | feito (`entregas/qui-10-12/`) |
-| Sex 11/12 | 13:30 | Carrossel 3 3 mitos que dão culpa | BrotinhoSlide ×6 | feito (`entregas/sex-11-12/`) |
-| Sex 11/12 | dia | Story S3 Lembrete de cuidado (ciclo 2) + story “Saiu post novo” do Carrossel 3 | BrotinhoS3 + BrotinhoFundo | feito (`entregas/sex-11-12/`; S3 re-renderizado como master de upload, v1 em `entregas/versoes-anteriores/brotinho-s3-v1-ate-10-12.mp4`) |
-| Sáb 12/12 em diante | | Carrossel 4 a Carrossel 12 e Reel 6 em diante | ainda sem roteiro no repositório | a fazer |
+| Sáb 12/12 | 13:30 | Carrossel 3 3 mitos que dão culpa | BrotinhoSlide ×6 | feito (`entregas/sab-12-12/`) |
+| Sáb 12/12 | dia | Story S3 Lembrete de cuidado (ciclo 2) + story “Saiu post novo” do Carrossel 3 | BrotinhoS3 + BrotinhoFundo | feito (`entregas/sab-12-12/`; S3 re-renderizado como master de upload, v1 em `entregas/versoes-anteriores/brotinho-s3-v1-ate-10-12.mp4`) |
+| Dom 13/12 em diante | | Carrossel 4 a Carrossel 12 e Reel 6 em diante | ainda sem roteiro no repositório | a fazer |
 
 "a renderizar" = textos prontos em `brotinho/semana-04-09.json`, `brotinho/reels/` e `brotinho/stories/`; falta rodar o comando de `COMANDOS.md`.
 
 ## Visão geral
 
-O plano publica 12 carrosséis atômicos e 10 Reels animados, mais 4 reciclagens dos Reels que mais funcionarem, de 2/dez/2026 a 1/jan/2027, para levar as seguidoras ao app Mamãe Nutre. Cada peça é produzida neste repositório (status acima).
+O plano publica 12 carrosséis atômicos e 10 Reels animados, mais 4 reciclagens dos Reels que mais funcionarem, de 2/dez/2026 a 2/jan/2027 (com o ajuste de 12/12), para levar as seguidoras ao app Mamãe Nutre. Cada peça é produzida neste repositório (status acima).
 
 - Objetivo: vender o Mamãe Nutre construindo confiança antes do pedido de venda. De cada 5 peças, 1 fala do produto.
 - Público: mães e gestantes que se sentem cansadas, com dúvidas e sozinhas na rotina da amamentação.
@@ -226,8 +231,8 @@ A semana 1 abre os carrosséis e fala do cansaço, da pausa e da culpa, as dores
 | Ter 08/12 | 12:00 | Reel 4 | Ninguém te avisa que amamentar cansa assim | Conexão | Marcar uma mãe |
 | Qua 09/12 | 20:00 | Carrossel 2 | Pausa de 2 minutos | Conexão | Contar a pausa e salvar |
 | Qui 10/12 | 21:00 | Reel 5 | 3h da manhã (produto) | Engajamento que vende | APP |
-| Sex 11/12 | 13:30 | Carrossel 3 | 3 mitos que dão culpa | Autoridade | Comentar 1, 2 ou 3 |
-| Sáb 12/12 | 19:00 | Reel 6 | 3 coisas antes de amamentar | Autoridade | Salvar |
+| Sáb 12/12 | 13:30 | Carrossel 3 | 3 mitos que dão culpa | Autoridade | Comentar 1, 2 ou 3 |
+| Dom 13/12 | 19:00 | Reel 6 | 3 coisas antes de amamentar | Autoridade | Salvar |
 
 ### Seg 07/12, 12:00: Carrossel 1 “Ninguém avisa que amamentar cansa”
 
@@ -330,7 +335,7 @@ Legenda Instagram
 
 Hashtags Instagram: #amamentacao #maternidade #maedeprimeiraviagem #rotinademae #maesdeinstagram. Primeiro comentário: Se você já passou por isso, conta aqui 👇
 
-### Sex 11/12, 13:30: Carrossel 3 “3 mitos que dão culpa”
+### Sáb 12/12, 13:30: Carrossel 3 “3 mitos que dão culpa”
 
 - [ ] Postado
 - [ ] Comentários respondidos na primeira hora
@@ -352,7 +357,7 @@ Legenda
 
 Quantas vezes você já se sentiu culpada por algo que ninguém te ensinou? 🤍 São 3 mitos que pesam muito: mãe nasce sabendo, pedir ajuda é fraqueza e difícil é sinônimo de errado. Qual deles você já acreditou? Comente 1, 2 ou 3. Envie para uma amiga que está passando por isso. Hashtags: #mitosdamaternidade #maternidadereal #culpamaterna #mamãe #amamentação #apoioàmãe
 
-### Sáb 12/12, 19:00: Reel 6 “3 coisas que eu queria ter sabido antes de amamentar”
+### Dom 13/12, 19:00: Reel 6 “3 coisas que eu queria ter sabido antes de amamentar”
 
 - [ ] Postado no TikTok
 - [ ] Postado no Instagram
@@ -382,20 +387,20 @@ Legenda Instagram
 
 Hashtags Instagram: #amamentacao #maternidade #maedeprimeiraviagem #dicasdemae #primeirassemanas #maesdeinstagram. Primeiro comentário: O que você queria ter sabido antes? 👇
 
-## Semana 2 (14 a 20/dez): O app e a rotina
+## Semana 2 (15 a 21/dez): O app e a rotina
 
 A semana 2 apresenta o conteúdo do Mamãe Nutre com leveza e mostra a mudança de olhar de quem aprende a pedir ajuda.
 
 | Dia | Hora | Formato | Peça | Pilar | Ação pedida |
 |---|---|---|---|---|---|
-| Seg 14/12 | 12:00 | Carrossel 4 | Por dentro do app Mamãe Nutre | Engajamento que vende | APP |
-| Ter 15/12 | 15:00 | Reel 7 | Um chá simples para a sua rotina | Conexão | Contar a pausa favorita |
-| Qua 16/12 | 20:00 | Carrossel 5 | Do “dou conta de tudo” ao “peço ajuda” | Conexão | Contar o que mudou |
-| Qui 17/12 | 21:00 | Reel 8 | Por dentro do app (produto) | Engajamento que vende | APP |
-| Sex 18/12 | 13:30 | Carrossel 6 | 3 coisas antes de amamentar (para salvar) | Autoridade | Salvar e enviar |
-| Sáb 19/12 | 20:00 | Reel 9 | Você não precisa passar por isso sozinha | Conexão | Enviar a uma mãe |
+| Ter 15/12 | 12:00 | Carrossel 4 | Por dentro do app Mamãe Nutre | Engajamento que vende | APP |
+| Qua 16/12 | 15:00 | Reel 7 | Um chá simples para a sua rotina | Conexão | Contar a pausa favorita |
+| Qui 17/12 | 20:00 | Carrossel 5 | Do “dou conta de tudo” ao “peço ajuda” | Conexão | Contar o que mudou |
+| Sex 18/12 | 21:00 | Reel 8 | Por dentro do app (produto) | Engajamento que vende | APP |
+| Sáb 19/12 | 13:30 | Carrossel 6 | 3 coisas antes de amamentar (para salvar) | Autoridade | Salvar e enviar |
+| Dom 20/12 | 20:00 | Reel 9 | Você não precisa passar por isso sozinha | Conexão | Enviar a uma mãe |
 
-### Seg 14/12, 12:00: Carrossel 4 “Por dentro do app Mamãe Nutre”
+### Ter 15/12, 12:00: Carrossel 4 “Por dentro do app Mamãe Nutre”
 
 - [ ] Link do app pronto antes de postar
 - [ ] Postado
@@ -418,7 +423,7 @@ Legenda
 
 Por dentro do Mamãe Nutre. 🍼 Um app para quem amamenta: 14 guias, receitas e chás para aumentar a produção de leite, tudo reunido para você consultar com calma. Quer conhecer? Comente APP e eu te envio o link por mensagem. ⚠️ Conteúdo informativo. Não substitui orientação médica. Em caso de dúvida de saúde, procure seu médico ou uma consultora de amamentação. Hashtags: #mamaenutre #amamentação #maternidade #appparamães #mamãe #puerpério
 
-### Ter 15/12, 15:00: Reel 7 “Um chá simples para a sua rotina de mãe”
+### Qua 16/12, 15:00: Reel 7 “Um chá simples para a sua rotina de mãe”
 
 - [ ] Postado no TikTok
 - [ ] Postado no Instagram
@@ -448,7 +453,7 @@ Um chá simples e dois minutos só seus 🍵💛 O Mamãe Nutre é um app com gu
 
 Hashtags Instagram: #maternidade #autocuidado #maedeprimeiraviagem #amamentacao #rotinademae #maesdeinstagram. Primeiro comentário: Qual é a sua pausa favorita do dia? 👇
 
-### Qua 16/12, 20:00: Carrossel 5 “Do ‘dou conta de tudo’ ao ‘peço ajuda’”
+### Qui 17/12, 20:00: Carrossel 5 “Do ‘dou conta de tudo’ ao ‘peço ajuda’”
 
 - [ ] Postado
 - [ ] Comentários respondidos na primeira hora
@@ -469,7 +474,7 @@ Legenda
 
 O que mudou no meu jeito de ver a maternidade: eu parei de tentar dar conta de tudo sozinha. 💛 Aprender a pedir ajuda foi uma das partes mais difíceis. E uma das mais importantes. E você? O que mudou no seu olhar? Escreva nos comentários, vou ler todos. Hashtags: #maternidadereal #mãe #aprendizadomaterno #mamãe #apoioàmãe #maternidade
 
-### Qui 17/12, 21:00: Reel 8 “Por dentro do app”
+### Sex 18/12, 21:00: Reel 8 “Por dentro do app”
 
 - [ ] Postado no TikTok
 - [ ] Postado no Instagram
@@ -497,7 +502,7 @@ O que tem dentro do Mamãe Nutre? 14 guias de apoio à amamentação, receitas e
 
 Hashtags Instagram: #amamentacao #maternidade #maedeprimeiraviagem #appparamaes #rotinademae #maesdeinstagram. Primeiro comentário: Qual parte você quer ver primeiro: guias, receitas ou chás? 👇
 
-### Sex 18/12, 13:30: Carrossel 6 “3 coisas que eu queria ter sabido antes de amamentar”
+### Sáb 19/12, 13:30: Carrossel 6 “3 coisas que eu queria ter sabido antes de amamentar”
 
 - [ ] Postado
 - [ ] Comentários respondidos na primeira hora
@@ -519,7 +524,7 @@ Legenda
 
 Se eu pudesse voltar no tempo, leria isto antes de começar. 📌 As três coisas que eu queria ter sabido antes de amamentar. Salve para consultar depois e envie para uma gestante ou mãe de primeira viagem. Hashtags: #amamentação #gestante #mãedeprimeiraviagem #dicasdemãe #maternidade #bebê
 
-### Sáb 19/12, 20:00: Reel 9 “Você não precisa passar por isso sozinha”
+### Dom 20/12, 20:00: Reel 9 “Você não precisa passar por isso sozinha”
 
 - [ ] Postado no TikTok
 - [ ] Postado no Instagram
@@ -549,20 +554,20 @@ Você não precisa passar por isso sozinha 💛 Envie este Reels para uma mãe q
 
 Hashtags Instagram: #maternidade #maternidadereal #maedeprimeiraviagem #puerperio #maes #maesdeinstagram. Primeiro comentário: Marque aqui uma mãe que merece ouvir isso 👇
 
-## Semana 3 (21 a 27/dez): Perguntas reais e Natal
+## Semana 3 (22 a 28/dez): Perguntas reais e Natal
 
 A semana 3 usa as perguntas reais que chegaram e traz peças mais leves para o Natal.
 
 | Dia | Hora | Formato | Peça | Pilar | Ação pedida |
 |---|---|---|---|---|---|
-| Seg 21/12 | 12:00 | Carrossel 7 | As perguntas que mais chegam aqui | Engajamento que vende | Mandar a pergunta |
-| Ter 22/12 | 22:00 | Reel 10 | Mensagem para a mãe acordada de madrugada | Conexão | Enviar a uma mãe |
-| Qua 23/12 | 20:00 | Carrossel 8 | Mamãe, hoje você deu conta | Conexão | Palavra de carinho |
-| Qui 24/12 | 12:00 | Reciclagem | Repostar o Reels com mais salvamentos e envios | Engajamento | A do Reels original |
-| Sex 25/12 | 13:30 | Carrossel 9 | Um minuto de colo para você (Natal) | Conexão | Contar como está o dia |
-| Sáb 26/12 | 20:00 | Reciclagem | Repostar o segundo melhor Reels, com nova capa e legenda | Engajamento | A do Reels original |
+| Ter 22/12 | 12:00 | Carrossel 7 | As perguntas que mais chegam aqui | Engajamento que vende | Mandar a pergunta |
+| Qua 23/12 | 22:00 | Reel 10 | Mensagem para a mãe acordada de madrugada | Conexão | Enviar a uma mãe |
+| Qui 24/12 | 20:00 | Carrossel 8 | Mamãe, hoje você deu conta | Conexão | Palavra de carinho |
+| Sex 25/12 | 12:00 | Reciclagem | Repostar o Reels com mais salvamentos e envios | Engajamento | A do Reels original |
+| Sáb 26/12 | 13:30 | Carrossel 9 | Um minuto de colo para você (Natal) | Conexão | Contar como está o dia |
+| Dom 27/12 | 20:00 | Reciclagem | Repostar o segundo melhor Reels, com nova capa e legenda | Engajamento | A do Reels original |
 
-### Seg 21/12, 12:00: Carrossel 7 “As perguntas que mais chegam aqui”
+### Ter 22/12, 12:00: Carrossel 7 “As perguntas que mais chegam aqui”
 
 - [ ] Já chegaram pelo menos 3 perguntas reais (sem elas, adie o post e antecipe o Carrossel 9 ou 11)
 - [ ] Slides 2 a 4 trocados pelas perguntas reais, sem nome nem foto
@@ -584,7 +589,7 @@ Legenda
 
 As perguntas de vocês viram conteúdo aqui. 💛 Separei as que mais chegaram. Qual é a sua? Deixe nos comentários ou na caixinha dos Stories. Se a dúvida for de saúde, indico procurar seu médico ou uma consultora de amamentação. Hashtags: #dúvidasdemãe #maternidadereal #amamentação #mamãe #apoioàmãe
 
-### Ter 22/12, 22:00: Reel 10 “Mensagem para a mãe acordada de madrugada”
+### Qua 23/12, 22:00: Reel 10 “Mensagem para a mãe acordada de madrugada”
 
 - [ ] Postado no TikTok
 - [ ] Postado no Instagram
@@ -614,7 +619,7 @@ Se você está acordada agora, essa mensagem é para você 🌙💛 Salva este R
 
 Hashtags Instagram: #maternidade #madrugada #maedeprimeiraviagem #maternidadereal #recemnascido #maesdeinstagram. Primeiro comentário: Que horas são aí e você está acordada? 👇
 
-### Qua 23/12, 20:00: Carrossel 8 “Mamãe, hoje você deu conta”
+### Qui 24/12, 20:00: Carrossel 8 “Mamãe, hoje você deu conta”
 
 - [ ] Postado
 - [ ] Comentários respondidos na primeira hora
@@ -628,7 +633,7 @@ Legenda
 
 Mamãe, se hoje foi corrido, cansativo ou bagunçado, leia isto: você deu conta do jeito que dava. 🤍 Escreva nos comentários uma palavra de carinho para outra mãe. Hashtags: #mamãe #maternidadereal #acolhimento #mãe #puerpério
 
-### Qui 24/12, 12:00: Reciclagem de Reels (véspera de Natal)
+### Sex 25/12, 12:00: Reciclagem de Reels (véspera de Natal)
 
 - [ ] Escolhi o Reels com mais salvamentos e envios nas estatísticas
 - [ ] Troquei a capa e a primeira frase da legenda
@@ -637,7 +642,7 @@ Mamãe, se hoje foi corrido, cansativo ou bagunçado, leia isto: você deu conta
 
 Pilar: Engajamento. Use o vídeo campeão das semanas 0 a 2, sem arquivo novo. Se o campeão for de produto (Reel 5 ou 8), mantenha o aviso e o pedido de APP.
 
-### Sex 25/12, 13:30: Carrossel 9 “Um minuto de colo para você”
+### Sáb 26/12, 13:30: Carrossel 9 “Um minuto de colo para você”
 
 - [ ] Postado (dia de menor alcance, peça leve, sem venda)
 - [ ] Comentários respondidos
@@ -651,7 +656,7 @@ Legenda
 
 No meio da correria do Natal, não esqueça de você. 🎄 Respire um minuto, beba água, receba um abraço. Você também é parte da festa. Feliz Natal, mamãe! Conte aqui como está sendo o seu dia. 💛 Hashtags: #natal #mamãe #maternidade #feliznatal #maternidadereal
 
-### Sáb 26/12, 20:00: Reciclagem de Reels
+### Dom 27/12, 20:00: Reciclagem de Reels
 
 - [ ] Escolhi o segundo melhor Reels pelas estatísticas
 - [ ] Troquei a capa e a legenda
@@ -660,19 +665,19 @@ No meio da correria do Natal, não esqueça de você. 🎄 Respire um minuto, be
 
 Pilar: Engajamento. Repita o segundo melhor Reels, com capa e legenda novas.
 
-## Semana 4 (28/dez a 1/jan): Receitas, retrospectiva e ano novo
+## Semana 4 (29/dez a 2/jan): Receitas, retrospectiva e ano novo
 
 A semana 4 fecha o plano com receitas e chás, a retrospectiva do ano e o convite para começar 2027 com um hábito pequeno.
 
 | Dia | Hora | Formato | Peça | Pilar | Ação pedida |
 |---|---|---|---|---|---|
-| Seg 28/12 | 12:00 | Carrossel 10 | Receitas e chás: o que tem no app | Engajamento que vende | RECEITAS |
-| Ter 29/12 | 19:00 | Reciclagem | Repostar o terceiro melhor Reels | Engajamento | A do Reels original |
-| Qua 30/12 | 20:00 | Carrossel 11 | O que a maternidade me ensinou neste ano | Conexão | Comentar a lição |
-| Qui 31/12 | 20:00 | Reciclagem | Reels de fim de ano (repostar o melhor) | Engajamento | A do Reels original |
-| Sex 01/01 | 13:30 | Carrossel 12 | Um pequeno hábito para começar o ano | Engajamento que vende | APP |
+| Ter 29/12 | 12:00 | Carrossel 10 | Receitas e chás: o que tem no app | Engajamento que vende | RECEITAS |
+| Qua 30/12 | 19:00 | Reciclagem | Repostar o terceiro melhor Reels | Engajamento | A do Reels original |
+| Qui 31/12 | 20:00 | Carrossel 11 | O que a maternidade me ensinou neste ano | Conexão | Comentar a lição |
+| Sex 01/01 | 20:00 | Reciclagem | Reels de fim de ano (repostar o melhor) | Engajamento | A do Reels original |
+| Sáb 02/01 | 13:30 | Carrossel 12 | Um pequeno hábito para começar o ano | Engajamento que vende | APP |
 
-### Seg 28/12, 12:00: Carrossel 10 “Receitas e chás: o que tem no app”
+### Ter 29/12, 12:00: Carrossel 10 “Receitas e chás: o que tem no app”
 
 - [ ] Link do app pronto antes de postar
 - [ ] Postado
@@ -695,7 +700,7 @@ Legenda
 
 Ideias práticas para a rotina, reunidas num lugar só. 🍵 No Mamãe Nutre há receitas e chás para aumentar a produção de leite, para consultar no dia a dia, sem promessa de resultado: cada corpo é único. Comente RECEITAS e eu te envio o link. ⚠️ Conteúdo informativo. Não substitui orientação médica ou de nutricionista. Se você tem alergia, condição de saúde ou toma medicamentos, converse com seu médico antes de usar qualquer chá. Hashtags: #mamaenutre #amamentação #receitasfáceis #maternidade #mamãe
 
-### Ter 29/12, 19:00: Reciclagem de Reels
+### Qua 30/12, 19:00: Reciclagem de Reels
 
 - [ ] Escolhi o terceiro melhor Reels pelas estatísticas
 - [ ] Troquei a capa e a legenda
@@ -704,7 +709,7 @@ Ideias práticas para a rotina, reunidas num lugar só. 🍵 No Mamãe Nutre há
 
 Pilar: Engajamento. Se já houver números suficientes, peça a mim um vídeo novo no tema campeão.
 
-### Qua 30/12, 20:00: Carrossel 11 “O que a maternidade me ensinou neste ano”
+### Qui 31/12, 20:00: Carrossel 11 “O que a maternidade me ensinou neste ano”
 
 - [ ] Postado
 - [ ] Comentários respondidos na primeira hora
@@ -725,7 +730,7 @@ Legenda
 
 O ano está acabando e eu quis parar para agradecer. 🤍 A maternidade me ensinou muito: descansar, pedir ajuda, ter paciência comigo. E você? Qual foi a sua maior lição? Comente aqui e vamos fazer disso um cantinho de apoio. Hashtags: #retrospectiva #maternidadereal #aprendizados #mamãe #apoioàmãe
 
-### Qui 31/12, 20:00: Reciclagem de Reels de fim de ano
+### Sex 01/01, 20:00: Reciclagem de Reels de fim de ano
 
 - [ ] Escolhi o Reels pelas estatísticas
 - [ ] Troquei a capa e a legenda, com um desejo de feliz ano novo
@@ -734,7 +739,7 @@ O ano está acabando e eu quis parar para agradecer. 🤍 A maternidade me ensin
 
 Pilar: Engajamento. Repita um Reels de acolhimento (Reel 2, 9 ou 10) com a legenda “Feliz virada, mamãe 💛”.
 
-### Sex 01/01, 13:30: Carrossel 12 “Um pequeno hábito para começar o ano”
+### Sáb 02/01, 13:30: Carrossel 12 “Um pequeno hábito para começar o ano”
 
 - [ ] Link do app pronto antes de postar
 - [ ] Postado
@@ -769,9 +774,9 @@ Os Stories ocorrem todos os dias, de 3 a 5 por dia: manhã (08h às 10h), começ
 | Ter 08/12 | S7 | Carinho da noite | Caixinha: palavra de carinho | feito |
 | Qua 09/12 | S1 | Apresentação (ciclo 2) | Enquete: gestante ou já sou mãe | feito |
 | Qui 10/12 | S2 | Rotina real (estreia) | Controle deslizante: como está o seu dia | feito (BrotinhoS2, `entregas/qui-10-12/`) |
-| Sex 11/12 | S3 | Lembrete de cuidado (ciclo 2) | Enquete: já bebeu água hoje (no próprio clipe) | feito (`entregas/sex-11-12/`) |
+| Sáb 12/12 | S3 | Lembrete de cuidado (ciclo 2) | Enquete: já bebeu água hoje (no próprio clipe) | feito (`entregas/sab-12-12/`) |
 
-- [ ] Depois de 08/12, repetir o ciclo todas as semanas como no doc (qua S1, qui S2, sex S3, sáb S4, dom S5, seg S6, ter S7), com os mesmos clipes e stickers novos.
+- [ ] Depois de 08/12, repetir o ciclo todas as semanas com os mesmos clipes e stickers novos. Até qui 10/12: qua S1, qui S2, sex S3, sáb S4, dom S5, seg S6, ter S7. Do sáb 12/12 em diante (ajuste de 12/12, tudo um dia depois): sáb S3, dom S4, seg S5, ter S6, qua S7, qui S1, sex S2.
 - [ ] Compartilhar todo Reels e todo carrossel nos Stories no mesmo dia, com enquete ou caixinha.
 - [ ] Guardar os melhores nos Destaques.
 

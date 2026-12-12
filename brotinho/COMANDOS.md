@@ -1,4 +1,4 @@
-# Brotinho de Mãe: como produzir (plano de 5 semanas, 02/12 a 01/01)
+# Brotinho de Mãe: como produzir (plano de 5 semanas, 02/12 a 02/01; do sáb 12/12 em diante tudo um dia depois, ver ajuste de 12/12 em ROTEIROS.md)
 
 Tudo da Brotinho vive numa branch só: `ccr-f85833bc-8b2src` do repositório `claude-motion`. O plano único é `brotinho/ROTEIROS.md` (as 5 semanas do doc, com os ajustes de 04/12: textos, datas, horários, legendas, hashtags, status). Os mesmos textos, já prontos para render, estão em `brotinho/semana-04-09.json`, `brotinho/reels/` e `brotinho/stories/`. Não existe outro plano: não abrir docs antigos nem outras branches.
 
