@@ -20,7 +20,7 @@ sh scripts/brotinho-semana.sh brotinho/semana-04-09.json sab-05-12   # um dia �
 sh scripts/brotinho-semana.sh brotinho/semana-04-09.json             # semana toda
 ```
 
-Dias: `sex-04-12`, `sab-05-12`, `dom-06-12`, `seg-07-12`, `ter-08-12`, `qua-09-12`, `qui-10-12`.
+Dias: `sex-04-12`, `sab-05-12`, `dom-06-12`, `seg-07-12`, `ter-08-12`, `qua-09-12`, `qui-10-12`, `sab-12-12` (o conteúdo de sexta 11/12 foi para o sábado; a pasta antiga está em `entregas/versoes-anteriores/sex-11-12/`).
 
 Uma peça só:
 
