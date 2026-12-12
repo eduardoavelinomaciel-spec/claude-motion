@@ -7,6 +7,7 @@ Fontes, em ordem de prioridade:
 4. `guia-postagem-original.md`: horários e textos de Stories de 02 a 13/12 (arquivos antigos, não usar).
 
 ## Decisões da usuária (valem por cima do plano)
+- **Sem dados reais (12/12)**: a conta ainda não tem seguidores, então não existem resultados de enquetes, quizzes ou comentários. Nenhuma peça pode citar número, porcentagem, "X pessoas responderam" ou depoimento. Peças do plano que dependem desses dados (Post 3, Post 6, Post 12) ficam paradas até a usuária autorizar uma versão sem dados.
 - **Calendário deslocado em 1 dia (12/12)**: a usuária não conseguiu postar a sexta 11/12. Nada muda nos conteúdos; só a data. As peças e os Stories de 11/12 saem no sábado 12/12, nos mesmos horários, e cada dia seguinte anda um dia. As peças com data fixa no texto mantêm a data do plano (verão 21/12, Natal 24 e 25/12, virada 31/12, Desafio 4/jan e os Stories de 17/12, 21/12, 24/12, 28/12, 31/12, 01/01 e 03/01). Para isso, o domingo 20/12 absorve o atraso: de 21/12 em diante vale o calendário do plano original, sem mudança.
 
 ## Calendário de 12 a 21/12 (conteúdo do plano, data nova)
