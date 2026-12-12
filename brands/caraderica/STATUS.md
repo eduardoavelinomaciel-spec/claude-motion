@@ -7,6 +7,7 @@ Fontes, em ordem de prioridade:
 4. `guia-postagem-original.md`: horários e textos de Stories de 02 a 13/12 (arquivos antigos, não usar).
 
 ## Decisões da usuária (valem por cima do plano)
+- **Calendário deslocado em 1 dia (12/12)**: a usuária não conseguiu postar a sexta 11/12. As peças dela saem no sábado 12/12, nos mesmos horários, sem mudar nada no conteúdo; o que era de sábado passa para domingo, e assim por diante. O plano original continua sendo a fonte do que sai em cada peça; só a data de postagem anda um dia.
 - Visual v1 (theme.ts, Backdrop + Ripples, Icons.tsx, estrutura do Reel1.tsx). Sem bolhas.
 - Só efeitos sonoros, sem música. Sem preço (R$) em nenhuma peça. Entrega só com som. Sem prévia.
 - Arquivos do "guia de postagem por dia" e do vídeo de teste antigo: visual anterior, não usar.
