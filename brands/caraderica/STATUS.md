@@ -7,7 +7,23 @@ Fontes, em ordem de prioridade:
 4. `guia-postagem-original.md`: horários e textos de Stories de 02 a 13/12 (arquivos antigos, não usar).
 
 ## Decisões da usuária (valem por cima do plano)
-- **Calendário deslocado em 1 dia (12/12)**: a usuária não conseguiu postar a sexta 11/12. As peças dela saem no sábado 12/12, nos mesmos horários, sem mudar nada no conteúdo; o que era de sábado passa para domingo, e assim por diante. O plano original continua sendo a fonte do que sai em cada peça; só a data de postagem anda um dia.
+- **Calendário deslocado em 1 dia (12/12)**: a usuária não conseguiu postar a sexta 11/12. Nada muda nos conteúdos; só a data. As peças e os Stories de 11/12 saem no sábado 12/12, nos mesmos horários, e cada dia seguinte anda um dia. As peças com data fixa no texto mantêm a data do plano (verão 21/12, Natal 24 e 25/12, virada 31/12, Desafio 4/jan e os Stories de 17/12, 21/12, 24/12, 28/12, 31/12, 01/01 e 03/01). Para isso, o domingo 20/12 absorve o atraso: de 21/12 em diante vale o calendário do plano original, sem mudança.
+
+## Calendário de 12 a 21/12 (conteúdo do plano, data nova)
+| Data nova | Peças (horário do plano) | Era |
+|---|---|---|
+| Sáb 12/12 | Reel 3 Mito ou Verdade parte 2 12h (IG) e 19h (TikTok); Stories 09h quiz, 14h dica teste, 20h "quantas você acertou?" | Sex 11/12 |
+| Dom 13/12 | Post 3 resultado da semana 10h (IG) e 19h (TikTok); Stories 09h enquete "Qual passo você mais pula?", 14h dica "limpe antes de dormir" | Sáb 12/12 |
+| Seg 14/12 | Story 20h enquete tipo de pele (prepara o Reel 4) | Dom 13/12 |
+| Ter 15/12 | Reel 4 Quiz tipo de pele 19h (IG e TikTok); Story 20h aviso do quiz no ar (A, B ou C) | Seg 14/12 |
+| Qua 16/12 | Post 4 Antes e depois da rotina 12h (IG) e 19h (TikTok) | Ter 15/12 |
+| Qui 17/12 | Reel 5 Isso ou Aquilo 19h (IG e TikTok); Story 20h contagem até o verão (data fixa) | Qua 16/12 |
+| Sex 18/12 | Post 5 "O verão começa em 21/12" 12h (IG) e 19h (TikTok) | Qui 17/12 |
+| Sáb 19/12 | Reel 6 Niacinamida 12h (IG) e 19h (TikTok) | Sex 18/12 |
+| Dom 20/12 | Post 6 resultado do quiz 10h (IG) e 19h (TikTok); Stories do sábado do plano (19/12) | Sáb 19/12 |
+| Seg 21/12 em diante | Igual ao plano original (Reel 7 em 21/12 19h, Post 8 Natal em 24/12, Post 11 em 31/12, Post 12 em 02/01...) | — |
+
+Pontos de atenção: Post 3 e Post 6 saem num domingo (o plano não tinha post de feed no domingo). Os Stories originais do domingo 20/12 ("domingo de skincare") ficam de fora para o sábado 19/12 caber ali. Post 3 continua dependendo do número real da enquete e das perguntas da caixinha; Post 6, dos comentários A/B/C do Reel 4 (agora em 15/12, então o Post 6 em 20/12 tem 5 dias de comentários).
 - Visual v1 (theme.ts, Backdrop + Ripples, Icons.tsx, estrutura do Reel1.tsx). Sem bolhas.
 - Só efeitos sonoros, sem música. Sem preço (R$) em nenhuma peça. Entrega só com som. Sem prévia.
 - Arquivos do "guia de postagem por dia" e do vídeo de teste antigo: visual anterior, não usar.
