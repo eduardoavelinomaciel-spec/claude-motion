@@ -907,7 +907,7 @@ const Dica1312: React.FC<{t: number; frame: number}> = ({t, frame}) => {
       <div style={{position: 'absolute', top: 1450, width: W, textAlign: 'center'}}>
         <Mask k={rise(t, tl.footer)}>
           <Serif size={70} italic color={P.roseDeep}>
-            Salve para lembrar.
+            Envie para quem precisa ouvir isso.
           </Serif>
         </Mask>
       </div>
