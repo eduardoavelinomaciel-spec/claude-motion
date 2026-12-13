@@ -7,12 +7,16 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 1. Até 04/12 só o Reel 1 (qua 02/12) foi postado. O Reel 2 sai na sex 04/12 às 20:00, como no doc.
 2. Do sáb 05/12 em diante, Reels e carrosséis seguem as datas e horários do doc sem mudança.
 3. Stories: já foram postados o S1 Apresentação e o S4 Por dentro do app. Para mudar o mínimo, o sáb 05/12 (que era do S4) recebe o S3 Lembrete de cuidado, e o resto segue o doc: dom 06 S5, seg 07 S6, ter 08 S7. Depois o ciclo recomeça toda semana como no doc (qua S1, qui S2, sex S3, sáb S4, dom S5, seg S6, ter S7). O S2 Rotina real estreia na qui 10/12.
-4. Mensagem do app: o Mamãe Nutre é sobre aumentar a produção de leite, e as peças do app dizem isso: "14 guias, receitas e chás para aumentar a produção de leite" (sem o número de receitas e chás). Continua proibido prometer cura, prazo ou resultado garantido, e toda peça do app leva o aviso médico.
+4. Mensagem do app: o Mamãe Nutre é sobre aumentar a produção de leite, e as peças do app dizem isso: "14 guias, receitas e chás para aumentar a produção de leite" (sem o número de receitas e chás). Continua proibido prometer cura, prazo ou resultado garantido. (O aviso médico foi retirado em 13/12, ver abaixo.)
 
 ## Ajustes de 12/12 (decididos pela dona do perfil)
 
 1. A sex 11/12 não foi postada. Do conteúdo de sex 11/12 em diante, tudo passa um dia para frente, sem mudar texto, peça, legenda nem horário: o que era de sex 11/12 sai no sáb 12/12, o de sáb 12/12 no dom 13/12, e assim por diante até o Carrossel 12, que sai no sáb 02/01. Os Stories seguem a mesma regra.
 2. As datas abaixo já estão com o ajuste. As peças de feriado mantêm o conteúdo e o dia novo (a reciclagem da véspera de Natal sai na sex 25/12, o Carrossel 9 de Natal no sáb 26/12, o Carrossel 12 de ano novo no sáb 02/01).
+
+## Ajustes de 13/12 (decididos pela dona do perfil)
+
+1. **Sem aviso médico em nenhum conteúdo**: nem na tela, nem em slide, nem em legenda, nem em resposta pronta (“Conteúdo informativo. Não substitui orientação médica.” e variações saem de tudo). O Story S4 sai sem o aviso na tela (`BrotinhoS4`); a versão com aviso fica como `BrotinhoS4v3`, e a peça `BrotinhoS4Aviso` não é mais postada (arquivos antigos preservados). Continua valendo: não prometer cura, prazo ou resultado garantido, e dúvida de saúde nos comentários segue com a resposta de procurar médico ou consultora de amamentação.
 
 ## Status de produção (atualize ao entregar)
 
@@ -38,7 +42,7 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 | Sáb 12/12 | 13:30 | Carrossel 3 3 mitos que dão culpa | BrotinhoSlide ×6 | feito (`entregas/sab-12-12/`) |
 | Sáb 12/12 | dia | Story S3 Lembrete de cuidado (ciclo 2) + story “Saiu post novo” do Carrossel 3 | BrotinhoS3 + BrotinhoFundo | feito (`entregas/sab-12-12/`; S3 re-renderizado como master de upload, v1 em `entregas/versoes-anteriores/brotinho-s3-v1-ate-10-12.mp4`) |
 | Dom 13/12 | 19:00 | Reel 6 3 coisas antes de amamentar | `reels/r06.json` | feito (`entregas/dom-13-12/`, 19 s com a última tela segurando 3 s) |
-| Dom 13/12 | dia | Story S4 Por dentro do app (ciclo 2) + aviso médico + story “Saiu vídeo novo” do Reel 6 (caixinha “O que você acrescentaria?”) | BrotinhoS4 + BrotinhoFundo | feito (`entregas/dom-13-12/`; S4 re-renderizado como master de upload, anterior em `entregas/versoes-anteriores/brotinho-s4-ate-12-12.mp4`) |
+| Dom 13/12 | dia | Story S4 Por dentro do app (ciclo 2, sem aviso médico) + story “Saiu vídeo novo” do Reel 6 (caixinha “O que você acrescentaria?”) | BrotinhoS4 + BrotinhoFundo | feito (`entregas/dom-13-12/`; S4 sem aviso desde 13/12; versões com aviso em `entregas/versoes-anteriores/brotinho-s4-ate-12-12.mp4` e `entregas/versoes-anteriores/dom-13-12-com-aviso/`) |
 | Seg 14/12 em diante | | Carrossel 4 a Carrossel 12 e Reel 7 em diante | ainda sem roteiro no repositório | a fazer |
 
 "a renderizar" = textos prontos em `brotinho/semana-04-09.json`, `brotinho/reels/` e `brotinho/stories/`; falta rodar o comando de `COMANDOS.md`.
@@ -80,7 +84,7 @@ Mantive a estrutura dos PDFs e troquei tudo o que dependia de promessa de ganho,
 Três regras valem para todas as peças:
 
 - Mensagem do app: “guias, receitas e chás para aumentar a produção de leite” (ajuste de 04/12). Fora isso, sem promessa de saúde: não falar em curar, resolver, prazo ou resultado garantido. Usar “apoiar”, “organizar” e “acolher”.
-- Aviso nas peças de produto. Posts e vídeos do app levam “Conteúdo informativo. Não substitui orientação médica.” **na legenda, não na tela** (ajuste de 05/12). Telas ou slides do plano que só traziam o aviso saem da peça.
+- Sem aviso médico (ajuste de 13/12): nenhuma peça leva “Conteúdo informativo. Não substitui orientação médica.”, nem na tela nem na legenda.
 - Números e depoimentos reais. Quando o plano pedir uma pergunta ou depoimento, use os que realmente chegaram, com autorização e sem nome.
 
 ## Ritmo semanal e horários
@@ -123,7 +127,7 @@ Apoio e carinho para a sua maternidade Dicas, acolhimento e rotina de quem amame
 
 ### Resposta automática para APP
 
-Oi, mamãe! Que bom que você comentou 💛 O Mamãe Nutre é um app de apoio e informação para quem amamenta, com 14 guias, receitas e chás para aumentar a produção de leite. Não substitui orientação médica. Aqui está o link: [LINK]. Se ficar com dúvida, me responde por aqui.
+Oi, mamãe! Que bom que você comentou 💛 O Mamãe Nutre é um app de apoio e informação para quem amamenta, com 14 guias, receitas e chás para aumentar a produção de leite. Aqui está o link: [LINK]. Se ficar com dúvida, me responde por aqui.
 
 ### Resposta para “funciona?”
 
@@ -213,13 +217,13 @@ Telas
 
 Legenda TikTok
 
-E você, mamãe? Já cuidou de você hoje? 💛 Quantos itens do checklist você já fez? Conta aqui! ⚠️ Conteúdo informativo. Não substitui orientação médica.
+E você, mamãe? Já cuidou de você hoje? 💛 Quantos itens do checklist você já fez? Conta aqui!
 
 Hashtags TikTok: #maternidade #autocuidado #maedeprimeiraviagem #amamentacao #rotinademae. Capa: Você já cuidou de você hoje? Comentário fixado: Quantos itens você já fez hoje? 👇
 
 Legenda Instagram
 
-E você, mamãe? Já cuidou de você hoje? 💛 Salva este checklist e conta nos comentários quantos itens você já fez. Quer conhecer o Mamãe Nutre, um app com guias, receitas e chás para aumentar a produção de leite? Comente APP. ⚠️ Conteúdo informativo. Não substitui orientação médica.
+E você, mamãe? Já cuidou de você hoje? 💛 Salva este checklist e conta nos comentários quantos itens você já fez. Quer conhecer o Mamãe Nutre, um app com guias, receitas e chás para aumentar a produção de leite? Comente APP.
 
 Hashtags Instagram: #maternidade #autocuidado #maedeprimeiraviagem #amamentacao #rotinademae #maesdeinstagram. Primeiro comentário: Quantos itens você já fez hoje? 👇
 
@@ -409,7 +413,7 @@ A semana 2 apresenta o conteúdo do Mamãe Nutre com leveza e mostra a mudança 
 - [ ] Comentários respondidos na primeira hora (quem comentou APP recebe o link no direct)
 - [ ] Compartilhado nos Stories com sticker de link
 
-Pilar: Engajamento que vende. Modelo: Prova social honesta (conteúdo real do app). Fórmula: A.T.O.M. Ação: comentar APP. (7 slides).
+Pilar: Engajamento que vende. Modelo: Prova social honesta (conteúdo real do app). Fórmula: A.T.O.M. Ação: comentar APP. (6 slides; o slide do aviso médico saiu em 13/12).
 
 Slides
 
@@ -418,12 +422,11 @@ Slides
 - (Oportunidade) “Por isso reunimos tudo em um lugar só, no celular.”
 - (Oportunidade) “14 guias para consultar quando a dúvida aparecer.”
 - (Oportunidade) “Receitas e chás para aumentar a produção de leite.”
-- (Oportunidade) “Conteúdo informativo. Não substitui orientação médica.”
 - (Movimento) “Quer conhecer? Comente APP e eu te mando o link.”
 
 Legenda
 
-Por dentro do Mamãe Nutre. 🍼 Um app para quem amamenta: 14 guias, receitas e chás para aumentar a produção de leite, tudo reunido para você consultar com calma. Quer conhecer? Comente APP e eu te envio o link por mensagem. ⚠️ Conteúdo informativo. Não substitui orientação médica. Em caso de dúvida de saúde, procure seu médico ou uma consultora de amamentação. Hashtags: #mamaenutre #amamentação #maternidade #appparamães #mamãe #puerpério
+Por dentro do Mamãe Nutre. 🍼 Um app para quem amamenta: 14 guias, receitas e chás para aumentar a produção de leite, tudo reunido para você consultar com calma. Quer conhecer? Comente APP e eu te envio o link por mensagem. Hashtags: #mamaenutre #amamentação #maternidade #appparamães #mamãe #puerpério
 
 ### Qua 16/12, 15:00: Reel 7 “Um chá simples para a sua rotina de mãe”
 
@@ -483,7 +486,7 @@ O que mudou no meu jeito de ver a maternidade: eu parei de tentar dar conta de t
 - [ ] Comentários respondidos na primeira hora (quem comentou APP recebe o link no direct)
 - [ ] Compartilhado nos Stories
 
-Pilar: Engajamento que vende. Tipo: produto (com “Comente APP” e o aviso “Informativo. Não substitui orientação médica.”). Objetivo: mostrar o que tem dentro do Mamãe Nutre. (15 s).
+Pilar: Engajamento que vende. Tipo: produto (com “Comente APP”). Objetivo: mostrar o que tem dentro do Mamãe Nutre. (15 s).
 
 Telas
 
@@ -500,7 +503,7 @@ Hashtags TikTok: #amamentacao #maternidade #maedeprimeiraviagem #appparamaes #ro
 
 Legenda Instagram
 
-O que tem dentro do Mamãe Nutre? 14 guias de apoio à amamentação, receitas e chás para aumentar a produção de leite. É um conteúdo informativo e não substitui orientação médica. Comente APP para conhecer.
+O que tem dentro do Mamãe Nutre? 14 guias de apoio à amamentação, receitas e chás para aumentar a produção de leite. Comente APP para conhecer.
 
 Hashtags Instagram: #amamentacao #maternidade #maedeprimeiraviagem #appparamaes #rotinademae #maesdeinstagram. Primeiro comentário: Qual parte você quer ver primeiro: guias, receitas ou chás? 👇
 
@@ -642,7 +645,7 @@ Mamãe, se hoje foi corrido, cansativo ou bagunçado, leia isto: você deu conta
 - [ ] Postado no TikTok e no Instagram
 - [ ] Comentários respondidos na primeira hora
 
-Pilar: Engajamento. Use o vídeo campeão das semanas 0 a 2, sem arquivo novo. Se o campeão for de produto (Reel 5 ou 8), mantenha o aviso e o pedido de APP.
+Pilar: Engajamento. Use o vídeo campeão das semanas 0 a 2, sem arquivo novo. Se o campeão for de produto (Reel 5 ou 8), mantenha o pedido de APP.
 
 ### Sáb 26/12, 13:30: Carrossel 9 “Um minuto de colo para você”
 
@@ -686,7 +689,7 @@ A semana 4 fecha o plano com receitas e chás, a retrospectiva do ano e o convit
 - [ ] Comentários respondidos na primeira hora (quem comentou RECEITAS recebe o link no direct)
 - [ ] Compartilhado nos Stories
 
-Pilar: Engajamento que vende. Modelo: Prova social honesta (conteúdo real do app). Fórmula: A.T.O.M. Ação: comentar RECEITAS. (7 slides).
+Pilar: Engajamento que vende. Modelo: Prova social honesta (conteúdo real do app). Fórmula: A.T.O.M. Ação: comentar RECEITAS. (6 slides; o slide do aviso médico saiu em 13/12).
 
 Slides
 
@@ -695,12 +698,11 @@ Slides
 - (Oportunidade) “No Mamãe Nutre há receitas e chás para aumentar a produção de leite, para consultar na hora.”
 - (Oportunidade) “São ideias de rotina, feitas para facilitar o seu dia.”
 - (Oportunidade) “Sem promessas milagrosas: cada corpo é único.”
-- (Oportunidade) “Conteúdo informativo. Não substitui orientação médica ou de nutricionista.”
 - (Movimento) “Quer conhecer? Comente RECEITAS e eu te envio o link.”
 
 Legenda
 
-Ideias práticas para a rotina, reunidas num lugar só. 🍵 No Mamãe Nutre há receitas e chás para aumentar a produção de leite, para consultar no dia a dia, sem promessa de resultado: cada corpo é único. Comente RECEITAS e eu te envio o link. ⚠️ Conteúdo informativo. Não substitui orientação médica ou de nutricionista. Se você tem alergia, condição de saúde ou toma medicamentos, converse com seu médico antes de usar qualquer chá. Hashtags: #mamaenutre #amamentação #receitasfáceis #maternidade #mamãe
+Ideias práticas para a rotina, reunidas num lugar só. 🍵 No Mamãe Nutre há receitas e chás para aumentar a produção de leite, para consultar no dia a dia, sem promessa de resultado: cada corpo é único. Comente RECEITAS e eu te envio o link. Hashtags: #mamaenutre #amamentação #receitasfáceis #maternidade #mamãe
 
 ### Qua 30/12, 19:00: Reciclagem de Reels
 
@@ -760,7 +762,7 @@ Slides
 
 Legenda
 
-Não precisa de lista gigante de metas. Um pequeno hábito já muda o ano. ✨ Escolha uma pausa por dia e uma hora para pedir ajuda. Se quiser conhecer o Mamãe Nutre, comente APP e eu te envio o link. ⚠️ Conteúdo informativo. Não substitui orientação médica. Hashtags: #anonovo #maternidade #mamãe #hábitos #autocuidadomaterno
+Não precisa de lista gigante de metas. Um pequeno hábito já muda o ano. ✨ Escolha uma pausa por dia e uma hora para pedir ajuda. Se quiser conhecer o Mamãe Nutre, comente APP e eu te envio o link. Hashtags: #anonovo #maternidade #mamãe #hábitos #autocuidadomaterno
 
 ## Stories: rotina diária e ciclo de 7 dias
 
@@ -815,7 +817,6 @@ Use estes modelos e checklists em todas as peças.
 - [ ] Chamada para ação única e simples no último slide
 - [ ] Formatação atraente: texto grande, no máximo 20 palavras por slide
 - [ ] Nenhuma promessa de resultado, ganho ou saúde
-- [ ] Aviso de orientação médica nas peças de produto
 
 ### Checklist diário
 

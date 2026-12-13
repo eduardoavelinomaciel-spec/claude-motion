@@ -174,8 +174,8 @@ const Aviso: React.FC<{k?: number}> = ({k = 1}) => (
   </div>
 );
 
-/** `v1`: first version, with "3 receitas e 3 chás". `leite`: the app is about increasing milk supply (v3, the default). */
-export const StoryS4: React.FC<{v1?: boolean; leite?: boolean}> = ({v1 = false, leite = true}) => {
+/** `v1`: first version, with "3 receitas e 3 chás". `leite`: the app is about increasing milk supply (v3, the default). `aviso`: on-screen medical notice (v1 to v3; dropped 13/12). */
+export const StoryS4: React.FC<{v1?: boolean; leite?: boolean; aviso?: boolean}> = ({v1 = false, leite = true, aviso = false}) => {
   useFonts();
   const frame = useCurrentFrame();
   const t = frame / FPS;
@@ -238,7 +238,7 @@ export const StoryS4: React.FC<{v1?: boolean; leite?: boolean}> = ({v1 = false, 
       <Phone t={t} frame={frame} v1={v1} leite={leite} />
       <Bubble t={t} frame={frame} />
       <DownArrow k={arrow} t={t} top={1250} />
-      <Aviso />
+      {aviso ? <Aviso /> : null}
       <Grain frame={frame} opacity={0.05} />
     </AbsoluteFill>
   );

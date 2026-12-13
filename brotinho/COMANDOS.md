@@ -4,6 +4,8 @@ Tudo da Brotinho vive numa branch só: `ccr-f85833bc-8b2src` do repositório `cl
 
 Ao entregar as peças, sempre dizer o horário de postagem no Instagram e no TikTok de cada uma (horário de Brasília, tirado de `brotinho/ROTEIROS.md`; se a peça não vai para uma das redes, dizer isso). Mandar também, na mensagem, as legendas de cada peça (Instagram e TikTok), com hashtags, capa e comentário fixado/primeiro comentário, copiadas de `brotinho/ROTEIROS.md`; Stories sem legenda: dizer o texto/sticker.
 
+Regra fixa (13/12): **sem aviso médico** (“Conteúdo informativo. Não substitui orientação médica.”) em nenhuma peça, tela ou legenda; ver ajuste de 13/12 em `ROTEIROS.md`.
+
 Regra fixa: **nunca excluir nada** (arquivos, componentes, versões, samples, entregas). Versão antiga vai para `entregas/versoes-anteriores/` e o código antigo fica ao lado do novo.
 
 ## 1. Preparar (uma vez por sessão)
