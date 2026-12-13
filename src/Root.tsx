@@ -9,6 +9,7 @@ import {LANC_TL, LancKind, StoryLancamento} from './caradericaskincare/StoriesLa
 import {STORY_TL, StoryComeceAqui} from './caradericaskincare/StoriesComeceAqui';
 import {CONF_TL, CarrosselConfessar} from './caradericaskincare/CarrosselConfessar';
 import {REEL2_TL, Reel2} from './caradericaskincare/Reel2';
+import {DUV_TL, CarrosselDuvidas} from './caradericaskincare/CarrosselDuvidas';
 import {DICA_TL, StoryDica} from './caradericaskincare/StoryDica';
 import {MitoTimeline, MitoVerdade} from './caradericaskincare/MitoVerdade';
 import mito1 from '../timelines/caradericaskincare-mito-parte1.json';
@@ -93,6 +94,18 @@ export const Root: React.FC = () => (
         component={CarrosselConfessar}
         defaultProps={{slide: 1, tall: fmt === 'tt'}}
         durationInFrames={Math.round(CONF_TL.duration * CDR.FPS)}
+        fps={CDR.FPS}
+        width={CDR.W}
+        height={fmt === 'tt' ? 1920 : 1350}
+      />
+    ))}
+    {(['ig', 'tt'] as const).map((fmt) => (
+      <Composition
+        key={fmt}
+        id={`CaraDeRicaPost3-${fmt}`}
+        component={CarrosselDuvidas}
+        defaultProps={{slide: 1, tall: fmt === 'tt'}}
+        durationInFrames={Math.round(DUV_TL.duration * CDR.FPS)}
         fps={CDR.FPS}
         width={CDR.W}
         height={fmt === 'tt' ? 1920 : 1350}

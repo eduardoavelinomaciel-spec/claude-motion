@@ -43,6 +43,7 @@ Pontos de atenção: Post 3 e Post 6 saem num domingo (o plano não tinha post d
 | 09/12 | Reel 2 + Stories 09h quiz, 14h bastidor, 20h no ar | `CaraDeRicaReel2`, `-quiz-0912`, `-aviso-0912` | pronto (20h corrigido em 04/12) |
 | 11/12 | Reel 3 Mito ou Verdade parte 2 + Stories 09h quiz "Esfoliar todo dia...", 14h dica teste, 20h "Quantas você acertou?" | `CaraDeRicaMito-parte2` + `timelines/caradericaskincare-mito-parte2.json`, `CaraDeRicaStory-quiz-1112`, `-dica-1112`, `-aviso-1112` | pronto (11/12) |
 | 13/12 | Stories 09h enquete "Qual passo você mais pula?" e 14h dica "Cansada? Limpe mesmo assim." (era 12/12) | `CaraDeRicaStory-enquete-1312`, `-dica-1312` | pronto (13/12). Dica com outro ângulo para não repetir a de 05/12. Post 3 continua parado |
+| 13/12 | Post 3 versão sem dados "Você sabe a ordem da sua rotina?" (IG 10h, TikTok 19h), autorizada pela usuária em 13/12 | `CaraDeRicaPost3-ig/tt` (`CarrosselDuvidas.tsx`) | pronto (13/12). Sem número de respostas: retoma a pergunta da enquete e responde 3 dúvidas comuns |
 | — | Capas de destaque: Comece aqui, Quiz, Mitos, Rotina, Dúvidas, App | `CaraDeRicaDestaque-*` | pronto |
 
 ## Conflitos resolvidos em 04/12
