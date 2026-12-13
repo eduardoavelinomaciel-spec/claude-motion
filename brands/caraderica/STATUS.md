@@ -42,6 +42,7 @@ Pontos de atenção: Post 3 e Post 6 saem num domingo (o plano não tinha post d
 | 08/12 | Post 1 (IG + TikTok) + Story dica 09h | `CaraDeRicaPost1-ig/tt`, `CaraDeRicaStory-dica-0812` | pronto |
 | 09/12 | Reel 2 + Stories 09h quiz, 14h bastidor, 20h no ar | `CaraDeRicaReel2`, `-quiz-0912`, `-aviso-0912` | pronto (20h corrigido em 04/12) |
 | 11/12 | Reel 3 Mito ou Verdade parte 2 + Stories 09h quiz "Esfoliar todo dia...", 14h dica teste, 20h "Quantas você acertou?" | `CaraDeRicaMito-parte2` + `timelines/caradericaskincare-mito-parte2.json`, `CaraDeRicaStory-quiz-1112`, `-dica-1112`, `-aviso-1112` | pronto (11/12) |
+| 13/12 | Stories 09h enquete "Qual passo você mais pula?" e 14h dica "Cansada? Limpe mesmo assim." (era 12/12) | `CaraDeRicaStory-enquete-1312`, `-dica-1312` | pronto (13/12). Dica com outro ângulo para não repetir a de 05/12. Post 3 continua parado |
 | — | Capas de destaque: Comece aqui, Quiz, Mitos, Rotina, Dúvidas, App | `CaraDeRicaDestaque-*` | pronto |
 
 ## Conflitos resolvidos em 04/12
