@@ -325,5 +325,34 @@
     "face": "sorriso"
    }
   }
+ ],
+ "dom-13-12": [
+  {
+   "video": "r06",
+   "nome": "reel-6-antes-de-amamentar-19h"
+  },
+  {
+   "comp": "BrotinhoS4",
+   "som": "s4",
+   "nome": "1-story-clipe-por-dentro-do-app"
+  },
+  {
+   "arquivo": "entregas/brotinho-s4-aviso.png",
+   "nome": "1b-story-aviso-medico-do-app.png"
+  },
+  {
+   "still": "BrotinhoFundo",
+   "nome": "2-story-noite-compartilhar-reel-6",
+   "props": {
+    "pre": "Saiu vídeo novo:",
+    "lines": [
+     "3 coisas antes",
+     "de amamentar"
+    ],
+    "accent": 1,
+    "night": true,
+    "face": "feliz"
+   }
+  }
  ]
 }

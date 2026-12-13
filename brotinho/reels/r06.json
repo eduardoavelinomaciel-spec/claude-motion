@@ -1,0 +1,11 @@
+{
+ "id": "R06",
+ "hook": {"lines": ["3 coisas que eu", "queria ter sabido", "antes de amamentar:"], "accent": 1, "label": "Antes de amamentar"},
+ "beats": [
+  {"text": ["1. Cada mamada é", "diferente da outra."], "style": "card", "face": "pensativa", "bebe": "acordado", "prop": "duvida"},
+  {"text": ["2. Pedir ajuda faz", "parte do caminho."], "style": "card", "face": "sorriso", "bebe": "agitado"},
+  {"text": ["3. Você não precisa", "ser perfeita."], "style": "card", "face": "emocionada", "bebe": "dormindo", "prop": "rabisco"}
+ ],
+ "hero": {"big": ["Você está", "aprendendo junto", "com o bebê."], "accent": "aprendendo"},
+ "cta": {"lines": ["Salve para lembrar.", "Qual você", "acrescentaria?"], "accent": 2, "icon": "salvar", "typed": "Salvar"}
+}
