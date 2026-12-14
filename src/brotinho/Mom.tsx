@@ -1,11 +1,14 @@
 import React from 'react';
 import {C as BASE, clamp} from './util';
 
-/** Tom da personagem. 'morena' é a original (até 14/12, peças entregues); 'branca' é a principal a partir de 15/12. */
-export type Mae = 'morena' | 'branca';
+import {Mom as MomBranca} from './v1/Mom';
+
+/** Personagem. 'morena': a das peças até 14/12. 'branca': a personagem já salva do Reel 1 (src/brotinho/v1), principal a partir de 15/12.
+ *  'clara': recoloração da morena feita em 14/12 e trocada pela 'branca' a pedido; guardada, sem uso. */
+export type Mae = 'morena' | 'branca' | 'clara';
 const BRANCA = {...BASE, skin: '#F3D2BD', skinShade: '#DDA98B', hair: '#4A2C1E', hairHi: '#7A5040', lip: '#B4605A', baby: '#F1CDB5', babyShade: '#DCAD92'};
 export const MaeContext = React.createContext<Mae>('morena');
-const useC = () => (React.useContext(MaeContext) === 'branca' ? BRANCA : BASE);
+const useC = () => (React.useContext(MaeContext) === 'clara' ? BRANCA : BASE);
 
 export type Face = {
   /** eye openness, 1 = normal, >1 = wide (forced calm) */
@@ -142,9 +145,11 @@ const Baby: React.FC<{f: Face; t: number}> = ({f, t}) => {
   );
 };
 
-/** Mãe de cabelo cacheado (pele morena ou branca, via MaeContext), com o bebê no colo. 600×700 box, bottom cut by the chair. */
+/** Mãe morena de cabelo cacheado (ou a personagem branca do Reel 1, via MaeContext), com o bebê no colo. 600×700 box, bottom cut by the chair. */
 export const Mom: React.FC<{f: Face; t: number; blink: number; headband?: string}> = ({f, t, blink, headband}) => {
   const C = useC();
+  const mae = React.useContext(MaeContext);
+  if (mae === 'branca') return <MomBranca f={f} t={t} blink={blink} />;
   const smileY = 320 + f.smile * 22;
   const mouthW = 30 + 10 * Math.max(0, f.smile);
   const bigSmile = clamp((f.smile - 0.75) * 4);
