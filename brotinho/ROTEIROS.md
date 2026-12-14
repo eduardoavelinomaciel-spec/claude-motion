@@ -43,6 +43,7 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 | Sáb 12/12 | dia | Story S3 Lembrete de cuidado (ciclo 2) + story “Saiu post novo” do Carrossel 3 | BrotinhoS3 + BrotinhoFundo | feito (`entregas/sab-12-12/`; S3 re-renderizado como master de upload, v1 em `entregas/versoes-anteriores/brotinho-s3-v1-ate-10-12.mp4`) |
 | Dom 13/12 | 19:00 | Reel 6 3 coisas antes de amamentar | `reels/r06.json` | feito (`entregas/dom-13-12/`, 19 s com a última tela segurando 3 s) |
 | Dom 13/12 | dia | Story S4 Por dentro do app (ciclo 2, sem aviso médico) + story “Saiu vídeo novo” do Reel 6 (caixinha “O que você acrescentaria?”) | BrotinhoS4 + BrotinhoFundo | feito (`entregas/dom-13-12/`; S4 sem aviso desde 13/12; versões com aviso em `entregas/versoes-anteriores/brotinho-s4-ate-12-12.mp4` e `entregas/versoes-anteriores/dom-13-12-com-aviso/`) |
+| Seg 14/12 | 19:00 | Reel extra (fora do plano) “Mãe de primeira viagem? Este perfil é para você”, para ganhar seguidores + story “Saiu vídeo novo” | `reels/rx01.json` + BrotinhoFundo | feito (`entregas/seg-14-12/`, 18 s com a última tela segurando 3 s) |
 | Seg 14/12 | dia | Story S5 Mito ou verdade (ciclo 2) + resposta à tarde + caixinha à noite (dia só de Stories: com o ajuste de 12/12 não há Reel nem carrossel na seg 14/12) | `stories/s5.json` + stills | feito (`entregas/seg-14-12/`) |
 | Ter 15/12 em diante | | Carrossel 4 a Carrossel 12 e Reel 7 em diante | ainda sem roteiro no repositório | a fazer |
 
@@ -393,6 +394,37 @@ Legenda Instagram
 3 coisas que eu queria ter sabido antes de amamentar 💛 Salva este Reels para lembrar e conta nos comentários o que você acrescentaria. Se conhece uma gestante ou mãe de primeira viagem, envie para ela.
 
 Hashtags Instagram: #amamentacao #maternidade #maedeprimeiraviagem #dicasdemae #primeirassemanas #maesdeinstagram. Primeiro comentário: O que você queria ter sabido antes? 👇
+
+### Seg 14/12, 19:00: Reel extra (fora do plano) “Mãe de primeira viagem? Este perfil é para você”
+
+Pedido de 14/12: um Reels a mais, fora do plano, para trazer as primeiras seguidoras. Não pede APP: pede para seguir. Combina com o dia (o S5 desmonta um mito, e “mitos desmontados” é uma das promessas do perfil).
+
+- [ ] Postado no TikTok
+- [ ] Postado no Instagram
+- [ ] Comentários respondidos na primeira hora
+- [ ] Compartilhado nos Stories (fundo “Saiu vídeo novo”, `entregas/seg-14-12/`)
+
+Pilar: Conexão. Tipo: orgânico (apresentação do perfil). Objetivo: seguidores. (18 s).
+
+Telas
+
+- “Mãe de primeira viagem? Este perfil é para você.”
+- “Aqui você encontra:” Dicas de amamentação / Mitos desmontados / Apoio de madrugada / Carinho sem julgamento
+- “Mãe real conversando com mãe real.”
+- “Você não está sozinha nessa.”
+- “Siga o Brotinho de Mãe e vem com a gente.” (botão “Seguir”)
+
+Legenda TikTok
+
+Mãe de primeira viagem? Este perfil é para você 💛 Aqui tem dica de amamentação, mito desmontado e companhia de madrugada, sem julgamento. Me segue para não passar por isso sozinha.
+
+Hashtags TikTok: #maedeprimeiraviagem #amamentacao #maternidade #maternidadereal #puerperio #recemnascido. Capa: Mãe de primeira viagem? Este perfil é para você. Comentário fixado: Quantas semanas tem o seu bebê? Me conta aqui 👇
+
+Legenda Instagram
+
+Se você é mãe de primeira viagem, este perfil é para você 💛 Por aqui eu falo de amamentação, desmonto os mitos que dão culpa e faço companhia nas madrugadas, sempre sem julgamento. Siga o @brotinhodemae para ver os próximos vídeos e envie para uma amiga que acabou de virar mãe ou que está esperando bebê.
+
+Hashtags Instagram: #maedeprimeiraviagem #amamentacao #maternidade #maternidadereal #puerperio #maesdeinstagram. Primeiro comentário: Gestante ou já é mãe? Me conta aqui embaixo 👇
 
 ## Semana 2 (15 a 21/dez): O app e a rotina
 

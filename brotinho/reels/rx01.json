@@ -1,0 +1,10 @@
+{
+ "id": "RX01",
+ "hook": {"lines": ["Mãe de primeira", "viagem? Este perfil", "é para você."], "accent": 2, "label": "Brotinho de Mãe"},
+ "beats": [
+  {"text": ["Aqui você encontra:"], "style": "checklist", "items": ["Dicas de amamentação", "Mitos desmontados", "Apoio de madrugada", "Carinho sem julgamento"], "face": "sorriso", "bebe": "dormindo"},
+  {"text": ["Mãe real", "conversando com mãe real."], "style": "card", "face": "feliz", "bebe": "acordado"}
+ ],
+ "hero": {"big": ["Você não está", "sozinha nessa."], "accent": "sozinha"},
+ "cta": {"lines": ["Siga o", "Brotinho de Mãe", "e vem com a gente."], "accent": 1, "icon": "seguir", "typed": "Seguir"}
+}

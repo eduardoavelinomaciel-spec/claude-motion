@@ -271,6 +271,12 @@ const PillIcon: React.FC<{icon?: string}> = ({icon}) => {
         <svg width={44} height={40} viewBox="0 0 44 40"><path d="M6 4 h32 a4 4 0 0 1 4 4 v18 a4 4 0 0 1 -4 4 h-18 l-10 8 v-8 h-4 a4 4 0 0 1 -4 -4 v-18 a4 4 0 0 1 4 -4 z" fill={C.cream} /></svg>
       </div>
     );
+  if (icon === 'seguir')
+    return (
+      <div style={circle}>
+        <svg width={40} height={40} viewBox="0 0 40 40"><path d="M16 4 h8 v12 h12 v8 h-12 v12 h-8 v-12 h-12 v-8 h12 z" fill={C.cream} /></svg>
+      </div>
+    );
   return <div style={circle}>@</div>;
 };
 

@@ -353,6 +353,10 @@
  ],
  "seg-14-12": [
   {
+   "video": "rx01",
+   "nome": "reel-extra-siga-o-brotinho-19h"
+  },
+  {
    "video": "s5",
    "nome": "1-story-clipe-mito-ou-verdade"
   },
@@ -380,6 +384,20 @@
     ],
     "accent": 1,
     "face": "pensativa"
+   }
+  },
+  {
+   "still": "BrotinhoFundo",
+   "nome": "4-story-noite-compartilhar-reel-extra",
+   "props": {
+    "pre": "Saiu vídeo novo:",
+    "lines": [
+     "Mãe de primeira",
+     "viagem? Vem cá!"
+    ],
+    "accent": 1,
+    "night": true,
+    "face": "feliz"
    }
   }
  ]
