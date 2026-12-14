@@ -6,6 +6,8 @@ Ao entregar as peças, sempre dizer o horário de postagem no Instagram e no Tik
 
 Regra fixa (13/12): **sem aviso médico** (“Conteúdo informativo. Não substitui orientação médica.”) em nenhuma peça, tela ou legenda; ver ajuste de 13/12 em `ROTEIROS.md`.
 
+Regras fixas (14/12): **o perfil é para todas as mães**, não só para mães de primeira viagem (textos, legendas e hashtags novos falam com todas; sem #maedeprimeiraviagem). **A partir de ter 15/12 a personagem principal é a branca**: toda peça nova leva `"mae": "branca"` no JSON do Reel/Story e nas props de BrotinhoFundo/BrotinhoSlide. Peças já entregues não mudam. Ver ajuste de 14/12 em `ROTEIROS.md`.
+
 Regra fixa: **nunca excluir nada** (arquivos, componentes, versões, samples, entregas). Versão antiga vai para `entregas/versoes-anteriores/` e o código antigo fica ao lado do novo.
 
 ## 1. Preparar (uma vez por sessão)
@@ -52,6 +54,7 @@ Os vídeos saem de `scripts/brotinho.sh` prontos para upload (H.264 1080x1920, c
 ## Como os arquivos se ligam
 
 - `brotinho/reels/<nome>.json` e `brotinho/stories/<nome>.json`: roteiro curto (telas, rosto, bebê, prop). `brotinho/plan.py` vira timeline em `timelines/auto/`; `src/brotinho/BrotinhoReel.tsx` desenha e `sfx/cues/brotinho-reel.py` faz o som.
+- Campo do roteiro inteiro: `"mae"` (`morena`, padrão, usada até 14/12; `branca`, obrigatória a partir de 15/12).
 - Campos de cada tela: `text` (2 linhas), `style` (`card`, `bubble`, `checklist`), `face` (neutra, cansada, exausta, forcado, sorriso, feliz, emocionada, pensativa), `bebe` (dormindo, acordado, agitado), `prop` (relogio, rabisco, susto, lagrima, tempo, duvida, zzz, celular).
 - Última tela (`cta`): nos Reels fica 3 s a mais por padrão (pedido de 11/12); `"hold": <segundos>` no `cta` muda isso numa peça. Stories não ganham tempo extra. `propDy` numa tela desce o prop quando o card é alto (Reel 5).
 - Stills: `BrotinhoTexto` (story de texto), `BrotinhoFundo` (fundo de enquete/caixinha), `BrotinhoSlide` (carrossel), em `src/brotinho/Stills.tsx`.

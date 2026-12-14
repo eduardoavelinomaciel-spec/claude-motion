@@ -58,6 +58,7 @@ def plan(s):
     t["id"] = s.get("id", "")
     t["layout"] = s.get("layout", "reel")
     t["night"] = bool(s.get("night", False))
+    t["mae"] = s.get("mae", "morena")  # "branca" nas peças a partir de 15/12
     return t
 
 

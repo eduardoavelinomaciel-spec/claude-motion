@@ -18,6 +18,11 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 
 1. **Sem aviso médico em nenhum conteúdo**: nem na tela, nem em slide, nem em legenda, nem em resposta pronta (“Conteúdo informativo. Não substitui orientação médica.” e variações saem de tudo). O Story S4 sai sem o aviso na tela (`BrotinhoS4`); a versão com aviso fica como `BrotinhoS4v3`, e a peça `BrotinhoS4Aviso` não é mais postada (arquivos antigos preservados). Continua valendo: não prometer cura, prazo ou resultado garantido, e dúvida de saúde nos comentários segue com a resposta de procurar médico ou consultora de amamentação.
 
+## Ajustes de 14/12 (decididos pela dona do perfil)
+
+1. **O perfil é para todas as mães**, não só para mães de primeira viagem. Nenhuma peça nova fala só com a mãe de primeira viagem nem usa #maedeprimeiraviagem: os textos falam com “mãe”/“mamãe” em geral, e a hashtag vira #vidademae. O que já foi entregue não muda (o Reel extra de seg 14/12 fica como está).
+2. **Personagem principal branca a partir de ter 15/12**: toda peça nova leva `"mae": "branca"` (no JSON de `reels/`/`stories/`, e nas props de BrotinhoFundo e BrotinhoSlide em `semana-04-09.json`). Os Stories do ciclo (S1 a S7) que saírem de 15/12 em diante são gerados de novo com a branca, em arquivo novo do dia; as peças feitas à mão (BrotinhoS2, BrotinhoS3, BrotinhoS4) ainda precisam receber a opção `mae` quando forem usadas. As reciclagens de Reels (25/12, 27/12, 30/12, 01/01) repostam vídeos já feitos e podem manter a morena. A personagem morena continua sendo o padrão do código para que as peças até 14/12 saiam iguais se forem geradas de novo; nada entregue é refeito.
+
 ## Status de produção (atualize ao entregar)
 
 | Data | Hora | Peça | Como gerar | Status |
@@ -54,7 +59,7 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 O plano publica 12 carrosséis atômicos e 10 Reels animados, mais 4 reciclagens dos Reels que mais funcionarem, de 2/dez/2026 a 2/jan/2027 (com o ajuste de 12/12), para levar as seguidoras ao app Mamãe Nutre. Cada peça é produzida neste repositório (status acima).
 
 - Objetivo: vender o Mamãe Nutre construindo confiança antes do pedido de venda. De cada 5 peças, 1 fala do produto.
-- Público: mães e gestantes que se sentem cansadas, com dúvidas e sozinhas na rotina da amamentação.
+- Público: todas as mães (de primeira viagem ou não, de bebê pequeno ou maior) e gestantes que se sentem cansadas, com dúvidas e sozinhas na rotina da amamentação (ajuste de 14/12).
 - O que o app entrega: 14 guias, receitas e chás para aumentar a produção de leite.
 - Ação principal: comentar APP (ou RECEITAS, no post 10) para receber o link no direct.
 - Visual: animação 2D fofa com a personagem morena e o bebê, fundo pêssego, detalhes verde-sálvia e texto marrom.
@@ -483,13 +488,13 @@ Legenda TikTok
 
 Um chá simples e dois minutos só seus 🍵💛 Que horas é a sua pausa do dia?
 
-Hashtags TikTok: #maternidade #autocuidado #maedeprimeiraviagem #amamentacao #rotinademae. Capa: Dois minutos só seus. Comentário fixado: Qual é a sua pausa favorita do dia? 👇
+Hashtags TikTok: #maternidade #autocuidado #vidademae #amamentacao #rotinademae. Capa: Dois minutos só seus. Comentário fixado: Qual é a sua pausa favorita do dia? 👇
 
 Legenda Instagram
 
 Um chá simples e dois minutos só seus 🍵💛 O Mamãe Nutre é um app com guias, receitas e chás para aumentar a produção de leite. Comente APP para conhecer.
 
-Hashtags Instagram: #maternidade #autocuidado #maedeprimeiraviagem #amamentacao #rotinademae #maesdeinstagram. Primeiro comentário: Qual é a sua pausa favorita do dia? 👇
+Hashtags Instagram: #maternidade #autocuidado #vidademae #amamentacao #rotinademae #maesdeinstagram. Primeiro comentário: Qual é a sua pausa favorita do dia? 👇
 
 ### Qui 17/12, 20:00: Carrossel 5 “Do ‘dou conta de tudo’ ao ‘peço ajuda’”
 
@@ -532,13 +537,13 @@ Legenda TikTok
 
 O que tem dentro do Mamãe Nutre? 14 guias, receitas e chás para aumentar a produção de leite 💛 Comenta APP que eu te conto como acessar.
 
-Hashtags TikTok: #amamentacao #maternidade #maedeprimeiraviagem #appparamaes #rotinademae. Capa: O que tem dentro do app. Comentário fixado: Comenta APP que eu te envio as informações 💛
+Hashtags TikTok: #amamentacao #maternidade #vidademae #appparamaes #rotinademae. Capa: O que tem dentro do app. Comentário fixado: Comenta APP que eu te envio as informações 💛
 
 Legenda Instagram
 
 O que tem dentro do Mamãe Nutre? 14 guias de apoio à amamentação, receitas e chás para aumentar a produção de leite. Comente APP para conhecer.
 
-Hashtags Instagram: #amamentacao #maternidade #maedeprimeiraviagem #appparamaes #rotinademae #maesdeinstagram. Primeiro comentário: Qual parte você quer ver primeiro: guias, receitas ou chás? 👇
+Hashtags Instagram: #amamentacao #maternidade #vidademae #appparamaes #rotinademae #maesdeinstagram. Primeiro comentário: Qual parte você quer ver primeiro: guias, receitas ou chás? 👇
 
 ### Sáb 19/12, 13:30: Carrossel 6 “3 coisas que eu queria ter sabido antes de amamentar”
 
@@ -560,7 +565,7 @@ Slides
 
 Legenda
 
-Se eu pudesse voltar no tempo, leria isto antes de começar. 📌 As três coisas que eu queria ter sabido antes de amamentar. Salve para consultar depois e envie para uma gestante ou mãe de primeira viagem. Hashtags: #amamentação #gestante #mãedeprimeiraviagem #dicasdemãe #maternidade #bebê
+Se eu pudesse voltar no tempo, leria isto antes de começar. 📌 As três coisas que eu queria ter sabido antes de amamentar. Salve para consultar depois e envie para uma mãe ou gestante que precisa ler isto. Hashtags: #amamentação #gestante #vidademãe #dicasdemãe #maternidade #bebê
 
 ### Dom 20/12, 20:00: Reel 9 “Você não precisa passar por isso sozinha”
 
@@ -584,13 +589,13 @@ Legenda TikTok
 
 Você não precisa passar por isso sozinha 💛 Envie para uma mãe que precisa ouvir hoje.
 
-Hashtags TikTok: #maternidade #maternidadereal #maedeprimeiraviagem #puerperio #maes. Capa: Você não está sozinha. Comentário fixado: Para quem você enviaria este vídeo? 👇
+Hashtags TikTok: #maternidade #maternidadereal #vidademae #puerperio #maes. Capa: Você não está sozinha. Comentário fixado: Para quem você enviaria este vídeo? 👇
 
 Legenda Instagram
 
 Você não precisa passar por isso sozinha 💛 Envie este Reels para uma mãe que precisa ouvir hoje e salve para os dias mais pesados.
 
-Hashtags Instagram: #maternidade #maternidadereal #maedeprimeiraviagem #puerperio #maes #maesdeinstagram. Primeiro comentário: Marque aqui uma mãe que merece ouvir isso 👇
+Hashtags Instagram: #maternidade #maternidadereal #vidademae #puerperio #maes #maesdeinstagram. Primeiro comentário: Marque aqui uma mãe que merece ouvir isso 👇
 
 ## Semana 3 (22 a 28/dez): Perguntas reais e Natal
 
@@ -649,13 +654,13 @@ Legenda TikTok
 
 Se você está acordada agora, essa mensagem é para você 🌙💛 Envie para uma mãe que precisa ouvir.
 
-Hashtags TikTok: #maternidade #madrugada #maedeprimeiraviagem #maternidadereal #recemnascido. Capa: Para a mãe acordada agora. Comentário fixado: Quem está acordada agora? Conta aqui 👇
+Hashtags TikTok: #maternidade #madrugada #vidademae #maternidadereal #recemnascido. Capa: Para a mãe acordada agora. Comentário fixado: Quem está acordada agora? Conta aqui 👇
 
 Legenda Instagram
 
 Se você está acordada agora, essa mensagem é para você 🌙💛 Salva este Reels para as madrugadas difíceis e envie para uma mãe que precisa ouvir.
 
-Hashtags Instagram: #maternidade #madrugada #maedeprimeiraviagem #maternidadereal #recemnascido #maesdeinstagram. Primeiro comentário: Que horas são aí e você está acordada? 👇
+Hashtags Instagram: #maternidade #madrugada #vidademae #maternidadereal #recemnascido #maesdeinstagram. Primeiro comentário: Que horas são aí e você está acordada? 👇
 
 ### Qui 24/12, 20:00: Carrossel 8 “Mamãe, hoje você deu conta”
 

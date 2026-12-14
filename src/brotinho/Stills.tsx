@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {BASE, Heart, useFonts} from './BrotinhoR01';
-import {Face, Mom} from './Mom';
+import {Face, Mom, MaeContext, type Mae} from './Mom';
 import {DownArrow, StorySet} from './StoryS2';
 import {C, F} from './util';
 
@@ -62,12 +62,12 @@ const FACES: Record<string, Partial<Face>> = {
 };
 
 /** Background for a poll / question box: the room with a free floor for the sticker. */
-export const StoryFundo: React.FC<{pre?: string; lines: string[]; accent?: number; night?: boolean; face?: string}> = ({pre, lines, accent, night, face = 'sorriso'}) => {
+export const StoryFundo: React.FC<{pre?: string; lines: string[]; accent?: number; night?: boolean; face?: string; mae?: Mae}> = ({pre, lines, accent, night, face = 'sorriso', mae = 'morena'}) => {
   useFonts();
   const f: Face = {...BASE, ...FACES[face]};
   return (
     <AbsoluteFill style={{background: C.bg}}>
-      <StorySet t={0.4} f={f} blink={1} day={night ? 0 : 1} gloom={0} stars={night ? 1 : 0} warm={night ? 0.8 : 0.3} />
+      <MaeContext.Provider value={mae}><StorySet t={0.4} f={f} blink={1} day={night ? 0 : 1} gloom={0} stars={night ? 1 : 0} warm={night ? 0.8 : 0.3} /></MaeContext.Provider>
       <div style={{position: 'absolute', left: 60, right: 60, top: 290, textAlign: 'center', fontFamily: F.round, fontWeight: 600, fontSize: 88, lineHeight: 1.08, letterSpacing: '-0.02em'}}>
         {pre ? <div style={{fontSize: 48, fontWeight: 500, color: C.brownSoft, marginBottom: 14}}>{pre}</div> : null}
         {lines.map((l, i) => accentLine(l, i, accent))}
@@ -78,7 +78,7 @@ export const StoryFundo: React.FC<{pre?: string; lines: string[]; accent?: numbe
 };
 
 /** Carousel slide, 1080×1350. Slide 1 carries the portrait; the last one carries the CTA pill. */
-export const Slide: React.FC<{n: number; total: number; lines: string[]; accent?: number; cta?: string}> = ({n, total, lines, accent, cta}) => {
+export const Slide: React.FC<{n: number; total: number; lines: string[]; accent?: number; cta?: string; mae?: Mae}> = ({n, total, lines, accent, cta, mae = 'morena'}) => {
   useFonts();
   const first = n === 1;
   const last = n === total;
@@ -113,7 +113,7 @@ export const Slide: React.FC<{n: number; total: number; lines: string[]; accent?
       {first ? (
         <div style={{position: 'absolute', left: 540 - 300, top: 700, width: 600, height: 600, borderRadius: 300, overflow: 'hidden', background: `radial-gradient(circle at 50% 42%, ${C.cream} 0%, ${C.halo} 80%)`}}>
           <div style={{position: 'absolute', left: 300 - 270, top: 70, width: 540, height: 630}}>
-            <Mom f={{...BASE, tired: 0.6, smile: 0.2, brow: -0.3, blush: 0.6}} t={0.35} blink={1} />
+            <MaeContext.Provider value={mae}><Mom f={{...BASE, tired: 0.6, smile: 0.2, brow: -0.3, blush: 0.6}} t={0.35} blink={1} /></MaeContext.Provider>
           </div>
         </div>
       ) : null}

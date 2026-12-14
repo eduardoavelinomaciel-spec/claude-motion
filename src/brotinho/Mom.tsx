@@ -1,5 +1,11 @@
 import React from 'react';
-import {C, clamp} from './util';
+import {C as BASE, clamp} from './util';
+
+/** Tom da personagem. 'morena' é a original (até 14/12, peças entregues); 'branca' é a principal a partir de 15/12. */
+export type Mae = 'morena' | 'branca';
+const BRANCA = {...BASE, skin: '#F3D2BD', skinShade: '#DDA98B', hair: '#4A2C1E', hairHi: '#7A5040', lip: '#B4605A', baby: '#F1CDB5', babyShade: '#DCAD92'};
+export const MaeContext = React.createContext<Mae>('morena');
+const useC = () => (React.useContext(MaeContext) === 'branca' ? BRANCA : BASE);
 
 export type Face = {
   /** eye openness, 1 = normal, >1 = wide (forced calm) */
@@ -43,7 +49,9 @@ const FRINGE: Array<[number, number, number]> = [
   [176, 176, 40], [214, 140, 42], [258, 120, 42], [302, 114, 42], [346, 120, 42], [390, 140, 42], [428, 176, 40],
 ];
 
-const CurlMarks: React.FC<{pts: Array<[number, number, number]>; every?: number}> = ({pts, every = 2}) => (
+const CurlMarks: React.FC<{pts: Array<[number, number, number]>; every?: number}> = ({pts, every = 2}) => {
+  const C = useC();
+  return (
   <>
     {pts.map(([x, y, r], i) =>
       i % every === 0 ? (
@@ -58,9 +66,11 @@ const CurlMarks: React.FC<{pts: Array<[number, number, number]>; every?: number}
       ) : null,
     )}
   </>
-);
+  );
+};
 
 const Eye: React.FC<{x: number; f: Face; t: number; blink: number; side: -1 | 1}> = ({x, f, t, blink, side}) => {
+  const C = useC();
   const y = 250;
   const tw = f.twitch * Math.sin(t * 90 + side) * 3;
   const ry = 23 * f.open * blink * (1 - 0.42 * f.tired);
@@ -97,6 +107,7 @@ const Eye: React.FC<{x: number; f: Face; t: number; blink: number; side: -1 | 1}
 };
 
 const Baby: React.FC<{f: Face; t: number}> = ({f, t}) => {
+  const C = useC();
   const cx = 232;
   const cy = 478;
   const awake = f.babyAwake;
@@ -131,8 +142,9 @@ const Baby: React.FC<{f: Face; t: number}> = ({f, t}) => {
   );
 };
 
-/** Mãe de pele morena e cabelo cacheado, com o bebê no colo. 600×700 box, bottom cut by the chair. */
+/** Mãe de cabelo cacheado (pele morena ou branca, via MaeContext), com o bebê no colo. 600×700 box, bottom cut by the chair. */
 export const Mom: React.FC<{f: Face; t: number; blink: number; headband?: string}> = ({f, t, blink, headband}) => {
+  const C = useC();
   const smileY = 320 + f.smile * 22;
   const mouthW = 30 + 10 * Math.max(0, f.smile);
   const bigSmile = clamp((f.smile - 0.75) * 4);

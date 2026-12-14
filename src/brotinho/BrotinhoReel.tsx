@@ -2,7 +2,7 @@ import React from 'react';
 import {AbsoluteFill, CalculateMetadataFunction, useCurrentFrame} from 'remotion';
 import {Grain, Mask} from '../components/primitives';
 import {BASE, blinkAt, Bubble, Heart, POP, useFonts} from './BrotinhoR01';
-import {Face, Mom} from './Mom';
+import {Face, Mom, MaeContext, type Mae} from './Mom';
 import {ChairBack, ChairFront, growAt, Plant, Room} from './Scene';
 import {DownArrow, DY, K, Wall} from './StoryS2';
 import {C, clamp, easeIn, easeInOut, easeOut, F, lerp, prog, rand, sp, win} from './util';
@@ -13,6 +13,7 @@ type Beat = {text: string[]; items?: string[]; style?: 'card' | 'bubble' | 'chec
 export type ReelTL = {
   layout?: 'reel' | 'story';
   night?: boolean;
+  mae?: Mae;
   fps: number;
   duration: number;
   hook: {lines: string[]; accent?: number; label?: string; lines_at: number[]; dock: number};
@@ -354,7 +355,7 @@ export const BrotinhoReel: React.FC<{tl: ReelTL}> = ({tl}) => {
       <div style={{position: 'absolute', inset: 0, transform: `rotate(${rock}deg)`, transformOrigin: '540px 1770px'}}>
         <ChairBack />
         <div style={{position: 'absolute', left: 190, top: 823, width: 700, height: 817, transform: `scaleY(${breathe})`, transformOrigin: '50% 100%'}}>
-          <Mom f={f} t={t} blink={blink} />
+          <MaeContext.Provider value={tl.mae ?? 'morena'}><Mom f={f} t={t} blink={blink} /></MaeContext.Provider>
         </div>
         <ChairFront />
         {tl.beats.filter((b) => b.prop === 'lagrima').map((b, i) => (
