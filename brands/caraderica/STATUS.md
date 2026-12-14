@@ -44,6 +44,7 @@ Pontos de atenção: Post 3 e Post 6 saem num domingo (o plano não tinha post d
 | 11/12 | Reel 3 Mito ou Verdade parte 2 + Stories 09h quiz "Esfoliar todo dia...", 14h dica teste, 20h "Quantas você acertou?" | `CaraDeRicaMito-parte2` + `timelines/caradericaskincare-mito-parte2.json`, `CaraDeRicaStory-quiz-1112`, `-dica-1112`, `-aviso-1112` | pronto (11/12) |
 | 13/12 | Stories 09h enquete "Qual passo você mais pula?" e 14h dica "Cansada? Limpe mesmo assim." (era 12/12) | `CaraDeRicaStory-enquete-1312`, `-dica-1312` | pronto (13/12). Dica com outro ângulo para não repetir a de 05/12. Post 3 continua parado |
 | 13/12 | Post 3 versão sem dados "Você sabe a ordem da sua rotina?" (IG 10h, TikTok 19h), autorizada pela usuária em 13/12 | `CaraDeRicaPost3-ig/tt` (`CarrosselDuvidas.tsx`) | pronto (13/12). Sem número de respostas: retoma a pergunta da enquete e responde 3 dúvidas comuns |
+| 14/12 | Story 20h enquete "Qual é o seu tipo de pele?" (era 13/12 20h), figurinha Oleosa / Seca / Mista / Não sei; rodapé chama o Reel 4 de 15/12 19h | `CaraDeRicaStory-enquete-1412` | pronto (14/12) |
 | — | Capas de destaque: Comece aqui, Quiz, Mitos, Rotina, Dúvidas, App | `CaraDeRicaDestaque-*` | pronto |
 
 ## Conflitos resolvidos em 04/12
@@ -60,6 +61,5 @@ Stories de 10 a 13/12: horários e textos do guia de postagem (`guia-postagem-or
 |---|---|---|
 | Qui 10/12 | Post 2 protetor solar (IG + TikTok); Stories 09h enquete "Você sabe a ordem da sua rotina?", 14h dica "2 dedos de protetor", 20h convite do carrossel | — |
 | Sáb 12/12 | Post 3 resultado da semana (IG + TikTok); Stories 09h enquete "Qual passo você mais pula?", 14h dica "limpe antes de dormir" | Post 3: número real da enquete de 10/12 e 3 perguntas da caixinha |
-| Dom 13/12 | Story 20h enquete tipo de pele | — |
 | 14 a 20/12 | Semana 2: Reel 4, Post 4, Reel 5, Post 5, Reel 6, Post 6 + Stories | Post 6: comentários A/B/C do Reel 4 |
 | 21/12 a 02/01 | Semanas 3 e 4 | — |
