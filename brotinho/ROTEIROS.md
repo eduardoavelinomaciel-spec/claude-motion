@@ -21,7 +21,12 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 ## Ajustes de 14/12 (decididos pela dona do perfil)
 
 1. **O perfil é para todas as mães**, não só para mães de primeira viagem. Nenhuma peça nova fala só com a mãe de primeira viagem nem usa #maedeprimeiraviagem: os textos falam com “mãe”/“mamãe” em geral, e a hashtag vira #vidademae. O que já foi entregue não muda (o Reel extra de seg 14/12 fica como está).
-2. **Personagem principal branca a partir de ter 15/12**: é a personagem branca já salva, a do Reel 1 original (`src/brotinho/v1/Mom.tsx`, cabelo preso em coque), não uma recoloração da morena. Toda peça nova leva `"mae": "branca"` (no JSON de `reels/`/`stories/`, e nas props de BrotinhoFundo e BrotinhoSlide em `semana-04-09.json`). Os Stories do ciclo (S1 a S7) que saírem de 15/12 em diante são gerados de novo com a branca, em arquivo novo do dia; as peças feitas à mão (BrotinhoS2, BrotinhoS3, BrotinhoS4) ainda precisam receber a opção `mae` quando forem usadas. As reciclagens de Reels (25/12, 27/12, 30/12, 01/01) repostam vídeos já feitos e podem manter a morena. A personagem morena continua sendo o padrão do código para que as peças até 14/12 saiam iguais se forem geradas de novo; nada entregue é refeito.
+2. **Personagem principal clara a partir de ter 15/12**: é a morena recolorida com pele clara e cabelo castanho (opção `"mae": "clara"`, feita em 14/12; a decisão de usar a do Reel 1 original, `"branca"`, foi trocada no mesmo dia e ela fica guardada em `src/brotinho/v1/Mom.tsx`). Toda peça nova, conforme for pedida, leva `"mae": "clara"` (no JSON de `reels/`/`stories/`, e nas props de BrotinhoFundo e BrotinhoSlide em `semana-04-09.json`). A morena continua sendo o padrão do código para que as peças até 14/12 saiam iguais se forem geradas de novo; nada entregue é refeito. Os Stories do ciclo (S1 a S7) de 15/12 em diante são gerados de novo com a clara, em arquivo novo do dia; as peças feitas à mão (BrotinhoS2, BrotinhoS3, BrotinhoS4) ainda precisam receber a opção `mae` quando forem usadas. As reciclagens de Reels podem manter a morena.
+
+3. **Menos Stories, mais Reels no Instagram, mais posts no TikTok** (perfil ainda sem seguidoras: quase ninguém vê Stories, e Reels e TikTok são onde se é descoberta). Vale de ter 15/12 em diante, sem mudar o resto do plano (datas, horários e textos das peças já planejadas continuam):
+   - **Stories: 1 por dia** (o clipe do ciclo S1 a S7, com o sticker do dia, de manhã, 08h às 10h). Saem os Stories de tarde e noite (resposta, caixinha, “Saiu vídeo/post novo”).
+   - **Reels no Instagram: de 3 para 5 por semana.** Os 3 Reels de sempre mais 2 Reels extras por semana, nos dias de carrossel, às 19:00: o conteúdo é o do carrossel do dia (mesmos textos, mesma legenda adaptada), feito como Reel em `reels/` para não criar roteiro novo. Na semana 2: Reel do Carrossel 4 na ter 15/12 e do Carrossel 5 na qui 17/12, e assim por diante. As reciclagens de fim de ano continuam.
+   - **TikTok: de 3 para 8 posts por semana.** Os 5 Reels do Instagram, mais os 3 carrosséis postados no modo foto/carrossel do TikTok (mesmos slides, sem produção nova), no mesmo dia do Instagram.
 
 ## Status de produção (atualize ao entregar)
 
@@ -96,7 +101,7 @@ Três regras valem para todas as peças:
 
 ## Ritmo semanal e horários
 
-São 6 publicações por semana (3 Reels e 3 carrosséis) mais Stories todos os dias, sempre no horário de Brasília. Os horários são um ponto de partida para testar.
+São 8 publicações por semana (3 Reels, 3 carrosséis e, a partir de 15/12, 2 Reels extras feitos dos carrosséis) mais 1 Story por dia, sempre no horário de Brasília. TikTok: os 5 Reels e os 3 carrosséis (modo foto) no mesmo dia. Os horários são um ponto de partida para testar (ajuste de 14/12).
 
 | Dia | Hora | Formato |
 |---|---|---|
@@ -107,7 +112,8 @@ São 6 publicações por semana (3 Reels e 3 carrosséis) mais Stories todos os 
 | Sexta | 13:30 | Carrossel |
 | Sábado | 19:00 ou 20:00 | Reels |
 | Domingo | Só Stories | Stories leves |
-| Todos os dias | 08h às 10h, 13h às 15h e 20h às 22h | Stories |
+| Dias de carrossel | 19:00 | Reel extra com o conteúdo do carrossel (a partir de 15/12) |
+| Todos os dias | 08h às 10h | 1 Story (antes: 3 a 5 por dia) |
 
 - Pedido de venda: as peças de produto pedem APP ou RECEITAS. As outras pedem uma ação simples: comentar, salvar, marcar ou enviar.
 - Reels: 14 a 18 segundos, vertical 1080x1920, legenda na tela, personagem animada.
@@ -804,7 +810,7 @@ Não precisa de lista gigante de metas. Um pequeno hábito já muda o ano. ✨ E
 
 ## Stories: rotina diária e ciclo de 7 dias
 
-Os Stories ocorrem todos os dias, de 3 a 5 por dia: manhã (08h às 10h), começo da tarde (13h às 15h) e noite (20h às 22h). Fazem o papel de relacionamento do método T.R.V.L: bastidores, dúvidas e depoimentos reais. Cada clipe é o story principal do dia e o sticker interativo é colocado no app, na parte de baixo da tela. Regra: 1 sticker interativo por dia.
+Os Stories ocorrem todos os dias. Até 14/12 eram de 3 a 5 por dia; de 15/12 em diante é 1 por dia, de manhã (08h às 10h), o clipe principal do ciclo (ajuste de 14/12). Fazem o papel de relacionamento do método T.R.V.L: bastidores, dúvidas e depoimentos reais. Cada clipe é o story principal do dia e o sticker interativo é colocado no app, na parte de baixo da tela. Regra: 1 sticker interativo por dia.
 
 | Dia | Peça | Tema | Sticker | Status |
 |---|---|---|---|---|
