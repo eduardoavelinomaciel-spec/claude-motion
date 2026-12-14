@@ -27,6 +27,7 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
    - **Stories: 1 por dia** (o clipe do ciclo S1 a S7, com o sticker do dia, de manhã, 08h às 10h). Saem os Stories de tarde e noite (resposta, caixinha, “Saiu vídeo/post novo”).
    - **Reels no Instagram: de 3 para 5 por semana.** Os 3 Reels de sempre mais 2 Reels extras por semana, nos dias de carrossel, às 19:00: o conteúdo é o do carrossel do dia (mesmos textos, mesma legenda adaptada), feito como Reel em `reels/` para não criar roteiro novo. Na semana 2: Reel do Carrossel 4 na ter 15/12 e do Carrossel 5 na qui 17/12, e assim por diante. As reciclagens de fim de ano continuam.
    - **TikTok: de 3 para 8 posts por semana.** Os 5 Reels do Instagram, mais os 3 carrosséis postados no modo foto/carrossel do TikTok (mesmos slides, sem produção nova), no mesmo dia do Instagram.
+4. **Os 14 guias do app são de amamentação** (e não só de produção de leite). Peças novas dizem “14 guias de amamentação, receitas e chás para aumentar a produção de leite”. O Carrossel 4 e o Reel extra de ter 15/12 já saem assim; o que foi entregue antes não muda.
 
 ## Status de produção (atualize ao entregar)
 
@@ -55,8 +56,8 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 | Dom 13/12 | dia | Story S4 Por dentro do app (ciclo 2, sem aviso médico) + story “Saiu vídeo novo” do Reel 6 (caixinha “O que você acrescentaria?”) | BrotinhoS4 + BrotinhoFundo | feito (`entregas/dom-13-12/`; S4 sem aviso desde 13/12; versões com aviso em `entregas/versoes-anteriores/brotinho-s4-ate-12-12.mp4` e `entregas/versoes-anteriores/dom-13-12-com-aviso/`) |
 | Seg 14/12 | 19:00 | Reel extra (fora do plano) “Mãe de primeira viagem? Este perfil é para você”, para ganhar seguidores + story “Saiu vídeo novo” | `reels/rx01.json` + BrotinhoFundo | feito (`entregas/seg-14-12/`, 18 s com a última tela segurando 3 s) |
 | Seg 14/12 | dia | Story S5 Mito ou verdade (ciclo 2) + resposta à tarde + caixinha à noite (dia só de Stories: com o ajuste de 12/12 não há Reel nem carrossel na seg 14/12) | `stories/s5.json` + stills | feito (`entregas/seg-14-12/`) |
-| Ter 15/12 | 12:00 | Carrossel 4 Por dentro do app Mamãe Nutre (Instagram + TikTok em modo foto), personagem clara | BrotinhoSlide ×6 (`"mae": "clara"`) | feito (`entregas/ter-15-12/`) |
-| Ter 15/12 | 19:00 | Reel extra do Carrossel 4 (Instagram + TikTok), personagem clara | `reels/rc04.json` | feito (`entregas/ter-15-12/`, 19,2 s com a última tela segurando 3 s) |
+| Ter 15/12 | 12:00 | Carrossel 4 Por dentro do app Mamãe Nutre (Instagram + TikTok em modo foto), personagem clara | BrotinhoSlide ×6 (`"mae": "clara"`) | feito v2 (`entregas/ter-15-12/`; slide 4 diz “14 guias de amamentação”; v1 em `entregas/versoes-anteriores/ter-15-12-v1/`) |
+| Ter 15/12 | 19:00 | Reel extra do Carrossel 4 (Instagram + TikTok), personagem clara | `reels/rc04.json` | feito v2 (`entregas/ter-15-12/`, 19,2 s com a última tela segurando 3 s; v2 de 14/12: “guias de amamentação”; v1 em `entregas/versoes-anteriores/ter-15-12-v1/` e `reels/rc04-v1.json`) |
 | Ter 15/12 | 08h às 10h | Story S6 Bastidores (ciclo 2, personagem clara), caixinha “Qual vídeo você quer ver?” | `stories/s6c.json` | feito (`entregas/ter-15-12/`; o `stories/s6.json` da morena fica como está) |
 | Qua 16/12 em diante | | Reel 7 em diante e Carrossel 5 a Carrossel 12 | ainda sem roteiro no repositório | a fazer |
 
@@ -467,13 +468,13 @@ Slides
 - (Atenção) “Quer saber o que tem dentro do app Mamãe Nutre?”
 - (Tensão) “A rotina de quem amamenta tem muita dúvida e pouco tempo.”
 - (Oportunidade) “Por isso reunimos tudo em um lugar só, no celular.”
-- (Oportunidade) “14 guias para consultar quando a dúvida aparecer.”
+- (Oportunidade) “14 guias de amamentação para consultar quando a dúvida aparecer.”
 - (Oportunidade) “Receitas e chás para aumentar a produção de leite.”
 - (Movimento) “Quer conhecer? Comente APP e eu te mando o link.”
 
 Legenda
 
-Por dentro do Mamãe Nutre. 🍼 Um app para quem amamenta: 14 guias, receitas e chás para aumentar a produção de leite, tudo reunido para você consultar com calma. Quer conhecer? Comente APP e eu te envio o link por mensagem. Hashtags: #mamaenutre #amamentação #maternidade #appparamães #mamãe #puerpério
+Por dentro do Mamãe Nutre. 🍼 Um app para quem amamenta: 14 guias de amamentação, receitas e chás para aumentar a produção de leite, tudo reunido para você consultar com calma. Quer conhecer? Comente APP e eu te envio o link por mensagem. Hashtags: #mamaenutre #amamentação #maternidade #appparamães #mamãe #puerpério
 
 ### Ter 15/12, 19:00: Reel extra do Carrossel 4 “Por dentro do app Mamãe Nutre”
 
@@ -487,19 +488,19 @@ Telas
 
 - “Quer saber o que tem dentro do app Mamãe Nutre?”
 - “A rotina de quem amamenta tem muita dúvida e pouco tempo.”
-- “Para aumentar a produção de leite:” 14 guias para consultar / Receitas / Chás
+- “Para a amamentação e a produção de leite:” 14 guias para consultar / Receitas / Chás
 - “Tudo em um lugar só, no celular.”
 - “Quer conhecer? Comente APP e eu te mando o link.” (botão “APP”)
 
 Legenda Instagram
 
-Por dentro do Mamãe Nutre. 🍼 A rotina de quem amamenta tem muita dúvida e pouco tempo, então reunimos tudo no celular: 14 guias, receitas e chás para aumentar a produção de leite, para você consultar com calma. Quer conhecer? Comente APP e eu te envio o link por mensagem.
+Por dentro do Mamãe Nutre. 🍼 A rotina de quem amamenta tem muita dúvida e pouco tempo, então reunimos tudo no celular: 14 guias de amamentação, receitas e chás para aumentar a produção de leite, para você consultar com calma. Quer conhecer? Comente APP e eu te envio o link por mensagem.
 
 Hashtags Instagram: #mamaenutre #amamentação #maternidade #appparamães #vidademae #puerpério. Primeiro comentário: Qual dúvida mais aparece aí na sua rotina? Me conta 👇
 
 Legenda TikTok
 
-O que tem dentro do app Mamãe Nutre 🍼 14 guias, receitas e chás para aumentar a produção de leite, tudo no celular. Comenta APP que eu te mando o link.
+O que tem dentro do app Mamãe Nutre 🍼 14 guias de amamentação, receitas e chás para aumentar a produção de leite, tudo no celular. Comenta APP que eu te mando o link.
 
 Hashtags TikTok: #amamentacao #maternidade #vidademae #maternidadereal #puerperio #mamaenutre. Capa: Quer saber o que tem dentro do app Mamãe Nutre? Comentário fixado: Comenta APP que eu te mando o link 💛
 

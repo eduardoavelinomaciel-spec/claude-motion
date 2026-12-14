@@ -34,8 +34,8 @@
   },
   {
    "text": [
-    "Para aumentar a",
-    "produção de leite:"
+    "Para a amamentação e",
+    "a produção de leite:"
    ],
    "style": "checklist",
    "items": [
@@ -48,7 +48,7 @@
    "side": 1,
    "in": 6.1,
    "react": 6.35,
-   "out": 10.25
+   "out": 10.65
   }
  ],
  "turn": {
@@ -58,21 +58,21 @@
    "no celular."
   ],
   "accent": "lugar",
-  "calm": 10.3,
-  "lead_at": 10.45,
-  "hero": 10.65,
+  "calm": 10.7,
+  "lead_at": 10.85,
+  "hero": 11.05,
   "words": [
-   10.65,
-   10.79,
-   10.93,
-   11.07,
-   11.21,
-   11.35,
-   11.49
+   11.05,
+   11.19,
+   11.33,
+   11.47,
+   11.61,
+   11.75,
+   11.89
   ],
-  "sprout": 10.5,
-  "hearts": 11.5,
-  "out": 13.55
+  "sprout": 10.9,
+  "hearts": 11.9,
+  "out": 13.95
  },
  "cta": {
   "lines": [
@@ -83,13 +83,13 @@
   "accent": 1,
   "icon": "comentar",
   "typed": "APP",
-  "in": 13.75,
-  "pill": 14.35,
-  "typeStart": 14.6,
-  "typeEnd": 14.87,
-  "end": 19.17
+  "in": 14.15,
+  "pill": 14.75,
+  "typeStart": 15.0,
+  "typeEnd": 15.27,
+  "end": 19.57
  },
- "duration": 19.2,
+ "duration": 19.6,
  "id": "RC04",
  "layout": "reel",
  "night": false,
