@@ -350,5 +350,37 @@
     "face": "feliz"
    }
   }
+ ],
+ "seg-14-12": [
+  {
+   "video": "s5",
+   "nome": "1-story-clipe-mito-ou-verdade"
+  },
+  {
+   "still": "BrotinhoTexto",
+   "nome": "2-story-resposta-mitos",
+   "props": {
+    "lines": [
+     "É mito!",
+     "Ninguém nasce sabendo.",
+     "Toda mãe aprende",
+     "no dia a dia."
+    ],
+    "accent": 0
+   }
+  },
+  {
+   "still": "BrotinhoFundo",
+   "nome": "3-story-fundo-caixinha-mito",
+   "props": {
+    "pre": "Caixinha:",
+    "lines": [
+     "Que outro mito você",
+     "quer que eu desmonte?"
+    ],
+    "accent": 1,
+    "face": "pensativa"
+   }
+  }
  ]
 }
