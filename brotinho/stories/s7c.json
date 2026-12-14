@@ -1,0 +1,6 @@
+{
+ "id": "S7", "layout": "story", "mae": "clara",
+ "hook": {"lines": ["Mamãe, hoje", "você deu conta."], "accent": 1, "label": "Carinho para você"},
+ "beats": [{"text": ["Mesmo cansada,", "você fez muito."], "style": "card", "face": "emocionada", "bebe": "dormindo"}],
+ "cta": {"lines": ["Escreva na caixinha", "uma palavra de carinho", "para outra mãe."], "accent": 2, "sticker": true}
+}

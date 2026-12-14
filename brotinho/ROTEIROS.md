@@ -59,7 +59,9 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 | Ter 15/12 | 12:00 | Carrossel 4 Por dentro do app Mamãe Nutre (Instagram + TikTok em modo foto), personagem clara | BrotinhoSlide ×6 (`"mae": "clara"`) | feito v2 (`entregas/ter-15-12/`; slide 4 diz “14 guias de amamentação”; v1 em `entregas/versoes-anteriores/ter-15-12-v1/`) |
 | Ter 15/12 | 19:00 | Reel extra do Carrossel 4 (Instagram + TikTok), personagem clara | `reels/rc04.json` | feito v2 (`entregas/ter-15-12/`, 19,2 s com a última tela segurando 3 s; v2 de 14/12: “guias de amamentação”; v1 em `entregas/versoes-anteriores/ter-15-12-v1/` e `reels/rc04-v1.json`) |
 | Ter 15/12 | 08h às 10h | Story S6 Bastidores (ciclo 2, personagem clara), caixinha “Qual vídeo você quer ver?” | `stories/s6c.json` | feito (`entregas/ter-15-12/`; o `stories/s6.json` da morena fica como está) |
-| Qua 16/12 em diante | | Reel 7 em diante e Carrossel 5 a Carrossel 12 | ainda sem roteiro no repositório | a fazer |
+| Qua 16/12 | 15:00 | Reel 7 Um chá simples para a sua rotina de mãe (Instagram + TikTok), personagem clara | `reels/r07.json` | feito (`entregas/qua-16-12/`, 19,6 s com a última tela segurando 3 s; “Dois minutos só seus também contam.” é a tela de destaque, logo antes do “Comente APP”) |
+| Qua 16/12 | 08h às 10h | Story S7 Carinho (ciclo 2, personagem clara, cenário de dia porque sai de manhã), caixinha “uma palavra de carinho para outra mãe” | `stories/s7c.json` | feito (`entregas/qua-16-12/`; o `stories/s7.json` noturno da morena fica como está) |
+| Qui 17/12 em diante | | Carrossel 5 em diante e Reel 8 em diante | ainda sem roteiro no repositório | a fazer |
 
 "a renderizar" = textos prontos em `brotinho/semana-04-09.json`, `brotinho/reels/` e `brotinho/stories/`; falta rodar o comando de `COMANDOS.md`.
 
@@ -530,7 +532,7 @@ Hashtags TikTok: #maternidade #autocuidado #vidademae #amamentacao #rotinademae.
 
 Legenda Instagram
 
-Um chá simples e dois minutos só seus 🍵💛 O Mamãe Nutre é um app com guias, receitas e chás para aumentar a produção de leite. Comente APP para conhecer.
+Um chá simples e dois minutos só seus 🍵💛 O Mamãe Nutre é um app com 14 guias de amamentação, receitas e chás para aumentar a produção de leite. Comente APP para conhecer. (Ajuste de 14/12: “14 guias de amamentação”.)
 
 Hashtags Instagram: #maternidade #autocuidado #vidademae #amamentacao #rotinademae #maesdeinstagram. Primeiro comentário: Qual é a sua pausa favorita do dia? 👇
 
@@ -858,6 +860,7 @@ Os Stories ocorrem todos os dias. Até 14/12 eram de 3 a 5 por dia; de 15/12 em 
 | Dom 13/12 | S4 | Por dentro do app (ciclo 2) | Link do app (a caixinha do dia fica no story do Reel 6) | feito (`entregas/dom-13-12/`) |
 | Seg 14/12 | S5 | Mito ou verdade (ciclo 2) | Enquete: mito ou verdade (resposta à tarde, caixinha à noite) | feito (`entregas/seg-14-12/`) |
 | Ter 15/12 | S6 | Bastidores (ciclo 2, personagem clara, 1 Story no dia) | Caixinha: qual vídeo quer ver | feito (`stories/s6c.json`, `entregas/ter-15-12/`) |
+| Qua 16/12 | S7 | Carinho (ciclo 2, personagem clara, de manhã) | Caixinha: palavra de carinho | feito (`stories/s7c.json`, `entregas/qua-16-12/`) |
 
 - [ ] Depois de 08/12, repetir o ciclo todas as semanas com os mesmos clipes e stickers novos. Até qui 10/12: qua S1, qui S2, sex S3, sáb S4, dom S5, seg S6, ter S7. Do sáb 12/12 em diante (ajuste de 12/12, tudo um dia depois): sáb S3, dom S4, seg S5, ter S6, qua S7, qui S1, sex S2.
 - [ ] Compartilhar todo Reels e todo carrossel nos Stories no mesmo dia, com enquete ou caixinha.

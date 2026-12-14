@@ -1,0 +1,105 @@
+{
+ "fps": 30,
+ "hook": {
+  "lines": [
+   "Um chá simples",
+   "para a sua",
+   "rotina de mãe."
+  ],
+  "accent": 0,
+  "label": "Pausa do dia",
+  "in": 0.0,
+  "lines_at": [
+   0.12,
+   0.3,
+   0.48
+  ],
+  "dock": 2.4
+ },
+ "beats": [
+  {
+   "text": [
+    "Sem pressa: ferva a água",
+    "e escolha uma",
+    "xícara bonita."
+   ],
+   "style": "card",
+   "face": "sorriso",
+   "bebe": "dormindo",
+   "side": -1,
+   "in": 2.7,
+   "react": 2.95,
+   "out": 5.55
+  },
+  {
+   "text": [
+    "Sente, respire fundo",
+    "e tome devagar."
+   ],
+   "style": "card",
+   "face": "feliz",
+   "bebe": "dormindo",
+   "side": 1,
+   "in": 5.7,
+   "react": 5.95,
+   "out": 7.75
+  },
+  {
+   "text": [
+    "No Mamãe Nutre tem",
+    "chás para aumentar a",
+    "produção de leite."
+   ],
+   "style": "card",
+   "face": "sorriso",
+   "bebe": "dormindo",
+   "prop": "celular",
+   "propDy": 100,
+   "side": -1,
+   "in": 7.9,
+   "react": 8.15,
+   "out": 10.95
+  }
+ ],
+ "turn": {
+  "big": [
+   "Dois minutos",
+   "só seus",
+   "também contam."
+  ],
+  "accent": "minutos",
+  "calm": 11.0,
+  "lead_at": 11.15,
+  "hero": 11.35,
+  "words": [
+   11.35,
+   11.49,
+   11.63,
+   11.77,
+   11.91,
+   12.05
+  ],
+  "sprout": 11.2,
+  "hearts": 12.2,
+  "out": 13.93
+ },
+ "cta": {
+  "lines": [
+   "Quer conhecer?",
+   "É só comentar APP."
+  ],
+  "accent": 1,
+  "icon": "comentar",
+  "typed": "APP",
+  "in": 14.13,
+  "pill": 14.73,
+  "typeStart": 14.98,
+  "typeEnd": 15.25,
+  "end": 19.55
+ },
+ "duration": 19.6,
+ "id": "R07",
+ "layout": "reel",
+ "night": false,
+ "mae": "clara"
+}

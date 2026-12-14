@@ -1,0 +1,11 @@
+{
+ "id": "R07", "mae": "clara",
+ "hook": {"lines": ["Um chá simples", "para a sua", "rotina de mãe."], "accent": 0, "label": "Pausa do dia"},
+ "beats": [
+  {"text": ["Sem pressa: ferva a água", "e escolha uma", "xícara bonita."], "style": "card", "face": "sorriso", "bebe": "dormindo"},
+  {"text": ["Sente, respire fundo", "e tome devagar."], "style": "card", "face": "feliz", "bebe": "dormindo"},
+  {"text": ["No Mamãe Nutre tem", "chás para aumentar a", "produção de leite."], "style": "card", "face": "sorriso", "bebe": "dormindo", "prop": "celular", "propDy": 100}
+ ],
+ "hero": {"big": ["Dois minutos", "só seus", "também contam."], "accent": "minutos"},
+ "cta": {"lines": ["Quer conhecer?", "É só comentar APP."], "accent": 1, "icon": "comentar", "typed": "APP"}
+}
