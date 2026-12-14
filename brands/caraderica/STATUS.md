@@ -79,6 +79,8 @@ Pontos de atenção: Post 3 e Post 6 saem num domingo (o plano não tinha post d
 | 13/12 | Post 3 versão sem dados "Você sabe a ordem da sua rotina?" (IG 10h, TikTok 19h), autorizada pela usuária em 13/12 | `CaraDeRicaPost3-ig/tt` (`CarrosselDuvidas.tsx`) | pronto (13/12). Sem número de respostas: retoma a pergunta da enquete e responde 3 dúvidas comuns |
 | 14/12 | Story 20h enquete "Qual é o seu tipo de pele?" (era 13/12 20h), figurinha Oleosa / Seca / Mista / Não sei; rodapé chama o Reel 4 de 15/12 19h | `CaraDeRicaStory-enquete-1412` | pronto (14/12) |
 | 14/12 | Reel fora do plano "Siga esta conta se você..." (IG e TikTok 19h), pedido pela usuária para atrair as primeiras seguidoras; sem número, sem preço, chama o quiz de 15/12 | `CaraDeRicaReelSiga` + `timelines/caradericaskincare-reel-siga.json` | pronto (14/12) |
+| 15/12 | Reel 4 "Quiz: qual é o seu tipo de pele?" (IG e TikTok 19h): pergunta, A/B/C com contagem de 3 s, os 3 resultados, aviso de dermatologista, "Comente A, B ou C"; legenda do plano sem preço, hashtags C | `CaraDeRicaReel4-quiz-pele` (`QuizPele.tsx`) + `timelines/caradericaskincare-quiz-pele.json`, som `sfx/cues/caradericaskincare_quiz_pele.py` | pronto (14/12) |
+| 15/12 | Story 20h aviso do quiz no ar, "Você é A, B ou C?" | `CaraDeRicaStory-aviso-1512` | pronto (14/12) |
 | — | Capas de destaque: Comece aqui, Quiz, Mitos, Rotina, Dúvidas, App | `CaraDeRicaDestaque-*` | pronto |
 
 ## Conflitos resolvidos em 04/12
