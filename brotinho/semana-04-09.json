@@ -400,5 +400,76 @@
     "face": "feliz"
    }
   }
+ ],
+ "ter-15-12": [
+  {
+   "slides": "carrossel-4-12h",
+   "total": 6,
+   "cta": "Comente APP",
+   "lista": [
+    {
+     "lines": [
+      "Quer saber o que tem",
+      "dentro do app",
+      "Mamãe Nutre?"
+     ],
+     "accent": 2,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "A rotina de quem",
+      "amamenta tem muita",
+      "dúvida e pouco tempo."
+     ],
+     "accent": 2,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "Por isso reunimos",
+      "tudo em um lugar só,",
+      "no celular."
+     ],
+     "accent": 1,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "14 guias para",
+      "consultar quando a",
+      "dúvida aparecer."
+     ],
+     "accent": 0,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "Receitas e chás para",
+      "aumentar a produção",
+      "de leite."
+     ],
+     "accent": 1,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "Quer conhecer?",
+      "Comente APP e eu",
+      "te mando o link."
+     ],
+     "accent": 1,
+     "mae": "clara"
+    }
+   ]
+  },
+  {
+   "video": "rc04",
+   "nome": "reel-extra-carrossel-4-19h"
+  },
+  {
+   "video": "s6c",
+   "nome": "1-story-clipe-bastidores"
+  }
  ]
 }

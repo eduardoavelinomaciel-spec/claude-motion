@@ -55,7 +55,10 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 | Dom 13/12 | dia | Story S4 Por dentro do app (ciclo 2, sem aviso médico) + story “Saiu vídeo novo” do Reel 6 (caixinha “O que você acrescentaria?”) | BrotinhoS4 + BrotinhoFundo | feito (`entregas/dom-13-12/`; S4 sem aviso desde 13/12; versões com aviso em `entregas/versoes-anteriores/brotinho-s4-ate-12-12.mp4` e `entregas/versoes-anteriores/dom-13-12-com-aviso/`) |
 | Seg 14/12 | 19:00 | Reel extra (fora do plano) “Mãe de primeira viagem? Este perfil é para você”, para ganhar seguidores + story “Saiu vídeo novo” | `reels/rx01.json` + BrotinhoFundo | feito (`entregas/seg-14-12/`, 18 s com a última tela segurando 3 s) |
 | Seg 14/12 | dia | Story S5 Mito ou verdade (ciclo 2) + resposta à tarde + caixinha à noite (dia só de Stories: com o ajuste de 12/12 não há Reel nem carrossel na seg 14/12) | `stories/s5.json` + stills | feito (`entregas/seg-14-12/`) |
-| Ter 15/12 em diante | | Carrossel 4 a Carrossel 12 e Reel 7 em diante | ainda sem roteiro no repositório | a fazer |
+| Ter 15/12 | 12:00 | Carrossel 4 Por dentro do app Mamãe Nutre (Instagram + TikTok em modo foto), personagem clara | BrotinhoSlide ×6 (`"mae": "clara"`) | feito (`entregas/ter-15-12/`) |
+| Ter 15/12 | 19:00 | Reel extra do Carrossel 4 (Instagram + TikTok), personagem clara | `reels/rc04.json` | feito (`entregas/ter-15-12/`, 19,2 s com a última tela segurando 3 s) |
+| Ter 15/12 | 08h às 10h | Story S6 Bastidores (ciclo 2, personagem clara), caixinha “Qual vídeo você quer ver?” | `stories/s6c.json` | feito (`entregas/ter-15-12/`; o `stories/s6.json` da morena fica como está) |
+| Qua 16/12 em diante | | Reel 7 em diante e Carrossel 5 a Carrossel 12 | ainda sem roteiro no repositório | a fazer |
 
 "a renderizar" = textos prontos em `brotinho/semana-04-09.json`, `brotinho/reels/` e `brotinho/stories/`; falta rodar o comando de `COMANDOS.md`.
 
@@ -472,6 +475,34 @@ Legenda
 
 Por dentro do Mamãe Nutre. 🍼 Um app para quem amamenta: 14 guias, receitas e chás para aumentar a produção de leite, tudo reunido para você consultar com calma. Quer conhecer? Comente APP e eu te envio o link por mensagem. Hashtags: #mamaenutre #amamentação #maternidade #appparamães #mamãe #puerpério
 
+### Ter 15/12, 19:00: Reel extra do Carrossel 4 “Por dentro do app Mamãe Nutre”
+
+Ajuste de 14/12: o carrossel do dia vira Reel, com os mesmos textos e a legenda adaptada. Personagem clara. (19,2 s com a última tela segurando 3 s.)
+
+- [ ] Postado no Instagram
+- [ ] Postado no TikTok
+- [ ] Comentários respondidos na primeira hora (quem comentou APP recebe o link no direct)
+
+Telas
+
+- “Quer saber o que tem dentro do app Mamãe Nutre?”
+- “A rotina de quem amamenta tem muita dúvida e pouco tempo.”
+- “Para aumentar a produção de leite:” 14 guias para consultar / Receitas / Chás
+- “Tudo em um lugar só, no celular.”
+- “Quer conhecer? Comente APP e eu te mando o link.” (botão “APP”)
+
+Legenda Instagram
+
+Por dentro do Mamãe Nutre. 🍼 A rotina de quem amamenta tem muita dúvida e pouco tempo, então reunimos tudo no celular: 14 guias, receitas e chás para aumentar a produção de leite, para você consultar com calma. Quer conhecer? Comente APP e eu te envio o link por mensagem.
+
+Hashtags Instagram: #mamaenutre #amamentação #maternidade #appparamães #vidademae #puerpério. Primeiro comentário: Qual dúvida mais aparece aí na sua rotina? Me conta 👇
+
+Legenda TikTok
+
+O que tem dentro do app Mamãe Nutre 🍼 14 guias, receitas e chás para aumentar a produção de leite, tudo no celular. Comenta APP que eu te mando o link.
+
+Hashtags TikTok: #amamentacao #maternidade #vidademae #maternidadereal #puerperio #mamaenutre. Capa: Quer saber o que tem dentro do app Mamãe Nutre? Comentário fixado: Comenta APP que eu te mando o link 💛
+
 ### Qua 16/12, 15:00: Reel 7 “Um chá simples para a sua rotina de mãe”
 
 - [ ] Postado no TikTok
@@ -825,6 +856,7 @@ Os Stories ocorrem todos os dias. Até 14/12 eram de 3 a 5 por dia; de 15/12 em 
 | Sáb 12/12 | S3 | Lembrete de cuidado (ciclo 2) | Enquete: já bebeu água hoje (no próprio clipe) | feito (`entregas/sab-12-12/`) |
 | Dom 13/12 | S4 | Por dentro do app (ciclo 2) | Link do app (a caixinha do dia fica no story do Reel 6) | feito (`entregas/dom-13-12/`) |
 | Seg 14/12 | S5 | Mito ou verdade (ciclo 2) | Enquete: mito ou verdade (resposta à tarde, caixinha à noite) | feito (`entregas/seg-14-12/`) |
+| Ter 15/12 | S6 | Bastidores (ciclo 2, personagem clara, 1 Story no dia) | Caixinha: qual vídeo quer ver | feito (`stories/s6c.json`, `entregas/ter-15-12/`) |
 
 - [ ] Depois de 08/12, repetir o ciclo todas as semanas com os mesmos clipes e stickers novos. Até qui 10/12: qua S1, qui S2, sex S3, sáb S4, dom S5, seg S6, ter S7. Do sáb 12/12 em diante (ajuste de 12/12, tudo um dia depois): sáb S3, dom S4, seg S5, ter S6, qua S7, qui S1, sex S2.
 - [ ] Compartilhar todo Reels e todo carrossel nos Stories no mesmo dia, com enquete ou caixinha.

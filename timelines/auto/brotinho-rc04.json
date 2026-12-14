@@ -1,0 +1,97 @@
+{
+ "fps": 30,
+ "hook": {
+  "lines": [
+   "Quer saber o que",
+   "tem dentro do app",
+   "Mamãe Nutre?"
+  ],
+  "accent": 2,
+  "label": "Por dentro do app",
+  "in": 0.0,
+  "lines_at": [
+   0.12,
+   0.3,
+   0.48
+  ],
+  "dock": 2.6
+ },
+ "beats": [
+  {
+   "text": [
+    "A rotina de quem",
+    "amamenta tem muita",
+    "dúvida e pouco tempo."
+   ],
+   "style": "card",
+   "face": "cansada",
+   "bebe": "acordado",
+   "prop": "duvida",
+   "side": -1,
+   "in": 2.9,
+   "react": 3.15,
+   "out": 5.95
+  },
+  {
+   "text": [
+    "Para aumentar a",
+    "produção de leite:"
+   ],
+   "style": "checklist",
+   "items": [
+    "14 guias para consultar",
+    "Receitas",
+    "Chás"
+   ],
+   "face": "sorriso",
+   "bebe": "dormindo",
+   "side": 1,
+   "in": 6.1,
+   "react": 6.35,
+   "out": 10.25
+  }
+ ],
+ "turn": {
+  "big": [
+   "Tudo em um",
+   "lugar só,",
+   "no celular."
+  ],
+  "accent": "lugar",
+  "calm": 10.3,
+  "lead_at": 10.45,
+  "hero": 10.65,
+  "words": [
+   10.65,
+   10.79,
+   10.93,
+   11.07,
+   11.21,
+   11.35,
+   11.49
+  ],
+  "sprout": 10.5,
+  "hearts": 11.5,
+  "out": 13.55
+ },
+ "cta": {
+  "lines": [
+   "Quer conhecer?",
+   "Comente APP e eu",
+   "te mando o link."
+  ],
+  "accent": 1,
+  "icon": "comentar",
+  "typed": "APP",
+  "in": 13.75,
+  "pill": 14.35,
+  "typeStart": 14.6,
+  "typeEnd": 14.87,
+  "end": 19.17
+ },
+ "duration": 19.2,
+ "id": "RC04",
+ "layout": "reel",
+ "night": false,
+ "mae": "clara"
+}

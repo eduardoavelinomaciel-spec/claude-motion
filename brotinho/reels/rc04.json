@@ -1,0 +1,10 @@
+{
+ "id": "RC04", "mae": "clara",
+ "hook": {"lines": ["Quer saber o que", "tem dentro do app", "Mamãe Nutre?"], "accent": 2, "label": "Por dentro do app"},
+ "beats": [
+  {"text": ["A rotina de quem", "amamenta tem muita", "dúvida e pouco tempo."], "style": "card", "face": "cansada", "bebe": "acordado", "prop": "duvida"},
+  {"text": ["Para aumentar a", "produção de leite:"], "style": "checklist", "items": ["14 guias para consultar", "Receitas", "Chás"], "face": "sorriso", "bebe": "dormindo"}
+ ],
+ "hero": {"big": ["Tudo em um", "lugar só,", "no celular."], "accent": "lugar"},
+ "cta": {"lines": ["Quer conhecer?", "Comente APP e eu", "te mando o link."], "accent": 1, "icon": "comentar", "typed": "APP"}
+}
