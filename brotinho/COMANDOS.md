@@ -31,6 +31,7 @@ Uma peça só:
 ```bash
 sh scripts/brotinho.sh reel r03 --draft   # rascunho + 8 quadros em out/sheets/ (revisão barata)
 sh scripts/brotinho.sh reel r03           # final com som → entregas/brotinho-r03.mp4 + capa
+sh scripts/brotinho.sh capa capa-c4 '{"total":6,"lines":["...","..."],"accent":2,"mae":"clara"}'   # capa de carrossel animada (loop de 6 s, sem som) → entregas/brotinho-capa-c4.mp4
 ```
 
 ## 3. Pedido curto para o Claude (um por dia)
@@ -57,5 +58,6 @@ Os vídeos saem de `scripts/brotinho.sh` prontos para upload (H.264 1080x1920, c
 - Campo do roteiro inteiro: `"mae"` (`morena`, padrão, usada até 14/12; `clara`, obrigatória a partir de 15/12; `branca` é a personagem do Reel 1 original, guardada e sem uso).
 - Campos de cada tela: `text` (2 linhas), `style` (`card`, `bubble`, `checklist`), `face` (neutra, cansada, exausta, forcado, sorriso, feliz, emocionada, pensativa), `bebe` (dormindo, acordado, agitado), `prop` (relogio, rabisco, susto, lagrima, tempo, duvida, zzz, celular).
 - Última tela (`cta`): nos Reels fica 3 s a mais por padrão (pedido de 11/12); `"hold": <segundos>` no `cta` muda isso numa peça. Stories não ganham tempo extra. `propDy` numa tela desce o prop quando o card é alto (Reel 5).
+- Capa animada de carrossel: `BrotinhoSlideCapa` (`src/brotinho/SlideAnim.tsx`), mesmo layout do slide 1, loop de 6 s em que o primeiro quadro é a capa inteira (é o que aparece no feed). Só para o Instagram (o modo foto do TikTok não aceita vídeo: lá vai o slide 1 em PNG).
 - Stills: `BrotinhoTexto` (story de texto), `BrotinhoFundo` (fundo de enquete/caixinha), `BrotinhoSlide` (carrossel), em `src/brotinho/Stills.tsx`.
 - Peças feitas à mão antes do modo econômico (não mexer, só reusar): BrotinhoR01, BrotinhoR02, BrotinhoS2, BrotinhoS3, BrotinhoS4, destaques (`entregas/destaques/`).

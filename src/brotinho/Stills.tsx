@@ -15,7 +15,7 @@ const SproutMini: React.FC<{size: number}> = ({size}) => (
   </svg>
 );
 
-const Paper: React.FC<{h: number}> = ({h}) => (
+export const Paper: React.FC<{h: number}> = ({h}) => (
   <svg width={1080} height={h} style={{position: 'absolute', left: 0, top: 0}}>
     <defs>
       <pattern id="paperT" width={86} height={86} patternUnits="userSpaceOnUse">

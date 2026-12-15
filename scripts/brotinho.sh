@@ -5,6 +5,7 @@
 #   sh scripts/brotinho.sh --draft <CompositionId>   half-size draft + 8-frame contact sheet (cheap review)
 #   sh scripts/brotinho.sh reel <nome>                Reel from brotinho/reels/<nome>.json → entregas/brotinho-<nome>.mp4 + capa
 #   sh scripts/brotinho.sh reel <nome> --draft        same, half size, plus an 8-frame sheet in out/sheets/
+#   sh scripts/brotinho.sh capa <nome> '<props>'      animated carousel cover (6 s loop, 1080x1350, no sound) → entregas/brotinho-<nome>.mp4
 set -e
 cd "$(dirname "$0")/.."
 [ -e /opt/pw-browsers/chromium ] && export REMOTION_BROWSER=${REMOTION_BROWSER:-/opt/pw-browsers/chromium}
@@ -35,6 +36,13 @@ case "$1" in
       ffmpeg -loglevel error -y -i "out/$2-silent.mp4" -frames:v 1 "entregas/brotinho-$2-capa.png"
       echo "entregas/brotinho-$2.mp4"
     fi ;;
+  capa)
+    npx remotion render BrotinhoSlideCapa "out/$2-silent.mp4" --props="$3" --crf=8 --log=error
+    ffmpeg -loglevel error -y -i "out/$2-silent.mp4" \
+      -vf scale=in_range=full:in_color_matrix=bt601,format=gbrp,scale=out_range=tv:out_color_matrix=bt709,format=yuv420p \
+      -c:v libx264 -preset slow -crf 15 -tune animation -profile:v high -level 4.2 -maxrate 25M -bufsize 50M \
+      -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 -an -movflags +faststart "entregas/brotinho-$2.mp4"
+    echo "entregas/brotinho-$2.mp4" ;;
   --still)
     npx remotion still "$2" "entregas/$3.png" --log=error
     echo "entregas/$3.png" ;;

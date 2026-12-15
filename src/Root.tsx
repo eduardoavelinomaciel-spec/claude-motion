@@ -3,6 +3,7 @@ import {Composition, Still} from 'remotion';
 import {ArticleCover} from './ArticleCover';
 import {EffortVideo} from './EffortVideo';
 import {BrotinhoR01} from './brotinho/BrotinhoR01';
+import {LOOP as CAPA_LOOP, SlideCapaAnim} from './brotinho/SlideAnim';
 import * as BR from './brotinho/theme';
 import {Slide, StoryFundo, StoryTexto} from './brotinho/Stills';
 import {BrotinhoReel, exampleReel, reelMetadata} from './brotinho/BrotinhoReel';
@@ -60,6 +61,7 @@ export const Root: React.FC = () => (
     <Still id="BrotinhoTexto" component={StoryTexto} defaultProps={{lines: ['Tem dia leve,', 'tem dia que pesa.']}} width={1080} height={1920} />
     <Still id="BrotinhoFundo" component={StoryFundo} defaultProps={{lines: ['E a noite de', 'ontem, mamãe?']}} width={1080} height={1920} />
     <Still id="BrotinhoSlide" component={Slide} defaultProps={{n: 1, total: 6, lines: ['Preciso confessar:', 'ninguém me avisou que', 'amamentar cansa.']}} width={1080} height={1350} />
+    <Composition id="BrotinhoSlideCapa" component={SlideCapaAnim} defaultProps={{total: 6, lines: ['Quer saber o que tem', 'dentro do app', 'Mamãe Nutre?'], accent: 2, mae: 'clara' as const}} durationInFrames={CAPA_LOOP * 30} fps={30} width={1080} height={1350} />
     <Still id="ArticleCover" component={ArticleCover} width={2000} height={800} />
   </>
 );
