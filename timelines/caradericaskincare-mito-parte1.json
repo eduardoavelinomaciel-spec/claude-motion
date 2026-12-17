@@ -1,0 +1,113 @@
+{
+ "fps": 60,
+ "duration": 33.55,
+ "title": [
+  "Mito ou",
+  "verdade?"
+ ],
+ "sub": "4 afirmações · 3 segundos cada",
+ "hook": {
+  "title": 0,
+  "underline": 0.45,
+  "sub": 0.9,
+  "exit": 2.3
+ },
+ "items": [
+  {
+   "statement": [
+    "Pele oleosa",
+    "não precisa de",
+    "hidratante."
+   ],
+   "answer": "mito",
+   "why": [
+    "Toda pele precisa de hidratação.",
+    "Na oleosa, prefira um hidratante leve."
+   ],
+   "icon": "drop",
+   "enter": 2.6,
+   "count": 3.1,
+   "reveal": 6.1,
+   "explain": 6.45,
+   "exit": 8.7
+  },
+  {
+   "statement": [
+    "Dormir sem",
+    "limpar o rosto",
+    "prejudica a pele."
+   ],
+   "answer": "verdade",
+   "why": [
+    "Oleosidade, suor e maquiagem",
+    "passam a noite toda na pele."
+   ],
+   "icon": "moon",
+   "enter": 9.0,
+   "count": 9.5,
+   "reveal": 12.5,
+   "explain": 12.85,
+   "exit": 15.1
+  },
+  {
+   "statement": [
+    "Água bem quente",
+    "deixa a pele",
+    "mais limpa."
+   ],
+   "answer": "mito",
+   "why": [
+    "Ela tira a proteção natural",
+    "e resseca. Prefira água morna."
+   ],
+   "icon": "hotdrop",
+   "enter": 15.4,
+   "count": 15.9,
+   "reveal": 18.9,
+   "explain": 19.25,
+   "exit": 21.5
+  },
+  {
+   "statement": [
+    "Protetor solar",
+    "também é para",
+    "dias nublados."
+   ],
+   "answer": "verdade",
+   "why": [
+    "Os raios UV atravessam",
+    "as nuvens. Use todos os dias."
+   ],
+   "icon": "cloudsun",
+   "enter": 21.8,
+   "count": 22.3,
+   "reveal": 25.3,
+   "explain": 25.65,
+   "exit": 27.9
+  }
+ ],
+ "score": {
+  "merge": 28.0,
+  "text": 28.3,
+  "chips": 28.7,
+  "save": 29.7,
+  "exit": 30.9
+ },
+ "end": {
+  "iris": 30.95,
+  "logo": 31.3,
+  "line": 31.65
+ },
+ "ripples": [
+  -0.7,
+  2.6,
+  6.1,
+  9.0,
+  12.5,
+  15.4,
+  18.9,
+  21.8,
+  25.3,
+  28.3
+ ]
+}

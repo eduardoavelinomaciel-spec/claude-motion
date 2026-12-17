@@ -5,8 +5,14 @@ import {EffortVideo} from './EffortVideo';
 import {FPS, H, TL, W} from './lib';
 import {Reel1} from './caradericaskincare/Reel1';
 import {CAPA_TL, CarrosselComeceAqui} from './caradericaskincare/CarrosselComeceAqui';
-import {LANC_TL, StoryLancamento} from './caradericaskincare/StoriesLancamento';
+import {LANC_TL, LancKind, StoryLancamento} from './caradericaskincare/StoriesLancamento';
 import {STORY_TL, StoryComeceAqui} from './caradericaskincare/StoriesComeceAqui';
+import {CONF_TL, CarrosselConfessar} from './caradericaskincare/CarrosselConfessar';
+import {REEL2_TL, Reel2} from './caradericaskincare/Reel2';
+import {DICA_TL, StoryDica} from './caradericaskincare/StoryDica';
+import {MitoTimeline, MitoVerdade} from './caradericaskincare/MitoVerdade';
+import mito1 from '../timelines/caradericaskincare-mito-parte1.json';
+import {DESTAQUES, DestaqueCover} from './caradericaskincare/Destaques';
 import * as CDR from './caradericaskincare/theme';
 
 export const Root: React.FC = () => (
@@ -39,7 +45,7 @@ export const Root: React.FC = () => (
         height={CDR.H}
       />
     ))}
-    {(['apresentacao', 'convite'] as const).map((kind) => (
+    {(Object.keys(LANC_TL) as LancKind[]).map((kind) => (
       <Composition
         key={kind}
         id={`CaraDeRicaStory-${kind}`}
@@ -62,6 +68,49 @@ export const Root: React.FC = () => (
         width={CDR.W}
         height={fmt === 'tt' ? 1920 : 1350}
       />
+    ))}
+    <Composition
+      id="CaraDeRicaReel2"
+      component={Reel2}
+      durationInFrames={Math.round(REEL2_TL.duration * CDR.FPS)}
+      fps={CDR.FPS}
+      width={CDR.W}
+      height={CDR.H}
+    />
+    <Composition
+      id="CaraDeRicaStory-dica-0812"
+      component={StoryDica}
+      durationInFrames={Math.round(DICA_TL.duration * CDR.FPS)}
+      fps={CDR.FPS}
+      width={CDR.W}
+      height={CDR.H}
+    />
+    {(['ig', 'tt'] as const).map((fmt) => (
+      <Composition
+        key={fmt}
+        id={`CaraDeRicaPost1-${fmt}`}
+        component={CarrosselConfessar}
+        defaultProps={{slide: 1, tall: fmt === 'tt'}}
+        durationInFrames={Math.round(CONF_TL.duration * CDR.FPS)}
+        fps={CDR.FPS}
+        width={CDR.W}
+        height={fmt === 'tt' ? 1920 : 1350}
+      />
+    ))}
+    {([['parte1', mito1]] as [string, MitoTimeline][]).map(([name, tl]) => (
+      <Composition
+        key={name}
+        id={`CaraDeRicaMito-${name}`}
+        component={MitoVerdade}
+        defaultProps={{tl}}
+        durationInFrames={Math.round(tl.duration * tl.fps)}
+        fps={tl.fps}
+        width={CDR.W}
+        height={CDR.H}
+      />
+    ))}
+    {DESTAQUES.map((kind) => (
+      <Still key={kind} id={`CaraDeRicaDestaque-${kind}`} component={DestaqueCover} defaultProps={{kind}} width={CDR.W} height={CDR.H} />
     ))}
     <Still id="ArticleCover" component={ArticleCover} width={2000} height={800} />
   </>
