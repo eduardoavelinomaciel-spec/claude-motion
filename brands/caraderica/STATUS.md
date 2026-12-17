@@ -10,6 +10,10 @@ Fontes (decisão da usuária em 04/12: seguir SOMENTE o plano completo):
 - Só efeitos sonoros, sem música. Sem preço (R$) em nenhuma peça. Entrega só com som. Sem prévia.
 - Toda entrega leva as legendas (`brands/caraderica/legendas/<AAAA-MM-DD>.txt`, também dentro do zip), inclusive Stories.
 - Arquivos do "guia de postagem por dia" e do vídeo de teste antigo: visual anterior, não usar.
+- Entrega (07/12): em um ajuste, enviar só o arquivo ajustado, não o pacote inteiro de novo.
+- Legenda do TikTok (07/12): versão curta, diferente da do Instagram. Só o pedido de ação do plano (salvar e comentar) e o aviso de dermatologista; sem a lista que já aparece no vídeo e sem o convite ROTINA. Reel 1:
+  > 3 erros que quase todo mundo comete ao lavar o rosto. Qual você fazia? Comente 1, 2 ou 3 e salve para lembrar.
+  > Conteúdo informativo; não substitui avaliação de dermatologista.
 
 ## O que já existe (visual v1)
 | Dia | Peça | Arquivo / composição | Situação |
@@ -20,7 +24,7 @@ Fontes (decisão da usuária em 04/12: seguir SOMENTE o plano completo):
 | 04/12 | Story convite ao Reel 14h | `CaraDeRicaStory-convite-0412` | **postado 04/12** |
 | 05/12 | Story 20h dica de sábado | `CaraDeRicaStory-dica-0512` | pronto, entregue em 04/12 (mp4 com som + `legendas/2026-12-05.txt`) |
 | 06/12 | Story caixinha 20h | `CaraDeRicaStory-caixinha-0612` | pronto |
-| 07/12 | Reel 1 + Stories 09h enquete, 14h bastidor, 20h no ar | `CaraDeRicaReel1`, `-enquete-0712`, `-aviso-0712` | pronto |
+| 07/12 | Reel 1 + Stories 09h enquete, 14h bastidor, 20h no ar | `CaraDeRicaReel1`, `-enquete-0712`, `-bastidor-0712`, `-aviso-0712` | pronto (bastidor 14h feito em 04/12: quadros reais do Reel 1) |
 | 08/12 | Post 1 (IG + TikTok) + Story dica 09h | `CaraDeRicaPost1-ig/tt`, `CaraDeRicaStory-dica-0812` | pronto |
 | 09/12 | Reel 2 + Stories 09h quiz, 14h bastidor, 20h no ar | `CaraDeRicaReel2`, `-quiz-0912`, `-aviso-0912` | pronto (20h corrigido em 04/12) |
 | — | Capas de destaque: Comece aqui, Quiz, Mitos, Rotina, Dúvidas, App | `CaraDeRicaDestaque-*` | pronto |
