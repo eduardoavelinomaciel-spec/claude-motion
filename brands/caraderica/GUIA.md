@@ -7,6 +7,7 @@ Leia este arquivo, `STATUS.md` (o que já existe e o que falta) e `plano-compact
 - Fundo sem bolhas. Ondas de água (`Ripples` em `brand.tsx`) saem do objeto principal quando algo pousa na tela.
 - Som: só efeitos sonoros sincronizados ao que aparece, sem música. Efeitos gravados em `public/audio/mixkit/`, gerados em `sfx/synth.py`. Exemplo: `sfx/cues/caradericaskincare_reel1.py`.
 - Sem preço (R$) nos vídeos, Stories, slides e legendas.
+- Story nunca pede "salve": quem assiste não consegue salvar Story. Use enviar, responder ou figurinha.
 - Entrega: só versão com som.
 - O plano fala em "música instrumental leve": ignorar, vale a regra de efeitos acima.
 

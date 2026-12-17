@@ -109,7 +109,7 @@ const Cover: React.FC<{t: number; frame: number; tall: boolean}> = ({t, frame, t
   );
 };
 
-const Caret: React.FC<{off?: boolean}> = ({off}) => (
+export const Caret: React.FC<{off?: boolean}> = ({off}) => (
   <span
     style={{
       position: 'absolute',
@@ -125,7 +125,7 @@ const Caret: React.FC<{off?: boolean}> = ({off}) => (
 );
 
 /** Manhã e noite lado a lado (slide 6). */
-const DayNight: React.FC = () => (
+export const DayNight: React.FC = () => (
   <div style={{display: 'flex', flexWrap: 'wrap', gap: 26}}>
     {[
       {t: 'Manhã', s: ['Limpar', 'Hidratar', 'Proteger do sol'], bg: P.white, fg: P.wine, n: P.roseDeep},

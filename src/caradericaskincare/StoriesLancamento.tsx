@@ -4,7 +4,7 @@ import {clamp01, easeInOut, easeOut, lerp, prog, sp} from '../lib';
 import {Grain, Mask} from '../components/primitives';
 import {useFonts} from '../components/useFonts';
 import {Backdrop, Label, Ripples} from './brand';
-import {Check, HotDrop, Moon, Patch, Towel} from './Icons';
+import {Bottles, Check, HotDrop, Moon, Patch, Towel} from './Icons';
 import {Bottle, Sun} from './Reel2';
 import {F, FPS, P, W} from './theme';
 import ap from '../../timelines/caradericaskincare-story-apresentacao.json';
@@ -27,6 +27,8 @@ import d10 from '../../timelines/caradericaskincare-story-duvidas-1012.json';
 import q11 from '../../timelines/caradericaskincare-story-quiz-1112.json';
 import d11 from '../../timelines/caradericaskincare-story-dica-1112.json';
 import a11 from '../../timelines/caradericaskincare-story-aviso-1112.json';
+import e13 from '../../timelines/caradericaskincare-story-enquete-1312.json';
+import d13 from '../../timelines/caradericaskincare-story-dica-1312.json';
 
 // Stories de 02/12: apresentação (09:00) e convite para o carrossel "Comece aqui" (14:00).
 // Stories de 03 a 06/12: enquete e aviso (03), convite ao Reel Mito ou Verdade (04), dica de sábado (05), caixinha (06).
@@ -52,6 +54,8 @@ export const LANC_TL = {
   'quiz-1112': q11,
   'dica-1112': d11,
   'aviso-1112': a11,
+  'enquete-1312': e13,
+  'dica-1312': d13,
 };
 export type LancKind = keyof typeof LANC_TL;
 const PAD = 96;
@@ -1146,6 +1150,60 @@ const Aviso1112: React.FC<{t: number; frame: number}> = ({t, frame}) => {
   );
 };
 
+// 13/12 (era 12/12, calendário deslocado): enquete 09h "Qual passo você mais pula?" e dica 14h.
+// A dica de 05/12 já disse "Antes de dormir, limpe o rosto"; esta fala de limpar mesmo cansada.
+const Enquete1312: React.FC<{t: number; frame: number}> = ({t, frame}) => {
+  const tl = e13;
+  return (
+    <>
+      <Medal t={t} frame={frame} at={tl.circle} y={570} r={170} ripples={tl.ripples}>
+        <g transform="scale(1.05)">
+          <Bottles t={t} fix={0} />
+        </g>
+      </Medal>
+      <div style={{position: 'absolute', top: 800, width: W, textAlign: 'center', opacity: rise(t, tl.label, 0.5)}}>
+        <Label color={P.goldDeep}>Enquete</Label>
+      </div>
+      <Lines t={t} at={tl.title} top={860} size={116} lines={['Qual passo', 'você mais', <Rose key="r">pula?</Rose>]} />
+      <Note t={t} at={tl.footer} top={1540}>
+        Às 14h, uma dica para não pular mais.
+      </Note>
+    </>
+  );
+};
+
+const Dica1312: React.FC<{t: number; frame: number}> = ({t, frame}) => {
+  const tl = d13;
+  const fix = prog(t, tl.fix, tl.fix + 1.2, easeInOut);
+  return (
+    <>
+      <div style={{position: 'absolute', top: 300, width: W, textAlign: 'center', opacity: rise(t, tl.label, 0.5)}}>
+        <Label color={P.goldDeep}>Dica</Label>
+      </div>
+      <Medal t={t} frame={frame} at={tl.circle} y={620} r={190} ripples={tl.ripples}>
+        <g transform="scale(1.2)">
+          <Moon t={t} fix={fix} />
+        </g>
+      </Medal>
+      <Lines t={t} at={tl.title} top={900} size={124} lines={['Cansada?', <Rose key="r">Limpe mesmo assim.</Rose>]} />
+      <div style={{position: 'absolute', top: 1210, width: W, textAlign: 'center', opacity: rise(t, tl.sub)}}>
+        <div style={{fontFamily: F.sans, fontSize: 42, lineHeight: 1.35, color: P.wine, fontWeight: 500}}>
+          Um minuto antes de dormir: limpador
+          <br />
+          suave, água morna e pronto.
+        </div>
+      </div>
+      <div style={{position: 'absolute', top: 1450, width: W, textAlign: 'center'}}>
+        <Mask k={rise(t, tl.footer)}>
+          <Serif size={70} italic color={P.roseDeep}>
+            Envie para quem precisa ouvir isso.
+          </Serif>
+        </Mask>
+      </div>
+    </>
+  );
+};
+
 const BODIES: Record<LancKind, React.FC<{t: number; frame: number}>> = {
   apresentacao: Apresentacao,
   convite: Convite,
@@ -1166,6 +1224,8 @@ const BODIES: Record<LancKind, React.FC<{t: number; frame: number}>> = {
   'quiz-1112': Quiz1112,
   'dica-1112': Dica1112,
   'aviso-1112': Aviso1112,
+  'enquete-1312': Enquete1312,
+  'dica-1312': Dica1312,
 };
 
 export const StoryLancamento: React.FC<{kind: LancKind}> = ({kind}) => {
