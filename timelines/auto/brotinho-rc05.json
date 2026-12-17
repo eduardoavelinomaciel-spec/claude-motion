@@ -1,0 +1,105 @@
+{
+ "fps": 30,
+ "hook": {
+  "lines": [
+   "Antes eu achava que",
+   "mãe boa dá conta",
+   "de tudo sozinha."
+  ],
+  "accent": 2,
+  "label": "O que mudou",
+  "in": 0.0,
+  "lines_at": [
+   0.12,
+   0.3,
+   0.48
+  ],
+  "dock": 2.8
+ },
+ "beats": [
+  {
+   "text": [
+    "Eu recusava ajuda",
+    "para não parecer fraca."
+   ],
+   "style": "card",
+   "face": "cansada",
+   "bebe": "acordado",
+   "prop": "duvida",
+   "side": -1,
+   "in": 3.1,
+   "react": 3.35,
+   "out": 5.35
+  },
+  {
+   "text": [
+    "Terminava o dia exausta",
+    "e dizendo “estou bem”."
+   ],
+   "style": "card",
+   "face": "exausta",
+   "bebe": "agitado",
+   "prop": "tempo",
+   "side": 1,
+   "in": 5.5,
+   "react": 5.75,
+   "out": 7.95
+  },
+  {
+   "text": [
+    "Hoje eu entendo que pedir",
+    "ajuda não tira nada de mim."
+   ],
+   "style": "card",
+   "face": "pensativa",
+   "bebe": "dormindo",
+   "side": -1,
+   "in": 8.1,
+   "react": 8.35,
+   "out": 11.15
+  }
+ ],
+ "turn": {
+  "big": [
+   "Hoje eu divido,",
+   "descanso e peço",
+   "colo também."
+  ],
+  "accent": "colo",
+  "calm": 11.2,
+  "lead_at": 11.35,
+  "hero": 11.55,
+  "words": [
+   11.55,
+   11.69,
+   11.83,
+   11.97,
+   12.11,
+   12.25,
+   12.39,
+   12.53
+  ],
+  "sprout": 11.4,
+  "hearts": 12.4,
+  "out": 14.77
+ },
+ "cta": {
+  "lines": [
+   "E você, o que mudou",
+   "no seu olhar? Conte",
+   "aqui nos comentários."
+  ],
+  "accent": 1,
+  "icon": "comentar",
+  "in": 14.97,
+  "pill": 15.57,
+  "typeStart": 15.82,
+  "typeEnd": 15.91,
+  "end": 20.21
+ },
+ "duration": 20.3,
+ "id": "RC05",
+ "layout": "reel",
+ "night": false,
+ "mae": "clara"
+}
