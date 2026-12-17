@@ -1,4 +1,4 @@
-# Cara de Rica — status (atualizado em 04/12/2026)
+# Cara de Rica — status (atualizado em 10/12/2026)
 
 Fontes (decisão da usuária em 04/12: seguir SOMENTE o plano completo):
 1. Este arquivo (decisões da usuária + o que já existe).
@@ -8,8 +8,13 @@ Fontes (decisão da usuária em 04/12: seguir SOMENTE o plano completo):
 ## Decisões da usuária (valem por cima do plano)
 - Visual v1 (theme.ts, Backdrop + Ripples, Icons.tsx, estrutura do Reel1.tsx). Sem bolhas.
 - Só efeitos sonoros, sem música. Sem preço (R$) em nenhuma peça. Entrega só com som. Sem prévia.
-- Toda entrega leva as legendas (`brands/caraderica/legendas/<AAAA-MM-DD>.txt`, também dentro do zip), inclusive Stories.
+- Toda entrega leva as legendas (`brands/caraderica/legendas/<AAAA-MM-DD>.txt`), inclusive Stories.
 - Legenda do TikTok (10/12, vale por cima da regra de 07/12): sempre curta: gancho + 1 linha + pedido de ação, aviso de dermatologista quando for dica, 3 hashtags. Instagram usa a legenda completa do plano.
+- Tema "ordem certa da rotina": já postado (Reel 2, 09/12). Não produzir de novo em nenhuma forma (enquete, quiz, dica, post, resposta). Peça do plano que pergunte ou repita esse tema: avisar a usuária e esperar, sem refazer nem remendar.
+- Quando o plano pedir algo que repete conteúdo já postado: não adaptar por conta própria (ex.: acrescentar "como no Reel de quarta"). Avisar e esperar a decisão.
+- Coerência: antes de cada peça, veja o que já foi postado (tabela abaixo). A peça nova retoma o que já saiu ("como no Reel de quarta..."), nunca contradiz nem repete como se fosse novidade.
+- Entrega: cada arquivo enviado direto no chat, um por um, sem zip. Não reenviar arquivo que já foi enviado; quando uma peça muda, enviar só o arquivo alterado.
+- Na resposta final, mande sempre a legenda de cada peça de feed (Instagram e TikTok) no próprio chat, em bloco pronto para copiar, além do `legendas.txt`.
 - Arquivos do "guia de postagem por dia" e do vídeo de teste antigo: visual anterior, não usar.
 - Entrega (07/12): em um ajuste, enviar só o arquivo ajustado, não o pacote inteiro de novo.
 - Legenda do TikTok (07/12): versão curta, diferente da do Instagram. Só o pedido de ação do plano (salvar e comentar) e o aviso de dermatologista; sem a lista que já aparece no vídeo e sem o convite ROTINA. Reel 1:
@@ -27,7 +32,8 @@ Fontes (decisão da usuária em 04/12: seguir SOMENTE o plano completo):
 | 06/12 | Story caixinha 20h | `CaraDeRicaStory-caixinha-0612` | pronto |
 | 07/12 | Reel 1 + Stories 09h enquete, 14h bastidor, 20h no ar | `CaraDeRicaReel1`, `-enquete-0712`, `-bastidor-0712`, `-aviso-0712` | pronto (bastidor 14h feito em 04/12: quadros reais do Reel 1) |
 | 08/12 | Post 1 (IG + TikTok) + Stories 09h dica, 14h caixinha "Qual é a sua dúvida de skincare?" | `CaraDeRicaPost1-ig/tt`, `CaraDeRicaStory-dica-0812`, `-caixinha-0812` | pronto (caixinha feita em 04/12) |
-| 09/12 | Reel 2 + Stories 09h quiz, 14h bastidor, 20h no ar | `CaraDeRicaReel2`, `-quiz-0912`, `-bastidor-0912`, `-aviso-0912` | pronto (20h corrigido e 14h bastidor feito em 04/12) |
+| 09/12 | Reel 2 + Stories 09h quiz, 14h bastidor, 20h no ar | `CaraDeRicaReel2`, `-quiz-0912`, `-bastidor-0912`, `-aviso-0912` | **Reel 2 "a ordem certa da rotina" postado 09/12** (manhã: limpar, hidratar, protetor; noite: limpar, tratar, hidratar) |
+| 10/12 | Post 2 protetor solar (IG + TikTok) + Stories 09h enquete "Você sabe a ordem da sua rotina?", 14h 2 dúvidas comuns | `CaraDeRicaPost2-ig/tt`, `CaraDeRicaStory-enquete-1012`, `-duvidas-1012` | Post 2 e 14h prontos. **09h enquete "Você sabe a ordem da sua rotina?" cancelada pela usuária (repete o Reel 2); não postar.** 14h retoma o Reel 2 de quarta. 14h: não houve pergunta real na caixinha; a usuária pediu 2 perguntas criadas, com o rótulo "Dúvidas comuns". 20h = repost nativo do carrossel (plano) |
 | — | Capas de destaque: Comece aqui, Quiz, Mitos, Rotina, Dúvidas, App | `CaraDeRicaDestaque-*` | pronto |
 
 ## Sáb 05/12 pelo plano completo
@@ -47,13 +53,12 @@ Sem peça de feed (Semana 0: "sem peça de feed neste dia; poste só os Stories 
 - **Preço e música** do plano original: ignorados (decisão da usuária). Post 9 (26/12, "Quanto custa...") precisa de outro ângulo.
 
 ## Ainda falta produzir
-Stories de 10 a 13/12: horários e textos do guia de postagem (`guia-postagem-original.md`), refeitos no visual v1.
+Stories de 11 a 13/12: seguir o modelo de Stories do `plano-original.md` (o guia de postagem antigo não vale).
 
 | Dia | Peça | Depende de |
 |---|---|---|
-| Qui 10/12 | Post 2 protetor solar (IG + TikTok); Stories 09h enquete "Você sabe a ordem da sua rotina?", 14h dica "2 dedos de protetor", 20h convite do carrossel | — |
 | Sex 11/12 | Reel 3 Mito ou Verdade parte 2; Stories 09h quiz novo, 14h dica teste no antebraço, 20h "quantas você acertou?" | — |
-| Sáb 12/12 | Post 3 resultado da semana (IG + TikTok); Stories 09h enquete "Qual passo você mais pula?", 14h dica "limpe antes de dormir" | Post 3: número real da enquete de 10/12 e 3 perguntas da caixinha |
+| Sáb 12/12 | Post 3 resultado da semana (IG + TikTok) — **sem a enquete de 10/12 (cancelada); decidir com a usuária antes de produzir**; Stories 09h enquete "Qual passo você mais pula?", 14h dica "limpe antes de dormir" | Post 3: número real da enquete de 10/12 e 3 perguntas da caixinha |
 | Dom 13/12 | Story 20h enquete tipo de pele | — |
 | 14 a 20/12 | Semana 2: Reel 4, Post 4, Reel 5, Post 5, Reel 6, Post 6 + Stories | Post 6: comentários A/B/C do Reel 4 |
 | 21/12 a 02/01 | Semanas 3 e 4 | — |
