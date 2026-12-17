@@ -4,6 +4,7 @@ import {ArticleCover} from './ArticleCover';
 import {EffortVideo} from './EffortVideo';
 import {FPS, H, TL, W} from './lib';
 import {Reel1} from './caradericaskincare/Reel1';
+import {ReelSiga, SIGA_TL} from './caradericaskincare/ReelSiga';
 import {CAPA_TL, CarrosselComeceAqui} from './caradericaskincare/CarrosselComeceAqui';
 import {LANC_TL, LancKind, StoryLancamento} from './caradericaskincare/StoriesLancamento';
 import {STORY_TL, StoryComeceAqui} from './caradericaskincare/StoriesComeceAqui';
@@ -27,6 +28,14 @@ export const Root: React.FC = () => (
       fps={FPS}
       width={W}
       height={H}
+    />
+    <Composition
+      id="CaraDeRicaReelSiga"
+      component={ReelSiga}
+      durationInFrames={Math.round(SIGA_TL.duration * CDR.FPS)}
+      fps={CDR.FPS}
+      width={CDR.W}
+      height={CDR.H}
     />
     <Composition
       id="CaraDeRicaReel1"

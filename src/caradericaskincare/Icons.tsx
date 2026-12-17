@@ -231,3 +231,22 @@ export const Patch: React.FC<{t: number; fix: number}> = ({t, fix}) => {
     </g>
   );
 };
+
+/** Enquete tipo de pele: rosto com a zona T brilhando (testa e nariz), como na pergunta do quiz. */
+export const Face: React.FC<{t: number}> = ({t}) => {
+  const tw = (i: number) => 0.55 + 0.45 * Math.sin(t * 3.2 + i * 2.1);
+  const star = (x: number, y: number, s: number) =>
+    `M ${x} ${y - s} Q ${x} ${y} ${x + s} ${y} Q ${x} ${y} ${x} ${y + s} Q ${x} ${y} ${x - s} ${y} Q ${x} ${y} ${x} ${y - s} Z`;
+  return (
+    <g>
+      <ellipse cx={0} cy={6} rx={66} ry={84} fill={P.rose} />
+      <path d="M -44 -58 C -20 -78 20 -78 44 -58" stroke={P.white} {...STROKE} strokeWidth={6} opacity={0.5} />
+      <path d="M -30 2 q 10 -8 20 0 M 10 2 q 10 -8 20 0" stroke={P.wine} {...STROKE} strokeWidth={5} />
+      <path d="M 0 10 L -6 32 L 4 34" stroke={P.roseDeep} {...STROKE} strokeWidth={5} />
+      <path d="M -16 52 q 16 12 32 0" stroke={P.wine} {...STROKE} strokeWidth={5} />
+      <path d={star(-6, -42, 13)} fill={P.white} opacity={tw(0)} />
+      <path d={star(20, -50, 8)} fill={P.white} opacity={tw(1)} />
+      <path d={star(10, 22, 8)} fill={P.white} opacity={tw(2)} />
+    </g>
+  );
+};
