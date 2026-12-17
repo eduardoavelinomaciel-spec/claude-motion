@@ -44,20 +44,25 @@ Produza o Story de 13/12 da Cara de Rica: 20h enquete "Qual é o seu tipo de pel
 **Seg 14/12**
 Produza o dia 14/12 da Cara de Rica: Reel 4 "Quiz: qual é o seu tipo de pele?" (A, B ou C, contagem de 3 s, reaproveitando MitoVerdade.tsx) e os Stories animados do dia pelo modelo de Stories do plano-original.md. Siga GUIA.md e STATUS.md. Sem prévia. No fim, arquivos no chat (sem zip, sem reenviar) e lista curta.
 
+Calendário novo a partir de 15/12 (menos Stories, versão Reel dos carrosséis, mais TikTok): tabela "Mudança de 15/12 em diante" de brands/caraderica/STATUS.md.
+
 **Ter 15/12**
-Produza o dia 15/12 da Cara de Rica: Post 4 "Antes e depois da sua rotina" (Instagram + TikTok) e os Stories animados do dia. Siga GUIA.md, STATUS.md e plano-original.md. Sem prévia. No fim, arquivos no chat (sem zip, sem reenviar) e lista curta.
+Produza o dia 15/12 da Cara de Rica: Reel 4 "Quiz: qual é o seu tipo de pele?" (A, B ou C, contagem de 3 s, reaproveitando MitoVerdade.tsx) e o Story animado 20h aviso do quiz no ar. Siga GUIA.md e STATUS.md. Sem prévia. No fim, arquivos no chat (sem zip, sem reenviar) e lista curta.
 
 **Qua 16/12**
-Produza o dia 16/12 da Cara de Rica: Reel 5 "Isso ou Aquilo: rotina" e os Stories animados do dia. Siga GUIA.md, STATUS.md e plano-original.md. Sem prévia. No fim, arquivos no chat (sem zip, sem reenviar) e lista curta.
+Produza o dia 16/12 da Cara de Rica: Post 4 "Antes e depois da sua rotina" (carrossel Instagram + TikTok) e a versão Reel do Post 4 (os mesmos slides em vídeo 9:16, só efeitos sonoros). Sem Stories. Siga GUIA.md, STATUS.md e plano-original.md. Sem prévia. No fim, arquivos no chat (sem zip, sem reenviar) e lista curta.
 
 **Qui 17/12**
-Produza o dia 17/12 da Cara de Rica: Post 5 "O verão começa em 21/12" (Instagram + TikTok) e os Stories animados do dia, incluindo a contagem regressiva para 21/12. Siga GUIA.md, STATUS.md e plano-original.md. Sem prévia. No fim, arquivos no chat (sem zip, sem reenviar) e lista curta.
+Produza o dia 17/12 da Cara de Rica: Reel 5 "Isso ou Aquilo: rotina" e o Story animado 20h contagem regressiva até o verão, 21/12. Siga GUIA.md, STATUS.md e plano-original.md. Sem prévia. No fim, arquivos no chat (sem zip, sem reenviar) e lista curta.
 
 **Sex 18/12**
-Produza o dia 18/12 da Cara de Rica: Reel 6 "Ingrediente em foco: niacinamida" e os Stories animados do dia. Siga GUIA.md, STATUS.md e plano-original.md. Sem prévia. No fim, arquivos no chat (sem zip, sem reenviar) e lista curta.
+Produza o dia 18/12 da Cara de Rica: Post 5 "O verão começa em 21/12" (carrossel Instagram + TikTok) e a versão Reel do Post 5. Sem Stories. Siga GUIA.md, STATUS.md e plano-original.md. Sem prévia. No fim, arquivos no chat (sem zip, sem reenviar) e lista curta.
 
-**Sáb 19/12** (mande os números antes)
-Produza o dia 19/12 da Cara de Rica: Post 6 "Resultado do quiz de tipo de pele" (Instagram + TikTok) com os comentários reais do Reel 4: A = [N], B = [N], C = [N]. E os Stories animados do dia. Siga GUIA.md, STATUS.md e plano-original.md. Sem prévia. No fim, arquivos no chat (sem zip, sem reenviar) e lista curta.
+**Sáb 19/12**
+Produza o dia 19/12 da Cara de Rica: Reel 6 "Ingrediente em foco: niacinamida". Sem Stories. Siga GUIA.md, STATUS.md e plano-original.md. Sem prévia. No fim, arquivos no chat (sem zip, sem reenviar) e lista curta.
+
+**Dom 20/12**
+Prepare o vídeo de dica do TikTok de 20/12 da Cara de Rica a partir do Story `CaraDeRicaStory-dica-1312`, sem rodapé que cite data, Stories ou figurinha. Post 6 continua parado. Sem prévia. No fim, o arquivo.
 
 Ao terminar cada dia, atualize a tabela "Ainda falta produzir" de brands/caraderica/STATUS.md.
 

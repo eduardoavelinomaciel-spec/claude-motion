@@ -1,4 +1,4 @@
-# Cara de Rica — status (atualizado em 10/12/2026)
+# Cara de Rica — status (atualizado em 14/12/2026)
 
 Fontes (decisão da usuária em 04/12: seguir SOMENTE o plano completo):
 1. Este arquivo (decisões da usuária + o que já existe).
@@ -8,6 +8,39 @@ Fontes (decisão da usuária em 04/12: seguir SOMENTE o plano completo):
 ## Decisões da usuária (valem por cima do plano)
 - **Sem dados reais (12/12)**: a conta ainda não tem seguidores, então não existem resultados de enquetes, quizzes ou comentários. Nenhuma peça pode citar número, porcentagem, "X pessoas responderam" ou depoimento. Peças do plano que dependem desses dados (Post 3, Post 6, Post 12) ficam paradas até a usuária autorizar uma versão sem dados.
 - **Calendário deslocado em 1 dia (12/12)**: a usuária não conseguiu postar a sexta 11/12. Nada muda nos conteúdos; só a data. As peças e os Stories de 11/12 saem no sábado 12/12, nos mesmos horários, e cada dia seguinte anda um dia. As peças com data fixa no texto mantêm a data do plano (verão 21/12, Natal 24 e 25/12, virada 31/12, Desafio 4/jan e os Stories de 17/12, 21/12, 24/12, 28/12, 31/12, 01/01 e 03/01). Para isso, o domingo 20/12 absorve o atraso: de 21/12 em diante vale o calendário do plano original, sem mudança.
+
+## Mudança de 15/12 em diante: menos Stories, mais Reels e mais TikTok (decisão de 14/12)
+A conta ainda não tem seguidoras, e Stories só aparecem para quem já segue. Os conteúdos e as datas do plano não mudam; muda só onde cada peça sai.
+
+1. **Stories**: acaba a rotina de 3 Stories por dia (09h, 14h, 20h). Ficam só os Stories de data especial, no máximo 1 por dia (tabela abaixo). O de 01/01 (repost das respostas da caixinha) só sai se houver respostas reais.
+2. **Reels no Instagram (3 → 6 por semana)**: cada carrossel ganha uma **versão Reel**: os mesmos slides em 9:16, um após o outro (cerca de 3 s por slide), com o visual v1 e só efeitos sonoros. O carrossel continua no feed no horário do plano; a versão Reel sai às 19h do mesmo dia, com a mesma legenda.
+3. **TikTok (6 → 10 posts por semana)**: tudo o que já saía às 19h continua. Nos dias de carrossel entra também a versão Reel às 12h. No domingo entra 1 vídeo de dica às 19h, reaproveitando um Story de dica já pronto (sem rodapé que cite data, Stories ou figurinha).
+4. Peças paradas por falta de dados (Post 6, Post 12) continuam paradas, e a versão Reel delas também.
+
+| Data | Instagram | TikTok | Stories |
+|---|---|---|---|
+| Ter 15/12 | Reel 4 Quiz tipo de pele 19h | Reel 4 19h | 20h aviso do quiz no ar |
+| Qua 16/12 | Post 4 carrossel 12h + versão Reel 19h | versão Reel 12h + carrossel 19h | — |
+| Qui 17/12 | Reel 5 Isso ou Aquilo 19h | Reel 5 19h | 20h contagem até o verão |
+| Sex 18/12 | Post 5 carrossel 12h + versão Reel 19h | versão Reel 12h + carrossel 19h | — |
+| Sáb 19/12 | Reel 6 Niacinamida 12h | Reel 6 19h | — |
+| Dom 20/12 | (Post 6 parado) | dica "Cansada? Limpe mesmo assim." 19h (`-dica-1312`) | — |
+| Seg 21/12 | Reel 7 19h | Reel 7 19h | 09h "Hoje começa o verão" |
+| Ter 22/12 | Post 7 12h + versão Reel 19h | versão Reel 12h + carrossel 19h | — |
+| Qua 23/12 | Reel 8 19h | Reel 8 19h | — |
+| Qui 24/12 | Post 8 12h + versão Reel 19h | versão Reel 12h + carrossel 19h | 20h mensagem de Natal |
+| Sex 25/12 | Reel 9 12h | Reel 9 19h | — |
+| Sáb 26/12 | Post 9 (outro ângulo, sem preço) 10h + versão Reel 19h | versão Reel 12h + carrossel 19h | — |
+| Dom 27/12 | — | dica 19h (`-dica-0812`) | — |
+| Seg 28/12 | Reel 10 19h | Reel 10 19h | 20h contagem até o Desafio |
+| Ter 29/12 | Post 10 12h + versão Reel 19h | versão Reel 12h + carrossel 19h | — |
+| Qua 30/12 | Reel 11 19h | Reel 11 19h | — |
+| Qui 31/12 | Post 11 12h + versão Reel 19h | versão Reel 12h + carrossel 19h | 20h caixinha meta 2027 |
+| Sex 01/01 | Reel 12 12h | Reel 12 19h | 14h só se houver respostas |
+| Sáb 02/01 | (Post 12 parado) | — | — |
+| Dom 03/01 | — | dica 19h (`-dica-1112`) | 20h "O desafio começa amanhã" |
+
+Esta tabela substitui, a partir de 15/12, a linha de Stories das tabelas abaixo e o "Ritmo semanal" do plano original.
 
 ## Calendário de 12 a 21/12 (conteúdo do plano, data nova)
 | Data nova | Peças (horário do plano) | Era |
