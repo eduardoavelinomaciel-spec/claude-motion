@@ -9,6 +9,7 @@ Fontes (decisão da usuária em 04/12: seguir SOMENTE o plano completo):
 - Visual v1 (theme.ts, Backdrop + Ripples, Icons.tsx, estrutura do Reel1.tsx). Sem bolhas.
 - Só efeitos sonoros, sem música. Sem preço (R$) em nenhuma peça. Entrega só com som. Sem prévia.
 - Toda entrega leva as legendas (`brands/caraderica/legendas/<AAAA-MM-DD>.txt`, também dentro do zip), inclusive Stories.
+- Legenda do TikTok (10/12, vale por cima da regra de 07/12): sempre curta: gancho + 1 linha + pedido de ação, aviso de dermatologista quando for dica, 3 hashtags. Instagram usa a legenda completa do plano.
 - Arquivos do "guia de postagem por dia" e do vídeo de teste antigo: visual anterior, não usar.
 - Entrega (07/12): em um ajuste, enviar só o arquivo ajustado, não o pacote inteiro de novo.
 - Legenda do TikTok (07/12): versão curta, diferente da do Instagram. Só o pedido de ação do plano (salvar e comentar) e o aviso de dermatologista; sem a lista que já aparece no vídeo e sem o convite ROTINA. Reel 1:
@@ -26,7 +27,7 @@ Fontes (decisão da usuária em 04/12: seguir SOMENTE o plano completo):
 | 06/12 | Story caixinha 20h | `CaraDeRicaStory-caixinha-0612` | pronto |
 | 07/12 | Reel 1 + Stories 09h enquete, 14h bastidor, 20h no ar | `CaraDeRicaReel1`, `-enquete-0712`, `-bastidor-0712`, `-aviso-0712` | pronto (bastidor 14h feito em 04/12: quadros reais do Reel 1) |
 | 08/12 | Post 1 (IG + TikTok) + Stories 09h dica, 14h caixinha "Qual é a sua dúvida de skincare?" | `CaraDeRicaPost1-ig/tt`, `CaraDeRicaStory-dica-0812`, `-caixinha-0812` | pronto (caixinha feita em 04/12) |
-| 09/12 | Reel 2 + Stories 09h quiz, 14h bastidor, 20h no ar | `CaraDeRicaReel2`, `-quiz-0912`, `-aviso-0912` | pronto (20h corrigido em 04/12) |
+| 09/12 | Reel 2 + Stories 09h quiz, 14h bastidor, 20h no ar | `CaraDeRicaReel2`, `-quiz-0912`, `-bastidor-0912`, `-aviso-0912` | pronto (20h corrigido e 14h bastidor feito em 04/12) |
 | — | Capas de destaque: Comece aqui, Quiz, Mitos, Rotina, Dúvidas, App | `CaraDeRicaDestaque-*` | pronto |
 
 ## Sáb 05/12 pelo plano completo
