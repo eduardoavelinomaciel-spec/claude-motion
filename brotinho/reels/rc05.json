@@ -7,5 +7,5 @@
   {"text": ["Hoje eu entendo que pedir", "ajuda não tira nada de mim."], "style": "card", "face": "pensativa", "bebe": "dormindo"}
  ],
  "hero": {"big": ["Hoje eu divido,", "descanso e peço", "colo também."], "accent": "colo"},
- "cta": {"lines": ["E você, o que mudou", "no seu olhar? Conte", "aqui nos comentários."], "accent": 1, "icon": "comentar"}
+ "cta": {"lines": ["E você, o que mudou", "no seu olhar? Conte", "aqui nos comentários."], "accent": 1, "icon": "comentar", "typed": "Eu conto"}
 }

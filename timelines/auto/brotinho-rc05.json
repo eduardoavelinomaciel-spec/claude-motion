@@ -91,13 +91,14 @@
   ],
   "accent": 1,
   "icon": "comentar",
+  "typed": "Eu conto",
   "in": 14.97,
   "pill": 15.57,
   "typeStart": 15.82,
-  "typeEnd": 15.91,
-  "end": 20.21
+  "typeEnd": 16.54,
+  "end": 20.84
  },
- "duration": 20.3,
+ "duration": 20.9,
  "id": "RC05",
  "layout": "reel",
  "night": false,
