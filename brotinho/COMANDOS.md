@@ -10,6 +10,8 @@ Regras fixas (14/12): **o perfil é para todas as mães**, não só para mães d
 
 Regra fixa (17/12): **a legenda do TikTok tem limite de 500 caracteres**, contando texto, emojis e hashtags juntos. Toda legenda de TikTok (e a do carrossel em modo foto) precisa caber nisso; conferir o tamanho antes de entregar e encurtar se passar. Em 17/12, a legenda do Carrossel 5 tem 397 caracteres com hashtags.
 
+**Capa animada sempre (17/12):** todo carrossel novo sai com a capa animada do slide 1 (`sh scripts/brotinho.sh capa capa-cN '{...}'`, loop de 6 s, sem som, só Instagram; no TikTok em modo foto vai o slide 1 em PNG). Entra como item `arquivo` no dia em `semana-04-09.json` e na entrega, e o pacote para o Instagram leva a capa animada no lugar do slide 1.
+
 **Assuntos diferentes (17/12):** Reel e carrossel do mesmo dia não repetem assunto.
 
 Regra fixa: **nunca excluir nada** (arquivos, componentes, versões, samples, entregas). Versão antiga vai para `entregas/versoes-anteriores/` e o código antigo fica ao lado do novo.
