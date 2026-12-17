@@ -54,7 +54,8 @@ def score(mix, tl):
         put(tl["sub"], whoosh(0.3, 800, 2600, peak=0.4), 0.06)
     if "fix" in tl:
         put(tl["fix"] + 0.2, sparkle, 0.28, 0.3)
-    put(tl["footer"], whoosh(0.35, 600, 2400, peak=0.45), 0.09)
-    if "count" not in tl and "fix" not in tl:
-        put(tl["footer"] + 0.15, check, 0.22, 0.3)
-    put(tl["footer"] + 0.2, chime([698.46, 880.0, 1046.5], dur=1.6, tau=0.6), 0.09)
+    if "footer" in tl:
+        put(tl["footer"], whoosh(0.35, 600, 2400, peak=0.45), 0.09)
+        if "count" not in tl and "fix" not in tl:
+            put(tl["footer"] + 0.15, check, 0.22, 0.3)
+        put(tl["footer"] + 0.2, chime([698.46, 880.0, 1046.5], dur=1.6, tau=0.6), 0.09)

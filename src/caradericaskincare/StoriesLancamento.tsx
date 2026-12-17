@@ -523,13 +523,6 @@ const DicaSabado: React.FC<{t: number; frame: number}> = ({t, frame}) => {
           não devem passar a noite na pele.
         </div>
       </div>
-      <div style={{position: 'absolute', top: 1450, width: W, textAlign: 'center'}}>
-        <Mask k={rise(t, tl.footer)}>
-          <Serif size={70} italic color={P.roseDeep}>
-            Salve para lembrar.
-          </Serif>
-        </Mask>
-      </div>
     </>
   );
 };
