@@ -1,6 +1,6 @@
 # Brotinho de Mãe — Plano de Posts Atômicos e Reels (5 semanas)
 
-Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Reels (5 semanas)" com os ajustes de 04/12 (abaixo). Fica só na branch `ccr-f85833bc-8b2src`. Não abrir o doc original nem outras branches: se algo divergir, vale este arquivo. Como produzir: `brotinho/COMANDOS.md`.
+Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Reels (5 semanas)" com os ajustes de 04/12 (abaixo). Fica no branch `main` (decisão de 17/12: um branch só). Não abrir o doc original nem outros branches: se algo divergir, vale este arquivo. Como produzir: `brotinho/COMANDOS.md`.
 
 ## Ajustes de 04/12 (decididos pela dona do perfil)
 

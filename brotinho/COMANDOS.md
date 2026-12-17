@@ -1,6 +1,6 @@
 # Brotinho de Mãe: como produzir (plano de 5 semanas, 02/12 a 02/01; do sáb 12/12 em diante tudo um dia depois, ver ajuste de 12/12 em ROTEIROS.md)
 
-Tudo da Brotinho vive numa branch só: `ccr-f85833bc-8b2src` do repositório `claude-motion`. O plano único é `brotinho/ROTEIROS.md` (as 5 semanas do doc, com os ajustes de 04/12: textos, datas, horários, legendas, hashtags, status). Os mesmos textos, já prontos para render, estão em `brotinho/semana-04-09.json`, `brotinho/reels/` e `brotinho/stories/`. Não existe outro plano: não abrir docs antigos nem outras branches.
+Tudo da Brotinho vive no branch `main` do repositório `claude-motion` (decisão de 17/12: um branch só para todos os projetos). O plano único é `brotinho/ROTEIROS.md` (as 5 semanas do doc, com os ajustes de 04/12: textos, datas, horários, legendas, hashtags, status). Os mesmos textos, já prontos para render, estão em `brotinho/semana-04-09.json`, `brotinho/reels/` e `brotinho/stories/`. Não existe outro plano: não abrir docs antigos nem outras branches.
 
 Ao entregar as peças, sempre dizer o horário de postagem no Instagram e no TikTok de cada uma (horário de Brasília, tirado de `brotinho/ROTEIROS.md`; se a peça não vai para uma das redes, dizer isso). Mandar também, na mensagem, as legendas de cada peça (Instagram e TikTok), com hashtags, capa e comentário fixado/primeiro comentário, copiadas de `brotinho/ROTEIROS.md`; Stories sem legenda: dizer o texto/sticker.
 
@@ -37,7 +37,7 @@ sh scripts/brotinho.sh capa capa-c4 '{"total":6,"lines":["...","..."],"accent":2
 ## 3. Pedido curto para o Claude (um por dia)
 
 ```
-Brotinho: gere o dia <dia> com sh scripts/brotinho-semana.sh brotinho/semana-04-09.json <dia>. Leia só brotinho/COMANDOS.md. Revise só o rascunho dos vídeos (--draft), marque "feito" no status de brotinho/ROTEIROS.md, faça commit na branch ccr-f85833bc-8b2src e me mande entregas/<dia>/.
+Brotinho: gere o dia <dia> com sh scripts/brotinho-semana.sh brotinho/semana-04-09.json <dia>. Leia só brotinho/COMANDOS.md. Revise só o rascunho dos vídeos (--draft), marque "feito" no status de brotinho/ROTEIROS.md, faça commit e push no main e me mande entregas/<dia>/.
 ```
 
 Para mudar um texto: edite `brotinho/ROTEIROS.md` e o mesmo texto em `semana-04-09.json` (stills e carrosséis) ou em `reels/`/`stories/` (vídeos).

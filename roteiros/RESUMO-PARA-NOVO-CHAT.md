@@ -3,7 +3,7 @@
 Cole este arquivo no início do novo chat.
 
 ## Repositório e onde está tudo
-- Repo: `eduardoavelinomaciel-spec/claude-motion`, branch `claude/video-3d-pixel-art-roteiros-4v5ioj` (tudo já enviado ao GitHub).
+- Repo: `eduardoavelinomaciel-spec/claude-motion`, branch `main` (desde 17/12 tudo fica no `main`).
 - Roteiros adaptados (pasta `roteiros/`):
   - `historia-01-cachorro-hq.md`: bíblia de estilo + História 1 em 12 cenas + decisões do piloto.
   - `historias-02-a-08-hq.md`: histórias 2 a 8 adaptadas.

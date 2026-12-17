@@ -8,7 +8,7 @@ Tudo o que foi usado para fazer a História 1 (Castanha e Otávio, 12 cenas, 6:0
 
 | O quê | Onde | Para quê |
 |---|---|---|
-| **Repositório principal** | `github.com/eduardoavelinomaciel-spec/claude-motion`, branch `claude/video-3d-pixel-art-roteiros-4v5ioj` | Todo o projeto: roteiros, código das cenas, som |
+| **Repositório principal** | `github.com/eduardoavelinomaciel-spec/claude-motion`, branch `main` (desde 17/12) | Todo o projeto: roteiros, código das cenas, som |
 | Base do repositório | Kit de motion design para agentes (Remotion + motor de som `sfx/`) | Do kit original só usamos o **motor de som `sfx/`** e as regras das skills (`.claude/skills/`). As cenas **não** usam Remotion |
 | Pasta `anime/` | Código da animação (canvas 2D) | Uma página HTML + um JS + um timeline JSON por cena |
 | Pasta `sfx/` | Motor de som procedural em Python puro (só biblioteca padrão) | Gera e masteriza o áudio de cada cena |
