@@ -8,6 +8,10 @@ Regra fixa (13/12): **sem aviso médico** (“Conteúdo informativo. Não substi
 
 Regras fixas (14/12): **o perfil é para todas as mães**, não só para mães de primeira viagem (textos, legendas e hashtags novos falam com todas; sem #maedeprimeiraviagem). **A partir de ter 15/12 a personagem principal é a clara** (morena recolorida, pele clara): toda peça nova, conforme for pedida, leva `"mae": "clara"` no JSON do Reel/Story e nas props de BrotinhoFundo/BrotinhoSlide. Peças já entregues não mudam. Também desde 14/12: **1 Story por dia**, **5 Reels por semana no Instagram** (2 extras nos dias de carrossel, às 19:00) e **8 posts por semana no TikTok** (os 5 Reels + os 3 carrosséis em modo foto). Ver ajuste de 14/12 em `ROTEIROS.md`.
 
+Regra fixa (17/12): **a legenda do TikTok tem limite de 500 caracteres**, contando texto, emojis e hashtags juntos. Toda legenda de TikTok (e a do carrossel em modo foto) precisa caber nisso; conferir o tamanho antes de entregar e encurtar se passar. Em 17/12, a legenda do Carrossel 5 tem 397 caracteres com hashtags.
+
+**Assuntos diferentes (17/12):** Reel e carrossel do mesmo dia não repetem assunto.
+
 Regra fixa: **nunca excluir nada** (arquivos, componentes, versões, samples, entregas). Versão antiga vai para `entregas/versoes-anteriores/` e o código antigo fica ao lado do novo.
 
 ## 1. Preparar (uma vez por sessão)
