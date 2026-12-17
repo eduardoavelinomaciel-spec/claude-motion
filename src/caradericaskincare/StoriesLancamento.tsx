@@ -30,6 +30,7 @@ import a11 from '../../timelines/caradericaskincare-story-aviso-1112.json';
 import e13 from '../../timelines/caradericaskincare-story-enquete-1312.json';
 import d13 from '../../timelines/caradericaskincare-story-dica-1312.json';
 import e14 from '../../timelines/caradericaskincare-story-enquete-1412.json';
+import a15 from '../../timelines/caradericaskincare-story-aviso-1512.json';
 
 // Stories de 02/12: apresentação (09:00) e convite para o carrossel "Comece aqui" (14:00).
 // Stories de 03 a 06/12: enquete e aviso (03), convite ao Reel Mito ou Verdade (04), dica de sábado (05), caixinha (06).
@@ -58,6 +59,7 @@ export const LANC_TL = {
   'enquete-1312': e13,
   'dica-1312': d13,
   'enquete-1412': e14,
+  'aviso-1512': a15,
 };
 export type LancKind = keyof typeof LANC_TL;
 const PAD = 96;
@@ -1228,6 +1230,56 @@ const Enquete1412: React.FC<{t: number; frame: number}> = ({t, frame}) => {
   );
 };
 
+// 15/12 20h (era 14/12 20h, calendário deslocado): aviso do Reel 4 no ar, pede A, B ou C também nos Stories.
+const Aviso1512: React.FC<{t: number; frame: number}> = ({t, frame}) => {
+  const tl = a15;
+  return (
+    <>
+      <Ripples t={t} x={CX} y={980} r0={360} times={tl.ripples} />
+      <div style={{position: 'absolute', top: 300, left: PAD, right: PAD, textAlign: 'center'}}>
+        <div style={{opacity: rise(t, tl.label, 0.5)}}>
+          <Label color={P.goldDeep}>Quiz do tipo de pele</Label>
+        </div>
+        <div style={{marginTop: 24}}>
+          <Mask k={rise(t, tl.title, 0.85)}>
+            <Serif size={120}>
+              Já está <i style={{color: P.roseDeep}}>no ar</i>
+            </Serif>
+          </Mask>
+        </div>
+      </div>
+      <FeedCard
+        t={t}
+        frame={frame}
+        at={tl.card}
+        icon={<Face t={t} />}
+        title={
+          <>
+            Qual é o seu
+            <br />
+            tipo de
+            <br />
+            <i style={{color: P.roseDeep}}>pele?</i>
+          </>
+        }
+      />
+      <div style={{position: 'absolute', top: 1450, width: W, textAlign: 'center'}}>
+        <Mask k={rise(t, tl.footer)}>
+          <Serif size={80}>
+            Você é <i style={{color: P.roseDeep}}>A, B ou C?</i>
+          </Serif>
+        </Mask>
+        <div style={{marginTop: 18, opacity: rise(t, tl.footer + 0.3)}}>
+          <Label color={P.sageDeep} style={{fontSize: 32}}>
+            Responda no Reel do feed{' '}
+            <span style={{display: 'inline-block', transform: `translateX(${Math.max(0, Math.sin(t * 5)) * 10}px)`}}>→</span>
+          </Label>
+        </div>
+      </div>
+    </>
+  );
+};
+
 const BODIES: Record<LancKind, React.FC<{t: number; frame: number}>> = {
   apresentacao: Apresentacao,
   convite: Convite,
@@ -1251,6 +1303,7 @@ const BODIES: Record<LancKind, React.FC<{t: number; frame: number}>> = {
   'enquete-1312': Enquete1312,
   'dica-1312': Dica1312,
   'enquete-1412': Enquete1412,
+  'aviso-1512': Aviso1512,
 };
 
 export const StoryLancamento: React.FC<{kind: LancKind}> = ({kind}) => {
