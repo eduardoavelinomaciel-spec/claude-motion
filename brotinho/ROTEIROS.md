@@ -62,7 +62,7 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 | Ter 15/12 | 08h às 10h | Story S6 Bastidores (ciclo 2, personagem clara), caixinha “Qual vídeo você quer ver?” | `stories/s6c.json` | feito (`entregas/ter-15-12/`; o `stories/s6.json` da morena fica como está) |
 | Qua 16/12 | 15:00 | Reel 7 Um chá simples para a sua rotina de mãe (Instagram + TikTok), personagem clara | `reels/r07.json` | feito (`entregas/qua-16-12/`, 19,6 s com a última tela segurando 3 s; “Dois minutos só seus também contam.” é a tela de destaque, logo antes do “Comente APP”) |
 | Qua 16/12 | 08h às 10h | Story S7 Carinho (ciclo 2, personagem clara, cenário de dia porque sai de manhã), caixinha “uma palavra de carinho para outra mãe” | `stories/s7c.json` | feito (`entregas/qua-16-12/`; o `stories/s7.json` noturno da morena fica como está) |
-| Qui 17/12 | 20:00 | Carrossel 5 Do “dou conta de tudo” ao “peço ajuda” (Instagram + TikTok em modo foto), personagem clara | BrotinhoSlide ×6 (`"mae": "clara"`) | feito (`entregas/qui-17-12/`) |
+| Qui 17/12 | 20:00 | Carrossel 5 Checklist da bolsa de passeio (Instagram + TikTok em modo foto), personagem clara | BrotinhoSlide ×6 (`"mae": "clara"`) | feito v2 (`entregas/qui-17-12/`; v1 “peço ajuda” repetia o Reel e está em `entregas/versoes-anteriores/qui-17-12-carrossel5-v1/`) |
 | Qui 17/12 | 19:00 | Reel extra do Carrossel 5 (Instagram + TikTok), personagem clara | `reels/rc05.json` | feito (`entregas/qui-17-12/`, 20,3 s com a última tela segurando 3 s) |
 | Qui 17/12 | 08h às 10h | Story S1 Apresentação (ciclo 3, personagem clara), enquete “gestante ou já sou mãe” | `stories/s1c.json` | feito (`entregas/qui-17-12/`) |
 | Sex 18/12 em diante | | Reel 8 em diante e Carrossel 6 em diante | roteiro em ROTEIROS.md, falta criar JSON | a fazer |
@@ -540,26 +540,30 @@ Um chá simples e dois minutos só seus 🍵💛 O Mamãe Nutre é um app com 14
 
 Hashtags Instagram: #maternidade #autocuidado #vidademae #amamentacao #rotinademae #maesdeinstagram. Primeiro comentário: Qual é a sua pausa favorita do dia? 👇
 
-### Qui 17/12, 20:00: Carrossel 5 “Do ‘dou conta de tudo’ ao ‘peço ajuda’”
+### Qui 17/12, 20:00: Carrossel 5 “Checklist da bolsa de passeio com o bebê” (v2 de 17/12)
+
+Ajuste de 17/12: Reel e carrossel do mesmo dia não repetem assunto. O Reel extra de qui 17/12 fica com “pedir ajuda” e o carrossel passa a ser a bolsa de passeio. A versão anterior (“Do ‘dou conta de tudo’ ao ‘peço ajuda’”) está em `brotinho/carrossel-5-v1.json` e `entregas/versoes-anteriores/qui-17-12-carrossel5-v1/`. Os dias seguintes devem seguir a mesma regra: carrossel e Reel extra de assuntos diferentes.
 
 - [ ] Postado
 - [ ] Comentários respondidos na primeira hora
 - [ ] Compartilhado nos Stories
 
-Pilar: Conexão. Modelo: Transformação (de olhar). Fórmula: A.T.O.M. Ação: contar o que mudou. (6 slides).
+Pilar: Conexão (utilidade para o dia a dia). Ação: salvar e enviar. (6 slides, personagem clara).
 
 Slides
 
-- (Atenção) “Antes eu achava que mãe boa dá conta de tudo sozinha.”
-- (Tensão) “Eu recusava ajuda para não parecer fraca.”
-- (Tensão) “Terminava o dia exausta e dizendo ‘estou bem’.”
-- (Oportunidade) “Hoje eu entendo que pedir ajuda não tira nada de mim.”
-- (Oportunidade) “Hoje eu divido, descanso e peço colo também.”
-- (Movimento) “E você, o que mudou no seu olhar desde que virou mãe? Conte aqui.”
+- “Vai sair com o bebê? Confira a bolsa antes de sair.”
+- “Fraldas e lencinhos: leve a mais do que você acha que vai usar.”
+- “Uma troca de roupa para o bebê e outra para você.”
+- “Um paninho ou manta fina serve para quase tudo.”
+- “Água e um lanchinho para você também, mamãe.”
+- “Salve este post e envie para uma mãe que vai passear.”
 
 Legenda
 
-O que mudou no meu jeito de ver a maternidade: eu parei de tentar dar conta de tudo sozinha. 💛 Aprender a pedir ajuda foi uma das partes mais difíceis. E uma das mais importantes. E você? O que mudou no seu olhar? Escreva nos comentários, vou ler todos. Hashtags: #maternidadereal #mãe #aprendizadomaterno #mamãe #apoioàmãe #maternidade
+Antes de sair com o bebê, vale conferir a bolsa. 👜💛 Fraldas e lencinhos a mais, roupa extra para o bebê e para você, um paninho e água e lanchinho para você também. Salve este post para consultar na hora de sair e envie para uma mãe que vai passear com o bebê. O que nunca falta na sua bolsa? Conta nos comentários.
+
+Hashtags: #vidademae #rotinademae #bolsadebebe #maternidade #dicasparamaes #maesdeinstagram. Primeiro comentário: O que nunca pode faltar na sua bolsa? 👇
 
 ### Qui 17/12, 19:00: Reel extra do Carrossel 5 “Do ‘dou conta de tudo’ ao ‘peço ajuda’”
 
