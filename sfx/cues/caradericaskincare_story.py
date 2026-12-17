@@ -7,7 +7,7 @@ Each optional key in the timeline gets its own sound, so every Story timeline wo
 
 import random
 
-from sfx.samples import load
+from sfx.samples import load_stereo as load
 from sfx.synth import blip, chime, pop, whoosh
 
 TIMELINE = "timelines/caradericaskincare-story1.json"

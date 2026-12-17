@@ -1,6 +1,6 @@
 """Sound for the animated cover of Post 1 "Preciso confessar..." (3 s): a soft key tap per typed word."""
 
-from sfx.samples import load
+from sfx.samples import load_stereo as load
 from sfx.synth import chime, pop, scratch, whoosh
 
 TIMELINE = "timelines/caradericaskincare-post1-capa.json"

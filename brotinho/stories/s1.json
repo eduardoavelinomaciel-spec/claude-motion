@@ -1,0 +1,6 @@
+{
+ "id": "S1", "layout": "story",
+ "hook": {"lines": ["Oi, mamãe!", "Aqui é o", "Brotinho de Mãe."], "accent": 2, "label": "Comece aqui"},
+ "beats": [{"text": ["Um cantinho de apoio", "e carinho para a", "sua maternidade."], "style": "card", "face": "feliz", "bebe": "dormindo"}],
+ "cta": {"lines": ["Em que fase", "você está?", "Responda na enquete!"], "accent": 2, "sticker": true}
+}

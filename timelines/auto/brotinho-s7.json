@@ -1,0 +1,61 @@
+{
+ "fps": 30,
+ "hook": {
+  "lines": [
+   "Mamãe, hoje",
+   "você deu conta."
+  ],
+  "accent": 1,
+  "label": "Carinho da noite",
+  "in": 0.0,
+  "lines_at": [
+   0.12,
+   0.3
+  ],
+  "dock": 2.0
+ },
+ "beats": [
+  {
+   "text": [
+    "Mesmo cansada,",
+    "você fez muito."
+   ],
+   "style": "card",
+   "face": "emocionada",
+   "bebe": "dormindo",
+   "prop": "zzz",
+   "side": -1,
+   "in": 2.3,
+   "react": 2.55,
+   "out": 5.65
+  }
+ ],
+ "turn": {
+  "big": [],
+  "calm": 5.7,
+  "lead_at": 5.85,
+  "hero": 6.05,
+  "words": [],
+  "sprout": 5.9,
+  "hearts": 6.9,
+  "out": 5.7
+ },
+ "cta": {
+  "lines": [
+   "Escreva na caixinha",
+   "uma palavra de carinho",
+   "para outra mãe."
+  ],
+  "accent": 2,
+  "sticker": true,
+  "in": 5.9,
+  "pill": 6.5,
+  "typeStart": 6.75,
+  "typeEnd": 6.84,
+  "end": 9.3
+ },
+ "duration": 9.3,
+ "id": "S7",
+ "layout": "story",
+ "night": true
+}

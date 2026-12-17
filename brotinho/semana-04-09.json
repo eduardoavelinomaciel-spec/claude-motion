@@ -1,0 +1,556 @@
+{
+ "sex-04-12": [
+  {
+   "arquivo": "entregas/brotinho-r02.mp4",
+   "nome": "reel-2-primeiras-semanas-20h.mp4"
+  },
+  {
+   "still": "BrotinhoFundo",
+   "nome": "1-story-fundo-caixinha-duvidas",
+   "props": {
+    "pre": "Caixinha de dúvidas:",
+    "lines": [
+     "Qual a sua dúvida",
+     "sobre amamentação?"
+    ],
+    "accent": 1,
+    "face": "sorriso"
+   }
+  }
+ ],
+ "sab-05-12": [
+  {
+   "video": "r03",
+   "nome": "reel-3-ja-cuidou-de-voce-19h"
+  },
+  {
+   "arquivo": "entregas/brotinho-s3.mp4",
+   "nome": "1-story-clipe-lembrete-de-cuidado.mp4"
+  },
+  {
+   "still": "BrotinhoFundo",
+   "nome": "2-story-noite-compartilhar-reel-3",
+   "props": {
+    "pre": "Saiu vídeo novo:",
+    "lines": [
+     "Um checklist de",
+     "cuidado para você"
+    ],
+    "accent": 1,
+    "night": true,
+    "face": "feliz"
+   }
+  }
+ ],
+ "dom-06-12": [
+  {
+   "video": "s5",
+   "nome": "1-story-clipe-mito-ou-verdade"
+  },
+  {
+   "still": "BrotinhoTexto",
+   "nome": "2-story-resposta-mitos",
+   "props": {
+    "lines": [
+     "É mito!",
+     "Ninguém nasce sabendo.",
+     "Toda mãe aprende",
+     "no dia a dia."
+    ],
+    "accent": 0
+   }
+  },
+  {
+   "still": "BrotinhoFundo",
+   "nome": "3-story-fundo-caixinha-mito",
+   "props": {
+    "pre": "Caixinha:",
+    "lines": [
+     "Que outro mito você",
+     "quer que eu desmonte?"
+    ],
+    "accent": 1,
+    "face": "pensativa"
+   }
+  }
+ ],
+ "seg-07-12": [
+  {
+   "slides": "carrossel-1-12h",
+   "total": 6,
+   "cta": "Comente EU",
+   "lista": [
+    {
+     "lines": [
+      "Preciso confessar:",
+      "ninguém me avisou que",
+      "amamentar cansa."
+     ],
+     "accent": 2
+    },
+    {
+     "lines": [
+      "Eu achava que ia ser",
+      "só colo e fofura."
+     ],
+     "accent": 1
+    },
+    {
+     "lines": [
+      "Aí vieram as madrugadas,",
+      "a dúvida e o corpo",
+      "pedindo pausa."
+     ],
+     "accent": 2
+    },
+    {
+     "lines": [
+      "Se essa é a sua rotina,",
+      "você não está fazendo",
+      "nada errado."
+     ],
+     "accent": 2
+    },
+    {
+     "lines": [
+      "Cansaço não é falta de amor.",
+      "É sinal de que você está",
+      "dando muito de si."
+     ],
+     "accent": 0
+    },
+    {
+     "lines": [
+      "Quer um cantinho de",
+      "apoio todo dia?",
+      "Comente EU e siga o perfil."
+     ],
+     "accent": 2
+    }
+   ]
+  },
+  {
+   "video": "s6",
+   "nome": "1-story-clipe-bastidores"
+  },
+  {
+   "still": "BrotinhoFundo",
+   "nome": "2-story-fundo-enquete-dica-ou-acolhimento",
+   "props": {
+    "pre": "Me ajuda a escolher:",
+    "lines": [
+     "Dica ou",
+     "acolhimento?"
+    ],
+    "accent": 1,
+    "face": "feliz"
+   }
+  }
+ ],
+ "ter-08-12": [
+  {
+   "video": "r04",
+   "nome": "reel-4-amamentar-cansa-assim-12h"
+  },
+  {
+   "video": "s7",
+   "nome": "1-story-clipe-carinho-da-noite"
+  },
+  {
+   "still": "BrotinhoTexto",
+   "nome": "2-story-envie-para-uma-mae",
+   "props": {
+    "lines": [
+     "Se este perfil te ajuda,",
+     "envie para uma mãe",
+     "que precisa."
+    ],
+    "accent": 1
+   }
+  }
+ ],
+ "qua-09-12": [
+  {
+   "slides": "carrossel-2-20h",
+   "total": 6,
+   "cta": "Conte nos comentários",
+   "lista": [
+    {
+     "lines": [
+      "Descobri que uma pausa",
+      "de 2 minutos já conta."
+     ],
+     "accent": 1
+    },
+    {
+     "lines": [
+      "Eu esperava ter uma hora",
+      "livre para cuidar de mim."
+     ],
+     "accent": 1
+    },
+    {
+     "lines": [
+      "Essa hora nunca chegava.",
+      "E eu me sentia culpada."
+     ],
+     "accent": 1
+    },
+    {
+     "lines": [
+      "Então tentei o pequeno:",
+      "beber água, respirar fundo,",
+      "sentar sem celular."
+     ],
+     "accent": 0
+    },
+    {
+     "lines": [
+      "Dois minutos não resolvem tudo,",
+      "mas mudam o tom do dia."
+     ],
+     "accent": 1
+    },
+    {
+     "lines": [
+      "Qual pausa de 2 minutos",
+      "você consegue fazer hoje?"
+     ],
+     "accent": 1
+    }
+   ]
+  },
+  {
+   "video": "s1",
+   "nome": "1-story-clipe-apresentacao"
+  },
+  {
+   "still": "BrotinhoFundo",
+   "nome": "2-story-fundo-caixinha-o-que-quer-ver",
+   "props": {
+    "pre": "Caixinha:",
+    "lines": [
+     "O que você mais",
+     "quer ver por aqui?"
+    ],
+    "accent": 1,
+    "face": "feliz"
+   }
+  }
+ ],
+ "qui-10-12": [
+  {
+   "video": "r05",
+   "nome": "reel-5-3h-da-manha-21h"
+  },
+  {
+   "comp": "BrotinhoS2",
+   "som": "s2",
+   "nome": "1-story-clipe-rotina-real"
+  }
+ ],
+ "sab-12-12": [
+  {
+   "slides": "carrossel-3-13h30",
+   "total": 6,
+   "cta": "Comente 1, 2 ou 3",
+   "lista": [
+    {
+     "lines": [
+      "3 mitos que fazem",
+      "muita mãe se sentir",
+      "culpada."
+     ],
+     "accent": 2
+    },
+    {
+     "lines": [
+      "Mito 1: “Mãe de verdade",
+      "nasce sabendo.”",
+      "Ninguém nasce sabendo.",
+      "Aprende-se todo dia."
+     ],
+     "accent": 3
+    },
+    {
+     "lines": [
+      "Mito 2: “Pedir ajuda",
+      "é fraqueza.”",
+      "Pedir ajuda também é",
+      "cuidar do seu bebê."
+     ],
+     "accent": 3
+    },
+    {
+     "lines": [
+      "Mito 3: “Se está difícil,",
+      "estou fazendo errado.”",
+      "Difícil não quer",
+      "dizer errado."
+     ],
+     "accent": 3
+    },
+    {
+     "lines": [
+      "Você não precisa",
+      "dar conta de tudo",
+      "sozinha."
+     ],
+     "accent": 2
+    },
+    {
+     "lines": [
+      "Qual mito você",
+      "já acreditou?"
+     ],
+     "accent": 1
+    }
+   ]
+  },
+  {
+   "comp": "BrotinhoS3",
+   "som": "s3",
+   "nome": "1-story-clipe-lembrete-de-cuidado"
+  },
+  {
+   "still": "BrotinhoFundo",
+   "nome": "2-story-tarde-compartilhar-carrossel-3",
+   "props": {
+    "pre": "Saiu post novo:",
+    "lines": [
+     "3 mitos que",
+     "dão culpa"
+    ],
+    "accent": 1,
+    "face": "sorriso"
+   }
+  }
+ ],
+ "dom-13-12": [
+  {
+   "video": "r06",
+   "nome": "reel-6-antes-de-amamentar-19h"
+  },
+  {
+   "comp": "BrotinhoS4",
+   "som": "s4",
+   "nome": "1-story-clipe-por-dentro-do-app"
+  },
+  {
+   "still": "BrotinhoFundo",
+   "nome": "2-story-noite-compartilhar-reel-6",
+   "props": {
+    "pre": "Saiu vídeo novo:",
+    "lines": [
+     "3 coisas antes",
+     "de amamentar"
+    ],
+    "accent": 1,
+    "night": true,
+    "face": "feliz"
+   }
+  }
+ ],
+ "seg-14-12": [
+  {
+   "video": "rx01",
+   "nome": "reel-extra-siga-o-brotinho-19h"
+  },
+  {
+   "video": "s5",
+   "nome": "1-story-clipe-mito-ou-verdade"
+  },
+  {
+   "still": "BrotinhoTexto",
+   "nome": "2-story-resposta-mitos",
+   "props": {
+    "lines": [
+     "É mito!",
+     "Ninguém nasce sabendo.",
+     "Toda mãe aprende",
+     "no dia a dia."
+    ],
+    "accent": 0
+   }
+  },
+  {
+   "still": "BrotinhoFundo",
+   "nome": "3-story-fundo-caixinha-mito",
+   "props": {
+    "pre": "Caixinha:",
+    "lines": [
+     "Que outro mito você",
+     "quer que eu desmonte?"
+    ],
+    "accent": 1,
+    "face": "pensativa"
+   }
+  },
+  {
+   "still": "BrotinhoFundo",
+   "nome": "4-story-noite-compartilhar-reel-extra",
+   "props": {
+    "pre": "Saiu vídeo novo:",
+    "lines": [
+     "Mãe de primeira",
+     "viagem? Vem cá!"
+    ],
+    "accent": 1,
+    "night": true,
+    "face": "feliz"
+   }
+  }
+ ],
+ "ter-15-12": [
+  {
+   "slides": "carrossel-4-12h",
+   "total": 6,
+   "cta": "Comente APP",
+   "lista": [
+    {
+     "lines": [
+      "Quer saber o que tem",
+      "dentro do app",
+      "Mamãe Nutre?"
+     ],
+     "accent": 2,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "A rotina de quem",
+      "amamenta tem muita",
+      "dúvida e pouco tempo."
+     ],
+     "accent": 2,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "Por isso reunimos",
+      "tudo em um lugar só,",
+      "no celular."
+     ],
+     "accent": 1,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "14 guias de amamentação",
+      "para consultar quando",
+      "a dúvida aparecer."
+     ],
+     "accent": 0,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "Receitas e chás para",
+      "aumentar a produção",
+      "de leite."
+     ],
+     "accent": 1,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "Quer conhecer?",
+      "Comente APP e eu",
+      "te mando o link."
+     ],
+     "accent": 1,
+     "mae": "clara"
+    }
+   ]
+  },
+  {
+   "video": "rc04",
+   "nome": "reel-extra-carrossel-4-19h"
+  },
+  {
+   "video": "s6c",
+   "nome": "1-story-clipe-bastidores"
+  }
+ ],
+ "qua-16-12": [
+  {
+   "video": "r07",
+   "nome": "reel-7-um-cha-simples-15h"
+  },
+  {
+   "video": "s7c",
+   "nome": "1-story-clipe-carinho"
+  }
+ ],
+ "qui-17-12": [
+  {
+   "slides": "carrossel-5-20h",
+   "total": 6,
+   "cta": "Conte aqui",
+   "lista": [
+    {
+     "lines": [
+      "Antes eu achava que",
+      "mãe boa dá conta",
+      "de tudo sozinha."
+     ],
+     "accent": 2,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "Eu recusava ajuda",
+      "para não parecer",
+      "fraca."
+     ],
+     "accent": 2,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "Terminava o dia exausta",
+      "e dizendo",
+      "“estou bem”."
+     ],
+     "accent": 2,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "Hoje eu entendo que",
+      "pedir ajuda não tira",
+      "nada de mim."
+     ],
+     "accent": 1,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "Hoje eu divido,",
+      "descanso e peço",
+      "colo também."
+     ],
+     "accent": 1,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "E você, o que mudou",
+      "no seu olhar desde que",
+      "virou mãe? Conte aqui."
+     ],
+     "accent": 1,
+     "mae": "clara"
+    }
+   ]
+  },
+  {
+   "video": "rc05",
+   "nome": "reel-extra-carrossel-5-19h"
+  },
+  {
+   "video": "s1c",
+   "nome": "1-story-clipe-apresentacao"
+  }
+ ]
+}

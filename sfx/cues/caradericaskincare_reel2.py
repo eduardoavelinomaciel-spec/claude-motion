@@ -6,7 +6,7 @@ Every time comes from the timeline.
 
 import random
 
-from sfx.samples import load
+from sfx.samples import load_stereo as load
 from sfx.synth import blip, chime, pop, scratch, whoosh
 
 TIMELINE = "timelines/caradericaskincare-reel2.json"

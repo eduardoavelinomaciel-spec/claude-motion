@@ -1,0 +1,114 @@
+{
+ "fps": 30,
+ "hook": {
+  "lines": [
+   "Coisas que ninguém",
+   "avisa sobre as",
+   "primeiras semanas:"
+  ],
+  "accent": 2,
+  "label": "O que ninguém avisa",
+  "in": 0.0,
+  "lines_at": [
+   0.12,
+   0.3,
+   0.48
+  ],
+  "dock": 2.2
+ },
+ "beats": [
+  {
+   "text": [
+    "Você vai se sentir cansada",
+    "e emocionada ao mesmo tempo."
+   ],
+   "style": "card",
+   "face": "emocionada",
+   "bebe": "dormindo",
+   "prop": "lagrima",
+   "side": -1,
+   "in": 2.5,
+   "react": 2.75,
+   "out": 5.35
+  },
+  {
+   "text": [
+    "O dia vira mamadas,",
+    "fraldas e cochilos."
+   ],
+   "style": "card",
+   "face": "cansada",
+   "bebe": "acordado",
+   "prop": "relogio",
+   "side": 1,
+   "in": 5.5,
+   "react": 5.75,
+   "out": 7.75
+  },
+  {
+   "text": [
+    "Nenhum dia é",
+    "igual ao outro."
+   ],
+   "style": "card",
+   "face": "pensativa",
+   "bebe": "agitado",
+   "prop": "tempo",
+   "side": -1,
+   "in": 7.9,
+   "react": 8.15,
+   "out": 9.95
+  },
+  {
+   "text": [
+    "Ninguém nasce sabendo.",
+    "Todo mundo está aprendendo."
+   ],
+   "style": "card",
+   "face": "sorriso",
+   "bebe": "dormindo",
+   "prop": "duvida",
+   "side": 1,
+   "in": 10.1,
+   "react": 10.35,
+   "out": 12.35
+  }
+ ],
+ "turn": {
+  "big": [
+   "você está",
+   "indo bem,",
+   "mamãe."
+  ],
+  "accent": "bem,",
+  "calm": 12.4,
+  "lead_at": 12.55,
+  "hero": 12.75,
+  "words": [
+   12.75,
+   12.89,
+   13.03,
+   13.17,
+   13.31
+  ],
+  "sprout": 12.6,
+  "hearts": 13.6,
+  "out": 15.01
+ },
+ "cta": {
+  "lines": [
+   "Salve para lembrar",
+   "nos dias difíceis."
+  ],
+  "accent": 1,
+  "icon": "salvar",
+  "typed": "Salvo",
+  "in": 15.21,
+  "pill": 15.81,
+  "typeStart": 16.06,
+  "typeEnd": 16.51,
+  "end": 17.81
+ },
+ "duration": 17.9,
+ "id": "R02"
+}

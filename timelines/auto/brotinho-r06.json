@@ -1,0 +1,104 @@
+{
+ "fps": 30,
+ "hook": {
+  "lines": [
+   "3 coisas que eu",
+   "queria ter sabido",
+   "antes de amamentar:"
+  ],
+  "accent": 1,
+  "label": "Antes de amamentar",
+  "in": 0.0,
+  "lines_at": [
+   0.12,
+   0.3,
+   0.48
+  ],
+  "dock": 2.6
+ },
+ "beats": [
+  {
+   "text": [
+    "1. Cada mamada é",
+    "diferente da outra."
+   ],
+   "style": "card",
+   "face": "pensativa",
+   "bebe": "acordado",
+   "prop": "duvida",
+   "side": -1,
+   "in": 2.9,
+   "react": 3.15,
+   "out": 5.15
+  },
+  {
+   "text": [
+    "2. Pedir ajuda faz",
+    "parte do caminho."
+   ],
+   "style": "card",
+   "face": "sorriso",
+   "bebe": "agitado",
+   "side": 1,
+   "in": 5.3,
+   "react": 5.55,
+   "out": 7.55
+  },
+  {
+   "text": [
+    "3. Você não precisa",
+    "ser perfeita."
+   ],
+   "style": "card",
+   "face": "emocionada",
+   "bebe": "dormindo",
+   "prop": "rabisco",
+   "side": -1,
+   "in": 7.7,
+   "react": 7.95,
+   "out": 9.75
+  }
+ ],
+ "turn": {
+  "big": [
+   "Você está",
+   "aprendendo junto",
+   "com o bebê."
+  ],
+  "accent": "aprendendo",
+  "calm": 9.8,
+  "lead_at": 9.95,
+  "hero": 10.15,
+  "words": [
+   10.15,
+   10.29,
+   10.43,
+   10.57,
+   10.71,
+   10.85,
+   10.99
+  ],
+  "sprout": 10.0,
+  "hearts": 11.0,
+  "out": 13.05
+ },
+ "cta": {
+  "lines": [
+   "Salve para lembrar.",
+   "Qual você",
+   "acrescentaria?"
+  ],
+  "accent": 2,
+  "icon": "salvar",
+  "typed": "Salvar",
+  "in": 13.25,
+  "pill": 13.85,
+  "typeStart": 14.1,
+  "typeEnd": 14.64,
+  "end": 18.94
+ },
+ "duration": 19.0,
+ "id": "R06",
+ "layout": "reel",
+ "night": false
+}

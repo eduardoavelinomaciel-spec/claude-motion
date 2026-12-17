@@ -26,6 +26,12 @@ The skills in `.claude/skills/` are the core of this repo. Claude Code and Curso
 
 When the idea is a simulation (agents, particles, a machine the camera flies through) rather than motion graphics, use the `sims/` pipeline instead of Remotion: one HTML page per piece, `render(t)` pure in time, `node sims/capture.mjs` steps it frame by frame into an mp4. Guide and commands: `sims/README.md`; workflow: `web-sims/SKILL.md`. Capture needs a Chromium: `npx playwright install chromium` once, or set `$CHROMIUM`.
 
+## Brotinho de Mãe
+
+Never delete anything for Brotinho (files, components, versions, samples, deliverables): keep old versions next to new ones, deliverables in `entregas/versoes-anteriores/`.
+
+For any Brotinho request, read `brotinho/COMANDOS.md` and `brotinho/ROTEIROS.md` first; do not reopen the plan docs.
+
 ## Tools
 
 | Command | What it does |

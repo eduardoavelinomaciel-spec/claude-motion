@@ -1,0 +1,11 @@
+{
+ "id": "R05", "night": true,
+ "hook": {"lines": ["3h da manhã…", "será que estou", "fazendo certo?"], "accent": 2, "label": "3h da manhã"},
+ "beats": [
+  {"text": ["Respira. Tudo bem", "se for difícil."], "style": "card", "face": "cansada", "bebe": "acordado", "prop": "relogio"},
+  {"text": ["Você está aprendendo."], "style": "card", "face": "sorriso", "bebe": "dormindo", "prop": "zzz"},
+  {"text": ["Eu uso um app com guias,", "receitas e chás para", "aumentar a produção", "de leite."], "style": "card", "face": "feliz", "bebe": "dormindo", "prop": "celular", "propDy": 140}
+ ],
+ "hero": {"big": ["Um apoio", "para as noites", "de dúvida."], "accent": "apoio"},
+ "cta": {"lines": ["Quer conhecer?", "É só comentar APP."], "accent": 1, "icon": "comentar", "typed": "APP"}
+}

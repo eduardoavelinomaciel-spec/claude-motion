@@ -1,0 +1,91 @@
+{
+ "fps": 30,
+ "hook": {
+  "lines": [
+   "Mãe de primeira",
+   "viagem? Este perfil",
+   "é para você."
+  ],
+  "accent": 2,
+  "label": "Brotinho de Mãe",
+  "in": 0.0,
+  "lines_at": [
+   0.12,
+   0.3,
+   0.48
+  ],
+  "dock": 2.4
+ },
+ "beats": [
+  {
+   "text": [
+    "Aqui você encontra:"
+   ],
+   "style": "checklist",
+   "items": [
+    "Dicas de amamentação",
+    "Mitos desmontados",
+    "Apoio de madrugada",
+    "Carinho sem julgamento"
+   ],
+   "face": "sorriso",
+   "bebe": "dormindo",
+   "side": -1,
+   "in": 2.7,
+   "react": 2.95,
+   "out": 7.35
+  },
+  {
+   "text": [
+    "Mãe real",
+    "conversando com mãe real."
+   ],
+   "style": "card",
+   "face": "feliz",
+   "bebe": "acordado",
+   "side": 1,
+   "in": 7.5,
+   "react": 7.75,
+   "out": 9.55
+  }
+ ],
+ "turn": {
+  "big": [
+   "Você não está",
+   "sozinha nessa."
+  ],
+  "accent": "sozinha",
+  "calm": 9.6,
+  "lead_at": 9.75,
+  "hero": 9.95,
+  "words": [
+   9.95,
+   10.09,
+   10.23,
+   10.37,
+   10.51
+  ],
+  "sprout": 9.8,
+  "hearts": 10.8,
+  "out": 12.21
+ },
+ "cta": {
+  "lines": [
+   "Siga o",
+   "Brotinho de Mãe",
+   "e vem com a gente."
+  ],
+  "accent": 1,
+  "icon": "seguir",
+  "typed": "Seguir",
+  "in": 12.41,
+  "pill": 13.01,
+  "typeStart": 13.26,
+  "typeEnd": 13.8,
+  "end": 18.1
+ },
+ "duration": 18.1,
+ "id": "RX01",
+ "layout": "reel",
+ "night": false
+}

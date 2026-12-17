@@ -1,0 +1,8 @@
+{
+  "fps": 30,
+  "duration": 10,
+  "ask": {"in": 0.0, "dock": 2.4},
+  "water": {"in": 2.7, "react": 2.85, "sip": 3.6},
+  "pause": {"in": 5.0, "react": 5.15, "fill": [5.3, 7.0]},
+  "cta": {"in": 7.6, "arrow": 8.1, "end": 10}
+}

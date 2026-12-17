@@ -1,0 +1,71 @@
+{
+ "id": "R02",
+ "hook": {
+  "lines": [
+   "Coisas que ninguém",
+   "avisa sobre as",
+   "primeiras semanas:"
+  ],
+  "accent": 2,
+  "label": "O que ninguém avisa"
+ },
+ "beats": [
+  {
+   "text": [
+    "Você vai se sentir cansada",
+    "e emocionada ao mesmo tempo."
+   ],
+   "style": "card",
+   "face": "emocionada",
+   "bebe": "dormindo",
+   "prop": "lagrima"
+  },
+  {
+   "text": [
+    "O dia vira mamadas,",
+    "fraldas e cochilos."
+   ],
+   "style": "card",
+   "face": "cansada",
+   "bebe": "acordado",
+   "prop": "relogio"
+  },
+  {
+   "text": [
+    "Nenhum dia é",
+    "igual ao outro."
+   ],
+   "style": "card",
+   "face": "pensativa",
+   "bebe": "agitado",
+   "prop": "tempo"
+  },
+  {
+   "text": [
+    "Ninguém nasce sabendo.",
+    "Todo mundo está aprendendo."
+   ],
+   "style": "card",
+   "face": "sorriso",
+   "bebe": "dormindo",
+   "prop": "duvida"
+  }
+ ],
+ "hero": {
+  "big": [
+   "você está",
+   "indo bem,",
+   "mamãe."
+  ],
+  "accent": "bem,"
+ },
+ "cta": {
+  "lines": [
+   "Salve para lembrar",
+   "nos dias difíceis."
+  ],
+  "accent": 1,
+  "icon": "salvar",
+  "typed": "Salvo"
+ }
+}

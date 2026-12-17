@@ -1,0 +1,9 @@
+{
+  "fps": 30,
+  "duration": 12,
+  "ask": {"in": 0.0, "phone": 0.5, "dock": 2.6},
+  "items": {"in": 2.9, "react": 3.2, "cards": [3.2, 3.75, 4.3]},
+  "link": {"in": 6.0, "button": 6.3, "arrow": 6.6, "tap": 7.1},
+  "dm": {"in": 8.6, "bubble": 8.9, "heart": 9.9},
+  "end": 12
+}

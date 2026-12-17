@@ -5,7 +5,7 @@
         --out public/caradericaskincare-post4-reel.wav                         # versão Reel (22 s)
 """
 
-from sfx.samples import load
+from sfx.samples import load_stereo as load
 from sfx.synth import blip, chime, click, pop, scratch, whoosh
 
 TIMELINE = "timelines/caradericaskincare-post4-capa.json"

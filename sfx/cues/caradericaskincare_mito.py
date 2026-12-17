@@ -7,7 +7,7 @@ so part 2 reuses this file:
 
 import random
 
-from sfx.samples import load
+from sfx.samples import load_stereo as load
 from sfx.synth import blip, chime, pop, scratch, whoosh
 
 TIMELINE = "timelines/caradericaskincare-mito-parte1.json"

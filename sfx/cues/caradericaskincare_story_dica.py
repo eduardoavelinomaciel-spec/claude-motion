@@ -1,6 +1,6 @@
 """Sound for the 08/12 "Dica do dia" Story (7 s). Effects only, every time from the timeline."""
 
-from sfx.samples import load
+from sfx.samples import load_stereo as load
 from sfx.synth import blip, chime, scratch, whoosh
 
 TIMELINE = "timelines/caradericaskincare-story-dica-0812.json"
