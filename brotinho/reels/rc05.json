@@ -1,0 +1,11 @@
+{
+ "id": "RC05", "mae": "clara",
+ "hook": {"lines": ["Antes eu achava que", "mãe boa dá conta", "de tudo sozinha."], "accent": 2, "label": "O que mudou"},
+ "beats": [
+  {"text": ["Eu recusava ajuda", "para não parecer fraca."], "style": "card", "face": "cansada", "bebe": "acordado", "prop": "duvida"},
+  {"text": ["Terminava o dia exausta", "e dizendo “estou bem”."], "style": "card", "face": "exausta", "bebe": "agitado", "prop": "tempo"},
+  {"text": ["Hoje eu entendo que pedir", "ajuda não tira nada de mim."], "style": "card", "face": "pensativa", "bebe": "dormindo"}
+ ],
+ "hero": {"big": ["Hoje eu divido,", "descanso e peço", "colo também."], "accent": "colo"},
+ "cta": {"lines": ["E você, o que mudou", "no seu olhar? Conte", "aqui nos comentários."], "accent": 1, "icon": "comentar"}
+}

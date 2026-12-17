@@ -481,5 +481,76 @@
    "video": "s7c",
    "nome": "1-story-clipe-carinho"
   }
+ ],
+ "qui-17-12": [
+  {
+   "slides": "carrossel-5-20h",
+   "total": 6,
+   "cta": "Conte aqui",
+   "lista": [
+    {
+     "lines": [
+      "Antes eu achava que",
+      "mãe boa dá conta",
+      "de tudo sozinha."
+     ],
+     "accent": 2,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "Eu recusava ajuda",
+      "para não parecer",
+      "fraca."
+     ],
+     "accent": 2,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "Terminava o dia exausta",
+      "e dizendo",
+      "“estou bem”."
+     ],
+     "accent": 2,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "Hoje eu entendo que",
+      "pedir ajuda não tira",
+      "nada de mim."
+     ],
+     "accent": 1,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "Hoje eu divido,",
+      "descanso e peço",
+      "colo também."
+     ],
+     "accent": 1,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "E você, o que mudou",
+      "no seu olhar desde que",
+      "virou mãe? Conte aqui."
+     ],
+     "accent": 1,
+     "mae": "clara"
+    }
+   ]
+  },
+  {
+   "video": "rc05",
+   "nome": "reel-extra-carrossel-5-19h"
+  },
+  {
+   "video": "s1c",
+   "nome": "1-story-clipe-apresentacao"
+  }
  ]
 }

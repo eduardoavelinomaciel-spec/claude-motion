@@ -62,7 +62,10 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 | Ter 15/12 | 08h às 10h | Story S6 Bastidores (ciclo 2, personagem clara), caixinha “Qual vídeo você quer ver?” | `stories/s6c.json` | feito (`entregas/ter-15-12/`; o `stories/s6.json` da morena fica como está) |
 | Qua 16/12 | 15:00 | Reel 7 Um chá simples para a sua rotina de mãe (Instagram + TikTok), personagem clara | `reels/r07.json` | feito (`entregas/qua-16-12/`, 19,6 s com a última tela segurando 3 s; “Dois minutos só seus também contam.” é a tela de destaque, logo antes do “Comente APP”) |
 | Qua 16/12 | 08h às 10h | Story S7 Carinho (ciclo 2, personagem clara, cenário de dia porque sai de manhã), caixinha “uma palavra de carinho para outra mãe” | `stories/s7c.json` | feito (`entregas/qua-16-12/`; o `stories/s7.json` noturno da morena fica como está) |
-| Qui 17/12 em diante | | Carrossel 5 em diante e Reel 8 em diante | ainda sem roteiro no repositório | a fazer |
+| Qui 17/12 | 20:00 | Carrossel 5 Do “dou conta de tudo” ao “peço ajuda” (Instagram + TikTok em modo foto), personagem clara | BrotinhoSlide ×6 (`"mae": "clara"`) | feito (`entregas/qui-17-12/`) |
+| Qui 17/12 | 19:00 | Reel extra do Carrossel 5 (Instagram + TikTok), personagem clara | `reels/rc05.json` | feito (`entregas/qui-17-12/`, 20,3 s com a última tela segurando 3 s) |
+| Qui 17/12 | 08h às 10h | Story S1 Apresentação (ciclo 3, personagem clara), enquete “gestante ou já sou mãe” | `stories/s1c.json` | feito (`entregas/qui-17-12/`) |
+| Sex 18/12 em diante | | Reel 8 em diante e Carrossel 6 em diante | roteiro em ROTEIROS.md, falta criar JSON | a fazer |
 
 "a renderizar" = textos prontos em `brotinho/semana-04-09.json`, `brotinho/reels/` e `brotinho/stories/`; falta rodar o comando de `COMANDOS.md`.
 
@@ -558,6 +561,28 @@ Legenda
 
 O que mudou no meu jeito de ver a maternidade: eu parei de tentar dar conta de tudo sozinha. 💛 Aprender a pedir ajuda foi uma das partes mais difíceis. E uma das mais importantes. E você? O que mudou no seu olhar? Escreva nos comentários, vou ler todos. Hashtags: #maternidadereal #mãe #aprendizadomaterno #mamãe #apoioàmãe #maternidade
 
+### Qui 17/12, 19:00: Reel extra do Carrossel 5 “Do ‘dou conta de tudo’ ao ‘peço ajuda’”
+
+Ajuste de 14/12: o carrossel do dia vira Reel, com os mesmos textos e a legenda adaptada. Personagem clara. (20,3 s.)
+
+- [ ] Postado no Instagram
+- [ ] Postado no TikTok
+- [ ] Comentários respondidos na primeira hora
+
+Telas: “Antes eu achava que mãe boa dá conta de tudo sozinha.” / “Eu recusava ajuda para não parecer fraca.” / “Terminava o dia exausta e dizendo ‘estou bem’.” / “Hoje eu entendo que pedir ajuda não tira nada de mim.” / “Hoje eu divido, descanso e peço colo também.” / “E você, o que mudou no seu olhar? Conte aqui nos comentários.”
+
+Legenda Instagram
+
+O que mudou no meu jeito de ver a maternidade: eu parei de tentar dar conta de tudo sozinha. 💛 Aprender a pedir ajuda foi uma das partes mais difíceis, e uma das mais importantes. E você? O que mudou no seu olhar desde que virou mãe? Conte nos comentários, eu vou ler todos.
+
+Hashtags Instagram: #maternidadereal #vidademae #apoioàmãe #aprendizadomaterno #maternidade #maesdeinstagram. Primeiro comentário: Qual ajuda você já aprendeu a pedir? 👇
+
+Legenda TikTok
+
+Parei de tentar dar conta de tudo sozinha 💛 Pedir ajuda não tira nada de nenhuma mãe. O que mudou no seu olhar? Conta aqui.
+
+Hashtags TikTok: #maternidadereal #vidademae #maternidade #apoioàmãe #rotinademae. Capa: Antes eu achava que mãe boa dá conta de tudo sozinha. Comentário fixado: Qual ajuda você já aprendeu a pedir? 👇
+
 ### Sex 18/12, 21:00: Reel 8 “Por dentro do app”
 
 - [ ] Postado no TikTok
@@ -862,6 +887,7 @@ Os Stories ocorrem todos os dias. Até 14/12 eram de 3 a 5 por dia; de 15/12 em 
 | Seg 14/12 | S5 | Mito ou verdade (ciclo 2) | Enquete: mito ou verdade (resposta à tarde, caixinha à noite) | feito (`entregas/seg-14-12/`) |
 | Ter 15/12 | S6 | Bastidores (ciclo 2, personagem clara, 1 Story no dia) | Caixinha: qual vídeo quer ver | feito (`stories/s6c.json`, `entregas/ter-15-12/`) |
 | Qua 16/12 | S7 | Carinho (ciclo 2, personagem clara, de manhã) | Caixinha: palavra de carinho | feito (`stories/s7c.json`, `entregas/qua-16-12/`) |
+| Qui 17/12 | S1 | Apresentação (ciclo 3, personagem clara, de manhã) | Enquete: gestante ou já sou mãe | feito (`stories/s1c.json`, `entregas/qui-17-12/`) |
 
 - [ ] Depois de 08/12, repetir o ciclo todas as semanas com os mesmos clipes e stickers novos. Até qui 10/12: qua S1, qui S2, sex S3, sáb S4, dom S5, seg S6, ter S7. Do sáb 12/12 em diante (ajuste de 12/12, tudo um dia depois): sáb S3, dom S4, seg S5, ter S6, qua S7, qui S1, sex S2.
 - [ ] Compartilhar todo Reels e todo carrossel nos Stories no mesmo dia, com enquete ou caixinha.
