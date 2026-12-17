@@ -1,0 +1,113 @@
+{
+ "fps": 60,
+ "duration": 33.55,
+ "title": [
+  "Mito ou",
+  "verdade?"
+ ],
+ "sub": "Parte 2 · 4 afirmações · 3 s cada",
+ "hook": {
+  "title": 0,
+  "underline": 0.45,
+  "sub": 0.9,
+  "exit": 2.3
+ },
+ "items": [
+  {
+   "statement": [
+    "Quanto mais",
+    "produtos, melhor",
+    "a rotina."
+   ],
+   "answer": "mito",
+   "why": [
+    "Simples e constante funciona melhor.",
+    "Produto demais pode irritar a pele."
+   ],
+   "icon": "bottles",
+   "enter": 2.6,
+   "count": 3.1,
+   "reveal": 6.1,
+   "explain": 6.45,
+   "exit": 8.7
+  },
+  {
+   "statement": [
+    "Pele oleosa",
+    "também pode ficar",
+    "desidratada."
+   ],
+   "answer": "verdade",
+   "why": [
+    "Oleosidade é gordura; desidratação",
+    "é falta de água. Podem vir juntas."
+   ],
+   "icon": "drop",
+   "enter": 9.0,
+   "count": 9.5,
+   "reveal": 12.5,
+   "explain": 12.85,
+   "exit": 15.1
+  },
+  {
+   "statement": [
+    "Uma aplicação",
+    "de protetor vale",
+    "para o dia todo."
+   ],
+   "answer": "mito",
+   "why": [
+    "Sob exposição ao sol, reaplique",
+    "a cada 2 a 3 horas."
+   ],
+   "icon": "sunclock",
+   "enter": 15.4,
+   "count": 15.9,
+   "reveal": 18.9,
+   "explain": 19.25,
+   "exit": 21.5
+  },
+  {
+   "statement": [
+    "Testar produto novo",
+    "numa área pequena",
+    "antes é boa ideia."
+   ],
+   "answer": "verdade",
+   "why": [
+    "Teste no antebraço ou atrás da orelha",
+    "e observe por 24 a 48 horas."
+   ],
+   "icon": "patch",
+   "enter": 21.8,
+   "count": 22.3,
+   "reveal": 25.3,
+   "explain": 25.65,
+   "exit": 27.9
+  }
+ ],
+ "score": {
+  "merge": 28.0,
+  "text": 28.3,
+  "chips": 28.7,
+  "save": 29.7,
+  "exit": 30.9
+ },
+ "end": {
+  "iris": 30.95,
+  "logo": 31.3,
+  "line": 31.65
+ },
+ "ripples": [
+  -0.7,
+  2.6,
+  6.1,
+  9.0,
+  12.5,
+  15.4,
+  18.9,
+  21.8,
+  25.3,
+  28.3
+ ]
+}

@@ -13,6 +13,7 @@ import {REEL2_TL, Reel2} from './caradericaskincare/Reel2';
 import {DICA_TL, StoryDica} from './caradericaskincare/StoryDica';
 import {MitoTimeline, MitoVerdade} from './caradericaskincare/MitoVerdade';
 import mito1 from '../timelines/caradericaskincare-mito-parte1.json';
+import mito2 from '../timelines/caradericaskincare-mito-parte2.json';
 import {DESTAQUES, DestaqueCover} from './caradericaskincare/Destaques';
 import * as CDR from './caradericaskincare/theme';
 
@@ -110,7 +111,7 @@ export const Root: React.FC = () => (
         height={fmt === 'tt' ? 1920 : 1350}
       />
     ))}
-    {([['parte1', mito1]] as [string, MitoTimeline][]).map(([name, tl]) => (
+    {([['parte1', mito1], ['parte2', mito2]] as [string, MitoTimeline][]).map(([name, tl]) => (
       <Composition
         key={name}
         id={`CaraDeRicaMito-${name}`}

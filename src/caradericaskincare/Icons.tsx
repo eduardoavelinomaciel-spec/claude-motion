@@ -152,3 +152,82 @@ export const Check: React.FC<{k: number}> = ({k}) => (
     />
   </g>
 );
+
+/** Mito "quanto mais produtos": cinco frascos apertados; os excessos saem e ficam três, em sálvia. */
+export const Bottles: React.FC<{t: number; fix: number}> = ({t, fix}) => (
+  <g>
+    {[-2, -1, 0, 1, 2].map((i) => {
+      const extra = Math.abs(i) === 2;
+      const keep = extra ? 1 - fix : 1;
+      const x = i * lerp(34, 46, fix) + (extra ? i * 30 * fix : 0);
+      const wob = (1 - fix) * Math.sin(t * 7 + i * 1.7) * 4;
+      const h = [96, 120, 132, 112, 90][i + 2];
+      return (
+        <g key={i} transform={`translate(${x} ${70 - h / 2}) rotate(${wob})`} opacity={keep}>
+          <rect x={-17} y={-h / 2} width={34} height={14} rx={4} fill={P.wine} opacity={0.75} />
+          <rect x={-24} y={-h / 2 + 12} width={48} height={h - 12} rx={12} fill={extra ? P.roseDeep : mix(P.roseDeep, P.sage, fix)} />
+          <rect x={-14} y={-h / 2 + 34} width={28} height={22} rx={5} fill={P.white} opacity={0.7} />
+        </g>
+      );
+    })}
+  </g>
+);
+
+/** Mito "uma aplicação vale o dia todo": sol; a seta de reaplicar dá a volta nele quando a explicação entra. */
+export const SunClock: React.FC<{t: number; fix: number}> = ({t, fix}) => {
+  const R = 80;
+  const C = 2 * Math.PI * R;
+  const a = -Math.PI / 2 + fix * Math.PI * 1.7;
+  return (
+    <g>
+      {Array.from({length: 8}, (_, i) => {
+        const ang = (i / 8) * Math.PI * 2 + t * 0.4;
+        return (
+          <line key={i} x1={Math.cos(ang) * 44} y1={Math.sin(ang) * 44} x2={Math.cos(ang) * 60} y2={Math.sin(ang) * 60} stroke={P.gold} strokeWidth={7} strokeLinecap="round" />
+        );
+      })}
+      <circle r={34} fill={P.gold} />
+      <circle
+        r={R}
+        fill="none"
+        stroke={P.sageDeep}
+        strokeWidth={7}
+        strokeLinecap="round"
+        strokeDasharray={C}
+        strokeDashoffset={C * (1 - fix * 0.85)}
+        transform="rotate(-90)"
+        opacity={clamp01(fix * 4)}
+      />
+      <g transform={`translate(${Math.cos(a) * R} ${Math.sin(a) * R}) rotate(${(a * 180) / Math.PI + 90})`} opacity={clamp01(fix * 4)}>
+        <path d="M -12 -10 L 4 0 L -12 10" stroke={P.sageDeep} {...STROKE} />
+      </g>
+    </g>
+  );
+};
+
+/** Verdade "testar em área pequena": antebraço com um ponto de teste; o anel marca as 24 a 48 horas. */
+export const Patch: React.FC<{t: number; fix: number}> = ({t, fix}) => {
+  const R = 30;
+  const C = 2 * Math.PI * R;
+  const pulse = 1 + 0.08 * Math.sin(t * 4);
+  return (
+    <g transform="rotate(-24)">
+      <rect x={-104} y={-38} width={208} height={76} rx={38} fill={P.rose} />
+      <path d="M -70 -20 C -40 -26 10 -26 60 -18" stroke={P.white} {...STROKE} strokeWidth={5} opacity={0.5} />
+      <circle cx={18} cy={4} r={14 * pulse} fill={mix(P.roseDeep, P.sage, fix)} />
+      <circle cx={18} cy={4} r={R + 6} fill="none" stroke={P.gold} strokeWidth={3} strokeDasharray="2 9" strokeLinecap="round" opacity={1 - fix} transform={`rotate(${t * 30} 18 4)`} />
+      <circle
+        cx={18}
+        cy={4}
+        r={R}
+        fill="none"
+        stroke={P.sageDeep}
+        strokeWidth={6}
+        strokeLinecap="round"
+        strokeDasharray={C}
+        strokeDashoffset={C * (1 - fix)}
+        transform="rotate(-90 18 4)"
+      />
+    </g>
+  );
+};
