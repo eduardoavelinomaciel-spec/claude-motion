@@ -13,6 +13,7 @@ import {CONF_TL, CarrosselConfessar} from './caradericaskincare/CarrosselConfess
 import {PROT_TL, CarrosselProtetor} from './caradericaskincare/CarrosselProtetor';
 import {REEL2_TL, Reel2} from './caradericaskincare/Reel2';
 import {DUV_TL, CarrosselDuvidas} from './caradericaskincare/CarrosselDuvidas';
+import {AD_CAPA, AD_REEL, CarrosselAntesDepois, ReelAntesDepois} from './caradericaskincare/CarrosselAntesDepois';
 import {DICA_TL, StoryDica} from './caradericaskincare/StoryDica';
 import {MitoTimeline, MitoVerdade} from './caradericaskincare/MitoVerdade';
 import mito1 from '../timelines/caradericaskincare-mito-parte1.json';
@@ -142,6 +143,26 @@ export const Root: React.FC = () => (
         height={fmt === 'tt' ? 1920 : 1350}
       />
     ))}
+    {(['ig', 'tt'] as const).map((fmt) => (
+      <Composition
+        key={fmt}
+        id={`CaraDeRicaPost4-${fmt}`}
+        component={CarrosselAntesDepois}
+        defaultProps={{slide: 1, tall: fmt === 'tt'}}
+        durationInFrames={Math.round(AD_CAPA.duration * CDR.FPS)}
+        fps={CDR.FPS}
+        width={CDR.W}
+        height={fmt === 'tt' ? 1920 : 1350}
+      />
+    ))}
+    <Composition
+      id="CaraDeRicaPost4-reel"
+      component={ReelAntesDepois}
+      durationInFrames={Math.round(AD_REEL.duration * AD_REEL.fps)}
+      fps={AD_REEL.fps}
+      width={CDR.W}
+      height={CDR.H}
+    />
     {([['parte1', mito1], ['parte2', mito2]] as [string, MitoTimeline][]).map(([name, tl]) => (
       <Composition
         key={name}

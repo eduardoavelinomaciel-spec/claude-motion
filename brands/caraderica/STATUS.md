@@ -92,6 +92,7 @@ Pontos de atenção: Post 3 e Post 6 saem num domingo (o plano não tinha post d
 | 14/12 | Reel fora do plano "Siga esta conta se você..." (IG e TikTok 19h), pedido pela usuária para atrair as primeiras seguidoras; sem número, sem preço, chama o quiz de 15/12 | `CaraDeRicaReelSiga` + `timelines/caradericaskincare-reel-siga.json` | pronto (14/12) |
 | 15/12 | Reel 4 "Quiz: qual é o seu tipo de pele?" (IG e TikTok 19h): pergunta, A/B/C com contagem de 3 s, os 3 resultados, aviso de dermatologista, "Comente A, B ou C"; legenda do plano sem preço, hashtags C | `CaraDeRicaReel4-quiz-pele` (`QuizPele.tsx`) + `timelines/caradericaskincare-quiz-pele.json`, som `sfx/cues/caradericaskincare_quiz_pele.py` | pronto (14/12) |
 | 15/12 | Story 20h aviso do quiz no ar, "Você é A, B ou C?" | `CaraDeRicaStory-aviso-1512` | pronto (14/12) |
+| 16/12 | Post 4 "Antes e depois da sua rotina" (era 15/12): carrossel IG 12h e TikTok 19h + versão Reel 9:16 (TikTok 12h, IG 19h), autorizado pela usuária em 15/12 | `CaraDeRicaPost4-ig/tt`, `CaraDeRicaPost4-reel` (`CarrosselAntesDepois.tsx`), `timelines/caradericaskincare-post4-*.json`, `sfx/cues/caradericaskincare_post4.py` | pronto (15/12). Sem preço na legenda |
 | — | Capas de destaque: Comece aqui, Quiz, Mitos, Rotina, Dúvidas, App | `CaraDeRicaDestaque-*` | pronto |
 
 ## Sáb 05/12 pelo plano completo
