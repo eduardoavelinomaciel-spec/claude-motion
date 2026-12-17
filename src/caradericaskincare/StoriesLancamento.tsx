@@ -31,6 +31,7 @@ import e13 from '../../timelines/caradericaskincare-story-enquete-1312.json';
 import d13 from '../../timelines/caradericaskincare-story-dica-1312.json';
 import e14 from '../../timelines/caradericaskincare-story-enquete-1412.json';
 import a15 from '../../timelines/caradericaskincare-story-aviso-1512.json';
+import c17 from '../../timelines/caradericaskincare-story-contagem-1712.json';
 
 // Stories de 02/12: apresentação (09:00) e convite para o carrossel "Comece aqui" (14:00).
 // Stories de 03 a 06/12: enquete e aviso (03), convite ao Reel Mito ou Verdade (04), dica de sábado (05), caixinha (06).
@@ -60,6 +61,7 @@ export const LANC_TL = {
   'dica-1312': d13,
   'enquete-1412': e14,
   'aviso-1512': a15,
+  'contagem-1712': c17,
 };
 export type LancKind = keyof typeof LANC_TL;
 const PAD = 96;
@@ -1280,6 +1282,27 @@ const Aviso1512: React.FC<{t: number; frame: number}> = ({t, frame}) => {
   );
 };
 
+// 17/12 20h: contagem regressiva até o início do verão (21/12, data fixa do plano). Faltam 4 dias; chama o Post 5 de amanhã 12h.
+const Contagem1712: React.FC<{t: number; frame: number}> = ({t, frame}) => {
+  const tl = c17;
+  return (
+    <>
+      <Medal t={t} frame={frame} at={tl.circle} y={570} r={170} ripples={tl.ripples}>
+        <g transform="scale(0.95)">
+          <Sun t={t} />
+        </g>
+      </Medal>
+      <div style={{position: 'absolute', top: 800, width: W, textAlign: 'center', opacity: rise(t, tl.label, 0.5)}}>
+        <Label color={P.goldDeep}>Contagem regressiva</Label>
+      </div>
+      <Lines t={t} at={tl.title} top={860} size={116} lines={['Faltam', <Rose key="r">4 dias</Rose>, 'para o verão.']} />
+      <Note t={t} at={tl.footer} top={1540}>
+        O verão começa em 21/12.
+      </Note>
+    </>
+  );
+};
+
 const BODIES: Record<LancKind, React.FC<{t: number; frame: number}>> = {
   apresentacao: Apresentacao,
   convite: Convite,
@@ -1304,6 +1327,7 @@ const BODIES: Record<LancKind, React.FC<{t: number; frame: number}>> = {
   'dica-1312': Dica1312,
   'enquete-1412': Enquete1412,
   'aviso-1512': Aviso1512,
+  'contagem-1712': Contagem1712,
 };
 
 export const StoryLancamento: React.FC<{kind: LancKind}> = ({kind}) => {

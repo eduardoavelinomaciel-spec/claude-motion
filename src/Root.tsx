@@ -18,6 +18,7 @@ import {HighlightCover, HIGHLIGHTS} from './brotinho/Highlights';
 import {FPS, H, TL, W} from './lib';
 import {Reel1} from './caradericaskincare/Reel1';
 import {ReelSiga, SIGA_TL} from './caradericaskincare/ReelSiga';
+import {ISSO_TL, IssoOuAquilo} from './caradericaskincare/IssoOuAquilo';
 import {QUIZ_TL, QuizPele} from './caradericaskincare/QuizPele';
 import {CAPA_TL, CarrosselComeceAqui} from './caradericaskincare/CarrosselComeceAqui';
 import {LANC_TL, LancKind, StoryLancamento} from './caradericaskincare/StoriesLancamento';
@@ -83,6 +84,14 @@ export const Root: React.FC = () => (
       id="CaraDeRicaReel4-quiz-pele"
       component={QuizPele}
       durationInFrames={Math.round(QUIZ_TL.duration * CDR.FPS)}
+      fps={CDR.FPS}
+      width={CDR.W}
+      height={CDR.H}
+    />
+    <Composition
+      id="CaraDeRicaReel5-isso-ou-aquilo"
+      component={IssoOuAquilo}
+      durationInFrames={Math.round(ISSO_TL.duration * CDR.FPS)}
       fps={CDR.FPS}
       width={CDR.W}
       height={CDR.H}

@@ -1,0 +1,16 @@
+{
+ "fps": 60,
+ "duration": 26.4,
+ "title": ["Isso", "ou aquilo?"],
+ "sub": "Escolha 1 ou 2 em cada par",
+ "hook": {"title": 0, "underline": 0.45, "sub": 0.9, "exit": 2.4},
+ "pairs": [
+  {"a": "Hidratante em gel", "b": "Hidratante em creme", "final": ["Depende da pele: gel costuma agradar", "pele oleosa, creme costuma", "agradar pele seca."], "enter": 2.7, "options": 3.0, "final_at": 4.3, "exit": 6.5},
+  {"a": "Limpar o rosto só à noite", "b": "Limpar de manhã e à noite", "final": ["O mais comum é limpar nos", "dois momentos, com", "produto suave."], "enter": 6.7, "options": 7.0, "final_at": 8.3, "exit": 10.5},
+  {"a": "Protetor com cor", "b": "Protetor sem cor", "final": ["Os dois servem. O melhor é", "o que você usa", "todo dia."], "enter": 10.7, "options": 11.0, "final_at": 12.3, "exit": 14.5},
+  {"a": "Rotina de 3 passos", "b": "Rotina de 10 passos", "final": ["Rotina simples e constante ganha", "de rotina longa", "que ninguém segue."], "enter": 14.7, "options": 15.0, "final_at": 16.3, "exit": 18.5}
+ ],
+ "cta": {"enter": 18.8, "chips": 19.3, "exit": 22.4},
+ "end": {"iris": 22.45, "logo": 22.8, "line": 23.15},
+ "ripples": [-0.7, 2.7, 6.7, 10.7, 14.7, 18.8]
+}
