@@ -1,0 +1,30 @@
+# Cara de Rica Skincare — guia de produção
+
+Leia só este arquivo e `plano-compacto.md` (a semana pedida). Não abra o doc original do plano, a não ser que o pedido mande.
+
+## Decisões já aprovadas (não mudar sem pedido)
+- Visual: identidade v1 (creme, rosé, sálvia, dourado, vinho; Instrument Serif + Inter). Paleta e fontes em `src/caradericaskincare/theme.ts`.
+- Fundo sem bolhas. Ondas de água (`Ripples` em `brand.tsx`) saem do objeto principal quando algo pousa na tela.
+- Som: só efeitos sonoros sincronizados ao que aparece, sem música. Efeitos gravados em `public/audio/mixkit/`, gerados em `sfx/synth.py`. Exemplo: `sfx/cues/caradericaskincare_reel1.py`.
+- Sem preço (R$) nos vídeos, Stories, slides e legendas.
+- Entrega: só versão com som.
+- O plano fala em "música instrumental leve": ignorar, vale a regra de efeitos acima.
+
+## Modelos (copie e adapte, não recrie do zero)
+| Peça | Componente | Timeline | Som |
+|---|---|---|---|
+| Reel (lista de itens, erro → jeito certo) | `src/caradericaskincare/Reel1.tsx` | `timelines/caradericaskincare-reel1.json` | `sfx/cues/caradericaskincare_reel1.py` |
+| Carrossel (7 slides, capa animada) | `src/caradericaskincare/CarrosselComeceAqui.tsx` | `timelines/caradericaskincare-carrossel-capa.json` | `sfx/cues/caradericaskincare_carrossel_capa.py` |
+| Stories 7 s | `src/caradericaskincare/StoriesComeceAqui.tsx`, `StoriesLancamento.tsx` | `timelines/caradericaskincare-story*.json` | `sfx/cues/caradericaskincare_story.py` |
+
+Peça nova = arquivo novo em `src/caradericaskincare/`, timeline nova em `timelines/`, composição registrada em `src/Root.tsx`.
+
+## Fluxo econômico
+1. Para cada peça: escrever a timeline, adaptar o modelo, renderizar só stills de checagem (`npx remotion still ... --scale=0.5`) e uma folha de contato.
+2. Prévia: 5 s do primeiro Reel da semana (`--frames=0-299`) para aprovação, só se o pedido pedir prévia.
+3. Render final, mux, `node scripts/wave.mjs` no mp4.
+4. Saída em `out/caraderica/<AAAA-MM-DD>-<peça>/`: mp4 do Reel; para carrossel, `instagram/` (capa mp4 + PNGs) e `tiktok/` (PNGs 1080x1920) e `legendas.txt` (legenda do plano sem preço + hashtags; TikTok curta).
+5. Um zip por semana com tudo, enviado ao usuário. Commit e push no branch de trabalho.
+6. Resposta final curta: lista do que foi feito por dia e o que depende de dado real (enquetes, comentários).
+
+Renderizar com `REMOTION_BROWSER=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome` neste ambiente.
