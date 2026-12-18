@@ -1,0 +1,9 @@
+{
+ "id": "R08", "mae": "clara",
+ "hook": {"lines": ["Quer saber o que", "tem dentro", "do app?"], "accent": 1, "label": "Por dentro do app"},
+ "beats": [
+  {"text": ["São 14 guias de apoio", "à amamentação."], "style": "card", "face": "feliz", "bebe": "dormindo", "prop": "celular", "propDy": 100},
+  {"text": ["Mais receitas e chás", "para aumentar a", "produção de leite."], "style": "card", "face": "sorriso", "bebe": "dormindo"}
+ ],
+ "cta": {"lines": ["Quer conhecer?", "É só comentar APP."], "accent": 1, "icon": "comentar", "typed": "APP"}
+}
