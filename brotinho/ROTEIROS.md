@@ -66,6 +66,7 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 | Qui 17/12 | 19:00 | Reel extra do Carrossel 5 (Instagram + TikTok), personagem clara | `reels/rc05.json` | feito (`entregas/qui-17-12/`, 20,3 s com a última tela segurando 3 s) |
 | Qui 17/12 | 08h às 10h | Story S1 Apresentação (ciclo 3, personagem clara), enquete “gestante ou já sou mãe” | `stories/s1c.json` | feito (`entregas/qui-17-12/`) |
 | Sex 18/12 | 21:00 | Reel 8 Por dentro do app (Instagram + TikTok), personagem clara | `reels/r08.json` | feito (`entregas/sex-18-12/`, 13,5 s, sem tela de destaque; textos do plano, só com quebras de linha ajustadas) |
+| Sex 18/12 | 19:00 | Reel extra (fora do plano) “Frases que toda mãe ouve nas festas de fim de ano”, para atrair visualização e seguidores (o Reel 8 já tinha sido postado na semana; fica guardado em `entregas/sex-18-12/`) | `reels/rx02.json` | feito (`entregas/sex-18-12/`, 20,6 s) |
 | Sáb 19/12 em diante | | Carrossel 6 em diante e Reel 9 em diante | roteiro em ROTEIROS.md, falta criar JSON | a fazer |
 
 "a renderizar" = textos prontos em `brotinho/semana-04-09.json`, `brotinho/reels/` e `brotinho/stories/`; falta rodar o comando de `COMANDOS.md`.

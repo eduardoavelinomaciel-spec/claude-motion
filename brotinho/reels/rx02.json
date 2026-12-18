@@ -1,0 +1,11 @@
+{
+ "id": "RX02", "mae": "clara",
+ "hook": {"lines": ["Frases que toda mãe", "ouve nas festas", "de fim de ano."], "accent": 2, "label": "Quem nunca?"},
+ "beats": [
+  {"text": ["“Esse bebê mama", "o tempo todo, hein?”"], "style": "bubble", "face": "cansada", "bebe": "acordado", "prop": "duvida"},
+  {"text": ["“Será que o seu leite", "está sustentando?”"], "style": "bubble", "face": "pensativa", "bebe": "agitado", "prop": "susto"},
+  {"text": ["“No meu tempo", "era diferente.”"], "style": "bubble", "face": "exausta", "bebe": "acordado", "prop": "tempo"}
+ ],
+ "hero": {"big": ["Respira, mãe.", "Seu bebê,", "seu ritmo."], "accent": "Respira,"},
+ "cta": {"lines": ["Qual você já ouviu?", "Conte nos comentários", "e siga o Brotinho de Mãe."], "accent": 2, "icon": "seguir", "typed": "Seguir"}
+}
