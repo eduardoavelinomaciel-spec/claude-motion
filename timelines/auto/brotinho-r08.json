@@ -1,0 +1,79 @@
+{
+ "fps": 30,
+ "hook": {
+  "lines": [
+   "Quer saber o que",
+   "tem dentro",
+   "do app?"
+  ],
+  "accent": 1,
+  "label": "Por dentro do app",
+  "in": 0.0,
+  "lines_at": [
+   0.12,
+   0.3,
+   0.48
+  ],
+  "dock": 2.2
+ },
+ "beats": [
+  {
+   "text": [
+    "São 14 guias de apoio",
+    "à amamentação."
+   ],
+   "style": "card",
+   "face": "feliz",
+   "bebe": "dormindo",
+   "prop": "celular",
+   "propDy": 100,
+   "side": -1,
+   "in": 2.5,
+   "react": 2.75,
+   "out": 4.75
+  },
+  {
+   "text": [
+    "Mais receitas e chás",
+    "para aumentar a",
+    "produção de leite."
+   ],
+   "style": "card",
+   "face": "sorriso",
+   "bebe": "dormindo",
+   "side": 1,
+   "in": 4.9,
+   "react": 5.15,
+   "out": 7.75
+  }
+ ],
+ "turn": {
+  "big": [],
+  "calm": 7.8,
+  "lead_at": 7.95,
+  "hero": 8.15,
+  "words": [],
+  "sprout": 8.0,
+  "hearts": 9.0,
+  "out": 7.8
+ },
+ "cta": {
+  "lines": [
+   "Quer conhecer?",
+   "É só comentar APP."
+  ],
+  "accent": 1,
+  "icon": "comentar",
+  "typed": "APP",
+  "in": 8.0,
+  "pill": 8.6,
+  "typeStart": 8.85,
+  "typeEnd": 9.12,
+  "end": 13.42
+ },
+ "duration": 13.5,
+ "id": "R08",
+ "layout": "reel",
+ "night": false,
+ "mae": "clara"
+}
