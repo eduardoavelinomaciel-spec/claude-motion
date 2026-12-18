@@ -67,6 +67,7 @@ Pontos de atenção: Post 3 e Post 6 saem num domingo (o plano não tinha post d
 - Entrega: cada arquivo enviado direto no chat, um por um, sem zip. Não reenviar arquivo que já foi enviado; quando uma peça muda, enviar só o arquivo alterado.
 - Na resposta final, mande sempre a legenda de cada peça de feed (Instagram e TikTok) no próprio chat, em bloco pronto para copiar, além do `legendas.txt`.
 - Arquivos do "guia de postagem por dia" e do vídeo de teste antigo: visual anterior, não usar.
+- **Slides: 1 versão só (decisão de 18/12)**: a usuária posta apenas uma versão dos slides de cada carrossel, sempre. Enviar um único conjunto de slides por carrossel, não um para Instagram e outro para TikTok. Capa animada e Reels seguem como antes. Qual formato do conjunto único: ainda a confirmar com a usuária (até lá, perguntar ou usar o que ela indicar).
 - Entrega (07/12): em um ajuste, enviar só o arquivo ajustado, não o pacote inteiro de novo.
 - Legenda do TikTok (07/12): versão curta, diferente da do Instagram. Só o pedido de ação do plano (salvar e comentar) e o aviso de dermatologista; sem a lista que já aparece no vídeo e sem o convite ROTINA. Reel 1:
   > 3 erros que quase todo mundo comete ao lavar o rosto. Qual você fazia? Comente 1, 2 ou 3 e salve para lembrar.
