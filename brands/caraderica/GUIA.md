@@ -26,7 +26,7 @@ Peça nova = arquivo novo em `src/caradericaskincare/`, timeline nova em `timeli
 1. Para cada peça: escrever a timeline, adaptar o modelo, renderizar só stills de checagem (`npx remotion still ... --scale=0.5`) e uma folha de contato.
 2. Prévia: 5 s do primeiro Reel da semana (`--frames=0-299`) para aprovação, só se o pedido pedir prévia.
 3. Render final, mux, `node scripts/wave.mjs` no mp4.
-4. Saída em `out/caraderica/<AAAA-MM-DD>-<peça>/`: mp4 do Reel; para carrossel, `instagram/` (capa mp4 + PNGs) e `tiktok/` (PNGs 1080x1920) e `legendas.txt` (legenda do plano sem preço + hashtags; TikTok curta).
+4. Saída em `out/caraderica/<AAAA-MM-DD>-<peça>/`: mp4 do Reel; para carrossel, **uma única versão dos slides** (decisão de 18/12: a usuária posta só uma; não gerar `instagram/` e `tiktok/` separados; formato a confirmar) e `legendas.txt` (legenda do plano sem preço + hashtags; TikTok curta).
    Sempre mandar as legendas (decisão da usuária): copiar para `brands/caraderica/legendas/<AAAA-MM-DD>.txt`, inclusive em dia só de Stories (texto da figurinha e aviso de dica).
 5. Enviar cada arquivo direto no chat, sem zip; nunca reenviar arquivo já enviado (se mudou, só o alterado). Commit e push no `main` (ver CLAUDE.md).
 6. Resposta final curta: lista do que foi feito por dia e o que depende de dado real (enquetes, comentários). Sempre com as legendas (Instagram e TikTok) no chat, em bloco pronto para copiar.

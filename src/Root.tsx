@@ -28,6 +28,7 @@ import {PROT_TL, CarrosselProtetor} from './caradericaskincare/CarrosselProtetor
 import {REEL2_TL, Reel2} from './caradericaskincare/Reel2';
 import {DUV_TL, CarrosselDuvidas} from './caradericaskincare/CarrosselDuvidas';
 import {AD_CAPA, AD_REEL, CarrosselAntesDepois, ReelAntesDepois} from './caradericaskincare/CarrosselAntesDepois';
+import {VER_CAPA, VER_REEL, CarrosselVerao, ReelVerao} from './caradericaskincare/CarrosselVerao';
 import {DICA_TL, StoryDica} from './caradericaskincare/StoryDica';
 import {MitoTimeline, MitoVerdade} from './caradericaskincare/MitoVerdade';
 import mito1 from '../timelines/caradericaskincare-mito-parte1.json';
@@ -217,6 +218,26 @@ export const Root: React.FC = () => (
       component={ReelAntesDepois}
       durationInFrames={Math.round(AD_REEL.duration * AD_REEL.fps)}
       fps={AD_REEL.fps}
+      width={CDR.W}
+      height={CDR.H}
+    />
+    {(['ig', 'tt'] as const).map((fmt) => (
+      <Composition
+        key={fmt}
+        id={`CaraDeRicaPost5-${fmt}`}
+        component={CarrosselVerao}
+        defaultProps={{slide: 1, tall: fmt === 'tt'}}
+        durationInFrames={Math.round(VER_CAPA.duration * CDR.FPS)}
+        fps={CDR.FPS}
+        width={CDR.W}
+        height={fmt === 'tt' ? 1920 : 1350}
+      />
+    ))}
+    <Composition
+      id="CaraDeRicaPost5-reel"
+      component={ReelVerao}
+      durationInFrames={Math.round(VER_REEL.duration * VER_REEL.fps)}
+      fps={VER_REEL.fps}
       width={CDR.W}
       height={CDR.H}
     />
