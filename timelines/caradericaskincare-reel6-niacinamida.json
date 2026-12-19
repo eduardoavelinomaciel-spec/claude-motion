@@ -1,0 +1,16 @@
+{
+ "fps": 60,
+ "duration": 20.6,
+ "title": ["Ingrediente em foco:", "niacinamida."],
+ "sub": "Em 15 segundos",
+ "hook": {"title": 0, "underline": 0.5, "sub": 1.0, "exit": 2.4},
+ "beats": [
+  {"label": "O que é", "lines": ["Uma forma de", "vitamina B3."], "enter": 2.6, "text": 3.2, "exit": 5.5},
+  {"label": "Por que usam", "lines": ["Para ajudar a controlar a", "oleosidade e uniformizar", "o tom da pele."], "enter": 5.7, "text": 6.3, "exit": 8.8},
+  {"label": "Como começar", "lines": ["Teste em área pequena", "e observe a pele."], "enter": 9.0, "text": 9.6, "exit": 11.9},
+  {"label": "Atenção", "lines": ["Para acne ou manchas,", "procure um dermatologista."], "enter": 12.1, "text": 12.7, "exit": 15.0}
+ ],
+ "cta": {"enter": 15.3, "chips": 15.9, "exit": 18.4},
+ "end": {"iris": 18.45, "logo": 18.8, "line": 19.15},
+ "ripples": [-0.7, 2.6, 5.7, 9.0, 12.1, 15.3]
+}

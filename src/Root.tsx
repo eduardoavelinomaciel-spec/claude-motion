@@ -19,6 +19,7 @@ import {FPS, H, TL, W} from './lib';
 import {Reel1} from './caradericaskincare/Reel1';
 import {ReelSiga, SIGA_TL} from './caradericaskincare/ReelSiga';
 import {ISSO_TL, IssoOuAquilo} from './caradericaskincare/IssoOuAquilo';
+import {NIA_TL, Niacinamida} from './caradericaskincare/Niacinamida';
 import {QUIZ_TL, QuizPele} from './caradericaskincare/QuizPele';
 import {CAPA_TL, CarrosselComeceAqui} from './caradericaskincare/CarrosselComeceAqui';
 import {LANC_TL, LancKind, StoryLancamento} from './caradericaskincare/StoriesLancamento';
@@ -93,6 +94,14 @@ export const Root: React.FC = () => (
       id="CaraDeRicaReel5-isso-ou-aquilo"
       component={IssoOuAquilo}
       durationInFrames={Math.round(ISSO_TL.duration * CDR.FPS)}
+      fps={CDR.FPS}
+      width={CDR.W}
+      height={CDR.H}
+    />
+    <Composition
+      id="CaraDeRicaReel6-niacinamida"
+      component={Niacinamida}
+      durationInFrames={Math.round(NIA_TL.duration * CDR.FPS)}
       fps={CDR.FPS}
       width={CDR.W}
       height={CDR.H}
