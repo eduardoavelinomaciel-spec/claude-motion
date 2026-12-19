@@ -1,8 +1,9 @@
-name: Render Reels mãe real
+name: Render Reels (mãe real e cozinha)
 
 # Disparo manual: gh workflow run render_video.yml
-# Renderiza a personagem feliz (Remotion) e entregas/mae-real/origem/video_mae.mp4 com scripts/reel_mae.py
-# (fonte oficial: public/fonts/Fredoka.ttf) e publica o MP4 numa Release nova.
+# Renderiza a personagem feliz (Remotion), entregas/mae-real/origem/video_mae.mp4 com scripts/reel_mae.py e
+# entregas/cozinha/origem/video_cozinha.mp4 com scripts/reel_cozinha.py (fonte oficial: public/fonts/Fredoka.ttf)
+# e publica os dois MP4 numa Release nova.
 
 on:
   workflow_dispatch:
@@ -41,11 +42,14 @@ jobs:
       - name: Renderizar reels_mae_pronto.mp4
         run: python3 scripts/reel_mae.py entregas/mae-real/origem/video_mae.mp4 reels_mae_pronto.mp4
 
+      - name: Renderizar reels_cozinha_pronto.mp4
+        run: python3 scripts/reel_cozinha.py entregas/cozinha/origem/video_cozinha.mp4 reels_cozinha_pronto.mp4
+
       - name: Publicar na Release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "reels-mae-${{ github.run_id }}" reels_mae_pronto.mp4 \
+          gh release create "reels-mae-${{ github.run_id }}" reels_mae_pronto.mp4 reels_cozinha_pronto.mp4 \
             --target "$GITHUB_SHA" \
-            --title "Reels mãe real (run ${{ github.run_number }})" \
-            --notes "Fonte: Fredoka 600 (public/fonts/Fredoka.ttf). Capa 0,5 s, corte logo após \"tá\" (36,7 s), fade de áudio 0,2 s, card final 1,5 s com a personagem feliz. Gerado por scripts/reel_mae.py."
+            --title "Reels mãe real e cozinha (run ${{ github.run_number }})" \
+            --notes "Fonte: Fredoka 600 (public/fonts/Fredoka.ttf). Capa 0,5 s, card final 1,5 s com a personagem feliz, fade 0,3 s. reels_mae_pronto.mp4: corte logo após \"tá\" (36,7 s), fade de áudio 0,2 s. reels_cozinha_pronto.mp4: vídeo inteiro com texto discreto no topo. Gerado por scripts/reel_mae.py e scripts/reel_cozinha.py."
