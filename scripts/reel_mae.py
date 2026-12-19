@@ -23,8 +23,9 @@ PEACH = (250, 215, 195, 255)  # bg do tema
 
 # Tempos (segundos do arquivo original, MOV 1112x624 com rotação)
 CUT_FROM, CUT_TO = 13.5, 16.5   # corte do áudio antigo ("Mama Mais")
-MAIN_TO = 39.12                 # logo após 'ter leite de esbanjar, tá?' (silêncio depois)
-MAIN_LEN = MAIN_TO - (CUT_TO - CUT_FROM)  # 36.12 s depois do corte
+MAIN_TO = 39.2                  # na pausa logo após 'esbanjar, tá?' e antes de 'então clica' (36,7 s no vídeo final)
+MAIN_LEN = MAIN_TO - (CUT_TO - CUT_FROM)  # 36.2 s depois do corte
+AUDIO_FADE = 0.2                # fade de saída do áudio da mãe
 CAPA_SEG = 0.5                  # capa ilustrada inicial
 CARD_SEG = 1.5                  # card final
 FADE = 0.3                      # transição suave entre o vídeo e o card
@@ -171,12 +172,13 @@ def main():
             "[0:v]trim=0:{a},setpts=PTS-STARTPTS[a];[0:v]trim=start={b}:end={c},setpts=PTS-STARTPTS[b];"
             "[a][b]concat=n=2:v=1:a=0[v0];"
             "[0:a]atrim=0:{a},asetpts=PTS-STARTPTS[aa];[0:a]atrim=start={b}:end={c},asetpts=PTS-STARTPTS[ab];"
-            "[aa][ab]concat=n=2:v=0:a=1[a0];"
+            "[aa][ab]concat=n=2:v=0:a=1[a00];"
+            "[a00]afade=t=out:st={fade_st:.3f}:d={fade}[a0];"
             "[v0]split=2[bgs][fgs];"
             "[bgs]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=25:3,eq=brightness=-0.05[bg];"
             "[fgs]scale=1080:-2,setsar=1[fg];"
             "[bg][fg]overlay=(W-w)/2:(H-h)/2[v2]"
-        ).format(a=CUT_FROM, b=CUT_TO, c=MAIN_TO)
+        ).format(a=CUT_FROM, b=CUT_TO, c=MAIN_TO, fade_st=MAIN_LEN - AUDIO_FADE, fade=AUDIO_FADE)
         run(['ffmpeg', '-y', '-v', 'error', '-i', src,
              '-filter_complex', fg, '-map', '[v2]', '-map', '[a0]', '-t', str(MAIN_LEN), '-r', '30'] + enc +
             ['-movflags', '+faststart', main_mp4])
