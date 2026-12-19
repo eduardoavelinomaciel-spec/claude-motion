@@ -1,6 +1,6 @@
 # Brotinho de Mãe — Plano de Posts Atômicos e Reels (5 semanas)
 
-Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Reels (5 semanas)" com os ajustes de 04/12 (abaixo). Fica só na branch `ccr-f85833bc-8b2src`. Não abrir o doc original nem outras branches: se algo divergir, vale este arquivo. Como produzir: `brotinho/COMANDOS.md`.
+Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Reels (5 semanas)" com os ajustes de 04/12 (abaixo). Fica no branch `main` (decisão de 17/12: um branch só). Não abrir o doc original nem outros branches: se algo divergir, vale este arquivo. Como produzir: `brotinho/COMANDOS.md`.
 
 ## Ajustes de 04/12 (decididos pela dona do perfil)
 
@@ -66,7 +66,9 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 | Qui 17/12 | 20:00 | Capa animada do Carrossel 5 (só Instagram: vai no lugar do slide 1; no TikTok fica o slide 1 em PNG) | BrotinhoSlideCapa | feito (`entregas/qui-17-12/brotinho.qui17-carrossel-5-20h-slide1-animada.mp4`, loop de 6 s sem som) |
 | Qui 17/12 | 19:00 | Reel extra do Carrossel 5 (Instagram + TikTok), personagem clara | `reels/rc05.json` | feito (`entregas/qui-17-12/`, 20,3 s com a última tela segurando 3 s) |
 | Qui 17/12 | 08h às 10h | Story S1 Apresentação (ciclo 3, personagem clara), enquete “gestante ou já sou mãe” | `stories/s1c.json` | feito (`entregas/qui-17-12/`) |
-| Sex 18/12 em diante | | Reel 8 em diante e Carrossel 6 em diante | roteiro em ROTEIROS.md, falta criar JSON | a fazer |
+| Sex 18/12 | 21:00 | Reel 8 Por dentro do app (Instagram + TikTok), personagem clara | `reels/r08.json` | feito (`entregas/sex-18-12/`, 13,5 s, sem tela de destaque; textos do plano, só com quebras de linha ajustadas) |
+| Sex 18/12 | 19:00 | Reel extra (fora do plano) “Frases que toda mãe ouve nas festas de fim de ano”, para atrair visualização e seguidores (o Reel 8 já tinha sido postado na semana; fica guardado em `entregas/sex-18-12/`) | `reels/rx02.json` | feito (`entregas/sex-18-12/`, 20,6 s) |
+| Sáb 19/12 em diante | | Carrossel 6 em diante e Reel 9 em diante | roteiro em ROTEIROS.md, falta criar JSON | a fazer |
 
 "a renderizar" = textos prontos em `brotinho/semana-04-09.json`, `brotinho/reels/` e `brotinho/stories/`; falta rodar o comando de `COMANDOS.md`.
 

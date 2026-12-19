@@ -1,0 +1,105 @@
+{
+ "fps": 30,
+ "hook": {
+  "lines": [
+   "Frases que toda mãe",
+   "ouve nas festas",
+   "de fim de ano."
+  ],
+  "accent": 2,
+  "label": "Quem nunca?",
+  "in": 0.0,
+  "lines_at": [
+   0.12,
+   0.3,
+   0.48
+  ],
+  "dock": 2.8
+ },
+ "beats": [
+  {
+   "text": [
+    "“Esse bebê mama",
+    "o tempo todo, hein?”"
+   ],
+   "style": "bubble",
+   "face": "cansada",
+   "bebe": "acordado",
+   "prop": "duvida",
+   "side": -1,
+   "in": 3.1,
+   "react": 3.35,
+   "out": 5.35
+  },
+  {
+   "text": [
+    "“Será que o seu leite",
+    "está sustentando?”"
+   ],
+   "style": "bubble",
+   "face": "pensativa",
+   "bebe": "agitado",
+   "prop": "susto",
+   "side": 1,
+   "in": 5.5,
+   "react": 5.75,
+   "out": 7.75
+  },
+  {
+   "text": [
+    "“No meu tempo",
+    "era diferente.”"
+   ],
+   "style": "bubble",
+   "face": "exausta",
+   "bebe": "acordado",
+   "prop": "tempo",
+   "side": -1,
+   "in": 7.9,
+   "react": 8.15,
+   "out": 9.75
+  }
+ ],
+ "turn": {
+  "big": [
+   "Respira, mãe.",
+   "Seu bebê,",
+   "seu ritmo."
+  ],
+  "accent": "Respira,",
+  "calm": 9.8,
+  "lead_at": 9.95,
+  "hero": 10.15,
+  "words": [
+   10.15,
+   10.29,
+   10.43,
+   10.57,
+   10.71,
+   10.85
+  ],
+  "sprout": 10.0,
+  "hearts": 11.0,
+  "out": 12.73
+ },
+ "cta": {
+  "lines": [
+   "Qual você já ouviu?",
+   "Conte nos comentários",
+   "e siga o Brotinho de Mãe."
+  ],
+  "accent": 2,
+  "icon": "seguir",
+  "typed": "Seguir",
+  "in": 12.93,
+  "pill": 13.53,
+  "typeStart": 13.78,
+  "typeEnd": 14.32,
+  "end": 18.62
+ },
+ "duration": 18.7,
+ "id": "RX02",
+ "layout": "reel",
+ "night": false,
+ "mae": "clara"
+}
