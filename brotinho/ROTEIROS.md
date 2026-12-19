@@ -2,6 +2,8 @@
 
 Atualizado em 19/12/2026. Substitui o plano de 5 semanas. O plano anterior, com o status de produção das peças até 19/12, está em `brotinho/ROTEIROS-ate-19-12.md` (não apagar). Como produzir: `brotinho/COMANDOS.md`. Este arquivo é a fonte de verdade para as próximas 2 semanas.
 
+Contexto: o perfil @brotinhodemae é sobre maternidade no geral, não só amamentação. O Mamãe Nutre é o primeiro produto da conta, e outros produtos de maternidade virão depois. Por isso a bio e os destaques falam de maternidade, e o app aparece como um produto entre outros.
+
 Meta: a primeira venda do Mamãe Nutre em 15 dias.
 
 ## Diagnóstico (7 dias, até 19/12)
@@ -120,12 +122,12 @@ Comentário fixado: "Qual dessas você já tinha escutado? 👇"
 
 ## Bio e destaques
 
-Bio (150 caracteres, cabe no limite do Instagram):
+Bio (cabe no limite de 150 caracteres do Instagram):
 
 ```
-Acolhimento real para quem amamenta 💛
-Mamãe Nutre: guias, receitas e chás para aumentar a produção de leite
-Comente APP ou toque no link 👇
+Apoio e carinho para a sua maternidade ♡
+Leveza, rotina real e soluções práticas para mães 🌱
+Acesse o app Mamãe Nutre 👇
 ```
 
 Destaques essenciais (3):
