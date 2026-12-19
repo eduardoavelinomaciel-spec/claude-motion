@@ -124,3 +124,14 @@ export const Slide: React.FC<{n: number; total: number; lines: string[]; accent?
     </AbsoluteFill>
   );
 };
+
+/** Só a personagem na cena do Brotinho, com a expressão feliz (usada no card final do Reel mãe real). */
+export const MaeFeliz: React.FC<{mae?: Mae}> = ({mae = 'clara'}) => {
+  useFonts();
+  const f: Face = {...BASE, ...FACES.feliz};
+  return (
+    <AbsoluteFill style={{background: C.bg}}>
+      <MaeContext.Provider value={mae}><StorySet t={0.4} f={f} blink={1} day={1} gloom={0} stars={0} warm={0.3} /></MaeContext.Provider>
+    </AbsoluteFill>
+  );
+};
