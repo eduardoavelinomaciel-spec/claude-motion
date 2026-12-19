@@ -39,4 +39,4 @@ jobs:
           gh release create "reels-mae-${{ github.run_id }}" reels_mae_pronto.mp4 \
             --target "$GITHUB_SHA" \
             --title "Reels mãe real (run ${{ github.run_number }})" \
-            --notes "Fonte: Fredoka 600 (public/fonts/Fredoka.ttf). Gerado por scripts/reel_mae.py."
+            --notes "Fonte: Fredoka 600 (public/fonts/Fredoka.ttf). Capa 0,5 s, corte no fim da fala (42,15 s), card final 1,5 s. Gerado por scripts/reel_mae.py."

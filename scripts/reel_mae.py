@@ -1,4 +1,4 @@
-"""Reels 'mãe real' do @brotinhodemae: capa ilustrada, corte, 9:16 e textos.
+"""Reels 'mãe real' do @brotinhodemae: capa ilustrada, corte, 9:16, textos e card final.
 
 Fonte oficial da marca: Fredoka (títulos e textos na tela), peso 600.
 Arquivo: public/fonts/Fredoka.ttf. Nunca usar outra fonte (regra de 19/12).
@@ -16,14 +16,23 @@ FONT = os.path.join(ROOT, 'public', 'fonts', 'Fredoka.ttf')  # fonte oficial da 
 WEIGHT = 600
 EMOJI = '/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf'  # fonts-noto-color-emoji
 COVER_BASE = os.path.join(ROOT, 'entregas', 'brotinho-r07-capa.png')  # personagem ilustrada
-GREEN = (78, 120, 80, 255)  # sageDark do tema (src/brotinho/theme.ts)
+GREEN = (78, 120, 80, 255)   # sageDark do tema (src/brotinho/theme.ts)
+BROWN = (91, 58, 44, 255)    # brown do tema
+CREAM = (255, 248, 242, 255)  # cream do tema
+PEACH = (250, 215, 195, 255)  # bg do tema
 
-# Cortes e tempos (segundos do arquivo original)
-CUT_FROM, CUT_TO = 13.5, 16.5
-MAIN_LEN = 39.57            # duração depois do corte
-CTA_AT = 35.57              # CTA nos últimos 4 s
-OFFER_AT = 37.4             # 'aproveite a oferta' cobre a legenda original
-CAPA_SEG = 0.5
+# Tempos (segundos do arquivo original, MOV 1112x624 com rotação)
+CUT_FROM, CUT_TO = 13.5, 16.5   # corte do áudio antigo ("Mama Mais")
+MAIN_TO = 42.15                 # fim da última palavra da mãe (silêncio depois)
+MAIN_LEN = MAIN_TO - (CUT_TO - CUT_FROM)  # 39.15 s depois do corte
+OFFER_AT = 37.4                 # 'aproveite a oferta' cobre a legenda original
+CAPA_SEG = 0.5                  # capa ilustrada inicial
+CARD_SEG = 1.5                  # card final
+FADE = 0.3                      # transição suave entre o vídeo e o card
+
+# Enquadramento da capa: zoom de 5% e subida de 40 px (preenche 1080x1920 sem sobras)
+COVER_ZOOM_W, COVER_ZOOM_H = 1134, 2016   # 1080x1920 * 1.05
+COVER_X, COVER_Y = 27, 88                 # recorte: centro horizontal e 40 px acima do centro
 
 
 def font(size):
@@ -34,6 +43,10 @@ def font(size):
 
 def text_w(t, f):
     return f.getlength(t)
+
+
+def runs_w(runs, f, size):
+    return sum(int(size * 1.25) if k == 'e' else text_w(t, f) for t, k in runs)
 
 
 def draw_runs(img, runs, f, size, x, y, color):
@@ -60,6 +73,8 @@ def make_images(workdir):
     d = ImageDraw.Draw(base)
     for i, t in enumerate(['Como aumentar a', 'produção de leite']):
         d.text((540 - text_w(t, f) / 2, 480 + i * 100), t, font=f, fill=GREEN)
+    base = base.resize((COVER_ZOOM_W, COVER_ZOOM_H), Image.LANCZOS)
+    base = base.crop((COVER_X, COVER_Y, COVER_X + 1080, COVER_Y + 1920))
     cover = os.path.join(workdir, 'cover.png')
     base.convert('RGB').save(cover)
 
@@ -74,18 +89,29 @@ def make_images(workdir):
     offer = os.path.join(workdir, 'offer.png')
     img.save(offer)
 
-    # CTA dos últimos 4 s
-    size = 52
-    fc = font(size)
-    runs = [('Link do app Mamãe Nutre na Bio ', 't'), ('👆', 'e')]
-    total = sum(int(size * 1.25) if k == 'e' else text_w(t, fc) for t, k in runs)
-    W, H = int(total) + 90, int(size * 2.2)
-    img = Image.new('RGBA', (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(img).rounded_rectangle((0, 0, W - 1, H - 1), radius=H // 2, fill=(60, 40, 30, 215))
-    draw_runs(img, runs, fc, size, 45, (H - size * 1.15) / 2, (255, 255, 255, 255))
-    cta = os.path.join(workdir, 'cta.png')
-    img.save(cta)
-    return cover, offer, cta
+    # card final (1,5 s): ilustração da mesma personagem, painel creme, texto centralizado
+    card = Image.open(COVER_BASE).convert('RGBA')
+    card = card.resize((COVER_ZOOM_W, COVER_ZOOM_H), Image.LANCZOS)
+    card = card.crop((COVER_X, COVER_Y, COVER_X + 1080, COVER_Y + 1920))
+    card.alpha_composite(Image.new('RGBA', (1080, 540), PEACH), (0, 250))  # cobre o título antigo inteiro
+    cd = ImageDraw.Draw(card)
+    cd.rounded_rectangle((70, 290, 1010, 740), radius=60, fill=CREAM)
+    fs = 58
+    ff = font(fs)
+    lines = [
+        ([('Quer aumentar sua produção', 't')], GREEN),
+        ([('em 4 dias? ', 't'), ('🥛', 'e')], GREEN),
+        ([('Acesse o app Mamãe Nutre', 't')], BROWN),
+        ([('pelo link na Bio ', 't'), ('👆', 'e')], BROWN),
+    ]
+    y = 368
+    for i, (runs, color) in enumerate(lines):
+        x = 540 - runs_w(runs, ff, fs) / 2
+        draw_runs(card, runs, ff, fs, x, y, color)
+        y += 84 + (22 if i == 1 else 0)  # respiro entre a pergunta e o convite
+    card_png = os.path.join(workdir, 'card.png')
+    card.convert('RGB').save(card_png)
+    return cover, offer, card_png
 
 
 def run(cmd):
@@ -95,34 +121,51 @@ def run(cmd):
 def main():
     src, out = sys.argv[1], sys.argv[2]
     with tempfile.TemporaryDirectory() as w:
-        cover, offer, cta = make_images(w)
+        cover, offer, card = make_images(w)
         main_mp4 = os.path.join(w, 'main.mp4')
-        cover_mp4 = os.path.join(w, 'cover_seg.mp4')
+        cover_seg = os.path.join(w, 'cover_seg.mp4')
+        card_seg = os.path.join(w, 'card_seg.mp4')
+        body = os.path.join(w, 'body.mp4')
+        enc = ['-c:v', 'libx264', '-crf', '20', '-pix_fmt', 'yuv420p',
+               '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2']
+
+        # 1) corpo: corte, 9:16 com fundo desfocado e texto da oferta (sem CTA antigo, sem frase do topo)
         fg = (
-            "[0:v]trim=0:{a},setpts=PTS-STARTPTS[a];[0:v]trim=start={b},setpts=PTS-STARTPTS[b];"
+            "[0:v]trim=0:{a},setpts=PTS-STARTPTS[a];[0:v]trim=start={b}:end={c},setpts=PTS-STARTPTS[b];"
             "[a][b]concat=n=2:v=1:a=0[v0];"
-            "[0:a]atrim=0:{a},asetpts=PTS-STARTPTS[aa];[0:a]atrim=start={b},asetpts=PTS-STARTPTS[ab];"
+            "[0:a]atrim=0:{a},asetpts=PTS-STARTPTS[aa];[0:a]atrim=start={b}:end={c},asetpts=PTS-STARTPTS[ab];"
             "[aa][ab]concat=n=2:v=0:a=1[a0];"
             "[v0]split=2[bgs][fgs];"
             "[bgs]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=25:3,eq=brightness=-0.05[bg];"
             "[fgs]scale=1080:-2,setsar=1[fg];"
             "[bg][fg]overlay=(W-w)/2:(H-h)/2[v1];"
-            "[v1][1:v]overlay=(W-w)/2:(H-h)/2:enable='gte(t,{cta})'[v2];"
-            "[v2][2:v]overlay=(W-w)/2:1450:enable='gte(t,{offer})'[v3]"
-        ).format(a=CUT_FROM, b=CUT_TO, cta=CTA_AT, offer=OFFER_AT)
-        run(['ffmpeg', '-y', '-v', 'error', '-i', src, '-loop', '1', '-i', cta, '-loop', '1', '-i', offer,
-             '-filter_complex', fg, '-map', '[v3]', '-map', '[a0]', '-t', str(MAIN_LEN), '-r', '30',
-             '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p',
-             '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2', '-movflags', '+faststart', main_mp4])
+            "[v1][1:v]overlay=(W-w)/2:1450:enable='gte(t,{offer})'[v2]"
+        ).format(a=CUT_FROM, b=CUT_TO, c=MAIN_TO, offer=OFFER_AT)
+        run(['ffmpeg', '-y', '-v', 'error', '-i', src, '-loop', '1', '-i', offer,
+             '-filter_complex', fg, '-map', '[v2]', '-map', '[a0]', '-t', str(MAIN_LEN), '-r', '30'] + enc +
+            ['-movflags', '+faststart', main_mp4])
+
+        # 2) card final de 1,5 s (imagem fixa + silêncio)
+        run(['ffmpeg', '-y', '-v', 'error', '-loop', '1', '-i', card, '-f', 'lavfi', '-i',
+             'anullsrc=r=48000:cl=stereo', '-t', str(CARD_SEG),
+             '-vf', 'scale=1080:1920,setsar=1,fps=30,format=yuv420p'] + enc + ['-shortest', card_seg])
+
+        # 3) transição de 0,3 s sem tela preta (cruzamento vídeo e áudio)
+        off = MAIN_LEN - FADE
+        run(['ffmpeg', '-y', '-v', 'error', '-i', main_mp4, '-i', card_seg, '-filter_complex',
+             f"[0:v][1:v]xfade=transition=fade:duration={FADE}:offset={off:.3f}[v];"
+             f"[0:a][1:a]acrossfade=d={FADE}[a]",
+             '-map', '[v]', '-map', '[a]'] + enc + [body])
+
+        # 4) capa ilustrada de 0,5 s na frente
         run(['ffmpeg', '-y', '-v', 'error', '-loop', '1', '-i', cover, '-f', 'lavfi', '-i',
              'anullsrc=r=48000:cl=stereo', '-t', str(CAPA_SEG),
-             '-vf', 'scale=1080:1920,setsar=1,fps=30,format=yuv420p', '-c:v', 'libx264', '-crf', '20',
-             '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2',
-             '-shortest', cover_mp4])
-        run(['ffmpeg', '-y', '-v', 'error', '-i', cover_mp4, '-i', main_mp4, '-filter_complex',
+             '-vf', 'scale=1080:1920,setsar=1,fps=30,format=yuv420p'] + enc + ['-shortest', cover_seg])
+
+        # 5) junta capa + corpo
+        run(['ffmpeg', '-y', '-v', 'error', '-i', cover_seg, '-i', body, '-filter_complex',
              '[0:v]setsar=1[c];[1:v]setsar=1[m];[c][0:a][m][1:a]concat=n=2:v=1:a=1[v][a]',
-             '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-crf', '20', '-pix_fmt', 'yuv420p',
-             '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', out])
+             '-map', '[v]', '-map', '[a]'] + enc + ['-movflags', '+faststart', out])
     print('ok', out)
 
 
