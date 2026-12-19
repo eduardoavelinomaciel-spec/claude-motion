@@ -1,0 +1,102 @@
+{
+ "fps": 30,
+ "hook": {
+  "lines": [
+   "Pequenas vitórias",
+   "de mãe que ninguém",
+   "aplaude."
+  ],
+  "accent": 0,
+  "label": "Vitórias do dia",
+  "in": 0.0,
+  "lines_at": [
+   0.12,
+   0.3,
+   0.48
+  ],
+  "dock": 2.0
+ },
+ "beats": [
+  {
+   "text": [
+    "Tomar banho sem",
+    "ninguém chamar."
+   ],
+   "style": "card",
+   "face": "sorriso",
+   "bebe": "dormindo",
+   "prop": "zzz",
+   "side": -1,
+   "in": 2.3,
+   "react": 2.55,
+   "out": 4.15
+  },
+  {
+   "text": [
+    "Comer a comida",
+    "ainda quente."
+   ],
+   "style": "card",
+   "face": "feliz",
+   "bebe": "dormindo",
+   "side": 1,
+   "in": 4.3,
+   "react": 4.55,
+   "out": 6.15
+  },
+  {
+   "text": [
+    "Sair de casa com",
+    "todo mundo pronto."
+   ],
+   "style": "card",
+   "face": "emocionada",
+   "bebe": "acordado",
+   "side": -1,
+   "in": 6.3,
+   "react": 6.55,
+   "out": 8.55
+  }
+ ],
+ "turn": {
+  "big": [
+   "Isso também",
+   "é conquista,",
+   "mamãe."
+  ],
+  "accent": "conquista,",
+  "calm": 8.6,
+  "lead_at": 8.75,
+  "hero": 8.95,
+  "words": [
+   8.95,
+   9.09,
+   9.23,
+   9.37,
+   9.51
+  ],
+  "sprout": 8.8,
+  "hearts": 9.8,
+  "out": 11.21
+ },
+ "cta": {
+  "lines": [
+   "Qual foi a sua",
+   "vitória de hoje?",
+   "Conte nos comentários."
+  ],
+  "accent": 1,
+  "icon": "comentar",
+  "typed": "Eu conto",
+  "in": 11.41,
+  "pill": 12.01,
+  "typeStart": 12.26,
+  "typeEnd": 12.98,
+  "end": 17.28
+ },
+ "duration": 17.3,
+ "id": "RC06",
+ "layout": "reel",
+ "night": false,
+ "mae": "clara"
+}

@@ -68,7 +68,11 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 | Qui 17/12 | 08h às 10h | Story S1 Apresentação (ciclo 3, personagem clara), enquete “gestante ou já sou mãe” | `stories/s1c.json` | feito (`entregas/qui-17-12/`) |
 | Sex 18/12 | 21:00 | Reel 8 Por dentro do app (Instagram + TikTok), personagem clara | `reels/r08.json` | feito (`entregas/sex-18-12/`, 13,5 s, sem tela de destaque; textos do plano, só com quebras de linha ajustadas) |
 | Sex 18/12 | 19:00 | Reel extra (fora do plano) “Frases que toda mãe ouve nas festas de fim de ano”, para atrair visualização e seguidores (o Reel 8 já tinha sido postado na semana; fica guardado em `entregas/sex-18-12/`) | `reels/rx02.json` | feito (`entregas/sex-18-12/`, 20,6 s) |
-| Sáb 19/12 em diante | | Carrossel 6 em diante e Reel 9 em diante | roteiro em ROTEIROS.md, falta criar JSON | a fazer |
+| Sáb 19/12 | 13:30 | Carrossel 6 3 coisas que eu queria ter sabido antes de amamentar (Instagram + TikTok em modo foto), personagem clara | BrotinhoSlide ×6 (`"mae": "clara"`) | feito (`entregas/sab-19-12/`) |
+| Sáb 19/12 | 13:30 | Capa animada do Carrossel 6 (só Instagram: vai no lugar do slide 1; no TikTok fica o slide 1 em PNG) | BrotinhoSlideCapa | feito (`entregas/sab-19-12/brotinho.sab19-carrossel-6-13h30-slide1-animada.mp4`, loop de 6 s sem som) |
+| Sáb 19/12 | 19:00 | Reel extra “Pequenas vitórias de mãe que ninguém aplaude” (Instagram + TikTok), personagem clara; assunto diferente do carrossel e do Reel 9 de dom 20/12 | `reels/rc06.json` | feito (`entregas/sab-19-12/`, 17,3 s) |
+| Sáb 19/12 | 08h às 10h | Story S3 Lembrete de cuidado (ciclo 3, personagem clara), enquete “já bebeu água hoje” no próprio clipe | `stories/s3c.json` | feito (`entregas/sab-19-12/`; o BrotinhoS3 da morena fica como está) |
+| Dom 20/12 em diante | | Reel 9 em diante e Carrossel 7 em diante | roteiro em ROTEIROS.md, falta criar JSON | a fazer |
 
 "a renderizar" = textos prontos em `brotinho/semana-04-09.json`, `brotinho/reels/` e `brotinho/stories/`; falta rodar o comando de `COMANDOS.md`.
 
@@ -640,6 +644,28 @@ Legenda
 
 Se eu pudesse voltar no tempo, leria isto antes de começar. 📌 As três coisas que eu queria ter sabido antes de amamentar. Salve para consultar depois e envie para uma mãe ou gestante que precisa ler isto. Hashtags: #amamentação #gestante #vidademãe #dicasdemãe #maternidade #bebê
 
+### Sáb 19/12, 19:00: Reel extra “Pequenas vitórias de mãe que ninguém aplaude”
+
+Reel extra de dia de carrossel (ajuste de 14/12), com assunto diferente do Carrossel 6 (ajuste de 17/12) e sem antecipar o Reel 9 (acolhimento, dom 20/12). Personagem clara. (17,3 s.)
+
+- [ ] Postado no Instagram
+- [ ] Postado no TikTok
+- [ ] Comentários respondidos na primeira hora
+
+Telas: “Pequenas vitórias de mãe que ninguém aplaude.” / “Tomar banho sem ninguém chamar.” / “Comer a comida ainda quente.” / “Sair de casa com todo mundo pronto.” / “Isso também é conquista, mamãe.” / “Qual foi a sua vitória de hoje? Conte nos comentários.”
+
+Legenda Instagram
+
+Tem vitória de mãe que ninguém aplaude: banho sem interrupção, comida ainda quente, sair de casa com todo mundo pronto. 💛 Isso também é conquista. Qual foi a sua vitória de hoje? Conte nos comentários, eu vou ler todos.
+
+Hashtags Instagram: #maternidadereal #vidademae #rotinademae #maternidade #maes #maesdeinstagram. Primeiro comentário: Marque uma mãe que merece um aplauso hoje 👇
+
+Legenda TikTok
+
+Pequenas vitórias de mãe que ninguém aplaude 💛 Qual foi a sua de hoje? Conta aqui.
+
+Hashtags TikTok: #maternidadereal #vidademae #rotinademae #maternidade #maes. Capa: Pequenas vitórias de mãe que ninguém aplaude. Comentário fixado: Qual foi a sua vitória de hoje? 👇
+
 ### Dom 20/12, 20:00: Reel 9 “Você não precisa passar por isso sozinha”
 
 - [ ] Postado no TikTok
@@ -895,6 +921,7 @@ Os Stories ocorrem todos os dias. Até 14/12 eram de 3 a 5 por dia; de 15/12 em 
 | Ter 15/12 | S6 | Bastidores (ciclo 2, personagem clara, 1 Story no dia) | Caixinha: qual vídeo quer ver | feito (`stories/s6c.json`, `entregas/ter-15-12/`) |
 | Qua 16/12 | S7 | Carinho (ciclo 2, personagem clara, de manhã) | Caixinha: palavra de carinho | feito (`stories/s7c.json`, `entregas/qua-16-12/`) |
 | Qui 17/12 | S1 | Apresentação (ciclo 3, personagem clara, de manhã) | Enquete: gestante ou já sou mãe | feito (`stories/s1c.json`, `entregas/qui-17-12/`) |
+| Sáb 19/12 | S3 | Lembrete de cuidado (ciclo 3, personagem clara, de manhã) | Enquete: já bebeu água hoje (no próprio clipe) | feito (`stories/s3c.json`, `entregas/sab-19-12/`) |
 
 - [ ] Depois de 08/12, repetir o ciclo todas as semanas com os mesmos clipes e stickers novos. Até qui 10/12: qua S1, qui S2, sex S3, sáb S4, dom S5, seg S6, ter S7. Do sáb 12/12 em diante (ajuste de 12/12, tudo um dia depois): sáb S3, dom S4, seg S5, ter S6, qua S7, qui S1, sex S2.
 - [ ] Compartilhar todo Reels e todo carrossel nos Stories no mesmo dia, com enquete ou caixinha.

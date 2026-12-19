@@ -566,5 +566,83 @@
    "video": "rx02",
    "nome": "reel-extra-frases-de-natal-19h"
   }
+ ],
+ "sab-19-12": [
+  {
+   "slides": "carrossel-6-13h30",
+   "total": 6,
+   "cta": "Salve e envie",
+   "lista": [
+    {
+     "lines": [
+      "3 coisas que eu",
+      "queria ter sabido",
+      "antes de amamentar."
+     ],
+     "accent": 2,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "1. É normal ter",
+      "dúvida. Quase toda",
+      "mãe tem."
+     ],
+     "accent": 1,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "2. Descanso e água",
+      "fazem parte da sua",
+      "rotina também, não",
+      "só a do bebê."
+     ],
+     "accent": 0,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "3. Procurar ajuda",
+      "profissional (médico",
+      "ou consultora de",
+      "amamentação) é sinal",
+      "de cuidado."
+     ],
+     "accent": 0,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "Salve este post para",
+      "voltar quando a",
+      "dúvida bater."
+     ],
+     "accent": 0,
+     "mae": "clara"
+    },
+    {
+     "lines": [
+      "Quer mais conteúdo",
+      "assim? Siga",
+      "@brotinhodemae."
+     ],
+     "accent": 2,
+     "mae": "clara"
+    }
+   ]
+  },
+  {
+   "arquivo": "entregas/brotinho-capa-c6.mp4",
+   "nome": "carrossel-6-13h30-slide1-animada.mp4"
+  },
+  {
+   "video": "rc06",
+   "nome": "reel-extra-pequenas-vitorias-19h"
+  },
+  {
+   "video": "s3c",
+   "nome": "1-story-lembrete-de-cuidado"
+  }
  ]
 }

@@ -1,0 +1,9 @@
+{
+ "id": "S3", "layout": "story", "mae": "clara",
+ "hook": {"lines": ["Lembrete rápido", "da mamãe:"], "accent": 1, "label": "Cuidado com você"},
+ "beats": [
+  {"text": ["Já bebeu água hoje?"], "style": "card", "face": "sorriso", "bebe": "dormindo"},
+  {"text": ["Dois minutos de pausa", "também contam."], "style": "card", "face": "feliz", "bebe": "dormindo"}
+ ],
+ "cta": {"lines": ["Toque na enquete", "e me conta."], "accent": 1, "sticker": true}
+}

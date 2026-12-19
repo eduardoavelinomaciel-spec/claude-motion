@@ -1,0 +1,11 @@
+{
+ "id": "RC06", "mae": "clara",
+ "hook": {"lines": ["Pequenas vitórias", "de mãe que ninguém", "aplaude."], "accent": 0, "label": "Vitórias do dia"},
+ "beats": [
+  {"text": ["Tomar banho sem", "ninguém chamar."], "style": "card", "face": "sorriso", "bebe": "dormindo", "prop": "zzz"},
+  {"text": ["Comer a comida", "ainda quente."], "style": "card", "face": "feliz", "bebe": "dormindo"},
+  {"text": ["Sair de casa com", "todo mundo pronto."], "style": "card", "face": "emocionada", "bebe": "acordado"}
+ ],
+ "hero": {"big": ["Isso também", "é conquista,", "mamãe."], "accent": "conquista,"},
+ "cta": {"lines": ["Qual foi a sua", "vitória de hoje?", "Conte nos comentários."], "accent": 1, "icon": "comentar", "typed": "Eu conto"}
+}
