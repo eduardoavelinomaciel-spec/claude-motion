@@ -160,6 +160,7 @@ Regra: não decidir com uma peça. Mudar só o que apareceu em pelo menos 3 Reel
 
 ## Regras fixas (herdadas do plano anterior)
 
+- **Fonte oficial da marca (regra de 19/12): Fredoka, peso 600**, para títulos e textos na tela. Arquivo: `public/fonts/Fredoka.ttf`. Texto de apoio: Nunito (`public/fonts/Nunito.ttf`). Nunca usar outra fonte (nem DejaVu, nem a padrão do sistema). Os scripts (`scripts/reel_mae.py`) já apontam para esse arquivo.
 - Nunca excluir nada: arquivos, peças, versões e entregas. Versões antigas ficam ao lado das novas.
 - Sem aviso médico em nenhuma peça (regra de 13/12).
 - Não prometer cura, prazo ou resultado garantido. A mensagem do app é "guias, receitas e chás para aumentar a produção de leite".

@@ -1,0 +1,42 @@
+name: Render Reels mãe real
+
+# Disparo manual: gh workflow run render_video.yml
+# Renderiza entregas/mae-real/origem/video_mae.mp4 com scripts/reel_mae.py
+# (fonte oficial: public/fonts/Fredoka.ttf) e publica o MP4 numa Release nova.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Instalar ffmpeg, PIL e emoji colorido
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-color-emoji python3-pil
+
+      - name: Instalar a fonte oficial da marca (Fredoka)
+        run: |
+          mkdir -p ~/.fonts
+          cp public/fonts/Fredoka.ttf ~/.fonts/
+          fc-cache -f >/dev/null
+          sha256sum public/fonts/Fredoka.ttf
+
+      - name: Renderizar reels_mae_pronto.mp4
+        run: python3 scripts/reel_mae.py entregas/mae-real/origem/video_mae.mp4 reels_mae_pronto.mp4
+
+      - name: Publicar na Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "reels-mae-${{ github.run_id }}" reels_mae_pronto.mp4 \
+            --target "$GITHUB_SHA" \
+            --title "Reels mãe real (run ${{ github.run_number }})" \
+            --notes "Fonte: Fredoka 600 (public/fonts/Fredoka.ttf). Gerado por scripts/reel_mae.py."
