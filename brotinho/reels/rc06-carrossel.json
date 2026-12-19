@@ -1,0 +1,11 @@
+{
+ "id": "RC06C", "mae": "clara",
+ "hook": {"lines": ["3 coisas que eu", "queria ter sabido", "antes de amamentar."], "accent": 2, "label": "Para salvar"},
+ "beats": [
+  {"text": ["1. É normal ter dúvida.", "Quase toda mãe tem."], "style": "card", "face": "pensativa", "bebe": "acordado", "prop": "duvida"},
+  {"text": ["2. Descanso e água", "fazem parte da sua", "rotina também."], "style": "card", "face": "cansada", "bebe": "dormindo", "prop": "zzz"},
+  {"text": ["3. Procurar ajuda", "profissional é sinal", "de cuidado."], "style": "card", "face": "emocionada", "bebe": "dormindo"}
+ ],
+ "hero": {"big": ["Cuidar de você", "também faz parte", "da amamentação."], "accent": "você"},
+ "cta": {"lines": ["Salve para voltar", "quando a dúvida bater", "e envie para uma mãe."], "accent": 0, "icon": "salvar", "typed": "Salvar"}
+}

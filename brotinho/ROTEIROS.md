@@ -71,6 +71,7 @@ Plano único da Brotinho de Mãe, copiado do doc "Plano de Posts Atômicos e Ree
 | Sáb 19/12 | 13:30 | Carrossel 6 3 coisas que eu queria ter sabido antes de amamentar (Instagram + TikTok em modo foto), personagem clara | BrotinhoSlide ×6 (`"mae": "clara"`) | feito (`entregas/sab-19-12/`) |
 | Sáb 19/12 | 13:30 | Capa animada do Carrossel 6 (só Instagram: vai no lugar do slide 1; no TikTok fica o slide 1 em PNG) | BrotinhoSlideCapa | feito (`entregas/sab-19-12/brotinho.sab19-carrossel-6-13h30-slide1-animada.mp4`, loop de 6 s sem som) |
 | Sáb 19/12 | 19:00 | Reel extra “Pequenas vitórias de mãe que ninguém aplaude” (Instagram + TikTok), personagem clara; assunto diferente do carrossel e do Reel 9 de dom 20/12 | `reels/rc06.json` | feito (`entregas/sab-19-12/`, 17,3 s) |
+| Sáb 19/12 | 19:00 | Reel do Carrossel 6 “3 coisas que eu queria ter sabido antes de amamentar” (pedido de 19/12: o carrossel feito como Reel de verdade, com personagem, cenas e som; Instagram + TikTok), personagem clara | `reels/rc06-carrossel.json` | feito (`entregas/sab-19-12/`, 22,9 s; o Reel “Pequenas vitórias” fica guardado para outro dia) |
 | Sáb 19/12 | 08h às 10h | Story S3 Lembrete de cuidado (ciclo 3, personagem clara), enquete “já bebeu água hoje” no próprio clipe | `stories/s3c.json` | feito (`entregas/sab-19-12/`; o BrotinhoS3 da morena fica como está) |
 | Dom 20/12 em diante | | Reel 9 em diante e Carrossel 7 em diante | roteiro em ROTEIROS.md, falta criar JSON | a fazer |
 
@@ -665,6 +666,22 @@ Legenda TikTok
 Pequenas vitórias de mãe que ninguém aplaude 💛 Qual foi a sua de hoje? Conta aqui.
 
 Hashtags TikTok: #maternidadereal #vidademae #rotinademae #maternidade #maes. Capa: Pequenas vitórias de mãe que ninguém aplaude. Comentário fixado: Qual foi a sua vitória de hoje? 👇
+
+### Sáb 19/12, 19:00: Reel do Carrossel 6 “3 coisas que eu queria ter sabido antes de amamentar”
+
+Pedido de 19/12: mesmo conteúdo do carrossel, mas feito como Reel (telas, personagem e som). Personagem clara. (22,9 s.) Telas: “3 coisas que eu queria ter sabido antes de amamentar.” / “1. É normal ter dúvida. Quase toda mãe tem.” / “2. Descanso e água fazem parte da sua rotina também.” / “3. Procurar ajuda profissional é sinal de cuidado.” / “Cuidar de você também faz parte da amamentação.” / “Salve para voltar quando a dúvida bater e envie para uma mãe.”
+
+Legenda Instagram
+
+Se eu pudesse voltar no tempo, leria isto antes de começar. 📌 As três coisas que eu queria ter sabido antes de amamentar: dúvida é normal, descanso e água fazem parte da sua rotina, e procurar ajuda profissional (médico ou consultora de amamentação) é sinal de cuidado. Salve este Reels para voltar quando a dúvida bater e envie para uma mãe ou gestante que precisa ler isto.
+
+Hashtags Instagram: #amamentacao #gestante #vidademae #dicasdemae #maternidade #maesdeinstagram. Primeiro comentário: Qual dessas três você mais precisava ouvir? 👇
+
+Legenda TikTok
+
+3 coisas que eu queria ter sabido antes de amamentar 💛 Salva para voltar quando a dúvida bater e envia para uma mãe ou gestante.
+
+Hashtags TikTok: #amamentacao #gestante #vidademae #dicasdemae #maternidade. Capa: 3 coisas que eu queria ter sabido. Comentário fixado: Qual dessas três você mais precisava ouvir? 👇
 
 ### Dom 20/12, 20:00: Reel 9 “Você não precisa passar por isso sozinha”
 

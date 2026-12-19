@@ -1,0 +1,108 @@
+{
+ "fps": 30,
+ "hook": {
+  "lines": [
+   "3 coisas que eu",
+   "queria ter sabido",
+   "antes de amamentar."
+  ],
+  "accent": 2,
+  "label": "Para salvar",
+  "in": 0.0,
+  "lines_at": [
+   0.12,
+   0.3,
+   0.48
+  ],
+  "dock": 2.6
+ },
+ "beats": [
+  {
+   "text": [
+    "1. É normal ter dúvida.",
+    "Quase toda mãe tem."
+   ],
+   "style": "card",
+   "face": "pensativa",
+   "bebe": "acordado",
+   "prop": "duvida",
+   "side": -1,
+   "in": 2.9,
+   "react": 3.15,
+   "out": 5.55
+  },
+  {
+   "text": [
+    "2. Descanso e água",
+    "fazem parte da sua",
+    "rotina também."
+   ],
+   "style": "card",
+   "face": "cansada",
+   "bebe": "dormindo",
+   "prop": "zzz",
+   "side": 1,
+   "in": 5.7,
+   "react": 5.95,
+   "out": 8.55
+  },
+  {
+   "text": [
+    "3. Procurar ajuda",
+    "profissional é sinal",
+    "de cuidado."
+   ],
+   "style": "card",
+   "face": "emocionada",
+   "bebe": "dormindo",
+   "side": -1,
+   "in": 8.7,
+   "react": 8.95,
+   "out": 11.15
+  }
+ ],
+ "turn": {
+  "big": [
+   "Cuidar de você",
+   "também faz parte",
+   "da amamentação."
+  ],
+  "accent": "você",
+  "calm": 11.2,
+  "lead_at": 11.35,
+  "hero": 11.55,
+  "words": [
+   11.55,
+   11.69,
+   11.83,
+   11.97,
+   12.11,
+   12.25,
+   12.39,
+   12.53
+  ],
+  "sprout": 11.4,
+  "hearts": 12.4,
+  "out": 14.77
+ },
+ "cta": {
+  "lines": [
+   "Salve para voltar",
+   "quando a dúvida bater",
+   "e envie para uma mãe."
+  ],
+  "accent": 0,
+  "icon": "salvar",
+  "typed": "Salvar",
+  "in": 14.97,
+  "pill": 15.57,
+  "typeStart": 15.82,
+  "typeEnd": 16.36,
+  "end": 20.66
+ },
+ "duration": 20.7,
+ "id": "RC06C",
+ "layout": "reel",
+ "night": false,
+ "mae": "clara"
+}
