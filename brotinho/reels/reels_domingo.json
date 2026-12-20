@@ -61,5 +61,6 @@
   "typed": "Brotinho de Mãe",
   "face": "sorrindo",
   "hold": 1.0
- }
+ },
+ "fixo": true
 }

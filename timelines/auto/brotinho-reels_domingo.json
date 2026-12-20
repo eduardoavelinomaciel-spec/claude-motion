@@ -66,16 +66,16 @@
    "Respira, mãe."
   ],
   "accent": "Respira,",
-  "calm": 8.2,
-  "lead_at": 8.35,
-  "hero": 8.55,
+  "calm": 8.25,
+  "lead_at": 8.3,
+  "hero": 8.4,
   "words": [
-   8.55,
-   8.69
+   8.4,
+   8.54
   ],
-  "sprout": 8.4,
-  "hearts": 9.4,
-  "out": 10.29
+  "sprout": 8.25,
+  "hearts": 9.25,
+  "out": 10.14
  },
  "cta": {
   "lines": [
@@ -87,15 +87,16 @@
   "typed": "Brotinho de Mãe",
   "face": "sorrindo",
   "hold": 1.0,
-  "in": 10.49,
-  "pill": 11.09,
-  "typeStart": 11.34,
-  "typeEnd": 12.69,
-  "end": 14.99
+  "in": 10.34,
+  "pill": 10.94,
+  "typeStart": 11.19,
+  "typeEnd": 12.54,
+  "end": 14.84
  },
- "duration": 15.0,
+ "duration": 14.9,
  "id": "DOM-20-12",
  "layout": "reel",
  "night": true,
+ "fixo": true,
  "mae": "clara"
 }

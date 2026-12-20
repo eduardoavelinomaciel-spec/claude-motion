@@ -69,19 +69,19 @@
    "de cada vez."
   ],
   "accent": "dia",
-  "calm": 8.6,
-  "lead_at": 8.75,
-  "hero": 8.95,
+  "calm": 8.65,
+  "lead_at": 8.7,
+  "hero": 8.8,
   "words": [
-   8.95,
-   9.09,
-   9.23,
-   9.37,
-   9.51
+   8.8,
+   8.94,
+   9.08,
+   9.22,
+   9.36
   ],
-  "sprout": 8.8,
-  "hearts": 9.8,
-  "out": 11.21
+  "sprout": 8.65,
+  "hearts": 9.65,
+  "out": 11.06
  },
  "cta": {
   "lines": [
@@ -93,15 +93,16 @@
   "typed": "Seguir",
   "face": "sorrindo",
   "hold": 0.9,
-  "in": 11.41,
-  "pill": 12.01,
-  "typeStart": 12.26,
-  "typeEnd": 12.8,
-  "end": 15.0
+  "in": 11.26,
+  "pill": 11.86,
+  "typeStart": 12.11,
+  "typeEnd": 12.65,
+  "end": 14.85
  },
- "duration": 15.0,
+ "duration": 14.9,
  "id": "SEG-21-12-12H",
  "layout": "reel",
  "night": false,
+ "fixo": true,
  "mae": "clara"
 }

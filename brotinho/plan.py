@@ -35,9 +35,10 @@ def plan(s):
     t["beats"] = beats
 
     hero = s.get("hero") or {"big": []}
-    calm = beats[-1]["out"] + 0.05 if beats else dock + 0.3
-    lead = calm + 0.15
-    heroT = lead + (0.85 if hero.get("lead") else 0.2)
+    fx = bool(s.get("fixo", False))  # fixo: sem buraco entre o último card e o texto de virada
+    calm = beats[-1]["out"] + (0.1 if fx else 0.05) if beats else dock + 0.3
+    lead = calm + (0.05 if fx else 0.15)
+    heroT = lead + (0.85 if hero.get("lead") else (0.1 if fx else 0.2))
     n = words(hero["big"])
     ws = [round(heroT + i * 0.14, 2) for i in range(n)]
     out = ws[-1] + max(1.6, 0.8 + 0.18 * n) if n else calm
@@ -58,6 +59,7 @@ def plan(s):
     t["id"] = s.get("id", "")
     t["layout"] = s.get("layout", "reel")
     t["night"] = bool(s.get("night", False))
+    t["fixo"] = fx
     t["mae"] = s.get("mae", "morena")  # "branca" nas peças a partir de 15/12
     return t
 

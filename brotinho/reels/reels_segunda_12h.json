@@ -62,5 +62,6 @@
   "typed": "Seguir",
   "face": "sorrindo",
   "hold": 0.9
- }
+ },
+ "fixo": true
 }

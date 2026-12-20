@@ -13,6 +13,7 @@ type Beat = {text: string[]; items?: string[]; style?: 'card' | 'bubble' | 'chec
 export type ReelTL = {
   layout?: 'reel' | 'story';
   night?: boolean;
+  fixo?: boolean;  // cenário 100% estático (só rosto e textos animam) e cards sem caixa vazia
   mae?: Mae;
   fps: number;
   duration: number;
@@ -62,15 +63,16 @@ const faceAt = (tl: ReelTL, t: number): Face => {
 
 const big = (size: number): React.CSSProperties => ({fontFamily: F.round, fontWeight: 600, fontSize: size, lineHeight: 1.08, color: C.brown, letterSpacing: '-0.02em'});
 
-const Card: React.FC<{t: number; frame: number; b: Beat; top: number}> = ({t, frame, b, top}) => {
-  if (t < b.in - 0.05 || t > b.out + 0.4) return null;
+const Card: React.FC<{t: number; frame: number; b: Beat; top: number; fixo?: boolean}> = ({t, frame, b, top, fixo}) => {
+  // fixo: a caixa só existe com texto (entra em b.in junto com a 1ª linha e sai em 0,15 s)
+  if (t < (fixo ? b.in : b.in - 0.05) || t > b.out + (fixo ? 0.2 : 0.4)) return null;
   const k = sp(frame, b.in, {damping: 15, stiffness: 170});
-  const out = prog(t, b.out, b.out + 0.3, easeIn);
+  const out = prog(t, b.out, b.out + (fixo ? 0.15 : 0.3), easeIn);
   return (
     <div style={{position: 'absolute', left: 90, right: 90, top, padding: '44px 40px', borderRadius: 56, background: C.cream, boxShadow: `0 12px 0 ${C.bgDeep}`, textAlign: 'center', ...big(68), lineHeight: 1.12,
       opacity: clamp(k * 3) * (1 - out), transform: `translateY(${(1 - k) * 50 - out * 30}px) scale(${0.94 + 0.06 * k})`}}>
       {b.text.map((l, i) => (
-        <div key={i}><Mask k={prog(t, b.in + 0.05 + i * 0.12, b.in + 0.65 + i * 0.12, easeOut)}>{l}</Mask></div>
+        <div key={i}><Mask k={prog(t, b.in + (fixo ? 0 : 0.05) + i * 0.12, b.in + (fixo ? 0 : 0.05) + 0.6 + i * 0.12, easeOut)}>{l}</Mask></div>
       ))}
       {b.style === 'checklist' && b.items ? (
         <div style={{display: 'inline-block', textAlign: 'left', marginTop: 18, fontSize: 58, fontWeight: 500}}>
@@ -356,13 +358,15 @@ export const BrotinhoReel: React.FC<{tl: ReelTL}> = ({tl}) => {
   const story = tl.layout === 'story';
   const day = story && !tl.night ? 1 : 0;
   const stars = tl.night ? 1 : prog(t, tl.turn.hero, tl.turn.hero + 1.2, easeOut);
+  // cenário fixo: o tempo do fundo fica parado em 0 (nuvens, estrelas, planta, balanço da cadeira)
+  const ts = tl.fixo ? 0 : t;
   const set = (
     <>
-      <Room t={t} warm={tl.night ? 0.8 : warm} stars={stars} day={day} wall={!story} />
-      <Plant t={t} grow={growAt(t, tl.turn.sprout)} />
-      <div style={{position: 'absolute', inset: 0, transform: `rotate(${rock}deg)`, transformOrigin: '540px 1770px'}}>
+      <Room t={ts} warm={tl.night || tl.fixo ? 0.8 : warm} stars={tl.fixo ? 1 : stars} day={day} wall={!story} />
+      <Plant t={ts} grow={tl.fixo ? 1 : growAt(t, tl.turn.sprout)} />
+      <div style={{position: 'absolute', inset: 0, transform: `rotate(${tl.fixo ? 0 : rock}deg)`, transformOrigin: '540px 1770px'}}>
         <ChairBack />
-        <div style={{position: 'absolute', left: 190, top: 823, width: 700, height: 817, transform: `scaleY(${breathe})`, transformOrigin: '50% 100%'}}>
+        <div style={{position: 'absolute', left: 190, top: 823, width: 700, height: 817, transform: `scaleY(${tl.fixo ? 1 : breathe})`, transformOrigin: '50% 100%'}}>
           <MaeContext.Provider value={tl.mae ?? 'morena'}><Mom f={f} t={t} blink={blink} /></MaeContext.Provider>
         </div>
         <ChairFront />
@@ -381,7 +385,7 @@ export const BrotinhoReel: React.FC<{tl: ReelTL}> = ({tl}) => {
         <svg width={220} height={200} viewBox="-110 -100 220 200" style={{position: 'absolute', left: 750, top: 590, overflow: 'visible'}}>
           <path d="M-6 -56 a56 56 0 1 0 52 80 a46 46 0 1 1 -52 -80 z" fill={C.sun} />
           {[[-80, -60, 1], [70, -70, 0.8], [80, 40, 0.7]].map(([x, y, k], i) => (
-            <path key={i} d="M0 -14 L3.5 -3.5 L14 0 L3.5 3.5 L0 14 L-3.5 3.5 L-14 0 L-3.5 -3.5 Z" fill={C.cream} opacity={0.6 + 0.4 * Math.sin(t * 2.2 + i * 1.7)} transform={`translate(${x} ${y}) scale(${k})`} />
+            <path key={i} d="M0 -14 L3.5 -3.5 L14 0 L3.5 3.5 L0 14 L-3.5 3.5 L-14 0 L-3.5 -3.5 Z" fill={C.cream} opacity={0.6 + 0.4 * Math.sin(ts * 2.2 + i * 1.7)} transform={`translate(${x} ${y}) scale(${k})`} />
           ))}
         </svg>
       ) : null}
@@ -403,7 +407,7 @@ export const BrotinhoReel: React.FC<{tl: ReelTL}> = ({tl}) => {
         b.style === 'bubble' ? (
           <Bubble key={i} t={t} frame={frame} beat={b} side={b.side < 0 ? -1 : 1} lines={b.text} />
         ) : (
-          <Card key={i} t={t} frame={frame} b={b} top={story ? 350 : 410} />
+          <Card key={i} t={t} frame={frame} b={b} top={story ? 350 : 410} fixo={tl.fixo} />
         ),
       )}
       <HeroText tl={tl} t={t} frame={frame} />
