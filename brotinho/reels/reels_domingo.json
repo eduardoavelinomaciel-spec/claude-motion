@@ -1,0 +1,65 @@
+{
+ "id": "DOM-20-12",
+ "mae": "clara",
+ "night": true,
+ "hook": {
+  "lines": [
+   "Ninguém te avisou",
+   "que era assim?"
+  ],
+  "accent": 1,
+  "label": "3h12 da manhã"
+ },
+ "beats": [
+  {
+   "text": [
+    "3h12. O bebê",
+    "acordou de novo."
+   ],
+   "style": "card",
+   "face": "cansada",
+   "bebe": "agitado",
+   "prop": "relogio",
+   "dur": 1.5
+  },
+  {
+   "text": [
+    "Sono picado,",
+    "costas doendo…"
+   ],
+   "style": "card",
+   "face": "exausta",
+   "bebe": "acordado",
+   "prop": "zzz",
+   "dur": 1.5
+  },
+  {
+   "text": [
+    "…e a culpa por",
+    "não dar conta."
+   ],
+   "style": "card",
+   "face": "emocionada",
+   "bebe": "dormindo",
+   "prop": "lagrima",
+   "dur": 1.5
+  }
+ ],
+ "hero": {
+  "big": [
+   "Respira, mãe."
+  ],
+  "accent": "Respira,"
+ },
+ "cta": {
+  "lines": [
+   "Você não está",
+   "sozinha nisso."
+  ],
+  "accent": 1,
+  "icon": "seguir",
+  "typed": "Brotinho de Mãe",
+  "face": "sorrindo",
+  "hold": 1.0
+ }
+}

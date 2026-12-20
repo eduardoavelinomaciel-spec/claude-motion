@@ -1,0 +1,66 @@
+{
+ "id": "SEG-21-12-12H",
+ "mae": "clara",
+ "hook": {
+  "lines": [
+   "3 coisas que",
+   "ninguém te conta",
+   "sobre o pós-parto"
+  ],
+  "accent": 2,
+  "label": "Pós-parto"
+ },
+ "beats": [
+  {
+   "text": [
+    "1. Cansaço não",
+    "é fraqueza."
+   ],
+   "style": "card",
+   "face": "cansada",
+   "bebe": "acordado",
+   "prop": "zzz",
+   "dur": 1.5
+  },
+  {
+   "text": [
+    "2. Pedir ajuda",
+    "faz parte."
+   ],
+   "style": "card",
+   "face": "pensativa",
+   "bebe": "dormindo",
+   "prop": "duvida",
+   "dur": 1.5
+  },
+  {
+   "text": [
+    "3. Sentir saudade de",
+    "você mesma é normal."
+   ],
+   "style": "card",
+   "face": "emocionada",
+   "bebe": "dormindo",
+   "prop": "tempo",
+   "dur": 1.5
+  }
+ ],
+ "hero": {
+  "big": [
+   "Um dia",
+   "de cada vez."
+  ],
+  "accent": "dia"
+ },
+ "cta": {
+  "lines": [
+   "Acompanhe nossas",
+   "dicas diárias."
+  ],
+  "accent": 1,
+  "icon": "broto",
+  "typed": "Seguir",
+  "face": "sorrindo",
+  "hold": 0.9
+ }
+}

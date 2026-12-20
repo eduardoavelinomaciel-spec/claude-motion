@@ -1,0 +1,101 @@
+{
+ "fps": 30,
+ "hook": {
+  "lines": [
+   "Ninguém te avisou",
+   "que era assim?"
+  ],
+  "accent": 1,
+  "label": "3h12 da manhã",
+  "in": 0.0,
+  "lines_at": [
+   0.12,
+   0.3
+  ],
+  "dock": 2.0
+ },
+ "beats": [
+  {
+   "text": [
+    "3h12. O bebê",
+    "acordou de novo."
+   ],
+   "style": "card",
+   "face": "cansada",
+   "bebe": "agitado",
+   "prop": "relogio",
+   "dur": 1.5,
+   "side": -1,
+   "in": 2.3,
+   "react": 2.55,
+   "out": 4.15
+  },
+  {
+   "text": [
+    "Sono picado,",
+    "costas doendo…"
+   ],
+   "style": "card",
+   "face": "exausta",
+   "bebe": "acordado",
+   "prop": "zzz",
+   "dur": 1.5,
+   "side": 1,
+   "in": 4.3,
+   "react": 4.55,
+   "out": 6.15
+  },
+  {
+   "text": [
+    "…e a culpa por",
+    "não dar conta."
+   ],
+   "style": "card",
+   "face": "emocionada",
+   "bebe": "dormindo",
+   "prop": "lagrima",
+   "dur": 1.5,
+   "side": -1,
+   "in": 6.3,
+   "react": 6.55,
+   "out": 8.15
+  }
+ ],
+ "turn": {
+  "big": [
+   "Respira, mãe."
+  ],
+  "accent": "Respira,",
+  "calm": 8.2,
+  "lead_at": 8.35,
+  "hero": 8.55,
+  "words": [
+   8.55,
+   8.69
+  ],
+  "sprout": 8.4,
+  "hearts": 9.4,
+  "out": 10.29
+ },
+ "cta": {
+  "lines": [
+   "Você não está",
+   "sozinha nisso."
+  ],
+  "accent": 1,
+  "icon": "seguir",
+  "typed": "Brotinho de Mãe",
+  "face": "sorrindo",
+  "hold": 1.0,
+  "in": 10.49,
+  "pill": 11.09,
+  "typeStart": 11.34,
+  "typeEnd": 12.69,
+  "end": 14.99
+ },
+ "duration": 15.0,
+ "id": "DOM-20-12",
+ "layout": "reel",
+ "night": true,
+ "mae": "clara"
+}

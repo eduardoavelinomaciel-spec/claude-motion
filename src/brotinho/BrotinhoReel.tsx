@@ -19,7 +19,7 @@ export type ReelTL = {
   hook: {lines: string[]; accent?: number; label?: string; lines_at: number[]; dock: number};
   beats: Beat[];
   turn: {lead?: string[]; big: string[]; accent?: string; calm: number; lead_at: number; hero: number; words: number[]; sprout: number; hearts: number; out: number};
-  cta: {lines: string[]; accent?: number; icon?: string; typed?: string; sticker?: boolean; aviso?: string; in: number; pill: number; typeStart: number; typeEnd: number; end: number};
+  cta: {lines: string[]; accent?: number; icon?: string; face?: string; typed?: string; sticker?: boolean; aviso?: string; in: number; pill: number; typeStart: number; typeEnd: number; end: number};
 };
 
 export const reelMetadata: CalculateMetadataFunction<{tl: ReelTL}> = ({props}) => ({
@@ -35,6 +35,7 @@ const FACES: Record<string, Partial<Face>> = {
   forcado: {open: 1.2, tired: 0, smile: 1, brow: 0.9, twitch: 1, sweat: 0.7},
   sorriso: {smile: 0.6, blush: 0.8, tired: 0.1},
   feliz: {happy: 1, smile: 0.7, blush: 1, tired: 0},
+  sorrindo: {happy: 1, smile: 1, blush: 1, tired: 0, brow: 0.3},  // sorriso aberto, o mesmo da BrotinhoMaeFeliz
   emocionada: {tired: 0.55, smile: 0.3, brow: -0.5, blush: 1},
   pensativa: {smile: 0.05, brow: 0.6, tired: 0.2},
 };
@@ -54,7 +55,8 @@ const faceAt = (tl: ReelTL, t: number): Face => {
     if (k > 0) mix({...FACES[b.face ?? 'neutra'], ...BABY[b.bebe ?? 'dormindo']}, k);
   }
   mix({happy: 1, tired: 0, smile: 0.7, brow: 0.3, blush: 1, hug: 1, babyAwake: 0, babyFuss: 0}, prog(t, tl.turn.calm + 0.25, tl.turn.hero + 0.2, easeInOut));
-  mix({happy: 0, open: 1.05}, prog(t, tl.cta.in, tl.cta.in + 0.4, easeInOut));
+  // cta.face (ex. "sorrindo"): card final com a personagem sorrindo; sem ele, o rosto neutro de antes
+  mix(tl.cta.face ? {...FACES[tl.cta.face], babyAwake: 0, babyFuss: 0} : {happy: 0, open: 1.05}, prog(t, tl.cta.in, tl.cta.in + 0.4, easeInOut));
   return f;
 };
 
@@ -276,6 +278,12 @@ const PillIcon: React.FC<{icon?: string}> = ({icon}) => {
     return (
       <div style={circle}>
         <svg width={40} height={40} viewBox="0 0 40 40"><path d="M16 4 h8 v12 h12 v8 h-12 v12 h-8 v-12 h-12 v-8 h12 z" fill={C.cream} /></svg>
+      </div>
+    );
+  if (icon === 'broto')
+    return (
+      <div style={circle}>
+        <svg width={44} height={44} viewBox="0 0 44 44"><path d="M21 42 v-18" stroke={C.cream} strokeWidth={5} strokeLinecap="round" fill="none" /><path d="M21 26 C8 26 3 16 4 6 C15 6 21 14 21 26 z" fill={C.cream} /><path d="M22 22 C24 12 31 6 41 7 C41 17 33 23 22 22 z" fill={C.cream} /></svg>
       </div>
     );
   return <div style={circle}>@</div>;

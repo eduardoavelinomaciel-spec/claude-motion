@@ -1,0 +1,107 @@
+{
+ "fps": 30,
+ "hook": {
+  "lines": [
+   "3 coisas que",
+   "ninguém te conta",
+   "sobre o pós-parto"
+  ],
+  "accent": 2,
+  "label": "Pós-parto",
+  "in": 0.0,
+  "lines_at": [
+   0.12,
+   0.3,
+   0.48
+  ],
+  "dock": 2.4
+ },
+ "beats": [
+  {
+   "text": [
+    "1. Cansaço não",
+    "é fraqueza."
+   ],
+   "style": "card",
+   "face": "cansada",
+   "bebe": "acordado",
+   "prop": "zzz",
+   "dur": 1.5,
+   "side": -1,
+   "in": 2.7,
+   "react": 2.95,
+   "out": 4.55
+  },
+  {
+   "text": [
+    "2. Pedir ajuda",
+    "faz parte."
+   ],
+   "style": "card",
+   "face": "pensativa",
+   "bebe": "dormindo",
+   "prop": "duvida",
+   "dur": 1.5,
+   "side": 1,
+   "in": 4.7,
+   "react": 4.95,
+   "out": 6.55
+  },
+  {
+   "text": [
+    "3. Sentir saudade de",
+    "você mesma é normal."
+   ],
+   "style": "card",
+   "face": "emocionada",
+   "bebe": "dormindo",
+   "prop": "tempo",
+   "dur": 1.5,
+   "side": -1,
+   "in": 6.7,
+   "react": 6.95,
+   "out": 8.55
+  }
+ ],
+ "turn": {
+  "big": [
+   "Um dia",
+   "de cada vez."
+  ],
+  "accent": "dia",
+  "calm": 8.6,
+  "lead_at": 8.75,
+  "hero": 8.95,
+  "words": [
+   8.95,
+   9.09,
+   9.23,
+   9.37,
+   9.51
+  ],
+  "sprout": 8.8,
+  "hearts": 9.8,
+  "out": 11.21
+ },
+ "cta": {
+  "lines": [
+   "Acompanhe nossas",
+   "dicas diárias."
+  ],
+  "accent": 1,
+  "icon": "broto",
+  "typed": "Seguir",
+  "face": "sorrindo",
+  "hold": 0.9,
+  "in": 11.41,
+  "pill": 12.01,
+  "typeStart": 12.26,
+  "typeEnd": 12.8,
+  "end": 15.0
+ },
+ "duration": 15.0,
+ "id": "SEG-21-12-12H",
+ "layout": "reel",
+ "night": false,
+ "mae": "clara"
+}

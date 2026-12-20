@@ -1,9 +1,10 @@
-name: Render Reels (mãe real e cozinha)
+name: Render Reels (animação de domingo e segunda 12h)
 
 # Disparo manual: gh workflow run render_video.yml
-# Renderiza a personagem feliz (Remotion), entregas/mae-real/origem/video_mae.mp4 com scripts/reel_mae.py e
-# entregas/cozinha/origem/video_cozinha.mp4 com scripts/reel_cozinha.py (fonte oficial: public/fonts/Fredoka.ttf)
-# e publica os dois MP4 numa Release nova.
+# Renderiza os Reels animados brotinho/reels/reels_domingo.json e brotinho/reels/reels_segunda_12h.json
+# (BrotinhoReel, fonte oficial Fredoka 600, card final com a personagem sorrindo) com scripts/brotinho.sh reel
+# e publica os dois MP4 na mesma Release nova.
+# Versão anterior (mãe real e cozinha): ver o histórico deste arquivo no commit 00ad669.
 
 on:
   workflow_dispatch:
@@ -36,20 +37,24 @@ jobs:
           node-version: 20
       - run: npm ci --no-audit --no-fund
 
-      - name: Renderizar a personagem feliz (BrotinhoMaeFeliz)
-        run: npx remotion still BrotinhoMaeFeliz entregas/mae-real/mae-feliz.png --log=error
+      - name: Renderizar reels_domingo.mp4
+        run: |
+          sh scripts/brotinho.sh reel reels_domingo
+          cp entregas/brotinho-reels_domingo.mp4 reels_domingo.mp4
 
-      - name: Renderizar reels_mae_pronto.mp4
-        run: python3 scripts/reel_mae.py entregas/mae-real/origem/video_mae.mp4 reels_mae_pronto.mp4
+      - name: Renderizar reels_segunda_12h.mp4
+        run: |
+          sh scripts/brotinho.sh reel reels_segunda_12h
+          cp entregas/brotinho-reels_segunda_12h.mp4 reels_segunda_12h.mp4
 
-      - name: Renderizar reels_cozinha_pronto.mp4
-        run: python3 scripts/reel_cozinha.py entregas/cozinha/origem/video_cozinha.mp4 reels_cozinha_pronto.mp4
+      - name: Conferir duração
+        run: for f in reels_domingo.mp4 reels_segunda_12h.mp4; do echo "$f $(ffprobe -v error -show_entries format=duration -of csv=p=0 $f) s"; done
 
       - name: Publicar na Release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "reels-mae-${{ github.run_id }}" reels_mae_pronto.mp4 reels_cozinha_pronto.mp4 \
+          gh release create "reels-animacao-${{ github.run_id }}" reels_domingo.mp4 reels_segunda_12h.mp4 \
             --target "$GITHUB_SHA" \
-            --title "Reels mãe real e cozinha (run ${{ github.run_number }})" \
-            --notes "Fonte: Fredoka 600 (public/fonts/Fredoka.ttf). Capa 0,5 s, card final 1,5 s com a personagem feliz, fade 0,3 s. reels_mae_pronto.mp4: corte logo após \"tá\" (36,7 s), fade de áudio 0,2 s. reels_cozinha_pronto.mp4: vídeo inteiro com texto discreto no topo. Gerado por scripts/reel_mae.py e scripts/reel_cozinha.py."
+            --title "Reels animação: domingo e segunda 12h (run ${{ github.run_number }})" \
+            --notes "Fonte: Fredoka 600. 1080x1920, 15 s cada, card final com a personagem sorrindo. reels_domingo.mp4: madrugada com o bebê, fecha com 'Você não está sozinha nisso'. reels_segunda_12h.mp4: 3 coisas que ninguém te conta sobre o pós-parto, fecha com 'Acompanhe nossas dicas diárias'. Gerado por scripts/brotinho.sh reel a partir de brotinho/reels/."
