@@ -55,6 +55,19 @@ O que isso quer dizer:
 | 14 | Sáb 02/01 | Mãe Real | Ela: "Eu pedi ajuda pela primeira vez." | Perfil: "Ela explica como foi, no perfil." | Gravar |
 | 15 | Dom 03/01 | Mãe Real | Mensagens reais do direct, sem nome: "Mães que comentaram APP me contaram:" | APP: "Comente APP e o link vai no direct." | Prints autorizados |
 
+## Cronograma de horários (ajuste de 20/12)
+
+Dois horários por dia: **12h = Topo de Funil** (animação ampla, alcance) e **19h = Conversão** (App Mamãe Nutre, mãe real). Estes horários valem por cima dos 19:00 dos posts acima.
+
+| Dia | Hora | Peça | Tipo | Status |
+|---|---|---|---|---|
+| Dom 20/12 | 15h00 | `reels_domingo.mp4` | Animação madrugada/acolhimento | Pronto |
+| Dom 20/12 | 19h00 | `reels_cozinha_pronto.mp4` | Mãe real na cozinha | Pronto |
+| Seg 21/12 | 12h00 | `reels_segunda_12h.mp4` | Animação: 3 coisas do pós-parto | Pronto |
+| Seg 21/12 | 19h00 | Vídeo curto (15 s): 1 receita ou chá real do app Mamãe Nutre | Conversão / App | A criar |
+| Ter 22/12 | 12h00 | Animação de maternidade ampla | Topo de funil | A criar |
+| Ter 22/12 | 19h00 | `reels_mae_pronto.mp4` | Depoimento completo da mãe real | Pronto |
+
 Stories ficam fora deste plano. O ciclo S1 a S7 já existente pode seguir se você quiser, mas não conta para a meta.
 
 ## Roteiro completo dos 3 primeiros posts
