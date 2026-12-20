@@ -1,0 +1,15 @@
+{
+ "fps": 60,
+ "duration": 12.6,
+ "title": ["Fez o quiz de terça?", "Veja o seu tipo."],
+ "sub": "A, B ou C",
+ "hook": {"title": 0, "underline": 0.4, "sub": 0.7, "exit": 1.7},
+ "beats": [
+  {"tag": "A", "label": "Oleosa", "lines": ["Hidratante em gel", "e protetor fluido."], "enter": 1.85, "text": 2.2, "exit": 4.0},
+  {"tag": "B", "label": "Seca", "lines": ["Limpeza suave e", "cremes mais ricos."], "enter": 4.15, "text": 4.5, "exit": 6.3},
+  {"tag": "C", "label": "Mista", "lines": ["Texturas leves, com mais", "cuidado na região", "que repuxa."], "enter": 6.45, "text": 6.8, "exit": 8.8}
+ ],
+ "cta": {"enter": 9.0, "chips": 9.4, "exit": 10.9},
+ "end": {"iris": 10.95, "logo": 11.2, "line": 11.45},
+ "ripples": [-0.7, 1.85, 4.15, 6.45, 9.0]
+}
