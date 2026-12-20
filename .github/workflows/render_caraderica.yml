@@ -1,0 +1,52 @@
+name: Render Cara de Rica
+
+# Disparo manual: gh workflow run render_caraderica.yml -f composition=CaraDeRicaStory-dica-1312 -f audio=caradericaskincare-story-dica-1312.wav -f name=1220-19h-tiktok-dica-cansada.mp4
+# Renderiza uma composição da Cara de Rica (Remotion), faz o mux com o som pronto em public/
+# e publica o MP4 final numa Release nova.
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: "Id da composição (src/Root.tsx)"
+        required: true
+      audio:
+        description: "Arquivo de som em public/"
+        required: true
+      name:
+        description: "Nome do MP4 final"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instalar ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm ci --no-audit --no-fund
+
+      - name: Renderizar (sem som)
+        run: npx remotion render "${{ inputs.composition }}" silent.mp4
+
+      - name: Mux com o som de public/
+        run: |
+          ffmpeg -y -i silent.mp4 -i "public/${{ inputs.audio }}" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -movflags +faststart -shortest "${{ inputs.name }}"
+          ffprobe -v error -show_entries format=duration:stream=codec_type,width,height -of compact "${{ inputs.name }}"
+
+      - name: Publicar na Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "caraderica-${{ github.run_id }}" "${{ inputs.name }}" \
+            --target "$GITHUB_SHA" \
+            --title "Cara de Rica: ${{ inputs.name }}" \
+            --notes "Composição ${{ inputs.composition }}, som public/${{ inputs.audio }}. Legendas em brands/caraderica/legendas/."
