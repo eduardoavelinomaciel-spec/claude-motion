@@ -38,11 +38,15 @@ jobs:
       - run: npm ci --no-audit --no-fund
 
       - name: Renderizar reels_domingo.mp4
+        env:
+          SAFE_FRAMES: '1'
         run: |
           sh scripts/brotinho.sh reel reels_domingo
           cp entregas/brotinho-reels_domingo.mp4 reels_domingo.mp4
 
       - name: Renderizar reels_segunda_12h.mp4
+        env:
+          SAFE_FRAMES: '1'
         run: |
           sh scripts/brotinho.sh reel reels_segunda_12h
           cp entregas/brotinho-reels_segunda_12h.mp4 reels_segunda_12h.mp4

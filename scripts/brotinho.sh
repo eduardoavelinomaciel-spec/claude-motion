@@ -30,7 +30,12 @@ case "$1" in
       T=$(python3 -c "d=$D; print(' '.join(f'{d*k/8+0.6:.2f}' for k in range(8)))")
       node scripts/sheet.mjs --video "out/$2-draft.mp4" --size 300 --name "$2" $T | tail -1
     else
-      npx remotion render BrotinhoReel "out/$2-silent.mp4" --props="out/props-$2.json" --crf=8 --log=error
+      if [ -n "$SAFE_FRAMES" ]; then
+        # nuvem (GitHub Actions): renderiza quadro a quadro e refaz quadros corrompidos pelo Chrome
+        python3 scripts/reel_frames.py "out/props-$2.json" "out/$2-silent.mp4"
+      else
+        npx remotion render BrotinhoReel "out/$2-silent.mp4" --props="out/props-$2.json" --crf=8 --log=error
+      fi
       python3 -m sfx sfx/cues/brotinho-reel.py --timeline "$TL" --out "public/brotinho-$2.wav"
       mux "out/$2-silent.mp4" "public/brotinho-$2.wav" "entregas/brotinho-$2.mp4"
       ffmpeg -loglevel error -y -i "out/$2-silent.mp4" -frames:v 1 "entregas/brotinho-$2-capa.png"
