@@ -1,10 +1,9 @@
-name: Render Reels (animação de domingo e segunda 12h)
+name: Render Reel (segunda 19h)
 
 # Disparo manual: gh workflow run render_video.yml
-# Renderiza os Reels animados brotinho/reels/reels_domingo.json e brotinho/reels/reels_segunda_12h.json
-# (BrotinhoReel, fonte oficial Fredoka 600, card final com a personagem sorrindo) com scripts/brotinho.sh reel
-# e publica os dois MP4 na mesma Release nova.
-# Versão anterior (mãe real e cozinha): ver o histórico deste arquivo no commit 00ad669.
+# Renderiza só brotinho/reels/reels_segunda_19h.json (BrotinhoReel, fonte oficial Fredoka 600, cenário fixo,
+# card final com a personagem sorrindo) com scripts/brotinho.sh reel e publica o MP4 numa Release nova.
+# Versões anteriores deste workflow (domingo + segunda 12h; mãe real + cozinha): ver o histórico do arquivo.
 
 on:
   workflow_dispatch:
@@ -37,28 +36,21 @@ jobs:
           node-version: 20
       - run: npm ci --no-audit --no-fund
 
-      - name: Renderizar reels_domingo.mp4
+      - name: Renderizar reels_segunda_19h.mp4
         env:
           SAFE_FRAMES: '1'
         run: |
-          sh scripts/brotinho.sh reel reels_domingo
-          cp entregas/brotinho-reels_domingo.mp4 reels_domingo.mp4
-
-      - name: Renderizar reels_segunda_12h.mp4
-        env:
-          SAFE_FRAMES: '1'
-        run: |
-          sh scripts/brotinho.sh reel reels_segunda_12h
-          cp entregas/brotinho-reels_segunda_12h.mp4 reels_segunda_12h.mp4
+          sh scripts/brotinho.sh reel reels_segunda_19h
+          cp entregas/brotinho-reels_segunda_19h.mp4 reels_segunda_19h.mp4
 
       - name: Conferir duração
-        run: for f in reels_domingo.mp4 reels_segunda_12h.mp4; do echo "$f $(ffprobe -v error -show_entries format=duration -of csv=p=0 $f) s"; done
+        run: echo "reels_segunda_19h.mp4 $(ffprobe -v error -show_entries format=duration -of csv=p=0 reels_segunda_19h.mp4) s"
 
       - name: Publicar na Release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "reels-animacao-${{ github.run_id }}" reels_domingo.mp4 reels_segunda_12h.mp4 \
+          gh release create "reels-segunda-19h-${{ github.run_id }}" reels_segunda_19h.mp4 \
             --target "$GITHUB_SHA" \
-            --title "Reels animação: domingo e segunda 12h (run ${{ github.run_number }})" \
-            --notes "Fonte: Fredoka 600. 1080x1920, 15 s cada, card final com a personagem sorrindo. reels_domingo.mp4: madrugada com o bebê, fecha com 'Você não está sozinha nisso'. reels_segunda_12h.mp4: 3 coisas que ninguém te conta sobre o pós-parto, fecha com 'Acompanhe nossas dicas diárias'. Gerado por scripts/brotinho.sh reel a partir de brotinho/reels/."
+            --title "Reel segunda 19h: app Mamãe Nutre (run ${{ github.run_number }})" \
+            --notes "Fonte: Fredoka 600. 1080x1920, 14 s, cenário fixo, card final com a personagem sorrindo. Gerado por scripts/brotinho.sh reel a partir de brotinho/reels/reels_segunda_19h.json."

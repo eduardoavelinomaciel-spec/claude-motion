@@ -1,0 +1,11 @@
+{
+ "id": "SEG-21-12-19H", "mae": "clara", "fixo": true,
+ "hook": {"lines": ["Acha que seu leite", "está secando?"], "accent": 1},
+ "beats": [
+  {"text": ["O erro não é falta", "de comida…"], "style": "card", "face": "pensativa", "bebe": "dormindo", "prop": "duvida", "dur": 1.5},
+  {"text": ["…é não seguir os horários", "de estímulo e descanso."], "style": "card", "face": "cansada", "bebe": "acordado", "prop": "relogio", "dur": 2.0},
+  {"text": ["Organizamos 14 guias,", "receitas e chás em um", "só lugar no celular."], "style": "card", "face": "feliz", "bebe": "dormindo", "prop": "celular", "propDy": 140, "dur": 2.6}
+ ],
+ "hero": {"big": []},
+ "cta": {"lines": ["Conheça o app", "Mamãe Nutre"], "accent": 1, "icon": "broto", "typed": "Link na bio", "face": "sorrindo", "hold": 1.0}
+}

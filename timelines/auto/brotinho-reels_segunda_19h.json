@@ -1,0 +1,97 @@
+{
+ "fps": 30,
+ "hook": {
+  "lines": [
+   "Acha que seu leite",
+   "está secando?"
+  ],
+  "accent": 1,
+  "in": 0.0,
+  "lines_at": [
+   0.12,
+   0.3
+  ],
+  "dock": 2.0
+ },
+ "beats": [
+  {
+   "text": [
+    "O erro não é falta",
+    "de comida…"
+   ],
+   "style": "card",
+   "face": "pensativa",
+   "bebe": "dormindo",
+   "prop": "duvida",
+   "dur": 1.5,
+   "side": -1,
+   "in": 2.3,
+   "react": 2.55,
+   "out": 4.15
+  },
+  {
+   "text": [
+    "…é não seguir os horários",
+    "de estímulo e descanso."
+   ],
+   "style": "card",
+   "face": "cansada",
+   "bebe": "acordado",
+   "prop": "relogio",
+   "dur": 2.0,
+   "side": 1,
+   "in": 4.3,
+   "react": 4.55,
+   "out": 6.65
+  },
+  {
+   "text": [
+    "Organizamos 14 guias,",
+    "receitas e chás em um",
+    "só lugar no celular."
+   ],
+   "style": "card",
+   "face": "feliz",
+   "bebe": "dormindo",
+   "prop": "celular",
+   "propDy": 140,
+   "dur": 2.6,
+   "side": -1,
+   "in": 6.8,
+   "react": 7.05,
+   "out": 9.75
+  }
+ ],
+ "turn": {
+  "big": [],
+  "calm": 9.85,
+  "lead_at": 9.9,
+  "hero": 10.0,
+  "words": [],
+  "sprout": 9.85,
+  "hearts": 10.85,
+  "out": 9.85
+ },
+ "cta": {
+  "lines": [
+   "Conheça o app",
+   "Mamãe Nutre"
+  ],
+  "accent": 1,
+  "icon": "broto",
+  "typed": "Link na bio",
+  "face": "sorrindo",
+  "hold": 1.0,
+  "in": 10.05,
+  "pill": 10.65,
+  "typeStart": 10.9,
+  "typeEnd": 11.89,
+  "end": 14.19
+ },
+ "duration": 14.2,
+ "id": "SEG-21-12-19H",
+ "layout": "reel",
+ "night": false,
+ "fixo": true,
+ "mae": "clara"
+}

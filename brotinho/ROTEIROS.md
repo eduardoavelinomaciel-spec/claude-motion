@@ -64,7 +64,7 @@ Dois horários por dia: **12h = Topo de Funil** (animação ampla, alcance) e **
 | Dom 20/12 | 15h00 | `reels_domingo.mp4` | Animação madrugada/acolhimento | Pronto |
 | Dom 20/12 | 19h00 | `reels_cozinha_pronto.mp4` | Mãe real na cozinha | Pronto |
 | Seg 21/12 | 12h00 | `reels_segunda_12h.mp4` | Animação: 3 coisas do pós-parto | Pronto |
-| Seg 21/12 | 19h00 | Vídeo curto (15 s): 1 receita ou chá real do app Mamãe Nutre | Conversão / App | A criar |
+| Seg 21/12 | 19h00 | `reels_segunda_19h.mp4` (14 s): erro comum dos horários de estímulo e descanso, sem entregar receita | Conversão / App | Pronto |
 | Ter 22/12 | 12h00 | Animação de maternidade ampla | Topo de funil | A criar |
 | Ter 22/12 | 19h00 | `reels_mae_pronto.mp4` | Depoimento completo da mãe real | Pronto |
 
