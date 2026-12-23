@@ -6,15 +6,44 @@ Todo o trabalho (Cara de Rica, Brotinho e qualquer outro projeto) fica no branch
 - Commit e push sempre no `main` (`git push origin main`). Não criar nem usar outros branches.
 - Se o push for recusado porque o `main` remoto andou: `git pull --no-rebase origin main`, resolver sem perder nada e enviar de novo.
 
-## Brotinho de Mãe: regras fixas dos vídeos (versão híbrida, 23/12/2026)
-Valem para todos os vídeos do @brotinhodemae (Instagram e TikTok) e por cima de qualquer regra anterior em `brotinho/COMANDOS.md` ou nas partes antigas de `brotinho/ROTEIROS.md`. Meta: 1ª venda do app Mamãe Nutre sem cara de catálogo. Títulos, caminho de venda e reavaliação: início de `brotinho/ROTEIROS.md`. Peças da semana: `brotinho/CRONOGRAMA_7_DIAS.md`. Mídia e tempos de corte: `brotinho/INVENTARIO_MIDIA.md` (arquivos em `brotinho/midia/`).
+## Brotinho de Mãe: Projeto @brotinhodemae (Instagram e TikTok)
 
-- **Formato:** só Reels, 7,0 s exatos, 2 por dia (12h e 19h, 7 h de intervalo). Cenário de fundo fixo, sem piscar. Fonte oficial Fredoka 600.
-- **12h (atrair e gerar compartilhamentos):** 0,0-0,5 s capa ilustrada no frame 00:00 | 0,5-5,8 s identificação materna, legenda curta | 5,8-7,0 s personagem sorrindo com frase de acolhimento (ex.: "Um dia de cada vez 🌱"). Sem app e sem promessa comercial na tela. Templates: POV, Desabafo, Listagem curta.
-- **19h (mostrar valor):** 0,0-0,5 s capa ilustrada no frame 00:00 | 0,5-3,8 s mãe real com o leite, em foto ou vídeo limpo (3,3 s) | 3,8-5,8 s uma única tela legível do app (2,0 s, corte suave único) | 5,8-7,0 s card final animado com "Conheça o app Mamãe Nutre 🌱". Não entregar o passo a passo completo. Templates: Antes/Depois, Descoberta, Transformação, Prova Social.
-- **Vídeo real:** áudio original mutado. No vídeo de 59 s, recortar a parte inferior para tirar a pessoa do canto.
-- **Texto neutro:** nunca "Comente APP", "comente QUERO" nem "link na bio", em tela ou legenda.
-- **Legendas (entregar com cada vídeo):** Instagram curta (12h com pergunta leve de identificação; 19h ligando o alívio da cena ao cuidado diário) e lembrar da música instrumental em alta no volume 5%. TikTok curta, no máximo 2 hashtags.
-- **Clipes:** ignorar os já postados (vídeo da madrugada, `reels_cozinha_pronto.mp4`, `reels_mae_pronto.mp4`). Escolher a janela com ffprobe e ffmpeg (1 quadro/s, baixa resolução), sem ler vídeos inteiros: melhor luz, estabilidade e foco no leite ou na expressão. Movimento real desde o início, sem corte no meio de fala, final com pausa natural ou sorriso.
-- **Listar inéditos:** só a tabela arquivo | duração total | início sugerido | fim sugerido | o que aparece (janela de 3,3 s para 19h, 5,3 s para 12h).
-- **Render:** nunca local; atualizar o necessário e disparar `.github/workflows/render_video.yml`, que publica o MP4 nas Releases.
+Vale por cima das regras antigas em `brotinho/COMANDOS.md` e `brotinho/ROTEIROS.md`. Peças: `brotinho/CRONOGRAMA_7_DIAS.md`. Mídia: `brotinho/INVENTARIO_MIDIA.md` (os caminhos `midia/` são `brotinho/midia/`).
+
+Meta principal: 1ª venda do app de amamentação **Mamãe Nutre** sem deixar o perfil com cara de catálogo.
+
+### 1. Regras técnicas fixas
+- Formato: **100% Reels** (sem carrosséis).
+- Duração alvo: **7.0s exatos** nos dois horários.
+- Ritmo: **2 vídeos por dia** (`12h` e `19h`), sempre com **7 horas de intervalo**.
+- Visual: cenário de fundo fixo (**sem piscar**), **fonte oficial do projeto** e áudio original 100% mutado nos cortes de vídeo real.
+- Renderização: **nunca renderizar localmente**. Atualizar apenas o necessário e disparar `.github/workflows/render_video.yml` para publicar o MP4 final nas **Releases**.
+- Já postados (ignorar na seleção de inéditos): vídeo da madrugada, `reels_cozinha_pronto.mp4` e `reels_mae_pronto.mp4`.
+
+### 2. Proteção contra selo automático "Reel original de..." (vídeos cedidos pela Patrícia)
+- Nos vídeos das 19h que usam arquivos cedidos pela Patrícia, aplique sempre:
+  - Leve zoom/reenquadramento (**108% a 115%**), deslocando a posição dos pixels (e removendo a pessoa recortada no canto inferior esquerdo do vídeo de 59s).
+  - Ajuste sutil de brilho e contraste.
+  - Áudio original **100% mutado** (música instrumental em alta no volume **5%** adicionada direto no Instagram).
+  - Camadas próprias do `@brotinhodemae` preservadas: capa ilustrada (`0.5s`), legenda/faixa na fonte oficial, tela legível do app (`2.0s`) e card final animado (`1.2s`).
+
+### 3. Estrutura híbrida de 7.0s por horário
+- **12h (identificação e compartilhamento — foco em C / Conexão do A.C.E):**
+  - `0.0s–0.5s`: capa ilustrada no frame `00:00` com hook curto (A — Atenção).
+  - `0.5s–5.8s` (`5.3s`): cena ou animação de identificação materna (POV, Desabafo ou Listagem curta), sem promessa comercial na tela.
+  - `5.8s–7.0s` (`1.2s`): personagem sorrindo com frase de acolhimento (`"Um dia de cada vez 🌱"`), deixando a chamada do app só para as 19h.
+- **19h (prova real e app — foco em A / Autoridade e E / Engajamento do A.C.E):**
+  - `0.0s–0.5s`: capa ilustrada no frame `00:00` com título da estratégia (sem trava proibindo promessas; manter inclusive `"Rotina simples, leite garantido no dia"`).
+  - `0.5s–3.8s` (`3.3s`): prova real da mãe com o leite (foto ou vídeo limpo com a proteção da seção 2).
+  - `3.8s–5.8s` (`2.0s`): corte suave único para uma tela legível do app **Mamãe Nutre** (recortando a parte inferior quando vier do vídeo de 59s para remover a pessoa no canto).
+  - `5.8s–7.0s` (`1.2s`): card final animado da personagem sorrindo com `"Conheça o app Mamãe Nutre 🌱"` (texto neutro, nunca usar `"Comente APP"` nem citar `"link na bio"`).
+
+### 4. Calendário e método aplicado
+- Calendário ativo começa em **quarta, 23/12/2026** (Dia 2 original), mantendo domingo em **27/12/2026**, segunda em **28/12/2026** e movendo o Dia 1 original para **terça, 29/12/2026**.
+- Espinha fixa (T.R.V.L + A.C.E + V.E.N.D.A + A.T.O.M): **Atenção** (capa `0.5s`) -> **Tensão / Exemplo Real / Prova** (miolo `5.3s`) -> **Oportunidade / Desejo** -> **Movimento neutro** (card final `1.2s`).
+- Não entregar o passo a passo completo dos protocolos de graça nos vídeos das 19h.
+
+### 5. Publicação e venda fora do vídeo
+- **Instagram:** música instrumental em alta no volume **5%**; legenda curta (12h com pergunta leve de identificação; 19h ligando o alívio da cena ao cuidado diário, sem escrever `"link na bio"`).
+- **TikTok:** legenda curta com no máximo **2 hashtags** e sem citar link clicável na bio.
+- **Vitrine (sem Story diário obrigatório):** destaque único `"Mamãe Nutre"` montado uma vez com sticker de link, 1 vídeo das 19h fixado, resposta pronta para comentário/Direct e mesmo nome/foto no TikTok. Reavaliar após **6 vídeos das 19h** (anotação interna — nunca publicar na legenda).

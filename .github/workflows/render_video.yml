@@ -1,9 +1,9 @@
-name: Render Reel (terça 12h)
+name: Render Reels (12h, 23 a 28/12)
 
 # Disparo manual: gh workflow run render_video.yml
-# Renderiza só brotinho/reels/reels_terca_12h.json (BrotinhoReel, fonte oficial Fredoka 600, cenário fixo,
-# card final com a personagem sorrindo) com scripts/brotinho.sh reel e publica o MP4 numa Release nova.
-# Versões anteriores deste workflow (segunda 19h; domingo + segunda 12h; mãe real + cozinha): ver o histórico do arquivo.
+# Renderiza os 6 Reels das 12h de brotinho/CRONOGRAMA_7_DIAS.md (BrotinhoReel, Fredoka 600, cenário fixo, final
+# "Um dia de cada vez") em paralelo e publica todos na mesma Release. Para outras peças, trocar a lista "nome".
+# Versões anteriores (terça 12h; segunda 19h; domingo + segunda 12h; mãe real + cozinha): ver o histórico do arquivo.
 
 on:
   workflow_dispatch:
@@ -14,6 +14,17 @@ permissions:
 jobs:
   render:
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        nome:
+          - reels_quarta_23-12_12h
+          - reels_quinta_24-12_12h
+          - reels_sexta_25-12_12h
+          - reels_sabado_26-12_12h
+          - reels_domingo_27-12_12h
+          - reels_segunda_28-12_12h
+    env:
+      NOME: ${{ matrix.nome }}
     steps:
       - name: Baixar o repositório
         uses: actions/checkout@v4
@@ -28,7 +39,6 @@ jobs:
           mkdir -p ~/.fonts
           cp public/fonts/Fredoka.ttf ~/.fonts/
           fc-cache -f >/dev/null
-          sha256sum public/fonts/Fredoka.ttf
 
       - name: Instalar dependências do projeto (Remotion)
         uses: actions/setup-node@v4
@@ -36,25 +46,41 @@ jobs:
           node-version: 20
       - run: npm ci --no-audit --no-fund
 
-      - name: Renderizar reels_terca_12h.mp4
+      - name: Renderizar
         env:
           SAFE_FRAMES: '1'
         run: |
-          sh scripts/brotinho.sh reel reels_terca_12h
-          cp entregas/brotinho-reels_terca_12h.mp4 reels_terca_12h.mp4
+          sh scripts/brotinho.sh reel "$NOME"
+          cp "entregas/brotinho-$NOME.mp4" "$NOME.mp4"
 
       - name: Conferir duração (exatamente 7 s, 210 quadros)
         run: |
-          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 reels_terca_12h.mp4)
-          N=$(ffprobe -v error -select_streams v -count_frames -show_entries stream=nb_read_frames -of csv=p=0 reels_terca_12h.mp4)
-          echo "reels_terca_12h.mp4 $D s, $N quadros"
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$NOME.mp4")
+          N=$(ffprobe -v error -select_streams v -count_frames -show_entries stream=nb_read_frames -of csv=p=0 "$NOME.mp4")
+          echo "$NOME.mp4 $D s, $N quadros"
           python3 -c "import sys; sys.exit(abs($D - 7) > 0.001 or int('$N'.strip(',')) != 210)"
 
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.nome }}
+          path: ${{ matrix.nome }}.mp4
+          if-no-files-found: error
+
+  publicar:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: mp4
+          merge-multiple: true
       - name: Publicar na Release
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
         run: |
-          gh release create "reels-terca-12h-${{ github.run_id }}" reels_terca_12h.mp4 \
+          ls -l mp4
+          gh release create "reels-12h-23a28-12-${{ github.run_id }}" mp4/*.mp4 \
             --target "$GITHUB_SHA" \
-            --title "Reel terça 12h: saudade de quem era antes (run ${{ github.run_number }})" \
-            --notes "Fonte: Fredoka 600. 1080x1920, 7 s, cenário fixo, card final com a personagem sorrindo. Gerado por scripts/brotinho.sh reel a partir de brotinho/reels/reels_terca_12h.json."
+            --title "Reels 12h, 23 a 28/12 (run ${{ github.run_number }})" \
+            --notes "6 Reels de identificação. Fredoka 600, 1080x1920, 7 s, cenário fixo, final Um dia de cada vez. Roteiros em brotinho/reels/."
