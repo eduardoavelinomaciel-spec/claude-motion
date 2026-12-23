@@ -47,3 +47,7 @@ Meta principal: 1ª venda do app de amamentação **Mamãe Nutre** sem deixar o 
 - **Instagram:** música instrumental em alta no volume **5%**; legenda curta (12h com pergunta leve de identificação; 19h ligando o alívio da cena ao cuidado diário, sem escrever `"link na bio"`).
 - **TikTok:** legenda curta com no máximo **2 hashtags** e sem citar link clicável na bio.
 - **Vitrine (sem Story diário obrigatório):** destaque único `"Mamãe Nutre"` montado uma vez com sticker de link, 1 vídeo das 19h fixado, resposta pronta para comentário/Direct e mesmo nome/foto no TikTok. Reavaliar após **6 vídeos das 19h** (anotação interna — nunca publicar na legenda).
+
+### 6. Controle de postagens
+- Tudo fica em `STATUS.md`, na raiz (sem planilha externa). Quando a usuária disser "postei DATA HORARIO", trocar o status da linha para `postado`, preencher visitas, cliques e vendas se ela informar (nunca inventar números) e enviar ao `main`.
+- Nos posts das 19h, atualizar também a contagem "X de 6". Ao chegar a 6, pedir os números e preencher a revisão.

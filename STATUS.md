@@ -1,0 +1,34 @@
+# STATUS — @brotinhodemae (23 a 30/12/2026)
+
+Vídeos e legendas por dia: [Release](https://github.com/eduardoavelinomaciel-spec/claude-motion/releases/tag/brotinho-2026-12-23-a-30). Para atualizar, diga "postei DATA HORARIO" (ex.: "postei 23/12 12h"). Visitas = visitas ao perfil; cliques = toques no link da bio.
+
+| Data | Horário | Pasta | Status | Visitas | Cliques | Vendas |
+|---|---|---|---|---|---|---|
+| 2026-12-23 | 12h | `2026-12-23/` | pendente | | | |
+| 2026-12-23 | 19h | `2026-12-23/` | pendente | | | |
+| 2026-12-24 | 12h | `2026-12-24/` | pendente | | | |
+| 2026-12-24 | 19h | `2026-12-24/` | pendente | | | |
+| 2026-12-25 | 12h | `2026-12-25/` | pendente | | | |
+| 2026-12-25 | 19h | `2026-12-25/` | pendente | | | |
+| 2026-12-26 | 12h | `2026-12-26/` | pendente | | | |
+| 2026-12-26 | 19h | `2026-12-26/` | pendente | | | |
+| 2026-12-27 | 12h | `2026-12-27/` | pendente | | | |
+| 2026-12-27 | 19h | `2026-12-27/` | pendente | | | |
+| 2026-12-28 | 12h | `2026-12-28/` | pendente | | | |
+| 2026-12-28 | 19h | `2026-12-28/` | pendente | | | |
+| 2026-12-29 | 12h | `2026-12-29/` | pendente | | | |
+| 2026-12-29 | 19h | `2026-12-29/` | pendente | | | |
+| 2026-12-30 | 12h | `2026-12-30/` | pendente | | | |
+| 2026-12-30 | 19h | `2026-12-30/` | pendente | | | |
+
+## Revisão após os 6 primeiros vídeos das 19h
+
+Vídeos das 19h postados: 0 de 6
+
+- Total de visitas:
+- Total de cliques:
+- Total de vendas:
+- Melhor vídeo e por quê:
+- Onde a jornada parou (visitas, cliques ou vendas):
+- O que mudar:
+- Data da revisão:
