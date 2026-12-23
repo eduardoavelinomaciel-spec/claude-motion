@@ -104,7 +104,7 @@ Dois horários por dia: **12h = Topo de Funil** (animação ampla, alcance) e **
 | Dom 20/12 | 19h00 | `reels_cozinha_pronto.mp4` | Mãe real na cozinha | Pronto |
 | Seg 21/12 | 12h00 | `reels_segunda_12h.mp4` | Animação: 3 coisas do pós-parto | Pronto |
 | Seg 21/12 | 19h00 | `reels_segunda_19h.mp4` (14 s): erro comum dos horários de estímulo e descanso, sem entregar receita | Conversão / App | Pronto |
-| Ter 22/12 | 12h00 | `reels_terca_12h.mp4` (7 s): capa em 0,5 s, saudade de quem era antes, card final sorrindo "Conheça o app Mamãe Nutre 🌱" (versão anterior: `reels_terca_12h-v1.json`) | Topo de funil | Pronto |
+| Ter 22/12 | 12h00 | `reels_terca_12h.mp4` (7 s): capa em 0,5 s, saudade de quem era antes, card final sorrindo "Um dia de cada vez 🌱" (versões anteriores: `reels_terca_12h-v1.json` e `-v2.json`) | Topo de funil | Pronto |
 | Ter 22/12 | 19h00 | `reels_mae_pronto.mp4` | Depoimento completo da mãe real | Pronto |
 
 Legendas do `reels_terca_12h.mp4`:
