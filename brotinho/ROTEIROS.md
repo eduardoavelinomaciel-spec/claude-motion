@@ -1,6 +1,45 @@
-# Brotinho de Mãe — plano de 15 dias (20/12/2026 a 03/01/2027)
+# Brotinho de Mãe — plano atual (versão híbrida, desde 23/12/2026)
 
-Atualizado em 19/12/2026. Substitui o plano de 5 semanas. O plano anterior, com o status de produção das peças até 19/12, está em `brotinho/ROTEIROS-ate-19-12.md` (não apagar). Como produzir: `brotinho/COMANDOS.md`. Este arquivo é a fonte de verdade para as próximas 2 semanas.
+Regras de formato, legendas, clipes e render: seção "Brotinho de Mãe" do `CLAUDE.md`. Em caso de conflito, esta seção e o `CLAUDE.md` valem por cima do plano de 15 dias abaixo. Cópia do plano como estava antes: `brotinho/ROTEIROS-ate-23-12.md` (não apagar).
+
+## Títulos de referência (usar exatamente como estão)
+
+| Hora | Template | Capa | Texto |
+|---|---|---|---|
+| 12h | POV | "POV: maternidade real" | "Ninguém avisa o quanto o silêncio pesa" |
+| 12h | Desabafo | "Preciso confessar..." | "Já chorei achando que não ia dar conta" |
+| 12h | Listagem | "3 coisas que cansam" | "Culpa, palpite e olhar o relógio o tempo todo" |
+| 12h | Desabafo | "Só quem é mãe sabe" | "Tomar água fria e ainda sorrir pro bebê" |
+| 19h | Antes/Depois | "Semanas atrás / Hoje" | "Do aperto na ordenha ao alívio no frasco" |
+| 19h | Prova Social | "Olha esse resultado" | "Rotina simples, leite garantido no dia" |
+| 19h | Descoberta | "O que ninguém conta" | "Pequeno ajuste na rotina mudou o frasco" |
+| 19h | Transformação | "Mudou minha rotina" | "Menos dúvida no dia, mais leite guardado" |
+
+## Venda fora do vídeo
+
+Sem obrigação de Story diário por enquanto (poucos seguidores).
+
+- [ ] Conferir se o link do Mamãe Nutre na bio do Instagram abre rápido.
+- [ ] Montar uma única vez o destaque "Mamãe Nutre" com sticker de link.
+- [ ] Manter 1 vídeo das 19h fixado no perfil.
+- [ ] Deixar resposta pronta para quem perguntar do app no comentário ou no Direct (modelo em `brotinho/ROTEIROS-ate-19-12.md`).
+- [ ] Usar no TikTok o mesmo nome e a mesma foto do Instagram.
+
+## Reavaliar após 6 vídeos das 19h
+
+| O que acontecer | O que rever |
+|---|---|
+| Poucas visitas ao perfil | Gancho e cena das 19h |
+| Visitas, mas poucos toques no link | Bio, destaque e vídeo fixado |
+| Toques, mas nenhuma venda | Página de venda, preço ou oferta |
+
+---
+
+# Plano anterior: 15 dias (20/12/2026 a 03/01/2027)
+
+Histórico e base de ideias. Duração, CTAs ("Comente APP", perfil), 1 Reel por dia e horários abaixo foram substituídos pela versão híbrida acima.
+
+Atualizado em 19/12/2026. Substitui o plano de 5 semanas. O plano anterior, com o status de produção das peças até 19/12, está em `brotinho/ROTEIROS-ate-19-12.md` (não apagar). Como produzir: `brotinho/COMANDOS.md`. 
 
 Contexto: o perfil @brotinhodemae é sobre maternidade no geral, não só amamentação. O Mamãe Nutre é o primeiro produto da conta, e outros produtos de maternidade virão depois. Por isso a bio e os destaques falam de maternidade, e o app aparece como um produto entre outros.
 
@@ -32,7 +71,7 @@ O que isso quer dizer:
   - **APP** (venda): "comente APP". Dispara a resposta automática no direct com o link do Mamãe Nutre.
 - Dias de APP: 4, 7, 10, 13 e 15. Nos outros dias, o CTA é de perfil.
 - Fixar no perfil o Reel do Dia 2 (prova social da mãe real).
-- Nada de promessa de resultado, cura ou prazo. Nada de número de leite. Sem aviso médico (regra de 13/12).
+- Sem aviso médico (regra de 13/12).
 - Prova social só com depoimento real e autorização por escrito. Sem nome completo.
 
 ## Tabela dos 15 dias
@@ -189,6 +228,6 @@ Regra: não decidir com uma peça. Mudar só o que apareceu em pelo menos 3 Reel
 - **Fonte oficial da marca (regra de 19/12): Fredoka, peso 600**, para títulos e textos na tela. Arquivo: `public/fonts/Fredoka.ttf`. Texto de apoio: Nunito (`public/fonts/Nunito.ttf`). Nunca usar outra fonte (nem DejaVu, nem a padrão do sistema). Os scripts (`scripts/reel_mae.py`) já apontam para esse arquivo.
 - Nunca excluir nada: arquivos, peças, versões e entregas. Versões antigas ficam ao lado das novas.
 - Sem aviso médico em nenhuma peça (regra de 13/12).
-- Não prometer cura, prazo ou resultado garantido. A mensagem do app é "guias, receitas e chás para aumentar a produção de leite".
+- A mensagem do app é "guias, receitas e chás para aumentar a produção de leite".
 - Usar “mãe” ou “mamãe” para todas, sem #maedeprimeiraviagem (regra de 14/12).
 - Personagem principal clara nas peças novas: `"mae": "clara"` no JSON.
