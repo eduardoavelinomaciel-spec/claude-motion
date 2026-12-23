@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, CalculateMetadataFunction, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, CalculateMetadataFunction, Img, staticFile, useCurrentFrame} from 'remotion';
 import {Grain, Mask} from '../components/primitives';
 import {BASE, blinkAt, Bubble, Heart, POP, useFonts} from './BrotinhoR01';
 import {Face, Mom, MaeContext, type Mae} from './Mom';
@@ -10,7 +10,9 @@ import example from '../../timelines/auto/brotinho-r02.json';
 
 // A Reel driven entirely by a timeline made by brotinho/plan.py from brotinho/reels/<nome>.json.
 type Beat = {text: string[]; items?: string[]; style?: 'card' | 'bubble' | 'checklist'; face?: string; bebe?: string; prop?: string; propDy?: number; side: number; in: number; react: number; out: number};
+type Trecho = {dur: number; de?: number; app?: boolean; zoom?: [number, number]};
 export type ReelTL = {
+  prova?: {pasta: string; trechos: Trecho[]};  // Reels das 19h: leite real e tela do app no lugar da cena
   layout?: 'reel' | 'story';
   night?: boolean;
   fixo?: boolean;  // cenário 100% estático (só rosto e textos animam) e cards sem caixa vazia
@@ -93,6 +95,37 @@ const Card: React.FC<{t: number; frame: number; b: Beat; top: number; fixo?: boo
         </div>
       ) : null}
     </div>
+  );
+};
+
+const PROVA_FADE = 0.2;
+/** Painel com os quadros reais de scripts/brotinho_prova.py. Cada trecho entra por cima do último quadro do anterior. */
+const Prova: React.FC<{tl: ReelTL; t: number}> = ({tl, t}) => {
+  const p = tl.prova;
+  const start = tl.beats[0].in;
+  if (!p || t < start || t >= tl.cta.in) return null;
+  let at = start;
+  return (
+    <AbsoluteFill style={{background: C.bg}}>
+      <Wall />
+      <div style={{position: 'absolute', left: 65, top: 514, width: 930, height: 1056, border: `10px solid ${C.cream}`, borderRadius: 56, overflow: 'hidden', boxShadow: `0 12px 0 ${C.bgDeep}`, background: C.cream}}>
+        {p.trechos.map((c, i) => {
+          const a = at;
+          at += c.dur;
+          // o relógio usa quadros inteiros: a soma das durações acumula erro de ponto flutuante
+          const n = Math.round((t - a) * tl.fps);
+          const total = Math.round(c.dur * tl.fps);
+          if (n < 0 || n >= total + PROVA_FADE * tl.fps) return null;
+          const f = c.de === undefined ? 0 : Math.min(n, total - 1);
+          const [z0, z1] = c.zoom ?? [1.08, 1.15];
+          return (
+            <Img key={i} src={staticFile(`prova/${p.pasta}/${i}-${String(f).padStart(3, '0')}.jpg`)}
+              style={{position: 'absolute', inset: 0, width: '100%', height: '100%', transformOrigin: '50% 40%',
+                opacity: i ? clamp((n + 1) / (PROVA_FADE * tl.fps)) : 1, transform: `scale(${c.app ? 1 : lerp(z0, z1, clamp(n / total))})`}} />
+          );
+        })}
+      </div>
+    </AbsoluteFill>
   );
 };
 
@@ -403,13 +436,14 @@ export const BrotinhoReel: React.FC<{tl: ReelTL}> = ({tl}) => {
       ) : (
         set
       )}
+      <Prova tl={tl} t={t} />
       <HookTitle tl={tl} t={t} />
       <Label tl={tl} t={t} />
       {tl.beats.map((b, i) =>
         b.style === 'bubble' ? (
           <Bubble key={i} t={t} frame={frame} beat={b} side={b.side < 0 ? -1 : 1} lines={b.text} />
         ) : (
-          <Card key={i} t={t} frame={frame} b={b} top={story ? 350 : 410} fixo={tl.fixo} corte={tl.corte} />
+          <Card key={i} t={t} frame={frame} b={b} top={story ? 350 : tl.prova ? 224 : 410} fixo={tl.fixo} corte={tl.corte} />
         ),
       )}
       <HeroText tl={tl} t={t} frame={frame} />

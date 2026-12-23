@@ -1,0 +1,100 @@
+{
+ "fps": 30,
+ "hook": {
+  "lines": [
+   "Semanas atrás",
+   "/ Hoje"
+  ],
+  "accent": 1,
+  "in": 0.0,
+  "lines_at": [
+   0.05
+  ],
+  "dock": 0.5
+ },
+ "beats": [
+  {
+   "text": [
+    "Do aperto na ordenha",
+    "ao alívio no frasco"
+   ],
+   "style": "card",
+   "face": "sorriso",
+   "bebe": "dormindo",
+   "side": -1,
+   "in": 0.5,
+   "react": 0.75,
+   "out": 5.65
+  }
+ ],
+ "turn": {
+  "big": [],
+  "calm": 5.4,
+  "lead_at": 5.8,
+  "hero": 5.6,
+  "words": [],
+  "sprout": 5.8,
+  "hearts": 6.0,
+  "out": 5.65
+ },
+ "cta": {
+  "lines": [
+   "Conheça o app",
+   "Mamãe Nutre 🌱"
+  ],
+  "accent": 1,
+  "sticker": true,
+  "face": "sorrindo",
+  "in": 5.8,
+  "pill": 5.9,
+  "typeStart": 6.15,
+  "typeEnd": 6.15,
+  "end": 7.0
+ },
+ "corte": true,
+ "duration": 7.0,
+ "id": "TERCA_29-12-19H",
+ "layout": "reel",
+ "night": false,
+ "fixo": true,
+ "prova": {
+  "pasta": "reels_terca_29-12_19h",
+  "trechos": [
+   {
+    "src": "image_w9baB3.png",
+    "dur": 1.3,
+    "corte": [
+     0,
+     130,
+     670,
+     760
+    ]
+   },
+   {
+    "src": "IMG_5138_8A6_Sm.mov",
+    "de": 13.5,
+    "dur": 2.0,
+    "corte": [
+     0,
+     130,
+     624,
+     708
+    ]
+   },
+   {
+    "src": "copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV",
+    "de": 39.5,
+    "dur": 2.0,
+    "corte": [
+     56,
+     120,
+     512,
+     582
+    ],
+    "app": true,
+    "util": 0.7
+   }
+  ]
+ },
+ "mae": "clara"
+}

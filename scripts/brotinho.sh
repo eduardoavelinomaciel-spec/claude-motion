@@ -24,6 +24,7 @@ case "$1" in
     python3 brotinho/plan.py "$2"
     TL="timelines/auto/brotinho-$2.json"
     python3 -c "import json,sys; json.dump({'tl': json.load(open(sys.argv[1]))}, open(sys.argv[2],'w'))" "$TL" "out/props-$2.json"
+    python3 scripts/brotinho_prova.py "out/props-$2.json"
     if [ "$3" = "--draft" ]; then
       npx remotion render BrotinhoReel "out/$2-draft.mp4" --props="out/props-$2.json" --scale=0.5 --crf=28 --log=error
       D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "out/$2-draft.mp4")

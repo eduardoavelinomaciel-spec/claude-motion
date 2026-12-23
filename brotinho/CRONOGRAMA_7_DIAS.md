@@ -30,7 +30,7 @@ Saídas: uma pasta por dia, `AAAA-MM-DD/` com `12h.mp4`, `19h.mp4` e `legendas.t
 - **19h · Prova / App (Descoberta)**
   - Capa (`0.0s–0.5s`): `"O que ninguém conta"`
   - Miolo (`0.5s–3.8s`): `midia/image_lM2jXE.png` (dois saquinhos Buba ~120 ml com zoom lento 108%–115%) | Texto: `"Pequeno ajuste na rotina mudou o frasco"`
-  - App (`3.8s–5.8s`): aba Receitas em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:51.0–00:53.0`, recorte superior)
+  - App (`3.8s–5.8s`): aba Receitas em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:51.7–00:52.4`, último quadro parado até `2.0s`, recorte superior)
   - Final (`5.8s–7.0s`): `"Conheça o app Mamãe Nutre 🌱"`
   - Legenda IG: `Quando alimentação e horário caminham juntos no mesmo lugar, cuidar da produção fica mais leve.`
   - Legenda TikTok: `Pequeno ajuste na rotina, mais tranquilidade. #amamentacao #ordenha`
@@ -45,7 +45,7 @@ Saídas: uma pasta por dia, `AAAA-MM-DD/` com `12h.mp4`, `19h.mp4` e `legendas.t
 - **19h · Prova / App (Transformação)**
   - Capa (`0.0s–0.5s`): `"Mudou minha rotina"`
   - Miolo (`0.5s–3.8s`): `midia/image_8K2Bkv.png` (dois coletores lado a lado na cama com zoom lento 108%–115%) | Texto: `"Menos dúvida no dia, mais leite guardado"`
-  - App (`3.8s–5.8s`): aba Chás em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:53.0–00:54.2`, estendido até `2.0s`, recorte superior)
+  - App (`3.8s–5.8s`): aba Chás em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:52.95–00:53.35`, último quadro parado até `2.0s`, recorte superior)
   - Final (`5.8s–7.0s`): `"Conheça o app Mamãe Nutre 🌱"`
   - Legenda IG: `Sair da dúvida constante devolve paz para a rotina com o bebê.`
   - Legenda TikTok: `Menos dúvida no dia a dia da ordenha. #amamentacao #leitematerno`
@@ -59,8 +59,8 @@ Saídas: uma pasta por dia, `AAAA-MM-DD/` com `12h.mp4`, `19h.mp4` e `legendas.t
   - Legenda TikTok: `Chorar de cansaço também faz parte. #maternidadereal #puerperio`
 - **19h · Prova / App (Exemplo Real)**
   - Capa (`0.0s–0.5s`): `"Alívio no potinho"`
-  - Miolo (`0.5s–3.8s`): `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:17.0–00:20.3`, despejando leite no potinho, zoom 108%–115%, recorte superior) | Texto: `"Cada ml guardado traz mais calma"`
-  - App (`3.8s–5.8s`): capa do app em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:39.2–00:41.2`, recorte superior)
+  - Miolo (`0.5s–3.8s`): `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:17.2–00:20.5`, despejando leite no potinho, zoom 108%–115%, recorte superior) | Texto: `"Cada ml guardado traz mais calma"`
+  - App (`3.8s–5.8s`): capa do app em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:39.5–00:40.2`, último quadro parado até `2.0s`, recorte superior)
   - Final (`5.8s–7.0s`): `"Conheça o app Mamãe Nutre 🌱"`
   - Legenda IG: `Ver o leite passando para o potinho depois de dias difíceis dá outro fôlego para a mãe.`
   - Legenda TikTok: `Cada ml traz mais tranquilidade. #amamentacao #ordenha`
@@ -90,7 +90,7 @@ Saídas: uma pasta por dia, `AAAA-MM-DD/` com `12h.mp4`, `19h.mp4` e `legendas.t
 - **19h · Prova / App (Transformação)**
   - Capa (`0.0s–0.5s`): `"Mais paz na ordenha"`
   - Miolo (`0.5s–3.8s`): `midia/image_Utt2AO.png` (coletor cheio contra a cortina clara com zoom lento 108%–115%) | Texto: `"Tudo organizado no celular para a semana"`
-  - App (`3.8s–5.8s`): aba Receitas em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:51.0–00:53.0`, recorte superior)
+  - App (`3.8s–5.8s`): aba Receitas em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:51.7–00:52.4`, último quadro parado até `2.0s`, recorte superior)
   - Final (`5.8s–7.0s`): `"Conheça o app Mamãe Nutre 🌱"`
   - Legenda IG: `Protocolos, receitas e chás reunidos num só lugar facilitam começar a semana sem improvisar.`
   - Legenda TikTok: `Tudo organizado para a semana. #amamentacao #ordenha`
@@ -106,7 +106,7 @@ Saídas: uma pasta por dia, `AAAA-MM-DD/` com `12h.mp4`, `19h.mp4` e `legendas.t
 - **19h · Prova / App (Antes e Depois — marco interno de revisão após 6 vídeos das 19h)**
   - Capa (`0.0s–0.5s`): `"Semanas atrás / Hoje"`
   - Miolo (`0.5s–3.8s`): `1.3s` de `midia/image_w9baB3.png` + `2.0s` de `midia/IMG_5138_8A6_Sm.mov` (`00:13.5–00:15.5`, coletor em `180ml`, zoom 108%–115%) | Texto: `"Do aperto na ordenha ao alívio no frasco"`
-  - App (`3.8s–5.8s`): capa do app em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:39.2–00:41.2`, recorte superior)
+  - App (`3.8s–5.8s`): capa do app em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:39.5–00:40.2`, último quadro parado até `2.0s`, recorte superior)
   - Final (`5.8s–7.0s`): `"Conheça o app Mamãe Nutre 🌱"`
   - Legenda IG: `Quem já passou pelo aperto de olhar o coletor quase vazio sabe o peso que sai dos ombros quando a rotina encaixa.`
   - Legenda TikTok: `Do aperto ao alívio na ordenha. #amamentacao #maternidadereal`
@@ -120,7 +120,7 @@ Saídas: uma pasta por dia, `AAAA-MM-DD/` com `12h.mp4`, `19h.mp4` e `legendas.t
   - Legenda TikTok: `Nem todo dia é leve, e tudo bem. #maternidadereal #puerperio`
 - **19h · Prova / App (recriação do intuito "4 dias seguindo o protocolo certo")**
   - Capa (`0.0s–0.5s`): `"4 dias seguindo o protocolo certo"`
-  - Miolo (`0.5s–3.8s`): `midia/IMG_5138_8A6_Sm.mov` (`00:13.2–00:16.5`, coletor em `180ml`, zoom 112%–115%, ajuste sutil de brilho/contraste) | Texto: `"Quando a rotina encaixa, o alívio aparece"`
+  - Miolo (`0.5s–3.8s`): `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:12.2–00:15.5`, coletor cheio, zoom 112%–115%, ajuste sutil de brilho/contraste, recorte superior) | Texto: `"Quando a rotina encaixa, o alívio aparece"`
   - App (`3.8s–5.8s`): lista de protocolos em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:41.5–00:43.5`, recorte superior)
   - Final (`5.8s–7.0s`): `"Conheça o app Mamãe Nutre 🌱"`
   - Legenda IG: `Seguir um passo a passo organizado por quatro dias seguidos tira o peso de improvisar no meio do cansaço.`

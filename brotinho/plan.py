@@ -78,6 +78,8 @@ def plan(s):
     t["layout"] = s.get("layout", "reel")
     t["night"] = bool(s.get("night", False))
     t["fixo"] = fx
+    if s.get("prova"):  # trechos reais (leite e app) dos Reels das 19h
+        t["prova"] = s["prova"]
     t["mae"] = s.get("mae", "morena")  # "branca" nas peças a partir de 15/12
     return t
 
