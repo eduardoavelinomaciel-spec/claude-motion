@@ -1,0 +1,62 @@
+{
+ "fps": 30,
+ "hook": {
+  "lines": [
+   "Só entre",
+   "mães"
+  ],
+  "accent": 1,
+  "in": 0.0,
+  "lines_at": [
+   0.05
+  ],
+  "dock": 0.5
+ },
+ "beats": [
+  {
+   "text": [
+    "Nem todo dia é leve,",
+    "e tudo bem",
+    "sentir isso"
+   ],
+   "style": "card",
+   "face": "emocionada",
+   "bebe": "dormindo",
+   "side": -1,
+   "in": 0.5,
+   "react": 0.75,
+   "out": 5.65
+  }
+ ],
+ "turn": {
+  "big": [],
+  "calm": 5.4,
+  "lead_at": 5.8,
+  "hero": 5.6,
+  "words": [],
+  "sprout": 5.8,
+  "hearts": 6.0,
+  "out": 5.65
+ },
+ "cta": {
+  "lines": [
+   "Um dia de",
+   "cada vez 🌱"
+  ],
+  "accent": 1,
+  "sticker": true,
+  "face": "sorrindo",
+  "in": 5.8,
+  "pill": 5.9,
+  "typeStart": 6.15,
+  "typeEnd": 6.15,
+  "end": 7.0
+ },
+ "corte": true,
+ "duration": 7.0,
+ "id": "QUARTA_30-12-12H",
+ "layout": "reel",
+ "night": false,
+ "fixo": true,
+ "mae": "clara"
+}

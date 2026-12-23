@@ -1,8 +1,9 @@
-# Cronograma de 7 Dias — @brotinhodemae (23/12 a 29/12/2026 · 14 Reels de 7.0s)
+# Cronograma de 8 Dias — @brotinhodemae (23/12 a 30/12/2026 · 16 Reels de 7.0s)
 
 Ritmo fixo: **12h** (identificação materna) e **19h** (prova real + tela do app Mamãe Nutre), sempre com **7 horas de intervalo**.
 Áudio no Instagram: música instrumental em alta no volume **5%** (vídeos brutos 100% mutados, com zoom 108%–115% e ajuste sutil de brilho/contraste nos clipes das 19h).
 TikTok: legenda curta com no máximo **2 hashtags** e sem mencionar link clicável na bio.
+Saídas: uma pasta por dia, `AAAA-MM-DD/` com `12h.mp4`, `19h.mp4` e `legendas.txt`, publicada como `AAAA-MM-DD.zip` na Release `brotinho-2026-12-23-a-30`. Os `legendas.txt` ficam em `entregas/AAAA-MM-DD/` e são gerados deste arquivo por `python3 scripts/brotinho_legendas.py`.
 
 ## Quarta, 23/12 (antigo Dia 2)
 - **12h · Identificação (POV)**
@@ -109,3 +110,18 @@ TikTok: legenda curta com no máximo **2 hashtags** e sem mencionar link clicáv
   - Final (`5.8s–7.0s`): `"Conheça o app Mamãe Nutre 🌱"`
   - Legenda IG: `Quem já passou pelo aperto de olhar o coletor quase vazio sabe o peso que sai dos ombros quando a rotina encaixa.`
   - Legenda TikTok: `Do aperto ao alívio na ordenha. #amamentacao #maternidadereal`
+
+## Quarta, 30/12
+- **12h · Identificação (Desabafo)**
+  - Capa (`0.0s–0.5s`): `"Só entre mães"`
+  - Miolo (`0.5s–5.8s`): cena/animação fixa da mãe | Texto: `"Nem todo dia é leve, e tudo bem sentir isso"`
+  - Final (`5.8s–7.0s`): `"Um dia de cada vez 🌱"`
+  - Legenda IG: `Tem dia que só de respirar fundo e seguir já conta muito. Como você está se sentindo hoje?`
+  - Legenda TikTok: `Nem todo dia é leve, e tudo bem. #maternidadereal #puerperio`
+- **19h · Prova / App (recriação do intuito "4 dias seguindo o protocolo certo")**
+  - Capa (`0.0s–0.5s`): `"4 dias seguindo o protocolo certo"`
+  - Miolo (`0.5s–3.8s`): `midia/IMG_5138_8A6_Sm.mov` (`00:13.2–00:16.5`, coletor em `180ml`, zoom 112%–115%, ajuste sutil de brilho/contraste) | Texto: `"Quando a rotina encaixa, o alívio aparece"`
+  - App (`3.8s–5.8s`): lista de protocolos em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:41.5–00:43.5`, recorte superior)
+  - Final (`5.8s–7.0s`): `"Conheça o app Mamãe Nutre 🌱"`
+  - Legenda IG: `Seguir um passo a passo organizado por quatro dias seguidos tira o peso de improvisar no meio do cansaço.`
+  - Legenda TikTok: `Quatro dias seguindo uma rotina organizada. #amamentacao #leitematerno`

@@ -1,9 +1,10 @@
-name: Render Reels (12h, 23 a 28/12)
+name: Render Reels por dia (23 a 30/12)
 
 # Disparo manual: gh workflow run render_video.yml
-# Renderiza os 6 Reels das 12h de brotinho/CRONOGRAMA_7_DIAS.md (BrotinhoReel, Fredoka 600, cenário fixo, final
-# "Um dia de cada vez") em paralelo e publica todos na mesma Release. Para outras peças, trocar a lista "nome".
-# Versões anteriores (terça 12h; segunda 19h; domingo + segunda 12h; mãe real + cozinha): ver o histórico do arquivo.
+# Renderiza os Reels das 12h de brotinho/CRONOGRAMA_7_DIAS.md e publica na Release fixa brotinho-2026-12-23-a-30:
+# AAAA-MM-DD.zip (pasta do dia com 12h.mp4 e legendas.txt; 19h.mp4 entra quando existir) e os MP4 soltos.
+# 29/12 reaproveita o MP4 já publicado na Release reels-terca-12h-51244450263.
+# Versões anteriores (6 Reels numa Release só; terça 12h; segunda 19h; mãe real + cozinha): ver o histórico do arquivo.
 
 on:
   workflow_dispatch:
@@ -16,15 +17,17 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        nome:
-          - reels_quarta_23-12_12h
-          - reels_quinta_24-12_12h
-          - reels_sexta_25-12_12h
-          - reels_sabado_26-12_12h
-          - reels_domingo_27-12_12h
-          - reels_segunda_28-12_12h
+        include:
+          - {dia: '2026-12-23', nome: reels_quarta_23-12_12h}
+          - {dia: '2026-12-24', nome: reels_quinta_24-12_12h}
+          - {dia: '2026-12-25', nome: reels_sexta_25-12_12h}
+          - {dia: '2026-12-26', nome: reels_sabado_26-12_12h}
+          - {dia: '2026-12-27', nome: reels_domingo_27-12_12h}
+          - {dia: '2026-12-28', nome: reels_segunda_28-12_12h}
+          - {dia: '2026-12-30', nome: reels_quarta_30-12_12h}
     env:
       NOME: ${{ matrix.nome }}
+      DIA: ${{ matrix.dia }}
     steps:
       - name: Baixar o repositório
         uses: actions/checkout@v4
@@ -51,36 +54,51 @@ jobs:
           SAFE_FRAMES: '1'
         run: |
           sh scripts/brotinho.sh reel "$NOME"
-          cp "entregas/brotinho-$NOME.mp4" "$NOME.mp4"
+          mkdir "$DIA" && cp "entregas/brotinho-$NOME.mp4" "$DIA/12h.mp4"
 
       - name: Conferir duração (exatamente 7 s, 210 quadros)
         run: |
-          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$NOME.mp4")
-          N=$(ffprobe -v error -select_streams v -count_frames -show_entries stream=nb_read_frames -of csv=p=0 "$NOME.mp4")
-          echo "$NOME.mp4 $D s, $N quadros"
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$DIA/12h.mp4")
+          N=$(ffprobe -v error -select_streams v -count_frames -show_entries stream=nb_read_frames -of csv=p=0 "$DIA/12h.mp4")
+          echo "$DIA/12h.mp4 $D s, $N quadros"
           python3 -c "import sys; sys.exit(abs($D - 7) > 0.001 or int('$N'.strip(',')) != 210)"
 
       - uses: actions/upload-artifact@v4
         with:
-          name: ${{ matrix.nome }}
-          path: ${{ matrix.nome }}.mp4
+          name: ${{ matrix.dia }}_12h
+          path: ${{ matrix.dia }}/12h.mp4
           if-no-files-found: error
 
   publicar:
     needs: render
     runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: brotinho-2026-12-23-a-30
     steps:
+      - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
           path: mp4
-          merge-multiple: true
-      - name: Publicar na Release
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
+      - name: Montar uma pasta por dia
         run: |
-          ls -l mp4
-          gh release create "reels-12h-23a28-12-${{ github.run_id }}" mp4/*.mp4 \
-            --target "$GITHUB_SHA" \
-            --title "Reels 12h, 23 a 28/12 (run ${{ github.run_number }})" \
-            --notes "6 Reels de identificação. Fredoka 600, 1080x1920, 7 s, cenário fixo, final Um dia de cada vez. Roteiros em brotinho/reels/."
+          mkdir -p saida soltos
+          python3 scripts/brotinho_legendas.py
+          gh release download reels-terca-12h-51244450263 -p reels_terca_12h.mp4 -D mp4/2026-12-29_12h
+          mv mp4/2026-12-29_12h/reels_terca_12h.mp4 mp4/2026-12-29_12h/12h.mp4
+          for d in 23 24 25 26 27 28 29 30; do
+            DIA="2026-12-$d"
+            mkdir "saida/$DIA"
+            cp "entregas/$DIA/legendas.txt" "saida/$DIA/"
+            cp "mp4/${DIA}_12h/12h.mp4" "saida/$DIA/12h.mp4"
+            if [ -f "mp4/${DIA}_19h/19h.mp4" ]; then cp "mp4/${DIA}_19h/19h.mp4" "saida/$DIA/19h.mp4"; fi
+            for f in "saida/$DIA"/*.mp4; do cp "$f" "soltos/${DIA}_$(basename "$f")"; done
+            (cd saida && zip -qr "../soltos/$DIA.zip" "$DIA")
+          done
+          ls -lR saida
+      - name: Publicar na Release
+        run: |
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --target "$GITHUB_SHA" \
+            --title "Brotinho: Reels de 23 a 30/12, por dia" \
+            --notes "Um zip por dia (pasta AAAA-MM-DD com os vídeos e legendas.txt) e os MP4 soltos. 1080x1920, 7 s."
+          gh release upload "$TAG" soltos/* --clobber
