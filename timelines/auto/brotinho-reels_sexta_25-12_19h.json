@@ -72,16 +72,16 @@
    },
    {
     "src": "copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV",
-    "de": 52.95,
+    "de": 39.5,
     "dur": 2.0,
     "corte": [
      56,
-     62,
+     120,
      512,
      582
     ],
     "app": true,
-    "util": 0.4
+    "util": 0.7
    }
   ]
  },

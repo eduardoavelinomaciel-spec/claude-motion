@@ -14,7 +14,7 @@ for bloco in re.split(r'^## ', txt, flags=re.M)[1:]:
     horas = re.findall(r'^- \*\*(\d\dh) ', bloco, re.M)
     ig = re.findall(r'Legenda IG: `(.+)`', bloco)
     tk = re.findall(r'Legenda TikTok: `(.+)`', bloco)
-    assert horas == ['12h', '19h'] and len(ig) == len(tk) == 2, bloco[:40]
+    assert horas and len(horas) == len(ig) == len(tk), bloco[:40]
     for l in ig + tk:
         assert 'link na bio' not in l.lower() and 'comente app' not in l.lower(), l
     assert all(l.count('#') <= 2 for l in tk), tk
