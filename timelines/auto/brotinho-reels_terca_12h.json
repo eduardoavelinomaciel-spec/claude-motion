@@ -9,11 +9,9 @@
   "accent": 2,
   "in": 0.0,
   "lines_at": [
-   0.12,
-   0.3,
-   0.48
+   0.05
   ],
-  "dock": 2.1
+  "dock": 0.5
  },
  "beats": [
   {
@@ -26,35 +24,36 @@
    "face": "emocionada",
    "bebe": "dormindo",
    "side": -1,
-   "in": 2.5,
-   "react": 2.75,
-   "out": 5.35
+   "in": 0.5,
+   "react": 0.75,
+   "out": 5.65
   }
  ],
  "turn": {
   "big": [],
-  "calm": 5.1,
-  "lead_at": 5.5,
-  "hero": 5.3,
+  "calm": 5.4,
+  "lead_at": 5.8,
+  "hero": 5.6,
   "words": [],
-  "sprout": 5.5,
-  "hearts": 5.7,
-  "out": 5.35
+  "sprout": 5.8,
+  "hearts": 6.0,
+  "out": 5.65
  },
  "cta": {
   "lines": [
-   "Um dia de",
-   "cada vez 🌱"
+   "Conheça o app",
+   "Mamãe Nutre 🌱"
   ],
   "accent": 1,
   "sticker": true,
   "face": "sorrindo",
-  "in": 5.5,
-  "pill": 5.6,
-  "typeStart": 5.85,
-  "typeEnd": 5.85,
+  "in": 5.8,
+  "pill": 5.9,
+  "typeStart": 6.15,
+  "typeEnd": 6.15,
   "end": 7.0
  },
+ "corte": true,
  "duration": 7.0,
  "id": "TER-22-12-12H",
  "layout": "reel",

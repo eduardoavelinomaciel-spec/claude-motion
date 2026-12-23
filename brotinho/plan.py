@@ -22,6 +22,9 @@ def exact(t, tp):
     """Campo "tempos" do roteiro: horários exatos pedidos, no lugar da contagem de palavras. Cada tela termina de sair
     no instante em que a próxima entra, e a personagem já sorri quando o card final aparece."""
     t["hook"]["dock"] = round(tp["beats"][0][0] - 0.4, 2)  # o gancho sai em 0,4 s
+    if tp.get("corte"):  # capa parada desde o quadro 0 e corte seco; textos entram inteiros, sem letra cortada
+        t["corte"] = True
+        t["hook"].update({"lines_at": [0.05], "dock": tp["beats"][0][0]})
     for b, (a, z) in zip(t["beats"], tp["beats"], strict=True):
         b.update({"in": a, "react": round(a + 0.25, 2), "out": round(z - 0.15, 2)})  # o card fixo sai em 0,15 s
     c = tp["cta"]

@@ -14,6 +14,7 @@ export type ReelTL = {
   layout?: 'reel' | 'story';
   night?: boolean;
   fixo?: boolean;  // cenário 100% estático (só rosto e textos animam) e cards sem caixa vazia
+  corte?: boolean;  // capa parada no quadro 0, corte seco para o 1º card e textos que entram inteiros (sem máscara)
   mae?: Mae;
   fps: number;
   duration: number;
@@ -63,16 +64,16 @@ const faceAt = (tl: ReelTL, t: number): Face => {
 
 const big = (size: number): React.CSSProperties => ({fontFamily: F.round, fontWeight: 600, fontSize: size, lineHeight: 1.08, color: C.brown, letterSpacing: '-0.02em'});
 
-const Card: React.FC<{t: number; frame: number; b: Beat; top: number; fixo?: boolean}> = ({t, frame, b, top, fixo}) => {
+const Card: React.FC<{t: number; frame: number; b: Beat; top: number; fixo?: boolean; corte?: boolean}> = ({t, frame, b, top, fixo, corte}) => {
   // fixo: a caixa só existe com texto (entra em b.in junto com a 1ª linha e sai em 0,15 s)
   if (t < (fixo ? b.in : b.in - 0.05) || t > b.out + (fixo ? 0.2 : 0.4)) return null;
   const k = sp(frame, b.in, {damping: 15, stiffness: 170});
   const out = prog(t, b.out, b.out + (fixo ? 0.15 : 0.3), easeIn);
   return (
     <div style={{position: 'absolute', left: 90, right: 90, top, padding: '44px 40px', borderRadius: 56, background: C.cream, boxShadow: `0 12px 0 ${C.bgDeep}`, textAlign: 'center', ...big(68), lineHeight: 1.12,
-      opacity: clamp(k * 3) * (1 - out), transform: `translateY(${(1 - k) * 50 - out * 30}px) scale(${0.94 + 0.06 * k})`}}>
+      opacity: (corte ? 1 : clamp(k * 3)) * (1 - out), transform: `translateY(${(1 - k) * (corte ? 20 : 50) - out * 30}px) scale(${0.94 + 0.06 * k})`}}>
       {b.text.map((l, i) => (
-        <div key={i}><Mask k={prog(t, b.in + (fixo ? 0 : 0.05) + i * 0.12, b.in + (fixo ? 0 : 0.05) + 0.6 + i * 0.12, easeOut)}>{l}</Mask></div>
+        <div key={i}><Mask k={corte ? 1 : prog(t, b.in + (fixo ? 0 : 0.05) + i * 0.12, b.in + (fixo ? 0 : 0.05) + 0.6 + i * 0.12, easeOut)}>{l}</Mask></div>
       ))}
       {b.style === 'checklist' && b.items ? (
         <div style={{display: 'inline-block', textAlign: 'left', marginTop: 18, fontSize: 58, fontWeight: 500}}>
@@ -187,14 +188,14 @@ const Prop: React.FC<{kind: string; t: number; frame: number; at: number; until:
 };
 
 const HookTitle: React.FC<{tl: ReelTL; t: number}> = ({tl, t}) => {
-  const out = prog(t, tl.hook.dock, tl.hook.dock + 0.4, easeIn);
+  const out = tl.corte ? (t >= tl.hook.dock ? 1 : 0) : prog(t, tl.hook.dock, tl.hook.dock + 0.4, easeIn);
   if (out >= 1) return null;
   const acc = tl.hook.accent ?? tl.hook.lines.length - 1;
-  const under = prog(t, 0.9, 1.5, easeOut);
+  const under = tl.corte ? 1 : prog(t, 0.9, 1.5, easeOut);
   return (
     <div style={{position: 'absolute', left: 60, right: 60, top: 330, textAlign: 'center', ...big(88), lineHeight: 1.12}}>
       {tl.hook.lines.map((l, i) => {
-        const settle = 1 - prog(t, tl.hook.lines_at[i] - 0.12, tl.hook.lines_at[i] + 0.6, easeOut);
+        const settle = tl.corte ? 0 : 1 - prog(t, tl.hook.lines_at[i] - 0.12, tl.hook.lines_at[i] + 0.6, easeOut);
         return (
           <div key={i} style={{transform: `translateY(${settle * 26}px)`, color: i === acc ? C.sageDark : C.brown}}>
             <Mask k={1} out={clamp(out * 1.3 - i * 0.1)}>{l}</Mask>
@@ -293,7 +294,8 @@ const PillIcon: React.FC<{icon?: string}> = ({icon}) => {
 
 const CTA: React.FC<{tl: ReelTL; t: number; frame: number}> = ({tl, t, frame}) => {
   const c = tl.cta;
-  if (t < c.in - 0.05) return null;
+  if (t < (tl.corte ? c.in : c.in - 0.05)) return null;
+  const pop = tl.corte ? sp(frame, c.in, POP) : 1;
   const pill = sp(frame, c.pill, POP);
   const typedText = c.typed ?? '';
   const typed = Math.floor(clamp(prog(t, c.typeStart, c.typeEnd, (x) => x)) * typedText.length + 0.0001);
@@ -303,10 +305,10 @@ const CTA: React.FC<{tl: ReelTL; t: number; frame: number}> = ({tl, t, frame}) =
   // long lines shrink instead of wrapping into the scene below (960 px wide, ~0.5 em per glyph)
   const size = Math.min(c.lines.length > 2 ? 96 : 104, Math.floor(960 / (Math.max(...c.lines.map((l) => l.length)) * 0.5)));
   return (
-    <div style={{position: 'absolute', left: 60, right: 60, top: 300, textAlign: 'center'}}>
+    <div style={{position: 'absolute', left: 60, right: 60, top: 300, textAlign: 'center', transform: `scale(${0.88 + 0.12 * pop})`}}>
       {c.lines.map((l, i) => (
         <div key={i} style={{...big(size), whiteSpace: 'nowrap'}}>
-          <Mask k={prog(t, c.in + i * 0.12, c.in + i * 0.12 + 0.6, easeOut)} style={i === acc ? {color: C.sageDark} : undefined}>{l}</Mask>
+          <Mask k={tl.corte ? 1 : prog(t, c.in + i * 0.12, c.in + i * 0.12 + 0.6, easeOut)} style={i === acc ? {color: C.sageDark} : undefined}>{l}</Mask>
         </div>
       ))}
       {c.sticker ? null : (
@@ -407,7 +409,7 @@ export const BrotinhoReel: React.FC<{tl: ReelTL}> = ({tl}) => {
         b.style === 'bubble' ? (
           <Bubble key={i} t={t} frame={frame} beat={b} side={b.side < 0 ? -1 : 1} lines={b.text} />
         ) : (
-          <Card key={i} t={t} frame={frame} b={b} top={story ? 350 : 410} fixo={tl.fixo} />
+          <Card key={i} t={t} frame={frame} b={b} top={story ? 350 : 410} fixo={tl.fixo} corte={tl.corte} />
         ),
       )}
       <HeroText tl={tl} t={t} frame={frame} />
