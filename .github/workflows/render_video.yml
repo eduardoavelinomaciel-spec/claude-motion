@@ -21,6 +21,7 @@ jobs:
   render:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
         include:
           - {dia: '2026-12-23', hora: 19h, nome: reels_quarta_23-12_19h}

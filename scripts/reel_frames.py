@@ -21,8 +21,13 @@ os.makedirs(work)
 IMG = ['--image-format=jpeg', '--jpeg-quality=95', '--log=error']
 
 
-def run(cmd):
-    subprocess.run(cmd, check=True)
+def run(cmd, tentativas=3):
+    # no GitHub Actions o Chrome às vezes não abre a tempo: tenta de novo antes de desistir
+    for n in range(1, tentativas + 1):
+        if subprocess.run(cmd).returncode == 0:
+            return
+        print(f'falhou ({n}/{tentativas})', flush=True)
+    sys.exit(1)
 
 
 run(['npx', 'remotion', 'render', 'BrotinhoReel', work, '--sequence', f'--props={props}', '--concurrency=2'] + IMG)
