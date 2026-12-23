@@ -1,0 +1,10 @@
+{
+ "id": "TER-22-12-12H", "mae": "clara", "fixo": true,
+ "hook": {"lines": ["Ninguém fala", "dessa parte da", "maternidade..."], "accent": 2},
+ "beats": [
+  {"text": ["Você sente saudade de", "quem era antes, mesmo", "amando seu bebê 💛"], "style": "card", "face": "emocionada", "bebe": "dormindo"}
+ ],
+ "hero": {"big": []},
+ "cta": {"lines": ["Um dia de", "cada vez 🌱"], "accent": 1, "sticker": true, "face": "sorrindo"},
+ "tempos": {"beats": [[2.5, 5.5]], "cta": 5.5, "fim": 7.0}
+}

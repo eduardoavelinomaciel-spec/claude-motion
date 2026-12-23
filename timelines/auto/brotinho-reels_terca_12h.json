@@ -1,0 +1,64 @@
+{
+ "fps": 30,
+ "hook": {
+  "lines": [
+   "Ninguém fala",
+   "dessa parte da",
+   "maternidade..."
+  ],
+  "accent": 2,
+  "in": 0.0,
+  "lines_at": [
+   0.12,
+   0.3,
+   0.48
+  ],
+  "dock": 2.1
+ },
+ "beats": [
+  {
+   "text": [
+    "Você sente saudade de",
+    "quem era antes, mesmo",
+    "amando seu bebê 💛"
+   ],
+   "style": "card",
+   "face": "emocionada",
+   "bebe": "dormindo",
+   "side": -1,
+   "in": 2.5,
+   "react": 2.75,
+   "out": 5.35
+  }
+ ],
+ "turn": {
+  "big": [],
+  "calm": 5.1,
+  "lead_at": 5.5,
+  "hero": 5.3,
+  "words": [],
+  "sprout": 5.5,
+  "hearts": 5.7,
+  "out": 5.35
+ },
+ "cta": {
+  "lines": [
+   "Um dia de",
+   "cada vez 🌱"
+  ],
+  "accent": 1,
+  "sticker": true,
+  "face": "sorrindo",
+  "in": 5.5,
+  "pill": 5.6,
+  "typeStart": 5.85,
+  "typeEnd": 5.85,
+  "end": 7.0
+ },
+ "duration": 7.0,
+ "id": "TER-22-12-12H",
+ "layout": "reel",
+ "night": false,
+ "fixo": true,
+ "mae": "clara"
+}

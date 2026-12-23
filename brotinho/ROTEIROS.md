@@ -65,8 +65,21 @@ Dois horários por dia: **12h = Topo de Funil** (animação ampla, alcance) e **
 | Dom 20/12 | 19h00 | `reels_cozinha_pronto.mp4` | Mãe real na cozinha | Pronto |
 | Seg 21/12 | 12h00 | `reels_segunda_12h.mp4` | Animação: 3 coisas do pós-parto | Pronto |
 | Seg 21/12 | 19h00 | `reels_segunda_19h.mp4` (14 s): erro comum dos horários de estímulo e descanso, sem entregar receita | Conversão / App | Pronto |
-| Ter 22/12 | 12h00 | Animação de maternidade ampla | Topo de funil | A criar |
+| Ter 22/12 | 12h00 | `reels_terca_12h.mp4` (7 s): saudade de quem era antes, card final sorrindo | Topo de funil | Pronto |
 | Ter 22/12 | 19h00 | `reels_mae_pronto.mp4` | Depoimento completo da mãe real | Pronto |
+
+Legendas do `reels_terca_12h.mp4`:
+
+- Instagram:
+  > Ninguém fala dessa parte da maternidade: dá saudade de quem a gente era antes. E isso não diminui em nada o amor pelo seu bebê 💛
+  >
+  > Um dia de cada vez, mamãe 🌱
+  >
+  > Do que você mais sente saudade? Conta aqui nos comentários 👇
+  >
+  > #maternidade #maternidadereal #vidademae #brotinhodemae
+- TikTok:
+  > Dá saudade de quem a gente era antes, mesmo amando muito 💛 #maternidade #maternidadereal
 
 Stories ficam fora deste plano. O ciclo S1 a S7 já existente pode seguir se você quiser, mas não conta para a meta.
 

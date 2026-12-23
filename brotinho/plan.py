@@ -18,6 +18,19 @@ def words(lines):
     return sum(len(l.split()) for l in lines)
 
 
+def exact(t, tp):
+    """Campo "tempos" do roteiro: horários exatos pedidos, no lugar da contagem de palavras. Cada tela termina de sair
+    no instante em que a próxima entra, e a personagem já sorri quando o card final aparece."""
+    t["hook"]["dock"] = round(tp["beats"][0][0] - 0.4, 2)  # o gancho sai em 0,4 s
+    for b, (a, z) in zip(t["beats"], tp["beats"], strict=True):
+        b.update({"in": a, "react": round(a + 0.25, 2), "out": round(z - 0.15, 2)})  # o card fixo sai em 0,15 s
+    c = tp["cta"]
+    t["turn"].update({"calm": round(c - 0.4, 2), "lead_at": c, "hero": round(c - 0.2, 2), "sprout": c,
+                      "hearts": round(c + 0.2, 2), "out": round(c - 0.15, 2)})
+    t["cta"].update({"in": c, "pill": round(c + 0.1, 2), "typeStart": round(c + 0.35, 2), "typeEnd": round(c + 0.35, 2), "end": tp["fim"]})
+    return tp["fim"]
+
+
 def plan(s):
     t = {"fps": 30}
     hook = s["hook"]
@@ -55,6 +68,8 @@ def plan(s):
     if s.get("layout") == "story":
         end = max(end, cin + 3.4)
     t["cta"] = {**cta, "in": round(cin, 2), "pill": round(pill, 2), "typeStart": round(ts, 2), "typeEnd": round(te, 2), "end": round(end, 2)}
+    if s.get("tempos"):
+        end = exact(t, s["tempos"])
     t["duration"] = math.ceil(end * 10) / 10
     t["id"] = s.get("id", "")
     t["layout"] = s.get("layout", "reel")
