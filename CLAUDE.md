@@ -39,7 +39,7 @@ Meta principal: 1ª venda do app de amamentação **Mamãe Nutre** sem deixar o 
   - `5.8s–7.0s` (`1.2s`): card final animado da personagem sorrindo com `"Conheça o app Mamãe Nutre 🌱"` (texto neutro, nunca usar `"Comente APP"` nem citar `"link na bio"`).
 
 ### 4. Calendário e método aplicado
-- Calendário ativo começa em **quinta, 24/12/2026** (Dia 3 original), mantendo domingo em **27/12/2026**, segunda em **28/12/2026** e movendo o Dia 1 original para **terça, 29/12/2026** e terminando em **quinta, 31/12/2026** (16 Reels; os dois de quarta, 23/12, passaram para 31/12, às 12h e às 19h). Saídas em pastas `AAAA-MM-DD/` (`12h.mp4`, `19h.mp4`, `legendas.txt`) nas Releases.
+- Calendário ativo começa em **quinta, 24/12/2026** (Dia 3 original), mantendo domingo em **27/12/2026**, segunda em **28/12/2026** e movendo o Dia 1 original para **terça, 29/12/2026** e terminando em **sexta, 01/01/2027** (17 Reels; 24/12 às 12h é o especial de Natal e o vídeo que estava lá passou para 01/01 às 12h; os dois de quarta, 23/12, passaram para 31/12, às 12h e às 19h). Saídas em pastas `AAAA-MM-DD/` (`12h.mp4`, `19h.mp4`, `legendas.txt`) nas Releases.
 - Espinha fixa (T.R.V.L + A.C.E + V.E.N.D.A + A.T.O.M): **Atenção** (capa `0.5s`) -> **Tensão / Exemplo Real / Prova** (miolo `5.3s`) -> **Oportunidade / Desejo** -> **Movimento neutro** (card final `1.2s`).
 - Não entregar o passo a passo completo dos protocolos de graça nos vídeos das 19h.
 

@@ -6,7 +6,6 @@ import os
 import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ANO = 2026
 txt = open(os.path.join(ROOT, 'brotinho', 'CRONOGRAMA_7_DIAS.md'), encoding='utf-8').read()
 
 for bloco in re.split(r'^## ', txt, flags=re.M)[1:]:
@@ -18,7 +17,7 @@ for bloco in re.split(r'^## ', txt, flags=re.M)[1:]:
     for l in ig + tk:
         assert 'link na bio' not in l.lower() and 'comente app' not in l.lower(), l
     assert all(l.count('#') <= 2 for l in tk), tk
-    pasta = os.path.join(ROOT, 'entregas', f'{ANO}-{mes}-{dia}')
+    pasta = os.path.join(ROOT, 'entregas', f'{2027 if mes == "01" else 2026}-{mes}-{dia}')
     os.makedirs(pasta, exist_ok=True)
     partes = [f'{h}\n\nInstagram:\n{i}\n\nTikTok:\n{t}\n' for h, i, t in zip(horas, ig, tk)]
     with open(os.path.join(pasta, 'legendas.txt'), 'w', encoding='utf-8') as f:

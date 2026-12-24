@@ -1,4 +1,4 @@
-name: Render Reels por dia (24 a 31/12)
+name: Render Reels por dia (24/12 a 01/01)
 
 # Disparo manual: gh workflow run render_video.yml (com -f publicar=false só renderiza, para conferir os artefatos)
 # Renderiza os Reels da lista abaixo (brotinho/CRONOGRAMA_7_DIAS.md) e completa a Release fixa brotinho-2026-12-23-a-30:
@@ -24,7 +24,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {dia: '2026-12-31', hora: 19h, nome: reels_quarta_23-12_19h}
+          - {dia: '2026-12-24', hora: 12h, nome: reels_natal_24-12_12h}
+          - {dia: '2027-01-01', hora: 12h, nome: reels_quinta_24-12_12h}
     env:
       NOME: ${{ matrix.nome }}
       DIA: ${{ matrix.dia }}
@@ -87,8 +88,7 @@ jobs:
           mkdir -p saida soltos
           python3 scripts/brotinho_legendas.py
           gh release download "$TAG" -p '*.mp4' -D publicados
-          for d in 24 25 26 27 28 29 30 31; do
-            DIA="2026-12-$d"
+          for DIA in 2026-12-24 2026-12-25 2026-12-26 2026-12-27 2026-12-28 2026-12-29 2026-12-30 2026-12-31 2027-01-01; do
             mkdir "saida/$DIA"
             cp "entregas/$DIA/legendas.txt" "saida/$DIA/"
             for h in $(grep -E '^(12|19)h$' "entregas/$DIA/legendas.txt"); do

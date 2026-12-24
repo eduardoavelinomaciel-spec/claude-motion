@@ -1,0 +1,47 @@
+{
+ "id": "NATAL_24-12-12H",
+ "mae": "clara",
+ "fixo": true,
+ "hook": {
+  "lines": [
+   "POV:",
+   "ceia de mãe"
+  ],
+  "accent": 1
+ },
+ "beats": [
+  {
+   "text": [
+    "A ceia esfriou,",
+    "mas o bebê mamou"
+   ],
+   "style": "card",
+   "face": "emocionada",
+   "bebe": "dormindo"
+  }
+ ],
+ "hero": {
+  "big": []
+ },
+ "cta": {
+  "lines": [
+   "Um dia de",
+   "cada vez 🌱"
+  ],
+  "accent": 1,
+  "sticker": true,
+  "face": "sorrindo"
+ },
+ "tempos": {
+  "corte": true,
+  "beats": [
+   [
+    0.5,
+    5.8
+   ]
+  ],
+  "cta": 5.8,
+  "fim": 7.0
+ },
+ "natal": true
+}
