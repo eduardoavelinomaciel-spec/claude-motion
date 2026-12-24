@@ -1,18 +1,9 @@
-# Cronograma — @brotinhodemae (23/12 a 31/12/2026 · 16 Reels de 7.0s)
+# Cronograma — @brotinhodemae (24/12 a 31/12/2026 · 16 Reels de 7.0s)
 
 Ritmo fixo: **12h** (identificação materna) e **19h** (prova real + tela do app Mamãe Nutre), sempre com **7 horas de intervalo**.
 Áudio no Instagram: música instrumental em alta no volume **5%** (vídeos brutos 100% mutados, com zoom 108%–115% e ajuste sutil de brilho/contraste nos clipes das 19h).
 TikTok: legenda curta com no máximo **2 hashtags** e sem mencionar link clicável na bio.
 Saídas: uma pasta por dia, `AAAA-MM-DD/` com `12h.mp4`, `19h.mp4` e `legendas.txt`, publicada como `AAAA-MM-DD.zip` na Release `brotinho-2026-12-23-a-30`. Os `legendas.txt` ficam em `entregas/AAAA-MM-DD/` e são gerados deste arquivo por `python3 scripts/brotinho_legendas.py`.
-
-## Quarta, 23/12 (antigo Dia 2)
-- **19h · Prova / App (Prova Social)**
-  - Capa (`0.0s–0.5s`): `"Olha esse resultado"`
-  - Miolo (`0.5s–3.8s`): `midia/IMG_5138_8A6_Sm.mov` (`00:13.2–00:16.5`, coletor em `180ml`, zoom 108%–115%) | Texto: `"Rotina simples, leite garantido no dia"`
-  - App (`3.8s–5.8s`): lista de protocolos em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:41.5–00:43.5`, recorte superior)
-  - Final (`5.8s–7.0s`): `"Conheça o app Mamãe Nutre 🌱"`
-  - Legenda IG: `Ter os protocolos organizados em um lugar só tira o peso de ficar procurando resposta no cansaço.`
-  - Legenda TikTok: `Rotina simples faz diferença no dia. #amamentacao #leitematerno`
 
 ## Quinta, 24/12 (antigo Dia 3)
 - **12h · Identificação (Listagem)**
@@ -121,10 +112,17 @@ Saídas: uma pasta por dia, `AAAA-MM-DD/` com `12h.mp4`, `19h.mp4` e `legendas.t
   - Legenda TikTok: `Quatro dias seguindo uma rotina organizada. #amamentacao #leitematerno`
 
 ## Quinta, 31/12
-Movido de quarta, 23/12 (não foi postado no dia).
+Os dois vídeos vieram de quarta, 23/12 (não foram postados no dia).
 - **12h · Identificação (POV)**
   - Capa (`0.0s–0.5s`): `"POV: maternidade real"`
   - Miolo (`0.5s–5.8s`): cena/animação fixa da mãe | Texto: `"Ninguém avisa o quanto o silêncio pesa"`
   - Final (`5.8s–7.0s`): `"Um dia de cada vez 🌱"`
   - Legenda IG: `Às vezes a casa inteira dorme e só você fica acordada ouvindo os próprios pensamentos. Como foi a noite por aí?`
   - Legenda TikTok: `O silêncio da casa também pesa às vezes. #maternidadereal #maedebebe`
+- **19h · Prova / App (Prova Social)**
+  - Capa (`0.0s–0.5s`): `"Olha esse resultado"`
+  - Miolo (`0.5s–3.8s`): `midia/IMG_5138_8A6_Sm.mov` (`00:13.2–00:16.5`, coletor em `180ml`, zoom 108%–115%) | Texto: `"Rotina simples, leite garantido no dia"`
+  - App (`3.8s–5.8s`): lista de protocolos em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:41.5–00:43.5`, recorte superior)
+  - Final (`5.8s–7.0s`): `"Conheça o app Mamãe Nutre 🌱"`
+  - Legenda IG: `Ter os protocolos organizados em um lugar só tira o peso de ficar procurando resposta no cansaço.`
+  - Legenda TikTok: `Rotina simples faz diferença no dia. #amamentacao #leitematerno`
