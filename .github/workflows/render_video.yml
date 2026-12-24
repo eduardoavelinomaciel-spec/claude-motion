@@ -19,12 +19,28 @@ permissions:
 
 jobs:
   render:
-    runs-on: ubuntu-latest
+    # fixo na 24.04 (ffmpeg 6): com o ffmpeg 8 da ubuntu-latest o mp4 saiu com 8 px pretos na borda direita
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
       matrix:
         include:
           - {dia: '2026-12-24', hora: 12h, nome: reels_natal_24-12_12h}
+          - {dia: '2026-12-24', hora: 19h, nome: reels_quinta_24-12_19h}
+          - {dia: '2026-12-25', hora: 12h, nome: reels_sexta_25-12_12h}
+          - {dia: '2026-12-25', hora: 19h, nome: reels_sexta_25-12_19h}
+          - {dia: '2026-12-26', hora: 12h, nome: reels_sabado_26-12_12h}
+          - {dia: '2026-12-26', hora: 19h, nome: reels_sabado_26-12_19h}
+          - {dia: '2026-12-27', hora: 12h, nome: reels_domingo_27-12_12h}
+          - {dia: '2026-12-27', hora: 19h, nome: reels_domingo_27-12_19h}
+          - {dia: '2026-12-28', hora: 12h, nome: reels_segunda_28-12_12h}
+          - {dia: '2026-12-28', hora: 19h, nome: reels_segunda_28-12_19h}
+          - {dia: '2026-12-29', hora: 12h, nome: reels_terca_12h}
+          - {dia: '2026-12-29', hora: 19h, nome: reels_terca_29-12_19h}
+          - {dia: '2026-12-30', hora: 12h, nome: reels_quarta_30-12_12h}
+          - {dia: '2026-12-30', hora: 19h, nome: reels_quarta_30-12_19h}
+          - {dia: '2026-12-31', hora: 12h, nome: reels_quarta_23-12_12h}
+          - {dia: '2026-12-31', hora: 19h, nome: reels_quarta_23-12_19h}
           - {dia: '2027-01-01', hora: 12h, nome: reels_quinta_24-12_12h}
     env:
       NOME: ${{ matrix.nome }}
@@ -64,6 +80,9 @@ jobs:
           N=$(ffprobe -v error -select_streams v -count_frames -show_entries stream=nb_read_frames -of csv=p=0 "$DIA/$HORA.mp4")
           echo "$DIA/$HORA.mp4 $D s, $N quadros"
           python3 -c "import sys; sys.exit(abs($D - 7) > 0.001 or int('$N'.strip(',')) != 210)"
+
+      - name: Conferir bordas (sem faixa preta)
+        run: python3 scripts/brotinho_bordas.py "$DIA/$HORA.mp4"
 
       - uses: actions/upload-artifact@v4
         with:
