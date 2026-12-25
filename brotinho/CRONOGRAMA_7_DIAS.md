@@ -21,12 +21,12 @@ Saídas: uma pasta por dia, `AAAA-MM-DD/` com `12h.mp4`, `19h.mp4` e `legendas.t
   - Legenda TikTok: `Pequeno ajuste na rotina, mais tranquilidade. #amamentacao #ordenha`
 
 ## Sexta, 25/12 (antigo Dia 4)
-- **12h · Identificação (Desabafo)**
-  - Capa (`0.0s–0.5s`): `"Só quem é mãe sabe"`
-  - Miolo (`0.5s–5.8s`): cena/animação fixa da mãe | Texto: `"Tomar café frio e ainda sorrir pro bebê"`
+- **12h · Especial de Natal (Identificação)** (o "Tomar café frio e ainda sorrir pro bebê" ficou guardado em `brotinho/reels/reels_sexta_25-12_12h.json`, sem data)
+  - Capa (`0.0s–0.5s`): `"Natal com bebê é assim"`
+  - Miolo (`0.5s–5.8s`): cena/animação fixa da mãe com pisca-pisca parado na cortina e arvorezinha | Texto: `"Passou de colo em colo e só dormiu no meu"`
   - Final (`5.8s–7.0s`): `"Um dia de cada vez 🌱"`
-  - Legenda IG: `O café esfria na xícara e a gente derrete com um sorriso. Quantas vezes você já esquentou o seu hoje?`
-  - Legenda TikTok: `Quem mais esquece o café pela casa? #maternidadereal #vidademae`
+  - Legenda IG: `Todo mundo quis segurar, mas o soninho só veio no colo da mãe. Aí também foi assim hoje?`
+  - Legenda TikTok: `O melhor lugar do Natal é o colo da mãe. #maternidadereal #natal`
 - **19h · Prova / App (Transformação)**
   - Capa (`0.0s–0.5s`): `"Mudou minha rotina"`
   - Miolo (`0.5s–3.8s`): `midia/image_8K2Bkv.png` (dois coletores lado a lado na cama com zoom lento 108%–115%) | Texto: `"Menos dúvida no dia, mais leite guardado"`
