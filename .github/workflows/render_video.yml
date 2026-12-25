@@ -4,7 +4,7 @@ name: Render Reels por dia (24/12 a 01/01)
 # Renderiza os Reels da lista abaixo (brotinho/CRONOGRAMA_7_DIAS.md) e completa a Release fixa brotinho-2026-12-23-a-30:
 # AAAA-MM-DD.zip (pasta do dia com 12h.mp4, 19h.mp4 e legendas.txt) e os MP4 soltos. Os MP4 já publicados na
 # Release são reaproveitados. Para refazer um vídeo, incluir na lista {dia, hora, nome}.
-# Versões anteriores (Reels das 12h por dia; terça 12h; segunda 19h; mãe real + cozinha): ver o histórico do arquivo.
+# Versões anteriores (os 17 Reels juntos; Reels das 12h por dia; terça 12h; segunda 19h; mãe real + cozinha): ver o histórico do arquivo.
 
 on:
   workflow_dispatch:
@@ -25,23 +25,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {dia: '2026-12-24', hora: 12h, nome: reels_natal_24-12_12h}
-          - {dia: '2026-12-24', hora: 19h, nome: reels_quinta_24-12_19h}
           - {dia: '2026-12-25', hora: 12h, nome: reels_sexta_25-12_12h}
-          - {dia: '2026-12-25', hora: 19h, nome: reels_sexta_25-12_19h}
-          - {dia: '2026-12-26', hora: 12h, nome: reels_sabado_26-12_12h}
-          - {dia: '2026-12-26', hora: 19h, nome: reels_sabado_26-12_19h}
-          - {dia: '2026-12-27', hora: 12h, nome: reels_domingo_27-12_12h}
-          - {dia: '2026-12-27', hora: 19h, nome: reels_domingo_27-12_19h}
-          - {dia: '2026-12-28', hora: 12h, nome: reels_segunda_28-12_12h}
-          - {dia: '2026-12-28', hora: 19h, nome: reels_segunda_28-12_19h}
-          - {dia: '2026-12-29', hora: 12h, nome: reels_terca_12h}
-          - {dia: '2026-12-29', hora: 19h, nome: reels_terca_29-12_19h}
-          - {dia: '2026-12-30', hora: 12h, nome: reels_quarta_30-12_12h}
-          - {dia: '2026-12-30', hora: 19h, nome: reels_quarta_30-12_19h}
-          - {dia: '2026-12-31', hora: 12h, nome: reels_quarta_23-12_12h}
-          - {dia: '2026-12-31', hora: 19h, nome: reels_quarta_23-12_19h}
-          - {dia: '2027-01-01', hora: 12h, nome: reels_quinta_24-12_12h}
     env:
       NOME: ${{ matrix.nome }}
       DIA: ${{ matrix.dia }}

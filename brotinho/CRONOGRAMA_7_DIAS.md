@@ -23,10 +23,10 @@ Saídas: uma pasta por dia, `AAAA-MM-DD/` com `12h.mp4`, `19h.mp4` e `legendas.t
 ## Sexta, 25/12 (antigo Dia 4)
 - **12h · Identificação (Desabafo)**
   - Capa (`0.0s–0.5s`): `"Só quem é mãe sabe"`
-  - Miolo (`0.5s–5.8s`): cena/animação fixa da mãe | Texto: `"Tomar água fria e ainda sorrir pro bebê"`
+  - Miolo (`0.5s–5.8s`): cena/animação fixa da mãe | Texto: `"Tomar café frio e ainda sorrir pro bebê"`
   - Final (`5.8s–7.0s`): `"Um dia de cada vez 🌱"`
-  - Legenda IG: `A gente deixa o próprio copo para depois e mesmo assim derrete com um sorriso. Já bebeu água hoje?`
-  - Legenda TikTok: `Quem mais esquece o copo pela casa? #maternidadereal #vidademae`
+  - Legenda IG: `O café esfria na xícara e a gente derrete com um sorriso. Quantas vezes você já esquentou o seu hoje?`
+  - Legenda TikTok: `Quem mais esquece o café pela casa? #maternidadereal #vidademae`
 - **19h · Prova / App (Transformação)**
   - Capa (`0.0s–0.5s`): `"Mudou minha rotina"`
   - Miolo (`0.5s–3.8s`): `midia/image_8K2Bkv.png` (dois coletores lado a lado na cama com zoom lento 108%–115%) | Texto: `"Menos dúvida no dia, mais leite guardado"`

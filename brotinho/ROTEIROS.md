@@ -9,7 +9,7 @@ Regras de formato, legendas, clipes e render: seção "Brotinho de Mãe" do `CLA
 | 12h | POV | "POV: maternidade real" | "Ninguém avisa o quanto o silêncio pesa" |
 | 12h | Desabafo | "Preciso confessar..." | "Já chorei achando que não ia dar conta" |
 | 12h | Listagem | "3 coisas que cansam" | "Culpa, palpite e olhar o relógio o tempo todo" |
-| 12h | Desabafo | "Só quem é mãe sabe" | "Tomar água fria e ainda sorrir pro bebê" |
+| 12h | Desabafo | "Só quem é mãe sabe" | "Tomar café frio e ainda sorrir pro bebê" |
 | 19h | Antes/Depois | "Semanas atrás / Hoje" | "Do aperto na ordenha ao alívio no frasco" |
 | 19h | Prova Social | "Olha esse resultado" | "Rotina simples, leite garantido no dia" |
 | 19h | Descoberta | "O que ninguém conta" | "Pequeno ajuste na rotina mudou o frasco" |
