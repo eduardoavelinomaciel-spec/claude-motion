@@ -26,6 +26,9 @@ jobs:
       matrix:
         include:
           - {dia: '2026-12-25', hora: 19h, nome: reels_sexta_25-12_19h}
+          - {dia: '2026-12-26', hora: 19h, nome: reels_sabado_26-12_19h}
+          - {dia: '2026-12-28', hora: 19h, nome: reels_segunda_28-12_19h}
+          - {dia: '2026-12-29', hora: 19h, nome: reels_terca_29-12_19h}
     env:
       NOME: ${{ matrix.nome }}
       DIA: ${{ matrix.dia }}

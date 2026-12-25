@@ -35,7 +35,7 @@ Meta principal: 1ª venda do app de amamentação **Mamãe Nutre** sem deixar o 
 - **19h (prova real e app — foco em A / Autoridade e E / Engajamento do A.C.E):**
   - `0.0s–0.5s`: capa ilustrada no frame `00:00` com título da estratégia (sem trava proibindo promessas; manter inclusive `"Rotina simples, leite garantido no dia"`).
   - `0.5s–3.8s` (`3.3s`): prova real da mãe com o leite (foto ou vídeo limpo com a proteção da seção 2).
-  - `3.8s–5.8s` (`2.0s`): corte suave único para uma tela legível do app **Mamãe Nutre** (recortando a parte inferior quando vier do vídeo de 59s para remover a pessoa no canto).
+  - `3.8s–5.8s` (`2.0s`): corte suave único para uma tela legível do app **Mamãe Nutre**, já rolando desde o início, sem capa ou imagem parada antes (recortando a parte inferior quando vier do vídeo de 59s para remover a pessoa no canto).
   - `5.8s–7.0s` (`1.2s`): card final animado da personagem sorrindo com `"Conheça o app Mamãe Nutre 🌱"` (texto neutro, nunca usar `"Comente APP"` nem citar `"link na bio"`).
 
 ### 4. Calendário e método aplicado
