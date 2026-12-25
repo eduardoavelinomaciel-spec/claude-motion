@@ -30,7 +30,7 @@ Saídas: uma pasta por dia, `AAAA-MM-DD/` com `12h.mp4`, `19h.mp4` e `legendas.t
 - **19h · Prova / App (Transformação)**
   - Capa (`0.0s–0.5s`): `"Mudou minha rotina"`
   - Miolo (`0.5s–3.8s`): `midia/image_8K2Bkv.png` (dois coletores lado a lado na cama com zoom lento 108%–115%) | Texto: `"Menos dúvida no dia, mais leite guardado"`
-  - App (`3.8s–5.8s`): capa do app em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:39.5–00:40.2`, último quadro parado até `2.0s`, recorte superior)
+  - App (`3.8s–5.8s`): capa do app e lista de protocolos rolando em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:40.1–00:42.1`, recorte superior)
   - Final (`5.8s–7.0s`): `"Conheça o app Mamãe Nutre 🌱"`
   - Legenda IG: `Sair da dúvida constante devolve paz para a rotina com o bebê.`
   - Legenda TikTok: `Menos dúvida no dia a dia da ordenha. #amamentacao #leitematerno`
