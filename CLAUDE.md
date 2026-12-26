@@ -31,12 +31,12 @@ Meta principal: 1ª venda do app de amamentação **Mamãe Nutre** sem deixar o 
 - **12h (identificação e compartilhamento — foco em C / Conexão do A.C.E):**
   - `0.0s–0.5s`: capa ilustrada no frame `00:00` com hook curto (A — Atenção).
   - `0.5s–5.8s` (`5.3s`): cena ou animação de identificação materna (POV, Desabafo ou Listagem curta), sem promessa comercial na tela.
-  - `5.8s–7.0s` (`1.2s`): personagem sorrindo com frase de acolhimento (`"Um dia de cada vez 🌱"`), deixando a chamada do app só para as 19h.
+  - `5.8s–7.0s` (`1.2s`): personagem sorrindo de boca fechada, sem mostrar os dentes (`"face": "feliz"`), com frase de acolhimento (`"Um dia de cada vez 🌱"`), deixando a chamada do app só para as 19h.
 - **19h (prova real e app — foco em A / Autoridade e E / Engajamento do A.C.E):**
   - `0.0s–0.5s`: capa ilustrada no frame `00:00` com título da estratégia (sem trava proibindo promessas; manter inclusive `"Rotina simples, leite garantido no dia"`).
   - `0.5s–3.8s` (`3.3s`): prova real da mãe com o leite (foto ou vídeo limpo com a proteção da seção 2).
   - `3.8s–5.8s` (`2.0s`): corte suave único para uma tela legível do app **Mamãe Nutre**, já rolando desde o início, sem capa ou imagem parada antes (recortando a parte inferior quando vier do vídeo de 59s para remover a pessoa no canto).
-  - `5.8s–7.0s` (`1.2s`): card final animado da personagem sorrindo com `"Conheça o app Mamãe Nutre 🌱"` (texto neutro, nunca usar `"Comente APP"` nem citar `"link na bio"`).
+  - `5.8s–7.0s` (`1.2s`): card final animado da personagem sorrindo de boca fechada, sem mostrar os dentes (`"face": "feliz"`), com `"Conheça o app Mamãe Nutre 🌱"` (texto neutro, nunca usar `"Comente APP"` nem citar `"link na bio"`).
 
 ### 4. Calendário e método aplicado
 - Calendário ativo começa em **quinta, 24/12/2026** (Dia 3 original), mantendo domingo em **27/12/2026**, segunda em **28/12/2026** e movendo o Dia 1 original para **terça, 29/12/2026** e terminando em **sexta, 01/01/2027** (17 Reels; 24/12 às 12h é o especial de Natal e o vídeo que estava lá passou para 01/01 às 12h; 25/12 às 12h também é de Natal; os dois de quarta, 23/12, passaram para 31/12, às 12h e às 19h). Saídas em pastas `AAAA-MM-DD/` (`12h.mp4`, `19h.mp4`, `legendas.txt`) nas Releases.

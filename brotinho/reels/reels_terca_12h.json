@@ -5,6 +5,6 @@
   {"text": ["Você sente saudade de", "quem era antes, mesmo", "amando seu bebê 💛"], "style": "card", "face": "emocionada", "bebe": "dormindo"}
  ],
  "hero": {"big": []},
- "cta": {"lines": ["Um dia de", "cada vez 🌱"], "accent": 1, "sticker": true, "face": "sorrindo"},
+ "cta": {"lines": ["Um dia de", "cada vez 🌱"], "accent": 1, "sticker": true, "face": "feliz"},
  "tempos": {"corte": true, "beats": [[0.5, 5.8]], "cta": 5.8, "fim": 7.0}
 }
