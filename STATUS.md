@@ -8,7 +8,7 @@ Vídeos e legendas por dia: [Release](https://github.com/eduardoavelinomaciel-sp
 | 2026-12-24 | 19h | `2026-12-24/` | pendente | | | |
 | 2026-12-25 | 12h | `2026-12-25/` | postado | | | |
 | 2026-12-25 | 19h | `2026-12-25/` | pendente | | | |
-| 2026-12-26 | 12h | `2026-12-26/` | pendente | | | |
+| 2026-12-26 | 12h | `2026-12-26/` | postado | | | |
 | 2026-12-26 | 19h | `2026-12-26/` | pendente | | | |
 | 2026-12-27 | 12h | `2026-12-27/` | pendente | | | |
 | 2026-12-27 | 19h | `2026-12-27/` | pendente | | | |
