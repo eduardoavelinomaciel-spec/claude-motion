@@ -23,3 +23,7 @@ Clipes cortados em `public/caraderica-real/`; sons da biblioteca do vidIQ em `pu
 | espelho | 8802295 (Mike Jones) |
 
 Outros bons para os vídeos 2 e 3: 8802288, 7191199, 5468796, 7607767, 6801666, 7615789, 4351016.
+
+## Vídeos de humor das 12h (formato viral)
+`CaraDeRicaHumor-<data>` (`RealHumor.tsx`), `timelines/caraderica-humor.json`, som: `HUMOR_ID=<data> python3 -m sfx sfx/cues/caraderica_humor.py`.
+Pexels: h-espelho 8802295, h-pia 8802288, h-serum 8131886, h-mascara 4351016, h-roupao 7614200, h-toalha 6925813.

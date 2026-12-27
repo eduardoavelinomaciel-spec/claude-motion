@@ -21,6 +21,7 @@ import {ReelSiga, SIGA_TL} from './caradericaskincare/ReelSiga';
 import {ISSO_TL, IssoOuAquilo} from './caradericaskincare/IssoOuAquilo';
 import {NIA_TL, Niacinamida} from './caradericaskincare/Niacinamida';
 import {POST6_REEL_TL, Post6Reel} from './caradericaskincare/Post6Reel';
+import {HUMOR_TL, RealHumor} from './caradericaskincare/RealHumor';
 import {REAL1_TL, RealRotina} from './caradericaskincare/RealRotina';
 import {QUIZ_TL, QuizPele} from './caradericaskincare/QuizPele';
 import {CAPA_TL, CarrosselComeceAqui} from './caradericaskincare/CarrosselComeceAqui';
@@ -117,6 +118,18 @@ export const Root: React.FC = () => (
       width={CDR.W}
       height={CDR.H}
     />
+    {HUMOR_TL.videos.map((v) => (
+      <Composition
+        key={v.id}
+        id={`CaraDeRicaHumor-${v.id}`}
+        component={RealHumor}
+        defaultProps={{id: v.id}}
+        durationInFrames={HUMOR_TL.duration * HUMOR_TL.fps}
+        fps={HUMOR_TL.fps}
+        width={CDR.W}
+        height={CDR.H}
+      />
+    ))}
     <Composition
       id="CaraDeRicaPost6-reel"
       component={Post6Reel}
