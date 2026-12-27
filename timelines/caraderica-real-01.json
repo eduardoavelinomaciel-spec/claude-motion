@@ -1,0 +1,16 @@
+{
+ "fps": 30,
+ "duration": 10,
+ "hook": {"lines": ["Sua pele pedindo", "1 minuto", "de paz"], "exit": 2.5},
+ "shots": [
+  {"id": "agua", "at": 0, "end": 1.5},
+  {"id": "limpar", "at": 1.5, "end": 2.7},
+  {"id": "serum", "at": 2.7, "end": 3.8, "label": "sérum"},
+  {"id": "pote", "at": 3.8, "end": 4.9, "label": "creme"},
+  {"id": "textura", "at": 4.9, "end": 5.8},
+  {"id": "aplicar", "at": 5.8, "end": 7.1, "label": "espalhar"},
+  {"id": "trancas", "at": 7.1, "end": 8.0},
+  {"id": "espelho", "at": 8.0, "end": 10}
+ ],
+ "end": {"line": 8.25, "save": 8.75}
+}

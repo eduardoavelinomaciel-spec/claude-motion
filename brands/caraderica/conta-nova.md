@@ -1,0 +1,25 @@
+# Cara de Rica — conta nova (decisão da usuária, 26 e 27/12/2026)
+
+- Motivo: a conta @caradericaskincare tem seguidores e curtidas de um grupo de troca de interações (inclusive o vídeo de 29/09), sem público de skincare. As 11 animações de dezembro tiveram de 4 a 29 visualizações.
+- @ e bio sugeridos, a confirmar pela usuária: `@peledecaraderica`, "Cara de Rica | Skincare simples".
+- Formato em teste: vídeos com pessoas e produtos reais. A usuária não tem material próprio; usar clipes do Pexels ou cedidos com autorização.
+- Teste proposto: 3 vídeos com clipes reais + 1 animação pronta (`CaraDeRicaReel2`). A usuária pediu 1 primeiro.
+- Som: só efeitos (água, creme); a usuária coloca música em alta no app.
+- Nunca sugerir que as pessoas dos clipes usam ou recomendam o app, nem mostrar resultado de pele.
+
+## Vídeo 1: rotina satisfatória
+`CaraDeRicaReal-01` (`RealRotina.tsx`), `timelines/caraderica-real-01.json`, `sfx/cues/caraderica_real_01.py`. Entrega em `entregas/caraderica-conta-nova/`.
+Clipes cortados em `public/caraderica-real/`; sons da biblioteca do vidIQ em `public/audio/vidiq/`.
+
+| Cena | Pexels |
+|---|---|
+| agua | 8996184 (Alena Darmel) |
+| limpar | 8996171 (Alena Darmel) |
+| serum | 8131886 (Ron Lach) |
+| pote | 5524950 (Anna Shvets) |
+| textura | 13618145 (Késia Scott), cor trocada de azul para rosa |
+| aplicar | 6925813 (Mike Murray) |
+| trancas | 7614200 (Tima Miroshnichenko) |
+| espelho | 8802295 (Mike Jones) |
+
+Outros bons para os vídeos 2 e 3: 8802288, 7191199, 5468796, 7607767, 6801666, 7615789, 4351016.
