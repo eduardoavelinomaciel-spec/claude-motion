@@ -3,7 +3,7 @@
 - Motivo: a conta @caradericaskincare tem seguidores e curtidas de um grupo de troca de interações (inclusive o vídeo de 29/09), sem público de skincare. As 11 animações de dezembro tiveram de 4 a 29 visualizações.
 - @ e bio sugeridos, a confirmar pela usuária: `@peledecaraderica`, "Cara de Rica | Skincare simples".
 - Formato em teste: vídeos com pessoas e produtos reais. A usuária não tem material próprio; usar clipes do Pexels ou cedidos com autorização.
-- Teste proposto: 3 vídeos com clipes reais + 1 animação pronta (`CaraDeRicaReel2`). A usuária pediu 1 primeiro.
+- Teste: substituído em 27/12 pelo calendário de 2 Reels por dia (12h identificação, 19h app) em `CRONOGRAMA_CONTA_NOVA.md`. Vídeo 1 aprovado pela usuária em 27/12.
 - Som: só efeitos (água, creme); a usuária coloca música em alta no app.
 - Nunca sugerir que as pessoas dos clipes usam ou recomendam o app, nem mostrar resultado de pele.
 
