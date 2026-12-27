@@ -15,17 +15,30 @@
  "beats": [
   {
    "text": [
-    "Culpa, palpite",
-    "e olhar o relógio",
+    "Culpa,",
+    "palpite…"
+   ],
+   "style": "card",
+   "face": "emocionada",
+   "bebe": "dormindo",
+   "prop": "rabisco",
+   "side": -1,
+   "in": 0.5,
+   "react": 0.75,
+   "out": 2.85
+  },
+  {
+   "text": [
+    "…e olhar o relógio",
     "o tempo todo"
    ],
    "style": "card",
    "face": "cansada",
    "bebe": "acordado",
    "prop": "relogio",
-   "side": -1,
-   "in": 0.5,
-   "react": 0.75,
+   "side": 1,
+   "in": 3.0,
+   "react": 3.25,
    "out": 5.65
   }
  ],
@@ -46,7 +59,7 @@
   ],
   "accent": 1,
   "sticker": true,
-  "face": "sorrindo",
+  "face": "feliz",
   "in": 5.8,
   "pill": 5.9,
   "typeStart": 6.15,

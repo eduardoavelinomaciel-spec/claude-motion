@@ -16,16 +16,30 @@
  "beats": [
   {
    "text": [
-    "Ninguém avisa",
-    "o quanto o",
+    "Ninguém",
+    "avisa…"
+   ],
+   "style": "card",
+   "face": "pensativa",
+   "bebe": "acordado",
+   "prop": "duvida",
+   "side": -1,
+   "in": 0.5,
+   "react": 0.75,
+   "out": 2.85
+  },
+  {
+   "text": [
+    "…o quanto o",
     "silêncio pesa"
    ],
    "style": "card",
    "face": "exausta",
    "bebe": "dormindo",
-   "side": -1,
-   "in": 0.5,
-   "react": 0.75,
+   "prop": "lagrima",
+   "side": 1,
+   "in": 3.0,
+   "react": 3.25,
    "out": 5.65
   }
  ],
@@ -46,7 +60,7 @@
   ],
   "accent": 1,
   "sticker": true,
-  "face": "sorrindo",
+  "face": "feliz",
   "in": 5.8,
   "pill": 5.9,
   "typeStart": 6.15,

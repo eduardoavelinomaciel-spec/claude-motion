@@ -68,7 +68,7 @@ Saídas: uma pasta por dia, `AAAA-MM-DD/` com `12h.mp4`, `19h.mp4` e `legendas.t
 ## Segunda, 28/12 (antigo Dia 7)
 - **12h · Identificação (Listagem)**
   - Capa (`0.0s–0.5s`): `"Lembrete de segunda"`
-  - Miolo (`0.5s–5.8s`): cena/animação fixa da mãe | Texto: `"Você não precisa dar conta de tudo hoje"`
+  - Miolo (`0.5s–5.8s`): duas cenas da mãe no cenário fixo: `0.5s–3.0s` cansada, bebê acordado, rabisco, `"Você não precisa…"`; `3.0s–5.8s` sorrindo com o bebê no colo e corações, `"…dar conta de tudo hoje"`
   - Final (`5.8s–7.0s`): `"Um dia de cada vez 🌱"`
   - Legenda IG: `Começar a semana fazendo o básico bem feito já é muito. Qual é a sua única prioridade hoje? #maternidadereal #vidademae #maedebebe #maternidade`
   - Legenda TikTok: `Fazer o básico hoje já é muito. #maternidadereal #vidademae`
@@ -84,7 +84,7 @@ Saídas: uma pasta por dia, `AAAA-MM-DD/` com `12h.mp4`, `19h.mp4` e `legendas.t
 - **12h · Identificação (Desabafo)**
   - Arquivo pronto na Release mais recente: `midia/reels_terca_12h_2_9RT3Gp.mp4`.
   - Capa (`0.0s–0.5s`): `"Ninguém fala dessa parte da maternidade..."`
-  - Miolo (`0.5s–5.8s`): `"Você sente saudade de quem era antes, mesmo amando seu bebê 💛"`
+  - Miolo (`0.5s–5.8s`): duas cenas da mãe no cenário fixo: `0.5s–3.0s` emocionada, com lágrima, `"Você sente saudade de quem era antes…"`; `3.0s–5.8s` sorrindo com o bebê no colo e corações, `"…mesmo amando seu bebê 💛"`
   - Final (`5.8s–7.0s`): `"Um dia de cada vez 🌱"`
   - Legenda IG: `Amar o bebê e sentir falta da mulher que você era antes cabem no mesmo coração. Por aí também bate essa saudade às vezes? #maternidadereal #puerperio #vidademae #maedebebe`
   - Legenda TikTok: `Dá para amar demais e sentir saudade de antes. #maternidadereal #puerperio`
@@ -99,7 +99,7 @@ Saídas: uma pasta por dia, `AAAA-MM-DD/` com `12h.mp4`, `19h.mp4` e `legendas.t
 ## Quarta, 30/12
 - **12h · Identificação (Desabafo)**
   - Capa (`0.0s–0.5s`): `"Só entre mães"`
-  - Miolo (`0.5s–5.8s`): cena/animação fixa da mãe | Texto: `"Nem todo dia é leve, e tudo bem sentir isso"`
+  - Miolo (`0.5s–5.8s`): duas cenas da mãe no cenário fixo: `0.5s–3.0s` cansada, sol que vira chuva, `"Nem todo dia é leve…"`; `3.0s–5.8s` sorrindo com o bebê no colo e corações, `"…e tudo bem sentir isso"`
   - Final (`5.8s–7.0s`): `"Um dia de cada vez 🌱"`
   - Legenda IG: `Tem dia que só de respirar fundo e seguir já conta muito. Como você está se sentindo hoje? #maternidadereal #puerperio #vidademae #maedebebe`
   - Legenda TikTok: `Nem todo dia é leve, e tudo bem. #maternidadereal #puerperio`
@@ -115,7 +115,7 @@ Saídas: uma pasta por dia, `AAAA-MM-DD/` com `12h.mp4`, `19h.mp4` e `legendas.t
 Os dois vídeos vieram de quarta, 23/12 (não foram postados no dia).
 - **12h · Identificação (POV)**
   - Capa (`0.0s–0.5s`): `"POV: maternidade real"`
-  - Miolo (`0.5s–5.8s`): cena/animação fixa da mãe | Texto: `"Ninguém avisa o quanto o silêncio pesa"`
+  - Miolo (`0.5s–5.8s`): duas cenas da mãe no cenário fixo: `0.5s–3.0s` pensativa, bebê acordado, interrogações, `"Ninguém avisa…"`; `3.0s–5.8s` exausta, bebê dormindo, lágrima, `"…o quanto o silêncio pesa"`
   - Final (`5.8s–7.0s`): `"Um dia de cada vez 🌱"`
   - Legenda IG: `Às vezes a casa inteira dorme e só você fica acordada ouvindo os próprios pensamentos. Como foi a noite por aí? #maternidadereal #maedebebe #vidademae #maternidade`
   - Legenda TikTok: `O silêncio da casa também pesa às vezes. #maternidadereal #maedebebe`
@@ -131,7 +131,7 @@ Os dois vídeos vieram de quarta, 23/12 (não foram postados no dia).
 Movido de quinta, 24/12 (deu lugar ao especial de Natal).
 - **12h · Identificação (Listagem)**
   - Capa (`0.0s–0.5s`): `"3 coisas que cansam"`
-  - Miolo (`0.5s–5.8s`): cena/animação fixa da mãe | Texto: `"Culpa, palpite e olhar o relógio o tempo todo"`
+  - Miolo (`0.5s–5.8s`): duas cenas da mãe no cenário fixo: `0.5s–3.0s` emocionada, rabisco, `"Culpa, palpite…"`; `3.0s–5.8s` cansada, bebê acordado, relógio, `"…e olhar o relógio o tempo todo"`
   - Final (`5.8s–7.0s`): `"Um dia de cada vez 🌱"`
   - Legenda IG: `O cansaço nem sempre vem só do sono picado. Qual desses três mais pesa na sua semana? #maternidadereal #puerperio #vidademae #maedebebe`
   - Legenda TikTok: `Culpa, palpite e relógio cansam demais. #maternidadereal #puerperio`

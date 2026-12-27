@@ -12,12 +12,21 @@
  "beats": [
   {
    "text": [
-    "Você não precisa",
-    "dar conta de",
+    "Você não",
+    "precisa…"
+   ],
+   "style": "card",
+   "face": "cansada",
+   "bebe": "acordado",
+   "prop": "rabisco"
+  },
+  {
+   "text": [
+    "…dar conta de",
     "tudo hoje"
    ],
    "style": "card",
-   "face": "emocionada",
+   "face": "apaixonada",
    "bebe": "dormindo"
   }
  ],
@@ -38,10 +47,15 @@
   "beats": [
    [
     0.5,
+    3.0
+   ],
+   [
+    3.0,
     5.8
    ]
   ],
   "cta": 5.8,
-  "fim": 7.0
+  "fim": 7.0,
+  "coracoes": 3.3
  }
 }

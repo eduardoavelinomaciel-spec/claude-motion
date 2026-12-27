@@ -16,16 +16,29 @@
  "beats": [
   {
    "text": [
-    "Você sente saudade de",
-    "quem era antes, mesmo",
-    "amando seu bebê 💛"
+    "Você sente saudade",
+    "de quem era antes…"
    ],
    "style": "card",
    "face": "emocionada",
    "bebe": "dormindo",
+   "prop": "lagrima",
    "side": -1,
    "in": 0.5,
    "react": 0.75,
+   "out": 2.85
+  },
+  {
+   "text": [
+    "…mesmo amando",
+    "seu bebê 💛"
+   ],
+   "style": "card",
+   "face": "apaixonada",
+   "bebe": "dormindo",
+   "side": 1,
+   "in": 3.0,
+   "react": 3.25,
    "out": 5.65
   }
  ],
@@ -36,7 +49,7 @@
   "hero": 5.6,
   "words": [],
   "sprout": 5.8,
-  "hearts": 6.0,
+  "hearts": 3.3,
   "out": 5.65
  },
  "cta": {
@@ -46,7 +59,7 @@
   ],
   "accent": 1,
   "sticker": true,
-  "face": "sorrindo",
+  "face": "feliz",
   "in": 5.8,
   "pill": 5.9,
   "typeStart": 6.15,

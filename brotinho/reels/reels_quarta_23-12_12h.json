@@ -13,13 +13,23 @@
  "beats": [
   {
    "text": [
-    "Ninguém avisa",
-    "o quanto o",
+    "Ninguém",
+    "avisa…"
+   ],
+   "style": "card",
+   "face": "pensativa",
+   "bebe": "acordado",
+   "prop": "duvida"
+  },
+  {
+   "text": [
+    "…o quanto o",
     "silêncio pesa"
    ],
    "style": "card",
    "face": "exausta",
-   "bebe": "dormindo"
+   "bebe": "dormindo",
+   "prop": "lagrima"
   }
  ],
  "hero": {
@@ -39,6 +49,10 @@
   "beats": [
    [
     0.5,
+    3.0
+   ],
+   [
+    3.0,
     5.8
    ]
   ],
