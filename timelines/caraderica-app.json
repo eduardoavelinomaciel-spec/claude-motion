@@ -1,0 +1,15 @@
+{
+  "fps": 30,
+  "duration": 8,
+  "app": 3.6,
+  "end": 6.7,
+  "videos": [
+    {"id": "2026-12-29", "clip": "a-agua", "top": 1130, "sound": "agua", "text": ["9 produtos no banheiro", "*e eu usando só a água*"], "head": ["Não é comprar mais.", "*É saber a ordem.*"], "screens": [{"img": "ordem", "at": 3.6}]},
+    {"id": "2026-12-30", "clip": "a-frasco", "top": 260, "sound": "creme", "text": ["Eu passando tudo na ordem", "*que a mão alcança*"], "head": ["A sua rotina,", "*na ordem certa*"], "screens": [{"img": "noite", "at": 3.6, "scroll": 1360}]},
+    {"id": "2026-12-31", "clip": "a-creme", "top": 210, "sound": "creme", "text": ["Meta de 2027:", "parar de comprar creme", "*no impulso*"], "head": ["Entenda cada passo", "*antes de comprar*"], "screens": [{"img": "nacional", "at": 3.6}]},
+    {"id": "2027-01-01", "clip": "a-rotulo", "top": 300, "sound": "gota", "text": ["Eu na farmácia fingindo", "*que entendo o rótulo*"], "head": ["Os erros mais comuns,", "*explicados*"], "screens": [{"img": "errar", "at": 3.6}]},
+    {"id": "2027-01-02", "clip": "a-pote", "top": 230, "sound": "creme", "text": ["“Aplique uma pequena", "quantidade”", "*Eu: pequena quanto?*"], "head": ["Tem aula mostrando", "*a quantidade*"], "screens": [{"img": "tut", "at": 3.6, "ring": [18, 545, 540, 112], "ringAt": 4.7}]},
+    {"id": "2027-01-03", "clip": "a-cama", "top": 200, "sound": "creme", "text": ["Rotina de 10 passos?", "*Amiga, eu tenho sono*"], "head": ["Tem opção de", "*uns 2 minutos*"], "screens": [{"img": "tempo", "at": 3.6, "ring": [18, 331, 540, 112], "ringAt": 4.7}]},
+    {"id": "2027-01-04", "clip": "a-frascos", "top": 1230, "sound": "gota", "text": ["Eu organizando a skincare", "*porque a vida não deu*"], "head": ["7 perguntas", "*e a rotina aparece*"], "screens": [{"img": "sua", "at": 3.6}, {"img": "criando", "at": 4.7}, {"img": "noite", "at": 5.3, "scroll": 500}]}
+  ]
+}

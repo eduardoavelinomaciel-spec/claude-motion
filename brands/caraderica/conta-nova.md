@@ -29,3 +29,7 @@ Outros bons para os vídeos 2 e 3: 8802288, 7191199, 5468796, 7607767, 6801666, 
 Pexels: h-espelho 8802295, h-pia 8802288, h-serum 8131886, h-mascara 4351016, h-roupao 7614200, h-toalha 6925813.
 - Decisão da usuária (27/12): manter a estética anterior (mesmas cores e fontes) também nos vídeos reais. Cartão creme, contorno rosé, Instrument Serif vinho, destaque em itálico. Vale para os das 19h.
 - TikTok (27/12): recomendado manter o perfil atual `@caraderica.skincare` (1 seguidor, 46 curtidas, sem grupo de troca; 6 posts visíveis com 94 a 154 visualizações, último há 6 dias) e não apagar os antigos. Só o Instagram terá conta nova; sugerir o mesmo @ lá, se estiver livre.
+
+## Vídeos do app das 19h
+`CaraDeRicaApp-<data>` (`RealApp.tsx`), `timelines/caraderica-app.json`, telas em `public/caraderica-app/`, som: `APP_ID=<data> python3 -m sfx sfx/cues/caraderica_app.py`.
+Pexels: a-agua 8996184, a-frasco 7607767, a-creme 5524950, a-rotulo 6801666, a-pote 5468796, a-cama 7191199, a-frascos 7615789.

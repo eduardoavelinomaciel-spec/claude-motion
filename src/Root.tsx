@@ -21,6 +21,7 @@ import {ReelSiga, SIGA_TL} from './caradericaskincare/ReelSiga';
 import {ISSO_TL, IssoOuAquilo} from './caradericaskincare/IssoOuAquilo';
 import {NIA_TL, Niacinamida} from './caradericaskincare/Niacinamida';
 import {POST6_REEL_TL, Post6Reel} from './caradericaskincare/Post6Reel';
+import {APP_TL, RealApp} from './caradericaskincare/RealApp';
 import {HUMOR_TL, RealHumor} from './caradericaskincare/RealHumor';
 import {REAL1_TL, RealRotina} from './caradericaskincare/RealRotina';
 import {QUIZ_TL, QuizPele} from './caradericaskincare/QuizPele';
@@ -118,6 +119,18 @@ export const Root: React.FC = () => (
       width={CDR.W}
       height={CDR.H}
     />
+    {APP_TL.videos.map((v) => (
+      <Composition
+        key={v.id}
+        id={`CaraDeRicaApp-${v.id}`}
+        component={RealApp}
+        defaultProps={{id: v.id}}
+        durationInFrames={APP_TL.duration * APP_TL.fps}
+        fps={APP_TL.fps}
+        width={CDR.W}
+        height={CDR.H}
+      />
+    ))}
     {HUMOR_TL.videos.map((v) => (
       <Composition
         key={v.id}
