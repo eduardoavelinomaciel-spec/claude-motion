@@ -2,11 +2,11 @@
   "fps": 30,
   "duration": 7,
   "videos": [
-    {"id": "2026-12-29", "clip": "h-espelho", "top": 1130, "sound": "creme", "text": ["Eu depois de passar", "creme UMA vez, conferindo", "se já fiquei com", "cara de rica"]},
-    {"id": "2026-12-30", "clip": "h-serum", "top": 330, "sound": "gota", "text": ["Meu cartão: chega.", "Eu: mas esse sérum", "é diferente"]},
-    {"id": "2026-12-31", "clip": "h-mascara", "top": 1130, "sound": "creme", "text": ["Eu às 23h47 do dia 31", "tentando resolver o ano", "inteiro com uma máscara"]},
-    {"id": "2027-01-01", "clip": "h-pia", "top": 1130, "sound": "agua", "text": ["Meta de 2027: lavar o rosto", "antes de deitar.", "Não falei que é todo dia"]},
-    {"id": "2027-01-02", "clip": "h-roupao", "top": 1130, "sound": "creme", "text": ["“Vou só passar um creme”", "Eu, 40 minutos depois,", "porque é o único lugar", "onde ninguém me chama"]},
-    {"id": "2027-01-04", "clip": "h-toalha", "top": 250, "dark": true, "sound": "creme", "text": ["Segunda-feira:", "0 paciência,", "4 camadas de creme"]}
+    {"id": "2026-12-29", "clip": "h-espelho", "top": 1090, "sound": "creme", "text": ["Eu depois de passar creme", "UMA vez, conferindo se já", "*fiquei com cara de rica*"]},
+    {"id": "2026-12-30", "clip": "h-serum", "top": 270, "sound": "gota", "text": ["Meu cartão: chega.", "Eu: mas esse sérum", "*é diferente*"]},
+    {"id": "2026-12-31", "clip": "h-mascara", "top": 1130, "sound": "creme", "text": ["Eu às 23h47 do dia 31", "tentando resolver o ano", "*inteiro com uma máscara*"]},
+    {"id": "2027-01-01", "clip": "h-pia", "top": 1130, "sound": "agua", "text": ["Meta de 2027: lavar o rosto", "antes de deitar.", "*Não falei que é todo dia*"]},
+    {"id": "2027-01-02", "clip": "h-roupao", "top": 1080, "sound": "creme", "text": ["“Vou só passar um creme”", "Eu, 40 minutos depois,", "porque é o único lugar", "*onde ninguém me chama*"]},
+    {"id": "2027-01-04", "clip": "h-toalha", "top": 230, "sound": "creme", "text": ["Segunda-feira:", "0 paciência,", "*4 camadas de creme*"]}
   ]
 }
