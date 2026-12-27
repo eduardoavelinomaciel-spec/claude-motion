@@ -53,7 +53,7 @@ Saídas: uma pasta por dia, `AAAA-MM-DD/` com `12h.mp4`, `19h.mp4` e `legendas.t
 ## Domingo, 27/12 (antigo Dia 6)
 - **12h · Identificação (POV)**
   - Capa (`0.0s–0.5s`): `"POV: domingo com bebê"`
-  - Miolo (`0.5s–5.8s`): cena/animação fixa da mãe | Texto: `"O descanso mudou de forma, mas o amor cresceu"`
+  - Miolo (`0.5s–5.8s`): duas cenas da mãe no cenário fixo: `0.5s–3.0s` cansada, bebê acordado, `"O descanso mudou de forma…"`; `3.0s–5.8s` sorrindo com o bebê no colo e corações, `"…mas o amor cresceu"`
   - Final (`5.8s–7.0s`): `"Um dia de cada vez 🌱"`
   - Legenda IG: `Domingo não tem mais o mesmo ritmo de antes, mas tem um cheirinho que compensa muita coisa. Como está o domingo aí? #maternidadereal #maedebebe #vidademae #maternidade`
   - Legenda TikTok: `Domingo com bebê tem outro ritmo. #maternidadereal #maedebebe`

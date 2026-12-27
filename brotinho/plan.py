@@ -29,7 +29,7 @@ def exact(t, tp):
         b.update({"in": a, "react": round(a + 0.25, 2), "out": round(z - 0.15, 2)})  # o card fixo sai em 0,15 s
     c = tp["cta"]
     t["turn"].update({"calm": round(c - 0.4, 2), "lead_at": c, "hero": round(c - 0.2, 2), "sprout": c,
-                      "hearts": round(c + 0.2, 2), "out": round(c - 0.15, 2)})
+                      "hearts": tp.get("coracoes", round(c + 0.2, 2)), "out": round(c - 0.15, 2)})
     t["cta"].update({"in": c, "pill": round(c + 0.1, 2), "typeStart": round(c + 0.35, 2), "typeEnd": round(c + 0.35, 2), "end": tp["fim"]})
     return tp["fim"]
 

@@ -15,16 +15,29 @@
  "beats": [
   {
    "text": [
-    "O descanso mudou",
-    "de forma, mas o",
-    "amor cresceu"
+    "O descanso",
+    "mudou de forma…"
    ],
    "style": "card",
-   "face": "sorriso",
-   "bebe": "dormindo",
+   "face": "cansada",
+   "bebe": "acordado",
+   "prop": "zzz",
    "side": -1,
    "in": 0.5,
    "react": 0.75,
+   "out": 2.85
+  },
+  {
+   "text": [
+    "…mas o amor",
+    "cresceu"
+   ],
+   "style": "card",
+   "face": "apaixonada",
+   "bebe": "dormindo",
+   "side": 1,
+   "in": 3.0,
+   "react": 3.25,
    "out": 5.65
   }
  ],
@@ -35,7 +48,7 @@
   "hero": 5.6,
   "words": [],
   "sprout": 5.8,
-  "hearts": 6.0,
+  "hearts": 3.3,
   "out": 5.65
  },
  "cta": {
@@ -45,7 +58,7 @@
   ],
   "accent": 1,
   "sticker": true,
-  "face": "sorrindo",
+  "face": "feliz",
   "in": 5.8,
   "pill": 5.9,
   "typeStart": 6.15,

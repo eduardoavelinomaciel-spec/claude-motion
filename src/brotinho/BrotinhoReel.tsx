@@ -41,6 +41,7 @@ const FACES: Record<string, Partial<Face>> = {
   forcado: {open: 1.2, tired: 0, smile: 1, brow: 0.9, twitch: 1, sweat: 0.7},
   sorriso: {smile: 0.6, blush: 0.8, tired: 0.1},
   feliz: {happy: 1, smile: 0.7, blush: 1, tired: 0},
+  apaixonada: {happy: 1, smile: 0.7, blush: 1, tired: 0, brow: 0.3, hug: 1},  // feliz, com o bebê mais perto
   sorrindo: {happy: 1, smile: 1, blush: 1, tired: 0, brow: 0.3},  // sorriso aberto, o mesmo da BrotinhoMaeFeliz
   emocionada: {tired: 0.55, smile: 0.3, brow: -0.5, blush: 1},
   pensativa: {smile: 0.05, brow: 0.6, tired: 0.2},
