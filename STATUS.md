@@ -21,6 +21,7 @@ Vídeos e legendas por dia: [Release](https://github.com/eduardoavelinomaciel-sp
 | 2026-12-31 | 12h | `2026-12-31/` | pendente | | | |
 | 2026-12-31 | 19h | `2026-12-31/` | pendente | | | |
 | 2027-01-01 | 12h | `2027-01-01/` | pendente | | | |
+| 2027-01-01 | 19h | `2027-01-01/` | pendente | | | |
 
 ## Revisão após os 6 primeiros vídeos das 19h
 

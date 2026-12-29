@@ -1,4 +1,4 @@
-# Cronograma — @brotinhodemae (24/12/2026 a 01/01/2027 · 17 Reels de 7.0s)
+# Cronograma — @brotinhodemae (24/12/2026 a 01/01/2027 · 18 Reels de 7.0s)
 
 Ritmo fixo: **12h** (identificação materna) e **19h** (prova real + tela do app Mamãe Nutre), sempre com **7 horas de intervalo**.
 Áudio no Instagram: música instrumental em alta no volume **5%** (vídeos brutos 100% mutados, com zoom 108%–115% e ajuste sutil de brilho/contraste nos clipes das 19h).
@@ -135,3 +135,10 @@ Movido de quinta, 24/12 (deu lugar ao especial de Natal).
   - Final (`5.8s–7.0s`): `"Um dia de cada vez 🌱"`
   - Legenda IG: `O cansaço nem sempre vem só do sono picado. Qual desses três mais pesa na sua semana? #maternidadereal #puerperio #vidademae #maedebebe`
   - Legenda TikTok: `Culpa, palpite e relógio cansam demais. #maternidadereal #puerperio`
+- **19h · Prova / App (Ano novo)** (criado em 29/12; primeiro com a personagem morena)
+  - Capa (`0.0s–0.5s`): `"Ano novo, ordenha mais leve"`
+  - Miolo (`0.5s–3.8s`): `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:33.4–00:36.7`, coletor cheio erguido sobre a cama, zoom 108%–115%, recorte superior) | Texto: `"Começar o ano com a rotina organizada"`
+  - App (`3.8s–5.8s`): lista de protocolos rolando de volta ao topo em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:46.85–00:48.85`, recorte superior)
+  - Final (`5.8s–7.0s`): `"Conheça o app Mamãe Nutre 🌱"`
+  - Legenda IG: `O primeiro dia do ano não precisa de lista de metas. Ter a rotina da ordenha organizada já tira um peso dos dias. #amamentacao #ordenha #leitematerno #maternidadereal`
+  - Legenda TikTok: `Ano novo com a ordenha mais organizada. #amamentacao #ordenha`

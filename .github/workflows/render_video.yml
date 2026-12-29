@@ -25,11 +25,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {dia: '2026-12-28', hora: 12h, nome: reels_segunda_28-12_12h}
-          - {dia: '2026-12-29', hora: 12h, nome: reels_terca_12h}
-          - {dia: '2026-12-30', hora: 12h, nome: reels_quarta_30-12_12h}
-          - {dia: '2026-12-31', hora: 12h, nome: reels_quarta_23-12_12h}
-          - {dia: '2027-01-01', hora: 12h, nome: reels_quinta_24-12_12h}
+          - {dia: '2027-01-01', hora: 19h, nome: reels_sexta_01-01_19h}
     env:
       NOME: ${{ matrix.nome }}
       DIA: ${{ matrix.dia }}
