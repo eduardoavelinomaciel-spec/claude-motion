@@ -1,0 +1,61 @@
+{
+  "id": "QUARTA_13-01-12H",
+  "mae": "ruiva",
+  "fixo": true,
+  "hook": {
+    "lines": [
+      "Banho de",
+      "cinco minutos"
+    ],
+    "accent": 1
+  },
+  "beats": [
+    {
+      "text": [
+        "Ouvi chorinho",
+        "no chuveiro…"
+      ],
+      "style": "card",
+      "face": "exausta",
+      "bebe": "acordado",
+      "prop": "relogio"
+    },
+    {
+      "text": [
+        "…e ele estava",
+        "dormindo"
+      ],
+      "style": "card",
+      "face": "apaixonada",
+      "bebe": "dormindo"
+    }
+  ],
+  "hero": {
+    "big": []
+  },
+  "cta": {
+    "lines": [
+      "Um dia de",
+      "cada vez 🌱"
+    ],
+    "accent": 1,
+    "sticker": true,
+    "face": "feliz"
+  },
+  "tempos": {
+    "corte": true,
+    "beats": [
+      [
+        0.5,
+        3.0
+      ],
+      [
+        3.0,
+        5.8
+      ]
+    ],
+    "cta": 5.8,
+    "fim": 7.0,
+    "coracoes": 3.3
+  }
+}

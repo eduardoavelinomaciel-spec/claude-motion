@@ -1,0 +1,86 @@
+{
+  "id": "DOMINGO_10-01-19H",
+  "mae": "ruiva",
+  "fixo": true,
+  "hook": {
+    "lines": [
+      "Pausa",
+      "pro chá"
+    ],
+    "accent": 1
+  },
+  "beats": [
+    {
+      "text": [
+        "Cinco minutos",
+        "só seus hoje"
+      ],
+      "style": "card",
+      "face": "sorriso",
+      "bebe": "dormindo"
+    }
+  ],
+  "hero": {
+    "big": []
+  },
+  "prova": {
+    "pasta": "reels_domingo_10-01_19h",
+    "trechos": [
+      {
+        "src": "video_cozinha.mp4",
+        "de": 6.65,
+        "dur": 1.9,
+        "corte": [
+          0,
+          200,
+          624,
+          708
+        ]
+      },
+      {
+        "src": "video_cozinha.mp4",
+        "de": 10.4,
+        "dur": 1.4,
+        "corte": [
+          0,
+          130,
+          624,
+          708
+        ]
+      },
+      {
+        "src": "copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV",
+        "de": 52.75,
+        "dur": 2.0,
+        "corte": [
+          62,
+          66,
+          494,
+          562
+        ],
+        "app": true,
+        "util": 0.6
+      }
+    ]
+  },
+  "cta": {
+    "lines": [
+      "Conheça o app",
+      "Mamãe Nutre 🌱"
+    ],
+    "accent": 1,
+    "sticker": true,
+    "face": "feliz"
+  },
+  "tempos": {
+    "corte": true,
+    "beats": [
+      [
+        0.5,
+        5.8
+      ]
+    ],
+    "cta": 5.8,
+    "fim": 7.0
+  }
+}

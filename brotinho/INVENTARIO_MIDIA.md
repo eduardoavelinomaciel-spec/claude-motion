@@ -21,4 +21,5 @@
   - `00:51.0` a `00:53.0` (`2.0s`): aba **Receitas** (`Vitamina Poderosa de Aveia`).
   - `00:53.0` a `00:54.2` (estender último frame até `2.0s`): aba **Chás** (`Chá de Erva-Doce`, `Chá de Funcho`, `Chá de Camomila`).
   - `00:54.5` a `00:57.8` (`3.3s`): despejando leite na bancada com outro coletor cheio à frente.
+- `midia/video_cozinha.mp4` (46s, mãe na cozinha, sem texto gravado; cópia de `entregas/cozinha/origem/`; inteiro em `reels_cozinha_pronto.mp4`, 20/12; em cenas curtas na semana de 09/01 a 15/01). Cortes de cena em: 1.28, 2.64, 4.0, 4.84, 6.56, 8.84, 10.28, 13.48, 16.48, 21.44, 23.72, 31.28, 34.08, 37.56, 39.36, 40.12, 42.76, 43.52 e 45.88 s.
 - `midia/reels_terca_12h_2_9RT3Gp.mp4` (7.0s, já pronto na Release mais recente com final `"Um dia de cada vez 🌱"`, agendado para terça, 29/12, às 12h).
