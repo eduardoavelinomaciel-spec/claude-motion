@@ -1,4 +1,5 @@
 from sfx.synth import pad, envelope, blip, chime, click, scratch
+from brands.mentecura.assinatura import assinatura
 TIMELINE = "brands/mentecura/video-06/timeline.json"
 OUT = "brands/mentecura/video-06/som.wav"
 TARGET_LUFS = -19.0  # feito para ouvir à noite
@@ -14,3 +15,4 @@ def score(mix, tl):
         mix.put(tl["quiet"] + 0.5 + i * 0.5, blip([440, 523.25, 587.33, 698.46, 659.25, 783.99][i], 1.2, 0.35), 0.045, pan=side)
         mix.put(tl["write"] + 1.5 + i * 0.55, scratch(0.45), 0.035)
     mix.put(tl["end"] + 0.2, chime([349.23, 440, 523.25], 3, 1.1), 0.05)
+    assinatura(mix, tl, 349.23)

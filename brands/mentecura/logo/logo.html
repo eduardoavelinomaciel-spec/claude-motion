@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="../estilo.css"><style>body{background:#f7f2ee}</style><canvas id="c" width="1080" height="1080"></canvas><script src="../no.js"></script><script>
+window.logo=(fundo,extra)=>{const k=document.getElementById('c'),c=k.getContext('2d'),t=document.createElement('canvas');t.width=t.height=1080;c.clearRect(0,0,1080,1080);
+ if(fundo){const g=c.createLinearGradient(0,0,650,1080);g.addColorStop(0,'#7fa9d0');g.addColorStop(1,'#b0a0ca');c.fillStyle=g;c.fillRect(0,0,1080,1080)}
+ NO(t.getContext('2d'),{x:540,y:560,s:82,w:.56,...extra});c.drawImage(t,0,0);return k.toDataURL()};
+</script>
