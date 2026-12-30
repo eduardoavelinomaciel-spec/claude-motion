@@ -1,6 +1,6 @@
 # STATUS — @brotinhodemae (24/12/2026 a 15/01/2027)
 
-Vídeos e legendas por dia: [Release](https://github.com/eduardoavelinomaciel-spec/claude-motion/releases/tag/brotinho-2026-12-23-a-30) (até 01/01) e [Release](https://github.com/eduardoavelinomaciel-spec/claude-motion/releases/tag/brotinho-2027-01-02-a-08) (02/01 a 08/01) e [Release](https://github.com/eduardoavelinomaciel-spec/claude-motion/releases/tag/brotinho-2027-01-09-a-15) (09/01 a 15/01). Para atualizar, diga "postei DATA HORARIO" (ex.: "postei 24/12 12h"). Visitas = visitas ao perfil; cliques = toques no link da bio.
+Vídeos e legendas por dia: [Release](https://github.com/eduardoavelinomaciel-spec/claude-motion/releases/tag/brotinho-2026-12-23-a-30) (até 01/01) e [Release](https://github.com/eduardoavelinomaciel-spec/claude-motion/releases/tag/brotinho-2027-01-02-a-08) (02/01 a 08/01) e [Release](https://github.com/eduardoavelinomaciel-spec/claude-motion/releases/tag/brotinho-2027-01-09-a-15) (09/01 a 15/01). Para atualizar, diga "postei DATA HORARIO" (ex.: "postei 24/12 12h"). Visitas = visitas ao perfil; cliques = toques no link da bio. `agendado` = programado no Instagram pelo vidIQ (não postar de novo pelo app).
 
 | Data | Horário | Pasta | Status | Visitas | Cliques | Vendas |
 |---|---|---|---|---|---|---|
@@ -16,20 +16,20 @@ Vídeos e legendas por dia: [Release](https://github.com/eduardoavelinomaciel-sp
 | 2026-12-28 | 19h | `2026-12-28/` | postado | | | |
 | 2026-12-29 | 12h | `2026-12-29/` | postado | | | |
 | 2026-12-29 | 19h | `2026-12-29/` | pendente | | | |
-| 2026-12-30 | 12h | `2026-12-30/` | pendente | | | |
-| 2026-12-30 | 19h | `2026-12-30/` | pendente | | | |
-| 2026-12-31 | 12h | `2026-12-31/` | pendente | | | |
-| 2026-12-31 | 19h | `2026-12-31/` | pendente | | | |
-| 2027-01-01 | 12h | `2027-01-01/` | pendente | | | |
-| 2027-01-01 | 19h | `2027-01-01/` | pendente | | | |
-| 2027-01-02 | 12h | `2027-01-02/` | pendente | | | |
-| 2027-01-02 | 19h | `2027-01-02/` | pendente | | | |
-| 2027-01-03 | 12h | `2027-01-03/` | pendente | | | |
-| 2027-01-03 | 19h | `2027-01-03/` | pendente | | | |
-| 2027-01-04 | 12h | `2027-01-04/` | pendente | | | |
-| 2027-01-04 | 19h | `2027-01-04/` | pendente | | | |
-| 2027-01-05 | 12h | `2027-01-05/` | pendente | | | |
-| 2027-01-05 | 19h | `2027-01-05/` | pendente | | | |
+| 2026-12-30 | 12h | `2026-12-30/` | agendado | | | |
+| 2026-12-30 | 19h | `2026-12-30/` | agendado | | | |
+| 2026-12-31 | 12h | `2026-12-31/` | agendado | | | |
+| 2026-12-31 | 19h | `2026-12-31/` | agendado | | | |
+| 2027-01-01 | 12h | `2027-01-01/` | agendado | | | |
+| 2027-01-01 | 19h | `2027-01-01/` | agendado | | | |
+| 2027-01-02 | 12h | `2027-01-02/` | agendado | | | |
+| 2027-01-02 | 19h | `2027-01-02/` | agendado | | | |
+| 2027-01-03 | 12h | `2027-01-03/` | agendado | | | |
+| 2027-01-03 | 19h | `2027-01-03/` | agendado | | | |
+| 2027-01-04 | 12h | `2027-01-04/` | agendado | | | |
+| 2027-01-04 | 19h | `2027-01-04/` | agendado | | | |
+| 2027-01-05 | 12h | `2027-01-05/` | agendado | | | |
+| 2027-01-05 | 19h | `2027-01-05/` | agendado | | | |
 | 2027-01-06 | 12h | `2027-01-06/` | pendente | | | |
 | 2027-01-06 | 19h | `2027-01-06/` | pendente | | | |
 | 2027-01-07 | 12h | `2027-01-07/` | pendente | | | |
