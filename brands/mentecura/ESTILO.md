@@ -12,3 +12,4 @@
 - Assunto que a usuária pediu para repetir (30/12/2026): explicar de onde vem o que a pessoa sente, no tom do post antigo "Você não começou a ter crises de ansiedade do nada...". Vale para o assunto, não para o visual. Exemplo: `video-08`, que usa `"pronto":true` (termina com o emaranhado inteiro e a assinatura só o desfaz).
 - Vídeos 10 a 30: base comum em `reel.js` (textos, fundo, volta ao começo, tudo lido do `timeline.json`) e `reel_som.py`; cada vídeo só tem o próprio desenho em `cena.js`. Para um novo: copiar uma pasta, trocar `timeline.json`, `cena.js` e `legenda.txt`. Cada Reel tem cor e desenho próprios.
 - Cronograma com datas e status: `CALENDARIO.md`; legendas na ordem: `LEGENDAS.txt`. Quando a usuária disser que postou, trocar o status da linha para `postado`.
+- Teste Reel x post pedido pela usuária em 30/12/2026: um dia cada, sempre às 19h (`CALENDARIO.md`). Posts 05 a 16 feitos para ele: 5 clean e 7 giz, uma cor por peça.

@@ -1,37 +1,47 @@
-# MenteCura: cronograma de 31/12/2026 a 29/01/2027
+# MenteCura: teste Reel x post, de 31/12/2026 a 27/01/2027
 
-1 Reel por dia. Horários de Brasília, ponto de partida até ter os números do perfil. Legendas na ordem em `LEGENDAS.txt`.
-Em janeiro, a última hashtag de cada legenda é #janeirobranco (campanha nacional de saúde mental).
+1 publicação por dia, sempre às **19h** (Brasília), um dia Reel e no outro post: 14 Reels e 14 posts. Cada formato cai duas vezes em cada dia da semana e tem a mesma divisão de temas (7 identificação, 4 técnica, 3 "de onde vem"). Entre os posts, 7 clean e 7 letra de giz.
+Não mudar o horário durante o teste. Legendas na ordem em `LEGENDAS.txt` (em janeiro, a última hashtag é #janeirobranco).
 
-| Data | Hora | Reel | Pasta | Obs. | Status |
-|---|---|---|---|---|---|
-| qui, 31/12 | 12h | Melhorar não é uma linha reta | video-27 | véspera de Ano-Novo: tom de balanço do ano | a postar |
-| sex, 01/01 | 19h | Você não consegue descansar sem culpa | video-10 | feriado | a postar |
-| sáb, 02/01 | 19h | Sua ansiedade não veio do nada | video-08 |  | a postar |
-| dom, 03/01 | 18h | Domingo à noite e o peito aperta | video-20 | domingo | a postar |
-| seg, 04/01 | 12h | Você não precisa resolver tudo hoje | video-30 | primeira segunda do ano | a postar |
-| ter, 05/01 | 19h | Respiração | video-01 | técnica | a postar |
-| qua, 06/01 | 19h | Você pede desculpa até quando não errou | video-09 |  | a postar |
-| qui, 07/01 | 19h | Você falaria assim com uma amiga? | video-07 |  | a postar |
-| sex, 08/01 | 19h | Fique 15 segundos sem fazer nada | video-29 | técnica | a postar |
-| sáb, 09/01 | 19h | Você cuida de todos. E quem cuida de você? | video-21 |  | a postar |
-| dom, 10/01 | 21h30 | Insônia: por que a mente liga quando a luz apaga? | video-06 | noite de domingo | a postar |
-| seg, 11/01 | 19h | Não responder na hora não é falta de amor | video-19 |  | a postar |
-| ter, 12/01 | 19h | 5-4-3-2-1 | video-02 | técnica | a postar |
-| qua, 13/01 | 19h | Você não é uma pessoa difícil | video-17 |  | a postar |
-| qui, 14/01 | 19h | Não é preguiça. É cansaço | video-05 |  | a postar |
-| sex, 15/01 | 19h | Respiração quadrada | video-14 | técnica | a postar |
-| sáb, 16/01 | 19h | Você diz “sim” querendo dizer “não” | video-11 |  | a postar |
-| dom, 17/01 | 19h | Chorar não é fraqueza | video-24 |  | a postar |
-| seg, 18/01 | 19h | Você não pensa demais à toa | video-13 |  | a postar |
-| ter, 19/01 | 19h | Hora da preocupação | video-26 | técnica | a postar |
-| qua, 20/01 | 19h | Você não ficou distante de repente | video-16 |  | a postar |
-| qui, 21/01 | 19h | Já disseram que é drama? | video-15 |  | a postar |
-| sex, 22/01 | 19h | Abraço da borboleta | video-03 | técnica | a postar |
-| sáb, 23/01 | 19h | Você compara seus bastidores com o palco dos outros | video-12 |  | a postar |
-| dom, 24/01 | 19h | Você também tem fases | video-28 |  | a postar |
-| seg, 25/01 | 12h | Você não adia por preguiça | video-22 | segunda-feira | a postar |
-| ter, 26/01 | 19h | Aperte e solte o corpo | video-18 | técnica | a postar |
-| qua, 27/01 | 19h | Está tudo bem e você espera o pior | video-25 |  | a postar |
-| qui, 28/01 | 19h | Não sabe o que sente? Dê um nome | video-23 | técnica | a postar |
-| sex, 29/01 | 19h | Folhas no rio | video-04 | técnica | a postar |
+Antes do teste: qua, 30/12, `post-04` sugerido para o dia (falta confirmar se foi postado; não entra na conta).
+
+**Números:** anotar 3 dias depois de cada publicação, só os que a usuária informar.
+
+| Data | Formato | Peça | Tema | Pasta | Status | Alcance | Envios | Salvamentos | Seguidores novos |
+|---|---|---|---|---|---|---|---|---|---|
+| qui, 31/12 | Reel | Melhorar não é uma linha reta | identificação | video-27 | a postar | | | | |
+| sex, 01/01 | Post (clean) | O ano é novo. Você não precisa recomeçar | identificação | post-05 | a postar | | | | |
+| sáb, 02/01 | Reel | Sua ansiedade não veio do nada | de onde vem | video-08 | a postar | | | | |
+| dom, 03/01 | Post (giz) | Você responde “tô bem” tão rápido | identificação | post-06 | a postar | | | | |
+| seg, 04/01 | Reel | Você não precisa resolver tudo hoje | identificação | video-30 | a postar | | | | |
+| ter, 05/01 | Post (clean) | Solte os ombros | técnica | post-03 | a postar | | | | |
+| qua, 06/01 | Reel | Respiração | técnica | video-01 | a postar | | | | |
+| qui, 07/01 | Post (giz) | Talvez você não seja sensível demais | de onde vem | post-07 | a postar | | | | |
+| sex, 08/01 | Reel | Você falaria assim com uma amiga? | identificação | video-07 | a postar | | | | |
+| sáb, 09/01 | Post (giz) | Você cancelou o encontro e sentiu alívio | identificação | post-08 | a postar | | | | |
+| dom, 10/01 | Reel | Domingo à noite e o peito aperta | identificação | video-20 | a postar | | | | |
+| seg, 11/01 | Post (clean) | Nem todo pensamento precisa de uma resposta | identificação | post-02 | a postar | | | | |
+| ter, 12/01 | Reel | 5-4-3-2-1 | técnica | video-02 | a postar | | | | |
+| qua, 13/01 | Post (clean) | Puxe o ar, solte o ar | técnica | post-09 | a postar | | | | |
+| qui, 14/01 | Reel | Não é preguiça. É cansaço | identificação | video-05 | a postar | | | | |
+| sex, 15/01 | Post (giz) | O dia foi bom | identificação | post-10 | a postar | | | | |
+| sáb, 16/01 | Reel | Você não é uma pessoa difícil | de onde vem | video-17 | a postar | | | | |
+| dom, 17/01 | Post (clean) | Pedir ajuda é difícil | de onde vem | post-11 | a postar | | | | |
+| seg, 18/01 | Reel | Você diz “sim” querendo dizer “não” | identificação | video-11 | a postar | | | | |
+| ter, 19/01 | Post (giz) | Troque “e se der errado?” | técnica | post-12 | a postar | | | | |
+| qua, 20/01 | Reel | Respiração quadrada | técnica | video-14 | a postar | | | | |
+| qui, 21/01 | Post (clean) | Sua vida não está atrasada | identificação | post-13 | a postar | | | | |
+| sex, 22/01 | Reel | Você não ficou distante de repente | de onde vem | video-16 | a postar | | | | |
+| sáb, 23/01 | Post (giz) | Ninguém explode por causa de um copo na pia | de onde vem | post-14 | a postar | | | | |
+| dom, 24/01 | Reel | Você cuida de todos. E quem cuida de você? | identificação | video-21 | a postar | | | | |
+| seg, 25/01 | Post (clean) | Olhe para o ponto mais longe | técnica | post-15 | a postar | | | | |
+| ter, 26/01 | Reel | Abraço da borboleta | técnica | video-03 | a postar | | | | |
+| qua, 27/01 | Post (giz) | Você reescreveu a mensagem quatro vezes | identificação | post-16 | a postar | | | | |
+
+## Resultado (preencher a partir de 30/01)
+
+Comparar (envios + salvamentos) ÷ alcance, o alcance e os seguidores novos: Reel x post, clean x giz e entre os temas. Com 14 peças de cada formato, é tendência, não certeza. `post-09` e `video-01` ensinam a mesma respiração: comparação direta entre os formatos.
+
+## Reels prontos para depois do teste
+
+video-04, video-06, video-09, video-10, video-12, video-13, video-15, video-18, video-19, video-22, video-23, video-24, video-25, video-26, video-28, video-29.
