@@ -1,0 +1,54 @@
+{
+ "fps": 30,
+ "duration": 28.0,
+ "sig": 4.4,
+ "hookOut": 3.5,
+ "beats": [
+  0.0,
+  3.7,
+  6.25,
+  9.0,
+  11.95,
+  14.55,
+  17.4
+ ],
+ "ctaT": 18.8,
+ "loopOut": 22.6,
+ "tinta": "#fff",
+ "clima": "ttttccc",
+ "raiz": 196,
+ "textos": [
+  [
+   "Você diz “sim”",
+   "querendo dizer “não”."
+  ],
+  [
+   "Para não",
+   "decepcionar."
+  ],
+  [
+   "Para não",
+   "parecer egoísta."
+  ],
+  [
+   "E vai sobrando",
+   "menos de você."
+  ],
+  [
+   "Dizer não",
+   "é um limite."
+  ],
+  [
+   "Limite não afasta.",
+   "Protege."
+  ],
+  [
+   "Quem respeita você",
+   "respeita o seu não."
+  ]
+ ],
+ "cta": [
+  "Envie para quem",
+  "só sabe dizer sim."
+ ]
+}

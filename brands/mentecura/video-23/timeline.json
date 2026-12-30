@@ -1,0 +1,54 @@
+{
+ "fps": 30,
+ "duration": 28.0,
+ "sig": 4.4,
+ "hookOut": 3.5,
+ "beats": [
+  0.0,
+  3.7,
+  6.15,
+  8.6,
+  11.0,
+  13.95,
+  17.45
+ ],
+ "ctaT": 18.85,
+ "loopOut": 22.6,
+ "tinta": "#fff",
+ "clima": "ttttccc",
+ "raiz": 220,
+ "textos": [
+  [
+   "Não sabe o que sente?",
+   "Dê um nome."
+  ],
+  [
+   "Será que é",
+   "cansaço?"
+  ],
+  [
+   "Será que é",
+   "saudade?"
+  ],
+  [
+   "Será que é",
+   "medo?"
+  ],
+  [
+   "O que tem nome",
+   "assusta menos."
+  ],
+  [
+   "Você está triste.",
+   "Você não é a tristeza."
+  ],
+  [
+   "O que você sente",
+   "passa por você."
+  ]
+ ],
+ "cta": [
+  "Comente o nome do",
+  "seu sentimento hoje."
+ ]
+}

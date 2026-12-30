@@ -1,0 +1,54 @@
+{
+ "fps": 30,
+ "duration": 28.9,
+ "sig": 4.4,
+ "hookOut": 3.5,
+ "beats": [
+  0.0,
+  3.7,
+  6.7,
+  9.6,
+  12.15,
+  15.15,
+  18.3
+ ],
+ "ctaT": 19.7,
+ "loopOut": 23.5,
+ "tinta": "#fff",
+ "clima": "tcccccc",
+ "raiz": 207.65,
+ "textos": [
+  [
+   "Preocupação o dia todo?",
+   "Marque uma hora."
+  ],
+  [
+   "Escolha 15 minutos",
+   "do seu dia."
+  ],
+  [
+   "Veio uma preocupação?",
+   "Anote."
+  ],
+  [
+   "E guarde",
+   "para depois."
+  ],
+  [
+   "Na hora marcada,",
+   "abra a caixa."
+  ],
+  [
+   "Talvez muita coisa",
+   "já pese menos."
+  ],
+  [
+   "E o resto do dia",
+   "é seu."
+  ]
+ ],
+ "cta": [
+  "Salve para testar",
+  "amanhã."
+ ]
+}

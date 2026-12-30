@@ -1,0 +1,54 @@
+{
+ "fps": 30,
+ "duration": 27.8,
+ "sig": 4.4,
+ "hookOut": 3.5,
+ "beats": [
+  0.0,
+  3.7,
+  6.4,
+  9.25,
+  11.8,
+  14.55,
+  17.2
+ ],
+ "ctaT": 18.6,
+ "loopOut": 22.4,
+ "tinta": "#fff",
+ "clima": "ttttccc",
+ "raiz": 196,
+ "textos": [
+  [
+   "Você não adia",
+   "por preguiça."
+  ],
+  [
+   "É medo de",
+   "não dar certo."
+  ],
+  [
+   "É medo de",
+   "não ser perfeito."
+  ],
+  [
+   "E a tarefa",
+   "só cresce."
+  ],
+  [
+   "Não suba",
+   "a montanha toda."
+  ],
+  [
+   "Dê só",
+   "o primeiro passo."
+  ],
+  [
+   "Cinco minutos",
+   "já contam."
+  ]
+ ],
+ "cta": [
+  "Envie para quem",
+  "está adiando algo."
+ ]
+}

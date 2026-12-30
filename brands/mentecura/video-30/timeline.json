@@ -1,0 +1,54 @@
+{
+ "fps": 30,
+ "duration": 28.8,
+ "sig": 4.4,
+ "hookOut": 3.5,
+ "beats": [
+  0.0,
+  3.7,
+  6.9,
+  9.65,
+  12.5,
+  15.35,
+  18.2
+ ],
+ "ctaT": 19.6,
+ "loopOut": 23.4,
+ "tinta": "#fff",
+ "clima": "ttttccc",
+ "raiz": 185,
+ "textos": [
+  [
+   "Você não precisa",
+   "resolver tudo hoje."
+  ],
+  [
+   "A vida inteira",
+   "numa segunda-feira."
+  ],
+  [
+   "O futuro",
+   "antes de dormir."
+  ],
+  [
+   "Os problemas",
+   "de todo mundo."
+  ],
+  [
+   "Tire uma pedra",
+   "de cada vez."
+  ],
+  [
+   "Hoje, escolha",
+   "só uma coisa."
+  ],
+  [
+   "O resto",
+   "continua amanhã."
+  ]
+ ],
+ "cta": [
+  "Envie para quem",
+  "carrega demais."
+ ]
+}

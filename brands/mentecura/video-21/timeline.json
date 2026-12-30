@@ -1,0 +1,54 @@
+{
+ "fps": 30,
+ "duration": 28.5,
+ "sig": 4.4,
+ "hookOut": 3.5,
+ "beats": [
+  0.0,
+  3.7,
+  6.4,
+  9.15,
+  11.85,
+  14.65,
+  17.95
+ ],
+ "ctaT": 19.35,
+ "loopOut": 23.1,
+ "tinta": "#fff",
+ "clima": "ttttccc",
+ "raiz": 233.08,
+ "textos": [
+  [
+   "Você cuida de todos.",
+   "E quem cuida de você?"
+  ],
+  [
+   "Um pouco",
+   "para a família."
+  ],
+  [
+   "Um pouco",
+   "para o trabalho."
+  ],
+  [
+   "Um pouco",
+   "para os amigos."
+  ],
+  [
+   "E para você,",
+   "o que sobrou?"
+  ],
+  [
+   "Encher o próprio copo",
+   "não é egoísmo."
+  ],
+  [
+   "Comece",
+   "por você."
+  ]
+ ],
+ "cta": [
+  "Envie para quem",
+  "se deixa por último."
+ ]
+}

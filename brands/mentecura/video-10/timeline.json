@@ -1,0 +1,54 @@
+{
+ "fps": 30,
+ "duration": 29.7,
+ "sig": 4.4,
+ "hookOut": 3.5,
+ "beats": [
+  0.0,
+  3.7,
+  6.65,
+  9.65,
+  12.85,
+  16.35,
+  19.15
+ ],
+ "ctaT": 20.55,
+ "loopOut": 24.3,
+ "tinta": "#fff",
+ "clima": "ttttccc",
+ "raiz": 220,
+ "textos": [
+  [
+   "Você não consegue",
+   "descansar sem culpa."
+  ],
+  [
+   "Você deita e lembra",
+   "da louça."
+  ],
+  [
+   "Você senta e lembra",
+   "do e-mail."
+  ],
+  [
+   "Fecha os olhos e vem o",
+   "“eu devia…”"
+  ],
+  [
+   "Talvez tenha aprendido que",
+   "só vale quem produz."
+  ],
+  [
+   "Mas descanso",
+   "não é prêmio."
+  ],
+  [
+   "É necessidade.",
+   "Pode deitar."
+  ]
+ ],
+ "cta": [
+  "Envie para quem",
+  "não para nunca."
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "fps": 30,
+ "duration": 32.0,
+ "sig": 4.4,
+ "hookOut": 3.5,
+ "beats": [
+  0.0,
+  3.7,
+  7.5,
+  11.3,
+  18.7,
+  21.4
+ ],
+ "ctaT": 22.8,
+ "loopOut": 26.6,
+ "tinta": "#6b4433",
+ "clima": "cccccc",
+ "raiz": 261.63,
+ "textos": [
+  [
+   "Fique 15 segundos",
+   "sem fazer nada."
+  ],
+  [
+   "Solte",
+   "a mandíbula."
+  ],
+  [
+   "Baixe",
+   "os ombros."
+  ],
+  [
+   "Agora só olhe",
+   "o círculo."
+  ],
+  [
+   "Pronto.",
+   "O mundo esperou."
+  ],
+  [
+   "Você pode parar",
+   "mais vezes."
+  ]
+ ],
+ "cta": [
+  "Envie para quem",
+  "não para um segundo."
+ ]
+}

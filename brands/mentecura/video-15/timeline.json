@@ -1,0 +1,59 @@
+{
+ "fps": 30,
+ "duration": 30.2,
+ "sig": 4.4,
+ "hookOut": 3.5,
+ "beats": [
+  0.0,
+  3.7,
+  6.2,
+  8.6,
+  11.3,
+  13.7,
+  16.7,
+  19.65
+ ],
+ "ctaT": 21.05,
+ "loopOut": 24.8,
+ "tinta": "#fff",
+ "clima": "ttttttcc",
+ "raiz": 185,
+ "textos": [
+  [
+   "Já disseram que é",
+   "drama?"
+  ],
+  [
+   "Você falou",
+   "baixinho."
+  ],
+  [
+   "Ninguém",
+   "ouviu."
+  ],
+  [
+   "Você explicou",
+   "com calma."
+  ],
+  [
+   "Ninguém",
+   "ouviu."
+  ],
+  [
+   "Aí saiu alto.",
+   "E virou “drama”."
+  ],
+  [
+   "Não era exagero.",
+   "Era acúmulo."
+  ],
+  [
+   "O que você sente",
+   "merece escuta."
+  ]
+ ],
+ "cta": [
+  "Envie para quem",
+  "já ouviu isso."
+ ]
+}

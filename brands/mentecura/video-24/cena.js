@@ -1,0 +1,7 @@
+// as gotas caem na terra e a planta cresce
+const cena=t=>{const G=1210,h=V([0,0,70,170,300,395],.3,1.8),X=540,w=14*Math.sin(t*1.1)*h/400,ch=1-.75*P(5,.2,1.5);
+ seq(9).forEach(i=>{const v=((t*.42+i/9)%1+1)%1,x=X+(acaso(i)-.5)*(i%3?460:120),topo=640,y=mix(topo,G-8,v*v),s=16;if(h>60&&Math.abs(x-X)<70)return;al(ch*Math.min(1,v*5),()=>{g.beginPath();g.moveTo(x,y-2.1*s);g.quadraticCurveTo(x+s*1.1,y-.3*s,x+s*.8,y+.3*s);g.arc(x,y+.2*s,s*.82,0,Math.PI);g.quadraticCurveTo(x-s*1.1,y-.3*s,x,y-2.1*s);g.fillStyle='#fff';g.fill()});
+  const a=((v+.0)%1);if(a<.22)al(ch*(1-a/.22)*.8,()=>{g.beginPath();g.ellipse(X+(acaso(i)-.5)*(i%3?460:120),G+22,20+240*a,5+45*a,0,0,TAU);g.lineWidth=4;g.strokeStyle='#fff';g.stroke()})});
+ traco([[200,G],[880,G]],8);if(h>2){const pt=u=>[X+w*u*u,G-h*u];traco(seq(21).map(i=>pt(i/20)),10);
+  const folha=(u,l,k)=>{const q=c((h-k)/110);if(q<=0)return;const[a,b]=pt(Math.min(u,k/h));g.save();g.translate(a,b);g.rotate(l*(.55+.04*Math.sin(t*1.3)));g.scale(q*l,q);g.beginPath();g.moveTo(0,0);g.quadraticCurveTo(50,-62,120,-22);g.quadraticCurveTo(62,30,0,0);g.fillStyle='#fff';g.fill();g.restore()};folha(1,1,40);folha(1,-1,95);folha(1,1,175);folha(1,-1,235);
+  const f=P(5,.8,1.5);if(f>0){const[a,b]=pt(1);luz(a,b,190*f,.4);g.translate(a,b);g.scale(f,f);g.rotate(.1*Math.sin(t));seq(8).forEach(i=>{const r=i*TAU/8;g.beginPath();g.ellipse(50*Math.cos(r),50*Math.sin(r),40,23,r,0,TAU);g.fillStyle='#fff';g.fill()});bola(0,0,27,'#f2cf83')}}};

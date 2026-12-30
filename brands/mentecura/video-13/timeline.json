@@ -1,0 +1,54 @@
+{
+ "fps": 30,
+ "duration": 28.8,
+ "sig": 4.4,
+ "hookOut": 3.5,
+ "beats": [
+  0.0,
+  3.7,
+  6.1,
+  8.5,
+  11.45,
+  14.95,
+  18.2
+ ],
+ "ctaT": 19.6,
+ "loopOut": 23.4,
+ "tinta": "#fff",
+ "clima": "ttttccc",
+ "raiz": 207.65,
+ "textos": [
+  [
+   "Você não pensa demais",
+   "à toa."
+  ],
+  [
+   "E se",
+   "der errado?"
+  ],
+  [
+   "E se",
+   "não gostarem?"
+  ],
+  [
+   "E se eu tiver",
+   "esquecido algo?"
+  ],
+  [
+   "A mente tenta prever tudo",
+   "para não se machucar."
+  ],
+  [
+   "Mas nem todo pensamento",
+   "é um aviso."
+  ],
+  [
+   "Volte para",
+   "o agora."
+  ]
+ ],
+ "cta": [
+  "Salve para quando",
+  "a mente disparar."
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "fps": 30,
+ "duration": 28.0,
+ "sig": 4.4,
+ "hookOut": 3.5,
+ "beats": [
+  0.0,
+  3.7,
+  6.45,
+  9.6,
+  12.0,
+  14.65,
+  17.35
+ ],
+ "ctaT": 18.75,
+ "loopOut": 22.6,
+ "tinta": "#fff",
+ "clima": "tcttttc",
+ "raiz": 174.61,
+ "textos": [
+  [
+   "Você não ficou distante",
+   "de repente."
+  ],
+  [
+   "Você iluminou",
+   "todo mundo."
+  ],
+  [
+   "Esperou alguém",
+   "perguntar de você."
+  ],
+  [
+   "Ninguém",
+   "perguntou."
+  ],
+  [
+   "E a chama",
+   "foi baixando."
+  ],
+  [
+   "Não é frieza.",
+   "É cansaço."
+  ],
+  [
+   "Agora, cuide",
+   "da sua luz."
+  ]
+ ],
+ "cta": [
+  "Envie para quem",
+  "anda se apagando."
+ ]
+}

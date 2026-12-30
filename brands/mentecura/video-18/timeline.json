@@ -1,0 +1,49 @@
+{
+ "fps": 30,
+ "duration": 32.1,
+ "sig": 4.4,
+ "hookOut": 3.5,
+ "beats": [
+  0.0,
+  3.7,
+  6.7,
+  11.9,
+  15.9,
+  21.5
+ ],
+ "ctaT": 22.9,
+ "loopOut": 26.7,
+ "tinta": "#fff",
+ "clima": "ttttcc",
+ "raiz": 246.94,
+ "textos": [
+  [
+   "Seu corpo está tenso",
+   "e você nem notou."
+  ],
+  [
+   "Feche as mãos",
+   "com força."
+  ],
+  [
+   "Segure",
+   "até 5."
+  ],
+  [
+   "Agora solte",
+   "bem devagar."
+  ],
+  [
+   "Suba os ombros",
+   "e segure até 5."
+  ],
+  [
+   "Solte tudo.",
+   "Sinta a diferença."
+  ]
+ ],
+ "cta": [
+  "Salve para fazer",
+  "antes de dormir."
+ ]
+}
