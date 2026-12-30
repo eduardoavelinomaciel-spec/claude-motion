@@ -28,6 +28,13 @@
     {"id": "2027-01-24", "clip": "h-hotel", "top": 1230, "sound": "creme", "text": ["2 horas de toalha na cabeça", "*me sentindo num hotel*"]},
     {"id": "2027-01-25", "clip": "h-cotonete", "top": 230, "sound": "gota", "text": ["Segunda, muito trabalho.", "*Eu: arrumando cotonetes*"]},
     {"id": "2027-01-26", "clip": "h-pedido", "top": 230, "sound": "gota", "text": ["“Seu pedido vai atrasar.”", "*Era o meu creme*"]},
-    {"id": "2027-01-27", "clip": "h-batom", "top": 1250, "sound": "creme", "text": ["Só um batonzinho", "para ir na padaria.", "*Voltei com 3 elogios*"]}
+    {"id": "2027-01-27", "clip": "h-batom", "top": 1250, "sound": "creme", "text": ["Só um batonzinho", "para ir na padaria.", "*Voltei com 3 elogios*"]},
+    {"id": "2027-01-28", "clip": "h-espuma", "top": 1290, "sound": "agua", "text": ["“Banho de 5 minutos.”", "*Já é outro dia*"]},
+    {"id": "2027-01-29", "clip": "h-encomenda", "top": 1290, "sound": "creme", "text": ["Chegou encomenda!", "*Nem lembro o que comprei*"]},
+    {"id": "2027-01-30", "clip": "h-insonia", "top": 230, "sound": "creme", "text": ["Deitei cedo pela minha pele.", "*3 da manhã: oi*"]},
+    {"id": "2027-01-31", "clip": "h-banheira", "top": 1290, "sound": "agua", "text": ["Domingo não estou", "para ninguém.", "*Nem para mim*"]},
+    {"id": "2027-02-01", "clip": "h-fevereiro", "top": 220, "sound": "creme", "text": ["Janeiro durou 90 dias.", "*Fevereiro, seja gentil*"]},
+    {"id": "2027-02-02", "clip": "h-cafezinho", "top": 1290, "sound": "creme", "text": ["Só um café e eu resolvo a vida.", "*Esse é o quarto*"]},
+    {"id": "2027-02-03", "clip": "h-explicando", "top": 1290, "sound": "creme", "text": ["Eu explicando minha skincare", "para quem só perguntou", "*as horas*"]}
   ]
 }
