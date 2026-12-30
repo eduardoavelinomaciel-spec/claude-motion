@@ -1,0 +1,61 @@
+{
+  "id": "SABADO_02-01-12H",
+  "mae": "morena",
+  "fixo": true,
+  "hook": {
+    "lines": [
+      "POV: o bebê",
+      "dormiu"
+    ],
+    "accent": 1
+  },
+  "beats": [
+    {
+      "text": [
+        "Dava pra",
+        "descansar…"
+      ],
+      "style": "card",
+      "face": "cansada",
+      "bebe": "dormindo",
+      "prop": "zzz"
+    },
+    {
+      "text": [
+        "…mas fiquei olhando",
+        "esse rostinho"
+      ],
+      "style": "card",
+      "face": "apaixonada",
+      "bebe": "dormindo"
+    }
+  ],
+  "hero": {
+    "big": []
+  },
+  "cta": {
+    "lines": [
+      "Um dia de",
+      "cada vez 🌱"
+    ],
+    "accent": 1,
+    "sticker": true,
+    "face": "feliz"
+  },
+  "tempos": {
+    "corte": true,
+    "beats": [
+      [
+        0.5,
+        3.0
+      ],
+      [
+        3.0,
+        5.8
+      ]
+    ],
+    "cta": 5.8,
+    "fim": 7.0,
+    "coracoes": 3.3
+  }
+}

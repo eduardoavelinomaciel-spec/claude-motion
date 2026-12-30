@@ -1,0 +1,61 @@
+{
+  "id": "TERCA_05-01-12H",
+  "mae": "morena",
+  "fixo": true,
+  "hook": {
+    "lines": [
+      "Só quem é",
+      "mãe sabe"
+    ],
+    "accent": 1
+  },
+  "beats": [
+    {
+      "text": [
+        "Tomar café",
+        "frio…"
+      ],
+      "style": "card",
+      "face": "cansada",
+      "bebe": "acordado",
+      "prop": "relogio"
+    },
+    {
+      "text": [
+        "…e ainda sorrir",
+        "pro bebê"
+      ],
+      "style": "card",
+      "face": "apaixonada",
+      "bebe": "dormindo"
+    }
+  ],
+  "hero": {
+    "big": []
+  },
+  "cta": {
+    "lines": [
+      "Um dia de",
+      "cada vez 🌱"
+    ],
+    "accent": 1,
+    "sticker": true,
+    "face": "feliz"
+  },
+  "tempos": {
+    "corte": true,
+    "beats": [
+      [
+        0.5,
+        3.0
+      ],
+      [
+        3.0,
+        5.8
+      ]
+    ],
+    "cta": 5.8,
+    "fim": 7.0,
+    "coracoes": 3.3
+  }
+}
