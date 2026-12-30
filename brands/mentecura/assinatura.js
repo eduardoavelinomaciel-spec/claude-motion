@@ -7,7 +7,7 @@ document.body.append(d);const c=d.querySelector('canvas').getContext('2d'),n=d.q
 window.quadro=(t,T)=>{const S=T.sig||0,a=T.loopOut,u=t-a;
  render(u<=0?t:Math.max(a,t-S),{...T,duration:T.duration-S});if(!S)return;
  d.style.opacity=Math.min(p(t,a-.4,.4),1-p(t,a+S+.3,.6));c.clearRect(0,0,1080,1920);n.style.opacity=0;if(u<0||u>S+.6)return;const f=1-p(u,S,.5);d.querySelector('canvas').style.opacity=f;
- const m=c1(( u-1.35)/1.75);NO(c,{x:540,y:900,s:78-8*m,w:.4-.16*m,m,rev:p(u,0,1.1),cor,fase:Math.max(0,u-1.35)*.9});
+ const m=c1((u-1.45)/1.85);RABISCO(c,{x:540,y:890,s:120-30*m,w:.19,m,rev:p(u,0,1.35),cor,fase:Math.max(0,u-1.45)*.8});
  n.style.opacity=p(u,2.35,.8)*f};
 const c1=x=>Math.max(0,Math.min(1,x));
 })();
