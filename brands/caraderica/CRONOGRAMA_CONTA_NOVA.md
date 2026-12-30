@@ -9,6 +9,7 @@ Versão 2, de 27/12/2026: refeita no formato dos vídeos em alta do nicho, a ped
 - Música em alta colocada no app. O som do vídeo é um fundo discreto.
 - Sem preço, sem promessa de resultado de pele, sem antes e depois, sem sugerir que as pessoas dos clipes usam o app.
 - Legendas: 4 hashtags no Instagram, 2 no TikTok, sem escrever "link na bio".
+- Não mostrar listas completas do app legíveis (dá para tirar print): só uma prévia, o resto borrado (pedido da usuária).
 - Telas do app: gravação da usuária de 27/12. Ficam de fora as telas com preço, marcas, condição de pele diagnosticada e aulas de acne.
 
 ## Quinta, 31/12
@@ -114,7 +115,7 @@ Versão 2, de 27/12/2026: refeita no formato dos vídeos em alta do nicho, a ped
   - Legenda TikTok: `Manda para quem troca o rolê pelo pijama. #skincare #sextou`
 - **19h · Conhecer o app** (pronto: `entregas/caraderica-conta-nova/2027-01-08-19h.mp4`)
   - Frase: Retinol, ácido, vitamina C e eu misturando tudo, confiante
-  - Tela do app: O que nunca junto
+  - Tela do app: O que nunca junto, borrada (só "Retinol +" legível), com o aviso "A lista completa está no app"
   - Final: Conheça o app Cara de Rica ✨
   - Legenda IG: `Quem nunca misturou tudo achando que estava arrasando? Conta aqui. #skincare #retinol #rotinadeskincare #skincarebrasil`
   - Legenda TikTok: `Quem nunca misturou tudo? #skincare #retinol`

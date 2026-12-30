@@ -22,6 +22,8 @@ export const RealApp: React.FC<{id: string}> = ({id}) => {
   const t = useCurrentFrame() / tl.fps;
   const v = tl.videos.find((x) => x.id === id)!;
   const screens = v.screens as Screen[];
+  const {note, noteAt = 0} = v as {note?: string[]; noteAt?: number};
+  const pop = note ? prog(t, noteAt, noteAt + 0.35, easeOut) : 0;
   const enter = prog(t, tl.app, tl.app + 0.45, easeOut);
   const out = prog(t, tl.end, tl.end + 0.4, easeInOut);
   const line = prog(t, tl.end + 0.15, tl.end + 0.55, easeOut);
@@ -61,6 +63,13 @@ export const RealApp: React.FC<{id: string}> = ({id}) => {
               );
             })}
           </div>
+
+          {/* prévia: a tela aparece borrada e o conteúdo completo fica no app */}
+          {note && pop > 0 && (
+            <div style={{position: 'absolute', top: 0, width: '100%', opacity: pop * (1 - prog(t, tl.end, tl.end + 0.15, easeOut)), transform: `translateY(${(1 - pop) * 40}px)`}}>
+              <HumorCard top={890} text={note} />
+            </div>
+          )}
 
           {line > 0 && (
             <div style={{position: 'absolute', top: 760, width: '100%', textAlign: 'center', opacity: line, transform: `translateY(${(1 - line) * 30}px)`}}>
