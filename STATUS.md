@@ -1,6 +1,6 @@
 # STATUS — @brotinhodemae (24/12/2026 a 15/01/2027)
 
-Vídeos e legendas por dia: [Release](https://github.com/eduardoavelinomaciel-spec/claude-motion/releases/tag/brotinho-2026-12-23-a-30) (até 01/01) e [Release](https://github.com/eduardoavelinomaciel-spec/claude-motion/releases/tag/brotinho-2027-01-02-a-08) (02/01 a 08/01) e [Release](https://github.com/eduardoavelinomaciel-spec/claude-motion/releases/tag/brotinho-2027-01-09-a-15) (09/01 a 15/01). Para atualizar, diga "postei DATA HORARIO" (ex.: "postei 24/12 12h"). Visitas = visitas ao perfil; cliques = toques no link da bio. `agendado` = programado no Instagram pelo vidIQ (não postar de novo pelo app).
+Vídeos e legendas por dia: [Release](https://github.com/eduardoavelinomaciel-spec/claude-motion/releases/tag/brotinho-2026-12-23-a-30) (até 01/01) e [Release](https://github.com/eduardoavelinomaciel-spec/claude-motion/releases/tag/brotinho-2027-01-02-a-08) (02/01 a 08/01) e [Release](https://github.com/eduardoavelinomaciel-spec/claude-motion/releases/tag/brotinho-2027-01-09-a-15) (09/01 a 15/01). Para atualizar, diga "postei DATA HORARIO" (ex.: "postei 24/12 12h"). Visitas = visitas ao perfil; cliques = toques no link da bio. `agendado` = programado no Instagram e no TikTok pelo vidIQ (não postar de novo pelos apps).
 
 | Data | Horário | Pasta | Status | Visitas | Cliques | Vendas |
 |---|---|---|---|---|---|---|
