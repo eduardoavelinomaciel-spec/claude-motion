@@ -1,0 +1,31 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><link rel="stylesheet" href="../estilo.css"><style>
+body{width:1080px;height:1920px;background:linear-gradient(#7fa3a0,#6f97a3)}
+svg{position:absolute;left:0;top:0}.fo text{font:italic 500 64px P;fill:#fff;text-anchor:middle}
+</style><body>
+<svg width="1080" height="1920" fill="none"><defs><linearGradient id="g"><stop stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity=".3"/></linearGradient>
+<g id="fl"><path d="M-130 0C-80-58 50-62 135-6C55 50-75 52-130 0Z" fill="url(#g)"/><path d="M-165 6C-110 2 40-2 118-5" stroke="#6f97a3" stroke-width="3" stroke-linecap="round" opacity=".7"/></g></defs>
+<g id="tras"></g><g id="fs"></g><g id="frente"></g></svg>
+<div id="h" class="t h">Pensamento<i>que não para?</i></div>
+<div id="a" class="t h">Imagine um rio<i>bem calmo.</i></div>
+<div id="q" class="t h">Coloque cada pensamento<i>em uma folha.</i></div>
+<div id="r" class="t h">Não brigue com ele.<i>Deixe ir.</i></div>
+<div id="f" class="t h">Você não é<i>o que pensa.</i></div>
+<div id="f2" class="t" style="top:860px;font:400 46px/1.3 U">Salve para quando<br><b>a mente encher.</b></div>
+<div class="t arroba">@mentecura</div>
+<script src="../base.js"></script><script>
+const N='http://www.w3.org/2000/svg',Y0=1190,W=2*Math.PI;
+const onda=[...Array(7)].map((_,i)=>{const e=document.createElementNS(N,'path');e.setAttribute('stroke','#fff');e.setAttribute('stroke-width',2.5);e.setAttribute('stroke-opacity',.5-Math.abs(i-2)*.07);$(i<2?'tras':'frente').append(e);return e});
+// fases em ciclos inteiros por vídeo, para repetir sem corte
+const wy=(i,x,t,D)=>Y0+(i-1.4)*62+17*Math.sin(x/190-W*(6+i%3)*t/D+i*1.7)+8*Math.sin(x/83-W*(9+i%2)*t/D+i);
+let fo=null;const mk=(txt)=>{const g=document.createElementNS(N,'g');g.setAttribute('class','fo');g.innerHTML=`<g><use href="#fl" transform="scale(1.35)"/></g><text y="-105">${txt}</text>`;$('fs').append(g);return g};
+window.render=(t,T)=>{const D=T.duration;if(!fo)fo=['',...T.thoughts].map(mk);
+ onda.forEach((e,i)=>{let d='';for(let x=-20;x<=1100;x+=20)d+=(d?'L':'M')+x+' '+wy(i,x,t,D).toFixed(1);e.setAttribute('d',d)});
+ const put=(g,x,o)=>{const y=wy(1,x,t,D)-6,a=Math.atan((wy(1,x+60,t,D)-wy(1,x-60,t,D))/120)*50;g.setAttribute('transform',`translate(${x} ${y.toFixed(2)})`);g.firstChild.setAttribute('transform',`rotate(${a.toFixed(2)})`);g.style.opacity=o};
+ // folha vazia do gancho: segue com o rio e volta no fim
+ const away=T.leaf+.2,back=p(t,T.loopOut-.6,1.4);
+ if(t<T.drift+2)put(fo[0],540+Math.max(0,t-away-2.6)**2*190,1);else put(fo[0],540-700*(1-back),back);
+ T.thoughts.forEach((_,i)=>{const u=(t-T.drift-i*T.driftEvery)/T.driftDur;put(fo[i+1],-380+1840*c(u),u>0&&u<1?Math.min(1,(1-u)/.3):0)});
+ $('h').style.opacity=hook(t,T);$('a').style.opacity=span(t,T.river,T.leaf);$('q').style.opacity=span(t,T.leaf,T.drift);$('r').style.opacity=span(t,T.drift+.3,T.end);
+ const out=1-p(t,T.loopOut-.4,.4);$('f').style.opacity=p(t,T.end,.8)*out;$('f2').style.opacity=p(t,T.end2,.8)*out;
+};
+</script></body></html>

@@ -1,0 +1,30 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><link rel="stylesheet" href="../estilo.css"><style>
+body{width:1080px;height:1920px;background:linear-gradient(#c58a93,#d6a3a3)}
+svg{position:absolute;left:0;top:0}
+.lado{position:absolute;top:1430px;width:540px;text-align:center;font:italic 400 60px P}
+</style><body>
+<svg width="1080" height="1920"><defs><radialGradient id="g" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="400"><stop offset="0" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity=".62"/></radialGradient>
+<g id="asa" fill="url(#g)" stroke="#fff" stroke-width="2.5" stroke-opacity=".85"><path d="M0 0C40-170 190-300 300-250C380-210 330-50 200-10C120 15 40 10 0 0Z"/><path d="M0 12C90 20 230 60 220 160C210 250 90 240 40 150C15 100 5 50 0 12Z"/></g></defs>
+<g id="b"><use href="#asa" id="d"/><use href="#asa" id="e"/><g stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"><path d="M0-40C-8-90-30-120-52-132M0-40C8-90 30-120 52-132"/><path d="M0-36V130" stroke-width="11"/></g></g></svg>
+<div id="h" class="t h">Ansiedade bateu?<i>Se abrace assim.</i></div>
+<div id="a" class="t h">Cruze os braços<i>no peito.</i><span class="sub">uma mão em cada ombro</span></div>
+<div id="q" class="t h">Toque um lado<i>de cada vez.</i><span class="sub">como asas, bem devagar</span></div>
+<div id="r" class="t h">Continue<i>no ritmo.</i><span class="sub">e respire com calma</span></div>
+<div id="le" class="lado" style="left:0">um lado</div><div id="ld" class="lado" style="left:540px">o outro</div>
+<div id="f" class="t h">Você também pode ser<i>seu abraço.</i></div>
+<div id="f2" class="t" style="top:1440px;font:400 46px/1.3 U">Envie para quem precisa<br><b>de um abraço hoje.</b></div>
+<div class="t arroba">@mentecura</div>
+<script src="../base.js"></script><script>
+window.render=(t,T)=>{const tend=T.taps+T.tapEvery*T.tapCount;
+ $('h').style.opacity=hook(t,T);$('a').style.opacity=span(t,T.cross,T.touch);$('q').style.opacity=span(t,T.touch,T.taps);$('r').style.opacity=span(t,T.taps,T.end);
+ const out=1-p(t,T.loopOut-.4,.4);$('f').style.opacity=p(t,T.end,.8)*out;$('f2').style.opacity=p(t,T.end2,.8)*out;
+ // batida calma das duas asas fora do exercício; ciclos inteiros para repetir sem corte
+ const ex=p(t,T.touch,.8)*(1-p(t,tend,.8)),idle=(1-ex)*.09*(1-Math.cos(2*Math.PI*10*t/T.duration))/2;
+ let q=[0,0];for(let i=0;i<T.tapCount;i++){const u=t-(T.taps+i*T.tapEvery);if(u>-.25&&u<1.1)q[i%2]=Math.max(q[i%2],u<0?s((u+.25)/.25):1-s(u/1.0))}
+ const fold=v=>1-idle-.34*v;
+ $('e').setAttribute('transform',`scale(${-fold(q[0])} 1)`);$('d').setAttribute('transform',`scale(${fold(q[1])} 1)`);
+ $('e').style.opacity=1-ex*.45*(1-q[0]);$('d').style.opacity=1-ex*.45*(1-q[1]);
+ const y=1130+10*Math.sin(2*Math.PI*5*t/T.duration);$('b').setAttribute('transform',`translate(540 ${y}) scale(1.12)`);
+ $('le').style.opacity=q[0];$('ld').style.opacity=q[1];
+};
+</script></body></html>
