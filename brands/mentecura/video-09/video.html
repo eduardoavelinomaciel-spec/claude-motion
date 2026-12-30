@@ -1,0 +1,40 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><link rel="stylesheet" href="../estilo.css"><style>
+body{width:1080px;height:1920px;background:linear-gradient(#94617a,#6f4560)}
+.h{top:320px;opacity:0}.h i{font-size:106px}
+#eu,#luz{position:absolute;left:310px;top:700px;width:460px;height:460px;border-radius:50%}
+#eu{background:radial-gradient(circle at 38% 32%,#fff,#f6e6ea 60%,#e9ccd5)}
+#luz{background:radial-gradient(closest-side,rgba(255,240,244,.5),rgba(255,240,244,.18) 60%,transparent)}
+.d{position:absolute;left:0;top:0;width:260px;margin:-34px 0 0 -130px;text-align:center;font:400 46px/68px M}</style><body>
+<div class="t h" id="h0">Você pede desculpa<i>até quando não errou.</i></div>
+<div class="t h it">Desculpa<i>por chorar.</i></div>
+<div class="t h it">Desculpa<i>por perguntar.</i></div>
+<div class="t h it">Desculpa<i>por precisar de ajuda.</i></div>
+<div class="t h it">Desculpa<i>por dizer não.</i></div>
+<div class="t h" id="pq">Talvez você tenha aprendido<i>a não incomodar.</i></div>
+<div class="t h" id="vi">Sentir não é erro.<i>Precisar também não.</i></div>
+<div class="t h" id="fim">Você pode<i>ocupar espaço.</i></div>
+<div id="luz"></div><div id="eu"></div><div id="ds"></div>
+<div class="t" id="cta" style="top:1330px"><span class="sub">Envie para quem pede<br><b>desculpa por tudo.</b></span></div>
+<div class="t arroba" id="at">@mentecura</div>
+<script src="../base.js"></script><script>
+// deslocamento de cada "desculpa" em relação ao círculo; duas entram por item
+const O=[[-375,-150],[372,-195],[380,25],[-385,20],[-360,190],[362,205],[-205,335],[205,325]];
+const D=O.map((_,i)=>{const e=document.createElement('div');e.className='d';e.textContent='desculpa';$('ds').append(e);return e});
+function render(t,T){
+ const I=T.items,sai=1-p(t,T.loopOut-.45,.4),volta=p(t,T.loopOut,T.duration-T.loopOut),fimq=t>=T.loopOut,at=fimq?volta:sai,hk=hook(t,T);
+ $('h0').style.opacity=hk;
+ document.querySelectorAll('.it').forEach((e,i)=>e.style.opacity=span(t,I[i],I[i+1]??T.porque));
+ $('pq').style.opacity=span(t,T.porque,T.vira);$('vi').style.opacity=span(t,T.vira,T.end);
+ $('fim').style.opacity=Math.min(p(t,T.end,.8),sai);$('cta').style.opacity=Math.min(p(t,T.end2,.8),sai);$('at').style.opacity=.9*at;
+ let r=1;I.forEach((x,i)=>r+=(T.raio[i]-(i?T.raio[i-1]:1))*p(t,x+.35,.9));
+ const cresce=p(t,T.vira+.2,2.2);r+=(1-T.raio.at(-1))*cresce+(fimq?0:.12*p(t,T.end,1.6));
+ const ar=1+.018*Math.sin(2*Math.PI*t*Math.round(T.duration/4)/T.duration);
+ $('eu').style.transform=`scale(${r*ar})`;$('eu').style.opacity=at;
+ $('luz').style.transform=`scale(${r*ar*1.7})`;$('luz').style.opacity=fimq?0:Math.min(cresce,sai);
+ // quanto menor o círculo, mais perto as palavras chegam
+ D.forEach((e,i)=>{const k=Math.floor(i/2),nasce=p(t,I[k]+.35+(i%2)*.35,.5),perto=1-.4*c((1-r)/.75),q=fimq?1:perto+.5*cresce,
+  f=2*Math.PI*t*Math.round(T.duration/5)/T.duration+i*1.9;
+  e.style.opacity=.92*Math.max(hk,Math.min(nasce,1-p(t,T.vira+.1+i*.09,.7)));
+  e.style.transform=`translate(${540+O[i][0]*q+4*Math.sin(f)}px,${930+O[i][1]*q+5*Math.cos(f)}px) rotate(${[-5,4,-3,5,3,-4,-4,3][i]}deg)`});
+}
+</script></body></html>
