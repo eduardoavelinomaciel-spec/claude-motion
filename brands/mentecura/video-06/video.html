@@ -1,0 +1,41 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><link rel="stylesheet" href="../estilo.css"><style>
+body{width:1080px;height:1920px;background:linear-gradient(#7079a8,#9189b6)}
+#noite{position:absolute;inset:0;background:linear-gradient(#1d2344,#3a3f6d)}svg{position:absolute;left:0;top:0}
+.pz{font:46px M;fill:#fff;text-anchor:middle}
+</style><body><div id="noite"></div>
+<svg width="1080" height="1920"><defs>
+<radialGradient id="gl"><stop stop-color="#ffe9c4" stop-opacity=".62"/><stop offset=".45" stop-color="#ffe2b8" stop-opacity=".2"/><stop offset="1" stop-color="#ffe2b8" stop-opacity="0"/></radialGradient>
+<radialGradient id="gm"><stop stop-color="#fff4dc" stop-opacity=".4"/><stop offset=".5" stop-color="#fff4dc" stop-opacity=".12"/><stop offset="1" stop-color="#fff4dc" stop-opacity="0"/></radialGradient></defs>
+<circle id="luz" cx="540" cy="330" r="620" fill="url(#gl)"/>
+<g id="lamp"><path d="M540 0V214" stroke="#fff" stroke-width="3"/><path d="M462 306C462 250 500 214 540 214S618 250 618 306Z" fill="#fff" fill-opacity=".9"/><path id="bulbo" d="M514 312A26 26 0 0 0 566 312Z" fill="#ffe7b8"/></g>
+<g id="lua"><circle r="300" fill="url(#gm)"/><path d="M34-96A102 102 0 1 0 98 42A82 82 0 0 1 34-96Z" fill="#fff4dc"/></g>
+<g id="papel"><rect x="410" y="1180" width="260" height="350" rx="16" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-width="3" stroke-opacity=".85"/><g id="linhas" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"/></g>
+<g id="pens"></g></svg>
+<div id="h" class="t h">Por que a mente liga<i style="font-size:108px;line-height:1.35">quando a luz apaga?</i></div>
+<div id="a" class="t h">De dia, o barulho<i>distrai.</i></div>
+<div id="q" class="t h">No silêncio, tudo<i>aparece.</i></div>
+<div id="r" class="t h">Anote no papel<i>o que pesa.</i></div>
+<div id="m" class="t h">Amanhã você<i>cuida disso.</i></div>
+<div id="f" class="t h">Agora é hora<i>de descansar.</i></div>
+<div id="f2" class="t" style="top:1410px;font:400 46px/1.3 U">Salve para a próxima<br><b>noite em claro.</b></div>
+<div class="t arroba">@mentecura</div>
+<script src="../base.js"></script><script>
+const N='http://www.w3.org/2000/svg',P=[[250,860],[825,810],[225,1080],[835,1085],[210,1300],[868,1310]];let el,li;
+const mk=(k,p)=>{const e=document.createElementNS(N,k);$(p).append(e);return e};
+window.render=(t,T)=>{if(!el){el=T.thoughts.map(x=>{const e=mk('text','pens');e.setAttribute('class','pz');e.textContent=x;return e});
+  li=T.thoughts.map((_,i)=>{const e=mk('path','linhas');const y=1238+i*48;e.setAttribute('d',`M430 ${y}q30-5 60 0t60 0t${[80,50,90,40,70,55][i]} 0`);e.setAttribute('pathLength',1);e.setAttribute('stroke-dasharray','1 2');return e})}
+ // apaga rápido, como um interruptor; no fim acende devagar para repetir
+ const n=c((t-T.lightOff)/.16)*(1-p(t,T.loopOut,T.duration-T.loopOut));
+ $('noite').style.opacity=n;$('luz').style.opacity=1-n;$('bulbo').style.opacity=1-n;$('lamp').style.opacity=1-.55*n;
+ const paper=p(t,T.write+.2,.9)*(1-p(t,T.end-.5,.8)),grow=p(t,T.end-.2,1.8);
+ $('lua').style.opacity=p(t,T.lightOff+.3,1.2)*(1-p(t,T.loopOut-.2,.7));
+ $('lua').setAttribute('transform',`translate(540 ${970+160*grow}) scale(${1+.45*grow})`);
+ $('papel').style.opacity=paper;$('papel').setAttribute('transform',`translate(0 ${24*(1-p(t,T.write+.2,.9))})`);
+ T.thoughts.forEach((_,i)=>{const on=T.quiet+.5+i*.5,go=T.write+1+i*.55,m=p(t,go,.9),[x,y]=P[i],fy=9*Math.sin(t*1.1+i*1.7);
+  el[i].style.opacity=.92*p(t,on,.5)*(1-p(t,go+.35,.5));
+  el[i].setAttribute('transform',`translate(${x+(540-x)*m} ${y+fy*(1-m)+(1240+i*48-y)*m}) scale(${1-.5*m})`);
+  const w=p(t,go+.5,.6);li[i].setAttribute('stroke-dashoffset',1-w);li[i].style.opacity=w>0?.85:0});
+ $('h').style.opacity=hook(t,T);$('a').style.opacity=span(t,T.day,T.quiet);$('q').style.opacity=span(t,T.quiet,T.write);$('r').style.opacity=span(t,T.write,T.tomorrow);$('m').style.opacity=span(t,T.tomorrow,T.end);
+ const out=1-p(t,T.loopOut-.4,.4);$('f').style.opacity=p(t,T.end,.8)*out;$('f2').style.opacity=p(t,T.end2,.8)*out;
+};
+</script></body></html>
