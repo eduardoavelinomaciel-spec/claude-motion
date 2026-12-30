@@ -7,5 +7,5 @@
 - Temas: ansiedade e técnicas para acalmar, e também outros da saúde mental (cansaço emocional etc.). Post 1080×1350, vídeo 1080×1920.
 - `post-01` foi recusado (lista, várias cores). Não repetir esse visual.
 - Gerar: `node render.cjs post-02`; vídeo: `python3 -m sfx brands/mentecura/video-01/som.py` (na raiz) e `TMP_FRAMES=<pasta> node render.cjs video-01`.
-- Logo em aprovação: emaranhado solto, tipo rabisco, de onde sai um fio calmo, azul e lilás (`logo/logo.png`; gerar com `node logo/logo.cjs <folha.png>`; desenho em `rabisco.js`). O nó de corda foi recusado (`logo/recusado-no/`).
-- Assinatura final dos vídeos (emaranhado que se desfaz em onda, `assinatura.js` + `assinatura.py`): exemplo em `video-06`. Para aplicar em outro vídeo: `"sig":4.4` no `timeline.json`, somar 4.4 à `duration` e chamar `assinatura(mix, tl, raiz)` no `som.py`. Só aplicar em todos depois que a usuária aprovar o exemplo.
+- Logo aprovada: emaranhado solto, tipo rabisco, de onde sai um fio calmo, azul e lilás (`logo/logo.png`; gerar com `node logo/logo.cjs <folha.png>`; desenho em `rabisco.js`). O nó de corda foi recusado (`logo/recusado-no/`).
+- Assinatura final dos vídeos (emaranhado que se desfaz em onda, `assinatura.js` + `assinatura.py`): aprovada e aplicada em todos (`video-01` a `video-06`); usar em todo vídeo novo. Para aplicar: `"sig":4.4` no `timeline.json`, `duration` = `loopOut` + 5.4 (menos que isso dá pulo na repetição) e chamar `assinatura(mix, tl, raiz)` no `som.py`.

@@ -1,5 +1,6 @@
 import math
 from sfx.synth import pad, envelope, bandnoise, blip, chime, SR
+from brands.mentecura.assinatura import assinatura
 TIMELINE = "brands/mentecura/video-04/timeline.json"
 OUT = "brands/mentecura/video-04/som.wav"
 TARGET_LUFS = -18.0  # baixo de propósito: é um vídeo para acalmar
@@ -17,3 +18,4 @@ def score(mix, tl):
     for i in range(len(tl["thoughts"])):
         mix.put(tl["drift"] + i * tl["driftEvery"] + 0.6, blip([587.33, 554.37, 493.88, 440][i], 1.6, 0.45), 0.04, pan=-0.4)
     mix.put(tl["end"] + 0.2, chime([440, 587.33, 739.99], 3, 1.1), 0.05)
+    assinatura(mix, tl, 293.66)

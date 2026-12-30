@@ -1,4 +1,5 @@
 from sfx.synth import pad, envelope, blip, chime
+from brands.mentecura.assinatura import assinatura
 TIMELINE = "brands/mentecura/video-05/timeline.json"
 OUT = "brands/mentecura/video-05/som.wav"
 TARGET_LUFS = -18.0
@@ -13,3 +14,4 @@ def score(mix, tl):
     for i, f in enumerate([261.63, 329.63, 392, 523.25]):  # e sobe quando recarrega
         mix.put(tl["end"] + 0.4 + i * 0.7, blip(f, 1.6, 0.45), 0.06)
     mix.put(tl["end"] + 3.3, chime([523.25, 659.25, 783.99], 1.5, 0.6), 0.03)
+    assinatura(mix, tl, 261.63)
