@@ -21,6 +21,13 @@
     {"id": "2027-01-17", "clip": "h-bruma", "top": 1200, "sound": "agua", "text": ["Borrifei uma aguinha no rosto", "*e já estou num comercial*"]},
     {"id": "2027-01-18", "clip": "h-segunda", "top": 240, "sound": "creme", "text": ["A segunda-feira ligou.", "*Eu não atendi*"]},
     {"id": "2027-01-19", "clip": "h-loja", "top": 1220, "sound": "gota", "text": ["Entrei na loja", "para comprar 1 coisa.", "*Qual era mesmo?*"]},
-    {"id": "2027-01-20", "clip": "h-argila", "top": 1230, "sound": "creme", "text": ["Passei a máscara de argila.", "*A campainha tocou*"]}
+    {"id": "2027-01-20", "clip": "h-argila", "top": 1230, "sound": "creme", "text": ["Passei a máscara de argila.", "*A campainha tocou*"]},
+    {"id": "2027-01-21", "clip": "h-cafe", "top": 220, "sound": "agua", "text": ["Ninguém fala comigo", "antes do café", "*e do sérum*"]},
+    {"id": "2027-01-22", "clip": "h-ligacao", "top": 1260, "sound": "creme", "text": ["Ligação de 2 horas", "para decidir", "*qual creme comprar*"]},
+    {"id": "2027-01-23", "clip": "h-varanda", "top": 1250, "sound": "creme", "text": ["Acordei bonita hoje.", "*Vou até na varanda*"]},
+    {"id": "2027-01-24", "clip": "h-hotel", "top": 1230, "sound": "creme", "text": ["2 horas de toalha na cabeça", "*me sentindo num hotel*"]},
+    {"id": "2027-01-25", "clip": "h-cotonete", "top": 230, "sound": "gota", "text": ["Segunda, muito trabalho.", "*Eu: arrumando cotonetes*"]},
+    {"id": "2027-01-26", "clip": "h-pedido", "top": 230, "sound": "gota", "text": ["“Seu pedido vai atrasar.”", "*Era o meu creme*"]},
+    {"id": "2027-01-27", "clip": "h-batom", "top": 1250, "sound": "creme", "text": ["Só um batonzinho", "para ir na padaria.", "*Voltei com 3 elogios*"]}
   ]
 }
