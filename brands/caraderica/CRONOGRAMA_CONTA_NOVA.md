@@ -91,7 +91,7 @@ Versão 2, de 27/12/2026: refeita no formato dos vídeos em alta do nicho, a ped
   - Legenda TikTok: `Marca a amiga que tem 4 séruns e quer o quinto. #skincare #humor`
 - **19h · Conhecer o app** (pronto: `entregas/caraderica-conta-nova/2027-01-06-19h.mp4`)
   - Frase: Eu passando tudo na ordem que a mão alcança
-  - Tela do app: rotina da noite, passos 1 a 5 rolando
+  - Tela do app: rotina da noite rolando, só o passo 1 legível, com o aviso "A rotina completa está no app"
   - Final: Conheça o app Cara de Rica ✨
   - Legenda IG: `Primeiro o que está mais perto, depois seja o que Deus quiser. Quem mais? #skincare #rotinadeskincare #vidareal #skincarebrasil`
   - Legenda TikTok: `Quem mais passa na ordem que a mão alcança? #skincare #rotinadeskincare`
@@ -103,7 +103,7 @@ Versão 2, de 27/12/2026: refeita no formato dos vídeos em alta do nicho, a ped
   - Legenda TikTok: `Marca a amiga que está saindo faz 1 hora. #skincare #humor`
 - **19h · Conhecer o app** (pronto: `entregas/caraderica-conta-nova/2027-01-07-19h.mp4`)
   - Frase: “Protetor? Só na praia.” Eu, a vida inteira
-  - Tela do app: rotina da manhã rolando até o protetor solar
+  - Tela do app: rotina da manhã rolando até o protetor solar, com os passos 2 e 3 borrados e o aviso "A rotina completa está no app"
   - Final: Conheça o app Cara de Rica ✨
   - Legenda IG: `Quem também só lembrava do protetor na praia? #skincare #protetorsolar #rotinadeskincare #skincarebrasil`
   - Legenda TikTok: `Quem também só lembrava na praia? #skincare #protetorsolar`
@@ -151,7 +151,7 @@ Versão 2, de 27/12/2026: refeita no formato dos vídeos em alta do nicho, a ped
   - Legenda TikTok: `O sono não veio, o patch veio. #skincare #segundafeira`
 - **19h · Conhecer o app** (pronto: `entregas/caraderica-conta-nova/2027-01-11-19h.mp4`)
   - Frase: Metade dos meus potes eu nem lembro para que serve
-  - Tela do app: rotina da noite, passos 1 a 5 rolando
+  - Tela do app: rotina da noite rolando, só o passo 1 legível, com o aviso "A rotina completa está no app"
   - Final: Conheça o app Cara de Rica ✨
   - Legenda IG: `Quantos potes misteriosos tem aí no seu banheiro? #skincare #rotinadeskincare #vidareal #skincarebrasil`
   - Legenda TikTok: `Quantos potes misteriosos tem aí? #skincare #rotinadeskincare`
