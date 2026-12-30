@@ -4,8 +4,8 @@ const n=process.argv[2],d=__dirname+'/'+n,vid=n.startsWith('video');
 (async()=>{const b=await chromium.launch();const open=async()=>{const p=await b.newPage({viewport:{width:1080,height:vid?1920:1350}});p.on('pageerror',e=>console.error(e.message));await p.goto(`file://${d}/${vid?'video':'post'}.html`);await p.evaluate(()=>Promise.all([...document.fonts].map(f=>f.load())));return p};
 if(!vid){await (await open()).screenshot({path:`${d}/${n}.png`});return b.close()}
 const T=JSON.parse(fs.readFileSync(d+'/timeline.json')),tmp=process.env.TMP_FRAMES;fs.mkdirSync(tmp,{recursive:true});
-const ts=process.argv[3]?[0,3.5,4.7,6.2,8,8.6,11,13.9,14.5,24.2,25,27.5,28.7,28.95]:Array.from({length:T.duration*T.fps},(_,i)=>i/T.fps);
-let i=0;await Promise.all([0,1,2,3].map(async()=>{const p=await open();while(i<ts.length){const j=i++;await p.evaluate(([t,T])=>render(t,T),[ts[j],T]);await p.screenshot({path:`${tmp}/${String(j).padStart(4,'0')}.png`})}}));await b.close();
-if(process.argv[3])x('ffmpeg',['-y','-v','error','-i',tmp+'/%04d.png','-vf','scale=270:-1,tile=7x2:padding=6','-frames:v','1',tmp+'/sheet.png']);
-else x('ffmpeg',['-y','-v','error','-framerate',''+T.fps,'-i',tmp+'/%04d.png','-i',d+'/som.wav','-vf','noise=alls=2:allf=t,format=yuv420p','-c:v','libx264','-crf','17','-preset','medium','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',`${d}/${n}.mp4`]);
+const ts=process.argv[3]?Array.from({length:21},(_,i)=>i*(T.duration-.04)/20):Array.from({length:T.duration*T.fps},(_,i)=>i/T.fps);
+let i=0;await Promise.all([0,1,2,3].map(async()=>{const p=await open();while(i<ts.length){const j=i++;await p.evaluate(([t,T])=>render(t,T),[ts[j],T]);await p.screenshot({path:`${tmp}/${String(j).padStart(4,'0')}.jpg`,type:"jpeg",quality:97})}}));await b.close();
+if(process.argv[3])x('ffmpeg',['-y','-v','error','-i',tmp+'/%04d.jpg','-vf','scale=270:-1,tile=7x3:padding=6','-frames:v','1',tmp+'/sheet.png']);
+else x('ffmpeg',['-y','-v','error','-framerate',''+T.fps,'-i',tmp+'/%04d.jpg','-i',d+'/som.wav','-vf','noise=alls=2:allf=t,format=yuv420p','-c:v','libx264','-crf','17','-preset','medium','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',`${d}/${n}.mp4`]);
 })()
