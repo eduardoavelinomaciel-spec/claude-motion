@@ -13,8 +13,8 @@ export const MaeExpressoes: React.FC<{mae: Mae}> = ({mae}) => {
     <AbsoluteFill style={{background: C.bg, display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gridTemplateRows: '1fr 1fr', gap: 24, padding: 36, boxSizing: 'border-box'}}>
       {ROSTOS.map(([k, nome, babyAwake]) => (
         <div key={k} style={{background: C.bgLight, borderRadius: 40, overflow: 'hidden', position: 'relative'}}>
-          <div style={{position: 'absolute', left: 0, right: 0, top: 26, textAlign: 'center', fontFamily: F.round, fontWeight: 600, fontSize: 44, color: C.brown}}>{nome}</div>
-          <div style={{position: 'absolute', left: -24, bottom: -14, width: 368, height: 429}}>
+          <div style={{position: 'absolute', left: 0, right: 0, top: 14, textAlign: 'center', fontFamily: F.round, fontWeight: 600, fontSize: 40, color: C.brown}}>{nome}</div>
+          <div style={{position: 'absolute', left: -24, bottom: -44, width: 368, height: 429}}>
             <MaeContext.Provider value={mae}><Mom f={{...BASE, ...FACES[k], babyAwake}} t={0.35} blink={1} /></MaeContext.Provider>
           </div>
         </div>
