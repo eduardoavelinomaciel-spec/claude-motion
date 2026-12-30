@@ -7,8 +7,8 @@ import {C, clamp, easeOut, prog} from './util';
  * `day` 0 = dusk (moon, stars), 1 = daytime (sun). `gloom` 0..1 = a rain cloud over the window.
  * `wall` false leaves the wall to the caller (for layouts that scale the room).
  */
-export const Room: React.FC<{t: number; warm: number; stars: number; day?: number; gloom?: number; wall?: boolean}> = ({
-  t, warm, stars, day = 0, gloom = 0, wall = true,
+export const Room: React.FC<{t: number; warm: number; stars: number; day?: number; gloom?: number; wall?: boolean; laco?: string}> = ({
+  t, warm, stars, day = 0, gloom = 0, wall = true, laco = C.blush,
 }) => (
   <AbsoluteFill>
     {wall ? <AbsoluteFill style={{background: `linear-gradient(180deg, ${C.bgLight} 0%, ${C.bg} 70%)`}} /> : null}
@@ -77,8 +77,8 @@ export const Room: React.FC<{t: number; warm: number; stars: number; day?: numbe
       <path d="M232 664 L372 664 C360 800 330 900 316 980 C330 1080 350 1180 360 1260 L232 1260 Z" fill={C.sage} />
       <path d="M848 664 L708 664 C720 800 750 900 764 980 C750 1080 730 1180 720 1260 L848 1260 Z" fill={C.sage} />
       <path d="M270 680 C276 820 290 900 296 980 M810 680 C804 820 790 900 784 980" stroke={C.sageDark} strokeWidth={6} fill="none" opacity={0.35} strokeLinecap="round" />
-      <rect x={290} y={968} width={50} height={22} rx={10} fill={C.blush} />
-      <rect x={740} y={968} width={50} height={22} rx={10} fill={C.blush} />
+      <rect x={290} y={968} width={50} height={22} rx={10} fill={laco} />
+      <rect x={740} y={968} width={50} height={22} rx={10} fill={laco} />
 
       </g>
 

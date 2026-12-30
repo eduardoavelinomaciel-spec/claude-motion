@@ -400,7 +400,9 @@ export const BrotinhoReel: React.FC<{tl: ReelTL}> = ({tl}) => {
   const ts = tl.fixo ? 0 : t;
   const set = (
     <>
-      <Room t={ts} warm={tl.night || tl.fixo ? 0.8 : warm} stars={tl.fixo ? 1 : stars} day={day} wall={!story} />
+      <Room t={ts} warm={tl.night || tl.fixo ? 0.8 : warm} stars={tl.fixo ? 1 : stars} day={day} wall={!story}
+        // com o coque o prendedor rosa da cortina encosta na cabeça e parece tiara: fica verde
+        laco={tl.mae === 'claraCoque' ? C.sageDark : undefined} />
       {tl.natal ? <Natal /> : null}
       <Plant t={ts} grow={tl.fixo ? 1 : growAt(t, tl.turn.sprout)} />
       <div style={{position: 'absolute', inset: 0, transform: `rotate(${tl.fixo ? 0 : rock}deg)`, transformOrigin: '540px 1770px'}}>
