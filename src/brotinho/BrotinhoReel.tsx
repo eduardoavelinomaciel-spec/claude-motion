@@ -22,7 +22,7 @@ export type ReelTL = {
   mae?: Mae;
   fps: number;
   duration: number;
-  hook: {lines: string[]; accent?: number; label?: string; lines_at: number[]; dock: number};
+  hook: {lines: string[]; accent?: number; label?: string; face?: string; lines_at: number[]; dock: number};
   beats: Beat[];
   turn: {lead?: string[]; big: string[]; accent?: string; calm: number; lead_at: number; hero: number; words: number[]; sprout: number; hearts: number; out: number};
   cta: {lines: string[]; accent?: number; icon?: string; face?: string; typed?: string; sticker?: boolean; aviso?: string; in: number; pill: number; typeStart: number; typeEnd: number; end: number};
@@ -53,7 +53,7 @@ const BABY: Record<string, Partial<Face>> = {
 };
 
 const faceAt = (tl: ReelTL, t: number): Face => {
-  const f = {...BASE};
+  const f: Face = {...BASE, ...(tl.hook.face ? FACES[tl.hook.face] : {})};  // hook.face: rosto da capa; sem ele, o de antes
   const mix = (s: Partial<Face>, k: number) => {
     for (const key of Object.keys(s) as (keyof Face)[]) f[key] = lerp(f[key], s[key]!, k);
   };

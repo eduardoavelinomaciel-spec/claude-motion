@@ -1,0 +1,75 @@
+{
+  "id": "SABADO_16-01-19H",
+  "mae": "claraTranca",
+  "fixo": true,
+  "hook": {
+    "lines": [
+      "Ordenhar também",
+      "é amamentar"
+    ],
+    "accent": 1,
+    "face": "sorriso"
+  },
+  "beats": [
+    {
+      "text": [
+        "Cada gota tem",
+        "o seu carinho"
+      ],
+      "style": "card",
+      "face": "sorriso",
+      "bebe": "dormindo"
+    }
+  ],
+  "hero": {
+    "big": []
+  },
+  "prova": {
+    "pasta": "reels_sabado_16-01_19h",
+    "trechos": [
+      {
+        "src": "licenciado/adobe_619264425.mp4",
+        "de": 5.6,
+        "dur": 3.3,
+        "corte": [
+          760,
+          100,
+          862,
+          980
+        ]
+      },
+      {
+        "src": "copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV",
+        "de": 43.0,
+        "dur": 2.0,
+        "corte": [
+          62,
+          66,
+          494,
+          562
+        ],
+        "app": true
+      }
+    ]
+  },
+  "cta": {
+    "lines": [
+      "Conheça o app",
+      "Mamãe Nutre 🌱"
+    ],
+    "accent": 1,
+    "sticker": true,
+    "face": "feliz"
+  },
+  "tempos": {
+    "corte": true,
+    "beats": [
+      [
+        0.5,
+        5.8
+      ]
+    ],
+    "cta": 5.8,
+    "fim": 7.0
+  }
+}
