@@ -6,15 +6,16 @@ import {Mom as MomBranca} from './v1/Mom';
 /** Personagem. 'morena': a das peças até 14/12. 'branca': a personagem já salva do Reel 1 (src/brotinho/v1), principal a partir de 15/12.
  *  'clara': recoloração da morena feita em 14/12 e trocada pela 'branca' a pedido; guardada, sem uso.
  *  'ruiva': criada em 30/12, aprovada, estreia em 09/01/2027: cabelo ruivo ondulado e sardas, mesmo corpo, rosto e bebê das outras.
- *  'claraCoque' e 'claraChanel': opções de cabelo novo para a clara (30/12). */
-export type Mae = 'morena' | 'branca' | 'clara' | 'ruiva' | 'claraCoque' | 'claraChanel';
+ *  'claraCoque' e 'claraChanel': opções de cabelo da clara recusadas (30/12), guardadas.
+ *  'claraTranca': clara com trança de lado, castanho escuro. */
+export type Mae = 'morena' | 'branca' | 'clara' | 'ruiva' | 'claraCoque' | 'claraChanel' | 'claraTranca';
 const BRANCA = {...BASE, skin: '#F3D2BD', skinShade: '#DDA98B', hair: '#4A2C1E', hairHi: '#7A5040', lip: '#B4605A', baby: '#F1CDB5', babyShade: '#DCAD92'};
 const RUIVA = {...BASE, skin: '#F8DCC8', skinShade: '#E0A98B', hair: '#A9441F', hairHi: '#D0703A', eye: '#2B1A12', lip: '#B85C50', baby: '#F6D5BF', babyShade: '#E2AE92'};
 const CLARA_NOVA = {...BRANCA, hair: '#8F5D35', hairHi: '#BE8A55'};
 export const MaeContext = React.createContext<Mae>('morena');
 const useC = () => {
   const mae = React.useContext(MaeContext);
-  return mae === 'clara' ? BRANCA : mae === 'ruiva' ? RUIVA : mae === 'claraCoque' || mae === 'claraChanel' ? CLARA_NOVA : BASE;
+  return mae === 'clara' || mae === 'claraTranca' ? BRANCA : mae === 'ruiva' ? RUIVA : mae === 'claraCoque' || mae === 'claraChanel' ? CLARA_NOVA : BASE;
 };
 
 export type Face = {
@@ -156,6 +157,43 @@ const Chanel: React.FC<{parte: 'tras' | 'frente'}> = ({parte}) => {
     </>
   );
 };
+/** Clara: risca de lado e trança grossa sobre o ombro direito da tela (o bebê fica do outro lado). */
+const GOMOS = Array.from({length: 5}).map((_, i) => ({x: 458 - Math.sin(i * 0.6) * 8, y: 352 + i * 33, k: 1.32 - i * 0.12}));
+const Tranca: React.FC<{parte: 'tras' | 'franja' | 'tranca'}> = ({parte}) => {
+  const C = useC();
+  const fio = (d: string) => <path d={d} stroke={C.hairHi} strokeWidth={6} fill="none" strokeLinecap="round" />;
+  if (parte === 'tras')
+    return <path d="M300 34 C424 34 494 118 492 228 C490 292 506 326 494 372 L404 392 L186 330 C140 320 112 290 108 228 C106 118 176 34 300 34 Z" fill={C.hair} />;
+  if (parte === 'franja')
+    return (
+      <>
+        <path d="M236 80 C276 156 398 142 438 282 C492 226 474 118 398 76 C350 50 262 52 236 80 Z" fill={C.hair} />
+        <path d="M252 76 C242 142 190 166 164 282 C116 220 128 122 202 80 C224 68 250 66 252 76 Z" fill={C.hair} />
+        <path d="M130 262 C130 296 158 320 144 366 C142 380 152 384 162 374 C184 344 182 302 174 256 Z" fill={C.hair} />
+        {fio('M286 84 C326 118 398 124 436 188')}
+        {fio('M340 78 C390 88 440 122 456 172')}
+        {fio('M464 214 C474 254 462 286 470 322')}
+        {fio('M222 92 C206 128 172 148 156 198')}
+      </>
+    );
+  const fim = GOMOS[GOMOS.length - 1];
+  return (
+    <>
+      <path d={`M${fim.x - 10} ${fim.y + 22} C${fim.x - 30} ${fim.y + 46} ${fim.x - 14} ${fim.y + 58} ${fim.x - 2} ${fim.y + 68} C${fim.x + 18} ${fim.y + 56} ${fim.x + 26} ${fim.y + 44} ${fim.x + 10} ${fim.y + 22} Z`} fill={C.hair} />
+      <path d={`M${GOMOS[0].x} ${GOMOS[0].y - 10} ${GOMOS.map(({x, y}) => `L${x} ${y + 14}`).join(' ')}`} stroke={C.hair} strokeWidth={28} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      {GOMOS.map(({x, y, k}, i) => (
+        <g key={i} transform={`translate(${x} ${y}) scale(${k})`}>
+          {[-1, 1].map((d) => (
+            <g key={d} transform={`scale(${d} 1)`}>
+              <path d="M-2 26 C-2 4 10 -20 32 -24 C48 -14 42 18 -2 32 Z" fill={C.hair} stroke={C.hairHi} strokeWidth={4} strokeLinejoin="round" />
+            </g>
+          ))}
+        </g>
+      ))}
+      <rect x={fim.x - 15} y={fim.y + 18} width={30} height={16} rx={8} fill={C.blush} />
+    </>
+  );
+};
 const SARDAS: Array<[number, number]> = [[190, 292], [204, 284], [220, 290], [198, 302], [214, 304], [380, 290], [396, 284], [410, 292], [386, 304], [402, 302], [284, 276], [316, 276], [300, 270]];
 
 const Eye: React.FC<{x: number; f: Face; t: number; blink: number; side: -1 | 1}> = ({x, f, t, blink, side}) => {
@@ -245,7 +283,7 @@ export const Mom: React.FC<{f: Face; t: number; blink: number; headband?: string
   return (
     <svg viewBox="0 0 600 700" width="100%" height="100%" style={{overflow: 'visible', display: 'block'}}>
       {/* hair volume behind */}
-      {mae === 'ruiva' ? <Ondas parte="tras" /> : mae === 'claraCoque' ? <Coque parte="tras" /> : mae === 'claraChanel' ? <Chanel parte="tras" /> : (
+      {mae === 'ruiva' ? <Ondas parte="tras" /> : mae === 'claraCoque' ? <Coque parte="tras" /> : mae === 'claraChanel' ? <Chanel parte="tras" /> : mae === 'claraTranca' ? <Tranca parte="tras" /> : (
         <>
           <ellipse cx={300} cy={262} rx={172} ry={190} fill={C.hair} />
           {CURLS.map(([x, y, r], i) => (
@@ -269,7 +307,7 @@ export const Mom: React.FC<{f: Face; t: number; blink: number; headband?: string
           <Ondas parte="mechas" />
           <Ondas parte="franja" />
         </>
-      ) : mae === 'claraCoque' ? <Coque parte="frente" /> : mae === 'claraChanel' ? <Chanel parte="frente" /> : (
+      ) : mae === 'claraCoque' ? <Coque parte="frente" /> : mae === 'claraChanel' ? <Chanel parte="frente" /> : mae === 'claraTranca' ? <Tranca parte="franja" /> : (
         <>
           {FRINGE.map(([x, y, r], i) => (
             <circle key={i} cx={x} cy={y} r={r} fill={C.hair} />
@@ -314,6 +352,7 @@ export const Mom: React.FC<{f: Face; t: number; blink: number; headband?: string
       {/* hands hold the bundle from the sides */}
       <ellipse cx={142} cy={590 - lift} rx={30} ry={36} fill={C.skin} />
       <ellipse cx={478} cy={570 - lift} rx={30} ry={36} fill={C.skin} />
+      {mae === 'claraTranca' ? <Tranca parte="tranca" /> : null}
     </svg>
   );
 };
