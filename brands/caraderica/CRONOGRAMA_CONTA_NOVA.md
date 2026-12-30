@@ -1,6 +1,6 @@
-# Cronograma — Cara de Rica, conta nova (31/12/2026 a 13/01/2027 · 28 Reels)
+# Cronograma — Cara de Rica, conta nova (31/12/2026 a 20/01/2027 · 42 Reels)
 
-Início mudado para quinta, 31/12, a pedido da usuária: os vídeos de 29 e 30/12 passaram para 05 e 06/01, e a semana de 07 a 13/01 é nova.
+Início mudado para quinta, 31/12, a pedido da usuária: os vídeos de 29 e 30/12 passaram para 05 e 06/01, e as semanas de 07 a 13/01 e de 14 a 20/01 são novas.
 
 Versão 2, de 27/12/2026: refeita no formato dos vídeos em alta do nicho, a pedido da usuária (`REFERENCIAS_VIRAIS.md`). A versão 1 está no histórico do git.
 
@@ -180,6 +180,90 @@ Versão 2, de 27/12/2026: refeita no formato dos vídeos em alta do nicho, a ped
   - Legenda IG: `Qual etapa você pula primeiro quando bate o sono? #skincare #rotinadeskincare #vidareal #skincarebrasil`
   - Legenda TikTok: `Qual etapa você pula primeiro? #skincare #rotinadeskincare`
 
+## Quinta, 14/01
+- **12h · Identificação** (pronto: `entregas/caraderica-conta-nova/2027-01-14-12h.mp4`)
+  - Frase: “Só vou dar uma olhadinha.” Eu, com o cartão na mão
+  - Legenda IG: `A olhadinha saiu cara. Marca a amiga que sabe o número do cartão de cor. #skincare #humorfeminino #vidareal #skincarebrasil`
+  - Legenda TikTok: `Marca a amiga que sabe o cartão de cor. #skincare #humor`
+- **19h · Conhecer o app** (pronto: `entregas/caraderica-conta-nova/2027-01-14-19h.mp4`)
+  - Frase: “Sérum vem antes ou depois do creme?” Eu: sim
+  - Tela do app: Tutoriais, destaque em A ordem certa, do começo ao fim
+  - Final: Conheça o app Cara de Rica ✨
+  - Legenda IG: `Você passa o sérum antes ou depois do creme? #skincare #serum #rotinadeskincare #skincarebrasil`
+  - Legenda TikTok: `Sérum antes ou depois do creme? #skincare #serum`
+
+## Sexta, 15/01
+- **12h · Identificação** (pronto: `entregas/caraderica-conta-nova/2027-01-15-12h.mp4`)
+  - Frase: “O que vai fazer na sexta?” Nada. E já estou atrasada
+  - Legenda IG: `Agenda lotada: eu, a máscara e dois pepinos. Marca quem topa esse rolê. #skincare #sextou #humorfeminino #skincarebrasil`
+  - Legenda TikTok: `Agenda lotada: eu e dois pepinos. #skincare #sextou`
+- **19h · Conhecer o app** (pronto: `entregas/caraderica-conta-nova/2027-01-15-19h.mp4`)
+  - Frase: Eu passando a mesma coisa de manhã e de noite
+  - Tela do app: botões Manhã e Noite, só o passo 1 legível
+  - Final: Conheça o app Cara de Rica ✨
+  - Legenda IG: `Manhã e noite, tudo igual. Quem mais faz assim? #skincare #rotinadeskincare #vidareal #skincarebrasil`
+  - Legenda TikTok: `Manhã e noite, tudo igual. Quem mais? #skincare #rotinadeskincare`
+
+## Sábado, 16/01
+- **12h · Identificação** (pronto: `entregas/caraderica-conta-nova/2027-01-16-12h.mp4`)
+  - Frase: Meu passo favorito da skincare: dormir até mais tarde
+  - Legenda IG: `Esse passo eu não pulo nunca. Marca quem também é disciplinada assim. #skincare #sonodabeleza #humorfeminino #skincarebrasil`
+  - Legenda TikTok: `Esse passo eu não pulo nunca. #skincare #sonodabeleza`
+- **19h · Conhecer o app** (pronto: `entregas/caraderica-conta-nova/2027-01-16-19h.mp4`)
+  - Frase: Salvei 84 posts de rotina. Não fiz nenhuma
+  - Tela do app: lista borrada, destaque em Salvar em PDF
+  - Final: Conheça o app Cara de Rica ✨
+  - Legenda IG: `Quantos posts de skincare você já salvou e nunca mais abriu? #skincare #rotinadeskincare #vidareal #skincarebrasil`
+  - Legenda TikTok: `Quantos você salvou e nunca abriu? #skincare #rotinadeskincare`
+
+## Domingo, 17/01
+- **12h · Identificação** (pronto: `entregas/caraderica-conta-nova/2027-01-17-12h.mp4`)
+  - Frase: Borrifei uma aguinha no rosto e já estou num comercial
+  - Legenda IG: `Só faltou o vento no cabelo. Quem também faz cena no banheiro? #skincare #humorfeminino #autocuidado #skincarebrasil`
+  - Legenda TikTok: `Só faltou o vento no cabelo. #skincare #humor`
+- **19h · Conhecer o app** (pronto: `entregas/caraderica-conta-nova/2027-01-17-19h.mp4`)
+  - Frase: Minha pele com produto novo: “quem autorizou isso?”
+  - Tela do app: Sua pele reage fácil?
+  - Final: Conheça o app Cara de Rica ✨
+  - Legenda IG: `A sua pele também reclama de novidade? #skincare #pelesensivel #rotinadeskincare #skincarebrasil`
+  - Legenda TikTok: `A sua também reclama de novidade? #skincare #pelesensivel`
+
+## Segunda, 18/01
+- **12h · Identificação** (pronto: `entregas/caraderica-conta-nova/2027-01-18-12h.mp4`)
+  - Frase: A segunda-feira ligou. Eu não atendi
+  - Legenda IG: `Deixe seu recado após o sinal. Marca quem também não atendeu. #segundafeira #humorfeminino #vidareal #skincarebrasil`
+  - Legenda TikTok: `Deixe seu recado após o sinal. #segundafeira #humor`
+- **19h · Conhecer o app** (pronto: `entregas/caraderica-conta-nova/2027-01-18-19h.mp4`)
+  - Frase: Li o rótulo inteiro. Continuo sem saber usar
+  - Tela do app: rotina da manhã em prévia, destaque em Como usar
+  - Final: Conheça o app Cara de Rica ✨
+  - Legenda IG: `Quem também lê tudo e termina com mais dúvida? #skincare #rotinadeskincare #vidareal #skincarebrasil`
+  - Legenda TikTok: `Li tudo e fiquei com mais dúvida. #skincare #rotinadeskincare`
+
+## Terça, 19/01
+- **12h · Identificação** (pronto: `entregas/caraderica-conta-nova/2027-01-19-12h.mp4`)
+  - Frase: Entrei na loja para comprar 1 coisa. Qual era mesmo?
+  - Legenda IG: `Saí com 5 e esqueci justo o que fui buscar. Quem mais? #comprinhas #humorfeminino #vidareal #skincarebrasil`
+  - Legenda TikTok: `Saí com 5 e esqueci o que fui buscar. #comprinhas #humor`
+- **19h · Conhecer o app** (pronto: `entregas/caraderica-conta-nova/2027-01-19-19h.mp4`)
+  - Frase: Rotina coreana: 10 passos. Meu bolso: 2, no máximo
+  - Tela do app: Descubra a versão nacional e barata
+  - Final: Conheça o app Cara de Rica ✨
+  - Legenda IG: `Quantos passos cabem no seu bolso? #skincare #skincarecoreano #rotinadeskincare #skincarebrasil`
+  - Legenda TikTok: `Quantos passos cabem no seu bolso? #skincare #skincarecoreano`
+
+## Quarta, 20/01
+- **12h · Identificação** (pronto: `entregas/caraderica-conta-nova/2027-01-20-12h.mp4`)
+  - Frase: Passei a máscara de argila. A campainha tocou
+  - Legenda IG: `O entregador nunca mais foi o mesmo. Marca quem já passou por isso. #skincare #mascaradeargila #humorfeminino #skincarebrasil`
+  - Legenda TikTok: `O entregador nunca mais foi o mesmo. #skincare #humor`
+- **19h · Conhecer o app** (pronto: `entregas/caraderica-conta-nova/2027-01-20-19h.mp4`)
+  - Frase: Minha pele em janeiro é uma. Em julho: outra pessoa
+  - Tela do app: lista borrada com destaque em Refazer o questionário e Sua rotina, feita pra sua pele
+  - Final: Conheça o app Cara de Rica ✨
+  - Legenda IG: `A sua pele também muda de humor com o tempo? #skincare #tipodepele #rotinadeskincare #skincarebrasil`
+  - Legenda TikTok: `A sua pele também muda de humor? #skincare #tipodepele`
+
 ## Controle de postagens
 
 | Data | Horário | Status | Visualizações | Não seguidores | Compartilhamentos | Cliques |
@@ -212,5 +296,19 @@ Versão 2, de 27/12/2026: refeita no formato dos vídeos em alta do nicho, a ped
 | 2027-01-12 | 19h | pronto | | | | |
 | 2027-01-13 | 12h | pronto | | | | |
 | 2027-01-13 | 19h | pronto | | | | |
+| 2027-01-14 | 12h | pronto | | | | |
+| 2027-01-14 | 19h | pronto | | | | |
+| 2027-01-15 | 12h | pronto | | | | |
+| 2027-01-15 | 19h | pronto | | | | |
+| 2027-01-16 | 12h | pronto | | | | |
+| 2027-01-16 | 19h | pronto | | | | |
+| 2027-01-17 | 12h | pronto | | | | |
+| 2027-01-17 | 19h | pronto | | | | |
+| 2027-01-18 | 12h | pronto | | | | |
+| 2027-01-18 | 19h | pronto | | | | |
+| 2027-01-19 | 12h | pronto | | | | |
+| 2027-01-19 | 19h | pronto | | | | |
+| 2027-01-20 | 12h | pronto | | | | |
+| 2027-01-20 | 19h | pronto | | | | |
 
-Primeira revisão em 07/01/2027 e segunda em 14/01/2027: repetir com novas frases os 2 vídeos com mais compartilhamentos. Nunca inventar números.
+Revisões em 07/01, 14/01 e 21/01/2027: repetir com novas frases os 2 vídeos com mais compartilhamentos. Nunca inventar números.
