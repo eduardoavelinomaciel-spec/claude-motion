@@ -1,0 +1,20 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><link rel="stylesheet" href="../estilo.css"><style>
+body{width:1080px;height:1920px;background:linear-gradient(#f5e6da,#eccfbb);color:#6b4433}svg{position:absolute;left:0;top:0}
+</style><body>
+<svg width="1080" height="1920"><defs><clipPath id="k"><rect x="418" y="908" width="244" height="444" rx="44"/></clipPath><linearGradient id="g" x2="0" y2="1"><stop stop-color="#e3a988"/><stop offset="1" stop-color="#d18f72"/></linearGradient></defs>
+<g clip-path="url(#k)"><path id="l2" fill="#e3a988" opacity=".45"/><path id="l1" fill="url(#g)"/></g>
+<g fill="none" stroke="#6b4433" stroke-width="4" stroke-linecap="round" opacity=".8"><rect x="402" y="892" width="276" height="476" rx="58"/><path d="M495 866H585" stroke-width="12"/></g></svg>
+<div id="h" class="t h">Não é preguiça.<i>É cansaço.</i></div>
+<div id="i0" class="t h">Dormir e acordar<i>sem energia.</i></div><div id="i1" class="t h">Ver a mensagem e<i>não responder.</i></div>
+<div id="i2" class="t h">Chorar por<i>coisa pequena.</i></div><div id="i3" class="t h">Descansar<i>com culpa.</i></div>
+<div id="f" class="t h">Descansar<i>não é desistir.</i></div>
+<div id="f2" class="t" style="top:1440px;font:400 46px/1.3 U">Envie para quem está<br><b>precisando parar.</b></div>
+<div class="t arroba">@mentecura</div>
+<script src="../base.js"></script><script>
+window.render=(t,T)=>{const I=T.items,L=T.levels,en=[...I.slice(1),T.end];
+ let v=L[0];I.forEach((a,i)=>v+=(L[i+1]-L[i])*p(t,a+.1,1.3));v+=(L[0]-L[4])*p(t,T.end+.1,3.6); // recarrega até o nível do começo
+ const y=1352-444*v,w=(id,f,q)=>{let d='M400 1360';for(let x=400;x<=680;x+=10)d+=`L${x} ${(y+9*Math.sin(x/46-2*Math.PI*f*t/T.duration+q)).toFixed(1)}`;$(id).setAttribute('d',d+'L680 1360Z')};w('l1',9,0);w('l2',7,2.4);
+ $('h').style.opacity=hook(t,T);I.forEach((a,i)=>$('i'+i).style.opacity=span(t,a,en[i]));
+ const out=1-p(t,T.loopOut-.4,.4);$('f').style.opacity=p(t,T.end,.8)*out;$('f2').style.opacity=p(t,T.end2,.8)*out;
+};
+</script></body></html>

@@ -2,6 +2,7 @@
 @font-face{font-family:P;src:url(fontes/playfair-display-latin-wght-italic.woff2);font-weight:400 900;font-style:italic}
 @font-face{font-family:U;src:url(fontes/urbanist-latin-wght-normal.woff2);font-weight:100 900}
 @font-face{font-family:U;src:url(fontes/urbanist-latin-wght-italic.woff2);font-weight:100 900;font-style:italic}
+@font-face{font-family:M;src:url(fontes/mali-latin-400-normal.woff2)}
 /* uma cor por peça */
 :root{--azul:#a9bfda;--verde:#a5bba9;--lilas:#c3aecb;--pessego:#dcb196}
 *{margin:0;box-sizing:border-box}
