@@ -1,9 +1,9 @@
-# Cronograma — @brotinhodemae (24/12/2026 a 01/01/2027 · 18 Reels de 7.0s)
+# Cronograma — @brotinhodemae (24/12/2026 a 08/01/2027 · 32 Reels de 7.0s)
 
 Ritmo fixo: **12h** (identificação materna) e **19h** (prova real + tela do app Mamãe Nutre), sempre com **7 horas de intervalo**.
 Áudio no Instagram: música instrumental em alta no volume **5%** (vídeos brutos 100% mutados, com zoom 108%–115% e ajuste sutil de brilho/contraste nos clipes das 19h).
 TikTok: legenda curta com no máximo **2 hashtags** e sem mencionar link clicável na bio.
-Saídas: uma pasta por dia, `AAAA-MM-DD/` com `12h.mp4`, `19h.mp4` e `legendas.txt`, publicada como `AAAA-MM-DD.zip` na Release `brotinho-2026-12-23-a-30`. Os `legendas.txt` ficam em `entregas/AAAA-MM-DD/` e são gerados deste arquivo por `python3 scripts/brotinho_legendas.py`.
+Saídas: uma pasta por dia, `AAAA-MM-DD/` com `12h.mp4`, `19h.mp4` e `legendas.txt`, publicada como `AAAA-MM-DD.zip` na Release `brotinho-2026-12-23-a-30` (até 01/01) ou `brotinho-2027-01-02-a-08` (02/01 a 08/01). Os `legendas.txt` ficam em `entregas/AAAA-MM-DD/` e são gerados deste arquivo por `python3 scripts/brotinho_legendas.py`.
 
 ## Quinta, 24/12 (antigo Dia 3)
 - **12h · Especial de Natal (POV)**
@@ -142,3 +142,112 @@ Movido de quinta, 24/12 (deu lugar ao especial de Natal).
   - Final (`5.8s–7.0s`): `"Conheça o app Mamãe Nutre 🌱"`
   - Legenda IG: `O primeiro dia do ano não precisa de lista de metas. Ter a rotina da ordenha organizada já tira um peso dos dias. #amamentacao #ordenha #leitematerno #maternidadereal`
   - Legenda TikTok: `Ano novo com a ordenha mais organizada. #amamentacao #ordenha`
+
+---
+
+# Semana de 02/01 a 08/01 (14 Reels, personagem `morena`)
+
+## Sábado, 02/01
+- **12h · Identificação (POV)**
+  - Capa (`0.0s–0.5s`): `"POV: o bebê dormiu"`
+  - Miolo (`0.5s–5.8s`): duas cenas da mãe no cenário fixo: `0.5s–3.0s` cansada, bebê dormindo, zzz, `"Dava pra descansar…"`; `3.0s–5.8s` sorrindo com o bebê no colo e corações, `"…mas fiquei olhando esse rostinho"`
+  - Final (`5.8s–7.0s`): `"Um dia de cada vez 🌱"`
+  - Legenda IG: `O corpo pede cama e o olho não sai do bebê. Você também fica admirando em vez de descansar? #maternidadereal #maedebebe #vidademae #maternidade`
+  - Legenda TikTok: `O bebê dorme e a gente fica olhando. #maternidadereal #maedebebe`
+- **19h · Prova / App (Exemplo Real)**
+  - Capa (`0.0s–0.5s`): `"Um dia real de ordenha"`
+  - Miolo (`0.5s–3.8s`): `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:09.30–00:12.60`): coletor com leite na mão, parede clara, zoom 108%–115% | Texto: `"Com tudo anotado, sobra mais calma"`
+  - App (`3.8s–5.8s`): lista de protocolos rolando, em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` a partir de `00:45.00` (recorte superior)
+  - Final (`5.8s–7.0s`): `"Conheça o app Mamãe Nutre 🌱"`
+  - Legenda IG: `Sábado também tem ordenha, fralda e pouco tempo. Ter o cuidado do dia organizado num lugar só deixa a cabeça mais leve. #amamentacao #ordenha #leitematerno #maternidadereal`
+  - Legenda TikTok: `Ordenha de sábado, com mais calma. #amamentacao #ordenha`
+
+## Domingo, 03/01
+- **12h · Identificação (Desabafo)**
+  - Capa (`0.0s–0.5s`): `"Confissão de domingo"`
+  - Miolo (`0.5s–5.8s`): duas cenas da mãe no cenário fixo: `0.5s–3.0s` exausta, bebê acordado, relogio, `"Pedi cinco minutos só pra mim…"`; `3.0s–5.8s` sorrindo com o bebê no colo e corações, `"…e em dois já deu saudade"`
+  - Final (`5.8s–7.0s`): `"Um dia de cada vez 🌱"`
+  - Legenda IG: `A gente sonha com uma pausa e, quando ela chega, já quer o cheirinho de volta. Aí também é assim? #maternidadereal #vidademae #maedebebe #puerperio`
+  - Legenda TikTok: `Cinco minutos de pausa, dois de saudade. #maternidadereal #vidademae`
+- **19h · Prova / App (Descoberta)**
+  - Capa (`0.0s–0.5s`): `"Olha de pertinho"`
+  - Miolo (`0.5s–3.8s`): `midia/IMG_5138_8A6_Sm.mov` (`00:00.60–00:03.90`): coletor cheio chegando perto da câmera, zoom 108%–115% | Texto: `"Cada gota aqui tem o seu cuidado"`
+  - App (`3.8s–5.8s`): lista de protocolos rolando, em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` a partir de `00:42.80` (recorte superior)
+  - Final (`5.8s–7.0s`): `"Conheça o app Mamãe Nutre 🌱"`
+  - Legenda IG: `Por trás de cada coletor tem sono picado, paciência e muito amor. O cuidado com a mãe também precisa caber na rotina. #amamentacao #leitematerno #ordenha #maternidadereal`
+  - Legenda TikTok: `Cada gota tem o seu cuidado. #amamentacao #leitematerno`
+
+## Segunda, 04/01
+- **12h · Identificação (Listagem)**
+  - Capa (`0.0s–0.5s`): `"3 vitórias de segunda"`
+  - Miolo (`0.5s–5.8s`): duas cenas da mãe no cenário fixo: `0.5s–3.0s` cansada, bebê acordado, rabisco, `"Tomar banho, comer sentada…"`; `3.0s–5.8s` sorrindo com o bebê no colo e corações, `"…e respirar fundo"`
+  - Final (`5.8s–7.0s`): `"Um dia de cada vez 🌱"`
+  - Legenda IG: `Parece pouco, mas quem tem bebê em casa sabe o tamanho dessas vitórias. Qual delas você conseguiu hoje? #maternidadereal #vidademae #maedebebe #maternidade`
+  - Legenda TikTok: `Banho tomado já é vitória. #maternidadereal #vidademae`
+- **19h · Prova / App (Transformação)**
+  - Capa (`0.0s–0.5s`): `"Dois lados, uma rotina"`
+  - Miolo (`0.5s–3.8s`): `midia/image_8K2Bkv.png`: dois coletores com leite, enquadramento novo e mais fechado, zoom 108%–115% | Texto: `"Menos correria na hora da ordenha"`
+  - App (`3.8s–5.8s`): lista de protocolos voltando ao topo, em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` a partir de `00:47.40` (recorte superior)
+  - Final (`5.8s–7.0s`): `"Conheça o app Mamãe Nutre 🌱"`
+  - Legenda IG: `Começar a semana sabendo por onde ir tira um peso da hora da ordenha. Um passo de cada vez, no seu ritmo. #amamentacao #ordenha #leitematerno #maternidadereal`
+  - Legenda TikTok: `Semana nova, ordenha com menos correria. #amamentacao #ordenha`
+
+## Terça, 05/01
+- **12h · Identificação (Desabafo)**
+  - Capa (`0.0s–0.5s`): `"Só quem é mãe sabe"`
+  - Miolo (`0.5s–5.8s`): duas cenas da mãe no cenário fixo: `0.5s–3.0s` cansada, bebê acordado, relogio, `"Tomar café frio…"`; `3.0s–5.8s` sorrindo com o bebê no colo e corações, `"…e ainda sorrir pro bebê"`
+  - Final (`5.8s–7.0s`): `"Um dia de cada vez 🌱"`
+  - Legenda IG: `O café esfriou de novo, mas aquele sorrisinho esquentou o dia. Quantas vezes você já requentou o seu hoje? #maternidadereal #maedebebe #vidademae #puerperio`
+  - Legenda TikTok: `Café frio, coração quentinho. #maternidadereal #maedebebe`
+- **19h · Prova / App (Prova Social)**
+  - Capa (`0.0s–0.5s`): `"Um horário de cada vez"`
+  - Miolo (`0.5s–3.8s`): `midia/IMG_5138_8A6_Sm.mov` (`00:17.00–00:20.30`): coletor cheio girando contra a cortina clara, zoom 108%–115% | Texto: `"Rotina organizada, ordenha sem improviso"`
+  - App (`3.8s–5.8s`): lista de protocolos rolando de volta, em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` a partir de `00:46.00` (recorte superior)
+  - Final (`5.8s–7.0s`): `"Conheça o app Mamãe Nutre 🌱"`
+  - Legenda IG: `Quando o dia do bebê muda toda hora, ter um guia por perto ajuda a não recomeçar do zero. #amamentacao #leitematerno #ordenha #maternidadereal`
+  - Legenda TikTok: `Um horário de cada vez, sem improviso. #amamentacao #leitematerno`
+
+## Quarta, 06/01
+- **12h · Identificação (Desabafo)**
+  - Capa (`0.0s–0.5s`): `"Ninguém fala do colo"`
+  - Miolo (`0.5s–5.8s`): duas cenas da mãe no cenário fixo: `0.5s–3.0s` exausta, bebê acordado, rabisco, `"O braço cansa…"`; `3.0s–5.8s` sorrindo com o bebê no colo e corações, `"…mas o coração descansa"`
+  - Final (`5.8s–7.0s`): `"Um dia de cada vez 🌱"`
+  - Legenda IG: `Tem dia que o bebê só quer colo, e a casa que espere. Quem está com o braço dormente agora? #maternidadereal #maedebebe #puerperio #vidademae`
+  - Legenda TikTok: `Braço cansado, coração em paz. #maternidadereal #maedebebe`
+- **19h · Prova / App (Exemplo Real)**
+  - Capa (`0.0s–0.5s`): `"Estoque sem pressa"`
+  - Miolo (`0.5s–3.8s`): `midia/image_lM2jXE.png`: saquinhos com leite, enquadramento novo e mais fechado no da direita, zoom 108%–115% | Texto: `"Um pouquinho por dia também conta"`
+  - App (`3.8s–5.8s`): aba Receitas (`0.7s` de vídeo, último quadro parado até `2.0s`), em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` a partir de `00:51.70` (recorte superior)
+  - Final (`5.8s–7.0s`): `"Conheça o app Mamãe Nutre 🌱"`
+  - Legenda IG: `Guardar leite não precisa ser corrida. Cada saquinho é um pedacinho do seu cuidado. #amamentacao #ordenha #leitematerno #maternidadereal`
+  - Legenda TikTok: `Um pouquinho por dia também conta. #amamentacao #ordenha`
+
+## Quinta, 07/01
+- **12h · Identificação (POV)**
+  - Capa (`0.0s–0.5s`): `"POV: 3h da manhã"`
+  - Miolo (`0.5s–5.8s`): duas cenas da mãe no cenário fixo: `0.5s–3.0s` pensativa, bebê acordado, relogio, `"O mundo inteiro dormindo…"`; `3.0s–5.8s` sorrindo com o bebê no colo e corações, `"…e a gente aqui, agarradinho"`
+  - Final (`5.8s–7.0s`): `"Um dia de cada vez 🌱"`
+  - Legenda IG: `De madrugada parece que só existe vocês dois no mundo. Quem mais está nesse turno? #maternidadereal #puerperio #maedebebe #vidademae`
+  - Legenda TikTok: `Turno da madrugada, presente. #maternidadereal #puerperio`
+- **19h · Prova / App (Descoberta)**
+  - Capa (`0.0s–0.5s`): `"Bateu dúvida na ordenha?"`
+  - Miolo (`0.5s–3.8s`): `midia/IMG_5138_8A6_Sm.mov` (`00:05.60–00:08.90`): coletor cheio na mão, luz da janela, zoom 108%–115% | Texto: `"O guia fica pertinho, no celular"`
+  - App (`3.8s–5.8s`): lista de protocolos rolando, em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` a partir de `00:43.60` (recorte superior)
+  - Final (`5.8s–7.0s`): `"Conheça o app Mamãe Nutre 🌱"`
+  - Legenda IG: `Dúvida não escolhe hora. Ter as orientações reunidas no celular evita aquela busca sem fim no meio do cansaço. #amamentacao #ordenha #leitematerno #maternidadereal`
+  - Legenda TikTok: `Bateu dúvida? O guia fica pertinho. #amamentacao #ordenha`
+
+## Sexta, 08/01
+- **12h · Identificação (Desabafo)**
+  - Capa (`0.0s–0.5s`): `"Pra você que chegou na sexta"`
+  - Miolo (`0.5s–5.8s`): duas cenas da mãe no cenário fixo: `0.5s–3.0s` emocionada, bebê dormindo, lagrima, `"A semana pesou…"`; `3.0s–5.8s` sorrindo com o bebê no colo e corações, `"…e você cuidou com amor"`
+  - Final (`5.8s–7.0s`): `"Um dia de cada vez 🌱"`
+  - Legenda IG: `Nem tudo saiu como você queria, e mesmo assim teve cuidado todos os dias. Marca uma mãe que precisa ler isso hoje 💛 #maternidadereal #vidademae #maedebebe #puerperio`
+  - Legenda TikTok: `A semana pesou, e teve amor todo dia. #maternidadereal #vidademae`
+- **19h · Prova / App (Transformação)**
+  - Capa (`0.0s–0.5s`): `"Fim de semana mais leve"`
+  - Miolo (`0.5s–3.8s`): `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:22.40–00:24.20`) + `midia/IMG_5138_8A6_Sm.mov` (`00:09.60–00:11.10`): dois momentos: coletor sobre a cama e coletor cheio contra a cortina, zoom 108%–115% | Texto: `"Guias, receitas e chás num lugar só"`
+  - App (`3.8s–5.8s`): aba Chás (`0.75s` de vídeo, último quadro parado até `2.0s`), em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` a partir de `00:52.75` (recorte superior)
+  - Final (`5.8s–7.0s`): `"Conheça o app Mamãe Nutre 🌱"`
+  - Legenda IG: `Menos abas abertas, menos anotação perdida. Guias, receitas e chás juntos deixam o fim de semana mais tranquilo. #amamentacao #leitematerno #ordenha #maternidadereal`
+  - Legenda TikTok: `Tudo num lugar só para o fim de semana. #amamentacao #leitematerno`

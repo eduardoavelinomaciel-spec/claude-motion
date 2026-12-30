@@ -1,10 +1,10 @@
-name: Render Reels por dia (24/12 a 01/01)
+name: Render Reels por dia (02/01 a 08/01)
 
 # Disparo manual: gh workflow run render_video.yml (com -f publicar=false só renderiza, para conferir os artefatos)
-# Renderiza os Reels da lista abaixo (brotinho/CRONOGRAMA_7_DIAS.md) e completa a Release fixa brotinho-2026-12-23-a-30:
+# Renderiza os Reels da lista abaixo (brotinho/CRONOGRAMA_7_DIAS.md) e completa a Release fixa brotinho-2027-01-02-a-08:
 # AAAA-MM-DD.zip (pasta do dia com 12h.mp4, 19h.mp4 e legendas.txt) e os MP4 soltos. Os MP4 já publicados na
 # Release são reaproveitados. Para refazer um vídeo, incluir na lista {dia, hora, nome}.
-# Versões anteriores (os 17 Reels juntos; Reels das 12h por dia; terça 12h; segunda 19h; mãe real + cozinha): ver o histórico do arquivo.
+# Versões anteriores (24/12 a 01/01, Release brotinho-2026-12-23-a-30; os 17 Reels juntos; Reels das 12h por dia; terça 12h; segunda 19h; mãe real + cozinha): ver o histórico do arquivo.
 
 on:
   workflow_dispatch:
@@ -25,7 +25,20 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {dia: '2027-01-01', hora: 19h, nome: reels_sexta_01-01_19h}
+          - {dia: '2027-01-02', hora: 12h, nome: reels_sabado_02-01_12h}
+          - {dia: '2027-01-02', hora: 19h, nome: reels_sabado_02-01_19h}
+          - {dia: '2027-01-03', hora: 12h, nome: reels_domingo_03-01_12h}
+          - {dia: '2027-01-03', hora: 19h, nome: reels_domingo_03-01_19h}
+          - {dia: '2027-01-04', hora: 12h, nome: reels_segunda_04-01_12h}
+          - {dia: '2027-01-04', hora: 19h, nome: reels_segunda_04-01_19h}
+          - {dia: '2027-01-05', hora: 12h, nome: reels_terca_05-01_12h}
+          - {dia: '2027-01-05', hora: 19h, nome: reels_terca_05-01_19h}
+          - {dia: '2027-01-06', hora: 12h, nome: reels_quarta_06-01_12h}
+          - {dia: '2027-01-06', hora: 19h, nome: reels_quarta_06-01_19h}
+          - {dia: '2027-01-07', hora: 12h, nome: reels_quinta_07-01_12h}
+          - {dia: '2027-01-07', hora: 19h, nome: reels_quinta_07-01_19h}
+          - {dia: '2027-01-08', hora: 12h, nome: reels_sexta_08-01_12h}
+          - {dia: '2027-01-08', hora: 19h, nome: reels_sexta_08-01_19h}
     env:
       NOME: ${{ matrix.nome }}
       DIA: ${{ matrix.dia }}
@@ -80,7 +93,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ github.token }}
-      TAG: brotinho-2026-12-23-a-30
+      TAG: brotinho-2027-01-02-a-08
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
@@ -90,8 +103,9 @@ jobs:
         run: |
           mkdir -p saida soltos
           python3 scripts/brotinho_legendas.py
-          gh release download "$TAG" -p '*.mp4' -D publicados
-          for DIA in 2026-12-24 2026-12-25 2026-12-26 2026-12-27 2026-12-28 2026-12-29 2026-12-30 2026-12-31 2027-01-01; do
+          mkdir -p publicados
+          gh release download "$TAG" -p '*.mp4' -D publicados || echo "Release ainda sem vídeos"
+          for DIA in 2027-01-02 2027-01-03 2027-01-04 2027-01-05 2027-01-06 2027-01-07 2027-01-08; do
             mkdir "saida/$DIA"
             cp "entregas/$DIA/legendas.txt" "saida/$DIA/"
             for h in $(grep -E '^(12|19)h$' "entregas/$DIA/legendas.txt"); do
@@ -105,4 +119,5 @@ jobs:
           ls -lR saida
       - name: Publicar na Release
         run: |
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Brotinho: Reels de 02 a 08/01, por dia" --notes "Um zip por dia (pasta AAAA-MM-DD com os vídeos e legendas.txt) e os MP4 soltos. 1080x1920, 7 s."
           gh release upload "$TAG" soltos/* --clobber

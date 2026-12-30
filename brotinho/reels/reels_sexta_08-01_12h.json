@@ -1,0 +1,61 @@
+{
+  "id": "SEXTA_08-01-12H",
+  "mae": "morena",
+  "fixo": true,
+  "hook": {
+    "lines": [
+      "Pra você que",
+      "chegou na sexta"
+    ],
+    "accent": 1
+  },
+  "beats": [
+    {
+      "text": [
+        "A semana",
+        "pesou…"
+      ],
+      "style": "card",
+      "face": "emocionada",
+      "bebe": "dormindo",
+      "prop": "lagrima"
+    },
+    {
+      "text": [
+        "…e você cuidou",
+        "com amor"
+      ],
+      "style": "card",
+      "face": "apaixonada",
+      "bebe": "dormindo"
+    }
+  ],
+  "hero": {
+    "big": []
+  },
+  "cta": {
+    "lines": [
+      "Um dia de",
+      "cada vez 🌱"
+    ],
+    "accent": 1,
+    "sticker": true,
+    "face": "feliz"
+  },
+  "tempos": {
+    "corte": true,
+    "beats": [
+      [
+        0.5,
+        3.0
+      ],
+      [
+        3.0,
+        5.8
+      ]
+    ],
+    "cta": 5.8,
+    "fim": 7.0,
+    "coracoes": 3.3
+  }
+}

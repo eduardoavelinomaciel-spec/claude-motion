@@ -1,0 +1,74 @@
+{
+  "id": "QUINTA_07-01-19H",
+  "mae": "morena",
+  "fixo": true,
+  "hook": {
+    "lines": [
+      "Bateu dúvida",
+      "na ordenha?"
+    ],
+    "accent": 1
+  },
+  "beats": [
+    {
+      "text": [
+        "O guia fica pertinho,",
+        "no celular"
+      ],
+      "style": "card",
+      "face": "sorriso",
+      "bebe": "dormindo"
+    }
+  ],
+  "hero": {
+    "big": []
+  },
+  "prova": {
+    "pasta": "reels_quinta_07-01_19h",
+    "trechos": [
+      {
+        "src": "IMG_5138_8A6_Sm.mov",
+        "de": 5.6,
+        "dur": 3.3,
+        "corte": [
+          0,
+          130,
+          624,
+          708
+        ]
+      },
+      {
+        "src": "copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV",
+        "de": 43.6,
+        "dur": 2.0,
+        "corte": [
+          62,
+          66,
+          494,
+          562
+        ],
+        "app": true
+      }
+    ]
+  },
+  "cta": {
+    "lines": [
+      "Conheça o app",
+      "Mamãe Nutre 🌱"
+    ],
+    "accent": 1,
+    "sticker": true,
+    "face": "feliz"
+  },
+  "tempos": {
+    "corte": true,
+    "beats": [
+      [
+        0.5,
+        5.8
+      ]
+    ],
+    "cta": 5.8,
+    "fim": 7.0
+  }
+}
