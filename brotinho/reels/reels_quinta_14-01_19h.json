@@ -1,0 +1,74 @@
+{
+  "id": "QUINTA_14-01-19H",
+  "mae": "ruiva",
+  "fixo": true,
+  "hook": {
+    "lines": [
+      "O sorriso",
+      "diz tudo"
+    ],
+    "accent": 1
+  },
+  "beats": [
+    {
+      "text": [
+        "Quando a rotina encaixa,",
+        "o alívio aparece"
+      ],
+      "style": "card",
+      "face": "sorriso",
+      "bebe": "dormindo"
+    }
+  ],
+  "hero": {
+    "big": []
+  },
+  "prova": {
+    "pasta": "reels_quinta_14-01_19h",
+    "trechos": [
+      {
+        "src": "video_cozinha.mp4",
+        "de": 18.1,
+        "dur": 3.3,
+        "corte": [
+          0,
+          50,
+          480,
+          545
+        ]
+      },
+      {
+        "src": "copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV",
+        "de": 43.2,
+        "dur": 2.0,
+        "corte": [
+          62,
+          66,
+          494,
+          562
+        ],
+        "app": true
+      }
+    ]
+  },
+  "cta": {
+    "lines": [
+      "Conheça o app",
+      "Mamãe Nutre 🌱"
+    ],
+    "accent": 1,
+    "sticker": true,
+    "face": "feliz"
+  },
+  "tempos": {
+    "corte": true,
+    "beats": [
+      [
+        0.5,
+        5.8
+      ]
+    ],
+    "cta": 5.8,
+    "fim": 7.0
+  }
+}
