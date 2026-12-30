@@ -227,7 +227,7 @@ Movido de quinta, 24/12 (deu lugar ao especial de Natal).
   - Capa (`0.0s–0.5s`): `"POV: 3h da manhã"`
   - Miolo (`0.5s–5.8s`): duas cenas da mãe no cenário fixo: `0.5s–3.0s` pensativa, bebê acordado, relogio, `"O mundo inteiro dormindo…"`; `3.0s–5.8s` sorrindo com o bebê no colo e corações, `"…e a gente aqui, agarradinho"`
   - Final (`5.8s–7.0s`): `"Um dia de cada vez 🌱"`
-  - Legenda IG: `De madrugada parece que só existe vocês dois no mundo. Quem mais está nesse turno? #maternidadereal #puerperio #maedebebe #vidademae`
+  - Legenda IG: `De madrugada parece que só existem vocês dois no mundo. Quem mais está nesse turno? #maternidadereal #puerperio #maedebebe #vidademae`
   - Legenda TikTok: `Turno da madrugada, presente. #maternidadereal #puerperio`
 - **19h · Prova / App (Descoberta)**
   - Capa (`0.0s–0.5s`): `"Bateu dúvida na ordenha?"`
