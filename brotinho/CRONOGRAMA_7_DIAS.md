@@ -156,7 +156,7 @@ Movido de quinta, 24/12 (deu lugar ao especial de Natal).
   - Legenda TikTok: `O bebê dorme e a gente fica olhando. #maternidadereal #maedebebe`
 - **19h · Prova / App (Exemplo Real)**
   - Capa (`0.0s–0.5s`): `"Um dia real de ordenha"`
-  - Miolo (`0.5s–3.8s`): `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:09.30–00:12.60`): coletor com leite na mão, parede clara, zoom 108%–115% | Texto: `"Com tudo anotado, sobra mais calma"`
+  - Miolo (`0.5s–3.8s`): `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:09.50–00:12.80`): coletor com leite na mão, parede clara, zoom 108%–115% | Texto: `"Com tudo anotado, sobra mais calma"`
   - App (`3.8s–5.8s`): lista de protocolos rolando, em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` a partir de `00:45.00` (recorte superior)
   - Final (`5.8s–7.0s`): `"Conheça o app Mamãe Nutre 🌱"`
   - Legenda IG: `Sábado também tem ordenha, fralda e pouco tempo. Ter o cuidado do dia organizado num lugar só deixa a cabeça mais leve. #amamentacao #ordenha #leitematerno #maternidadereal`
@@ -247,7 +247,7 @@ Movido de quinta, 24/12 (deu lugar ao especial de Natal).
 - **19h · Prova / App (Transformação)**
   - Capa (`0.0s–0.5s`): `"Fim de semana mais leve"`
   - Miolo (`0.5s–3.8s`): `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:22.40–00:24.20`) + `midia/IMG_5138_8A6_Sm.mov` (`00:09.60–00:11.10`): dois momentos: coletor sobre a cama e coletor cheio contra a cortina, zoom 108%–115% | Texto: `"Guias, receitas e chás num lugar só"`
-  - App (`3.8s–5.8s`): aba Chás (`0.75s` de vídeo, último quadro parado até `2.0s`), em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` a partir de `00:52.75` (recorte superior)
+  - App (`3.8s–5.8s`): aba Chás (`0.6s` de vídeo, último quadro parado até `2.0s`), em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` a partir de `00:52.75` (recorte superior)
   - Final (`5.8s–7.0s`): `"Conheça o app Mamãe Nutre 🌱"`
   - Legenda IG: `Menos abas abertas, menos anotação perdida. Guias, receitas e chás juntos deixam o fim de semana mais tranquilo. #amamentacao #leitematerno #ordenha #maternidadereal`
   - Legenda TikTok: `Tudo num lugar só para o fim de semana. #amamentacao #leitematerno`

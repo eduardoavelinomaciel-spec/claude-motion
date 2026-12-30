@@ -25,19 +25,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {dia: '2027-01-02', hora: 12h, nome: reels_sabado_02-01_12h}
           - {dia: '2027-01-02', hora: 19h, nome: reels_sabado_02-01_19h}
-          - {dia: '2027-01-03', hora: 12h, nome: reels_domingo_03-01_12h}
-          - {dia: '2027-01-03', hora: 19h, nome: reels_domingo_03-01_19h}
-          - {dia: '2027-01-04', hora: 12h, nome: reels_segunda_04-01_12h}
-          - {dia: '2027-01-04', hora: 19h, nome: reels_segunda_04-01_19h}
-          - {dia: '2027-01-05', hora: 12h, nome: reels_terca_05-01_12h}
-          - {dia: '2027-01-05', hora: 19h, nome: reels_terca_05-01_19h}
-          - {dia: '2027-01-06', hora: 12h, nome: reels_quarta_06-01_12h}
           - {dia: '2027-01-06', hora: 19h, nome: reels_quarta_06-01_19h}
-          - {dia: '2027-01-07', hora: 12h, nome: reels_quinta_07-01_12h}
-          - {dia: '2027-01-07', hora: 19h, nome: reels_quinta_07-01_19h}
-          - {dia: '2027-01-08', hora: 12h, nome: reels_sexta_08-01_12h}
           - {dia: '2027-01-08', hora: 19h, nome: reels_sexta_08-01_19h}
     env:
       NOME: ${{ matrix.nome }}
