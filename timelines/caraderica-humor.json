@@ -14,6 +14,13 @@
     {"id": "2027-01-10", "clip": "h-toalhaesp", "top": 1210, "sound": "agua", "text": ["Fui só lavar o rosto.", "Analisei 14 poros", "*e a minha vida inteira*"]},
     {"id": "2027-01-11", "clip": "h-patch", "top": 1230, "sound": "creme", "text": ["Segunda: dormi 5 horas,", "*mas com patch dourado*"]},
     {"id": "2027-01-12", "clip": "h-pump", "top": 260, "sound": "creme", "text": ["Caiu creme demais na mão.", "*Hoje até o cotovelo ganha*"]},
-    {"id": "2027-01-13", "clip": "h-pedra", "top": 260, "sound": "gota", "text": ["Comprei a pedrinha", "de massagem facial.", "*Virou decoração*"]}
+    {"id": "2027-01-13", "clip": "h-pedra", "top": 260, "sound": "gota", "text": ["Comprei a pedrinha", "de massagem facial.", "*Virou decoração*"]},
+    {"id": "2027-01-14", "clip": "h-cartao", "top": 1230, "sound": "gota", "text": ["“Só vou dar uma olhadinha.”", "*Eu, com o cartão na mão*"]},
+    {"id": "2027-01-15", "clip": "h-pepino", "top": 200, "sound": "creme", "text": ["“O que vai fazer na sexta?”", "*Nada. E já estou atrasada*"]},
+    {"id": "2027-01-16", "clip": "h-dormir", "top": 230, "sound": "creme", "text": ["Meu passo favorito", "da skincare:", "*dormir até mais tarde*"]},
+    {"id": "2027-01-17", "clip": "h-bruma", "top": 1200, "sound": "agua", "text": ["Borrifei uma aguinha no rosto", "*e já estou num comercial*"]},
+    {"id": "2027-01-18", "clip": "h-segunda", "top": 240, "sound": "creme", "text": ["A segunda-feira ligou.", "*Eu não atendi*"]},
+    {"id": "2027-01-19", "clip": "h-loja", "top": 1220, "sound": "gota", "text": ["Entrei na loja", "para comprar 1 coisa.", "*Qual era mesmo?*"]},
+    {"id": "2027-01-20", "clip": "h-argila", "top": 1230, "sound": "creme", "text": ["Passei a máscara de argila.", "*A campainha tocou*"]}
   ]
 }

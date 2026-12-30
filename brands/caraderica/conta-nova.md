@@ -36,3 +36,6 @@ Pexels: a-agua 8996184, a-frasco 7607767, a-creme 5524950, a-rotulo 6801666, a-p
 
 ## Semana de 07 a 13/01/2027
 Telas novas: `tipo`, `ativos`, `junto` e `manha` (rotina da manhã emendada). Pexels: h-mascara2 5353474, h-pijama 10222561, h-massagem 6813009, h-pump 9465647, h-patch 7011159, h-toalhaesp 4664956, h-pedra 6768506, a-praia 7467138, a-estante 7316385, a-rosto 6663996, a-mao 8996172, a-mesa 6446054, a-noite 7191228, a-olho 9642940.
+
+## Semana de 14 a 20/01/2027
+Telas novas: `reage`, `turno`; prévias borradas: `junto-previa`, `noite-previa`, `manha-previa`. Pexels: h-cartao 6342238, h-pepino 7477490, h-dormir 6603298, h-bruma 12322647, h-segunda 6446174, h-loja 7754530, h-argila 7597224, a-tonico 8995587, a-lavar 7593973, a-rosa 8141588, a-reflexo 12322772, a-algodao 8995583, a-toalha 5937886, a-livro 7597230.
