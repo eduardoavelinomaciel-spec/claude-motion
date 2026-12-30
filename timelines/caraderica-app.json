@@ -4,12 +4,19 @@
   "app": 3.6,
   "end": 6.7,
   "videos": [
-    {"id": "2026-12-29", "clip": "a-agua", "top": 1130, "sound": "agua", "text": ["9 produtos no banheiro", "*e eu usando só a água*"], "head": ["Não é comprar mais.", "*É saber a ordem.*"], "screens": [{"img": "ordem", "at": 3.6}]},
-    {"id": "2026-12-30", "clip": "a-frasco", "top": 260, "sound": "creme", "text": ["Eu passando tudo na ordem", "*que a mão alcança*"], "head": ["A sua rotina,", "*na ordem certa*"], "screens": [{"img": "noite", "at": 3.6, "scroll": 1360}]},
     {"id": "2026-12-31", "clip": "a-creme", "top": 210, "sound": "creme", "text": ["Meta de 2027:", "parar de comprar creme", "*no impulso*"], "head": ["Entenda cada passo", "*antes de comprar*"], "screens": [{"img": "nacional", "at": 3.6}]},
     {"id": "2027-01-01", "clip": "a-rotulo", "top": 300, "sound": "gota", "text": ["Eu na farmácia fingindo", "*que entendo o rótulo*"], "head": ["Os erros mais comuns,", "*explicados*"], "screens": [{"img": "errar", "at": 3.6}]},
     {"id": "2027-01-02", "clip": "a-pote", "top": 230, "sound": "creme", "text": ["“Aplique uma pequena", "quantidade”", "*Eu: pequena quanto?*"], "head": ["Tem aula mostrando", "*a quantidade*"], "screens": [{"img": "tut", "at": 3.6, "ring": [18, 545, 540, 112], "ringAt": 4.7}]},
     {"id": "2027-01-03", "clip": "a-cama", "top": 200, "sound": "creme", "text": ["Rotina de 10 passos?", "*Amiga, eu tenho sono*"], "head": ["Tem opção de", "*uns 2 minutos*"], "screens": [{"img": "tempo", "at": 3.6, "ring": [18, 331, 540, 112], "ringAt": 4.7}]},
-    {"id": "2027-01-04", "clip": "a-frascos", "top": 1230, "sound": "gota", "text": ["Eu organizando a skincare", "*porque a vida não deu*"], "head": ["7 perguntas", "*e a rotina aparece*"], "screens": [{"img": "sua", "at": 3.6}, {"img": "criando", "at": 4.7}, {"img": "noite", "at": 5.3, "scroll": 500}]}
+    {"id": "2027-01-04", "clip": "a-frascos", "top": 1230, "sound": "gota", "text": ["Eu organizando a skincare", "*porque a vida não deu*"], "head": ["7 perguntas", "*e a rotina aparece*"], "screens": [{"img": "sua", "at": 3.6}, {"img": "criando", "at": 4.7}, {"img": "noite", "at": 5.3, "scroll": 500}]},
+    {"id": "2027-01-05", "clip": "a-agua", "top": 1130, "sound": "agua", "text": ["9 produtos no banheiro", "*e eu usando só a água*"], "head": ["Não é comprar mais.", "*É saber a ordem.*"], "screens": [{"img": "ordem", "at": 3.6}]},
+    {"id": "2027-01-06", "clip": "a-frasco", "top": 260, "sound": "creme", "text": ["Eu passando tudo na ordem", "*que a mão alcança*"], "head": ["A sua rotina,", "*na ordem certa*"], "screens": [{"img": "noite", "at": 3.6, "scroll": 1360}]},
+    {"id": "2027-01-07", "clip": "a-praia", "top": 1230, "sound": "agua", "text": ["“Protetor? Só na praia.”", "*Eu, a vida inteira*"], "head": ["Proteção solar entra", "*na rotina da manhã*"], "screens": [{"img": "manha", "at": 3.6, "scroll": 980, "scrollEnd": 5.3, "ring": [18, 550, 540, 160], "ringAt": 5.3}]},
+    {"id": "2027-01-08", "clip": "a-estante", "top": 260, "sound": "gota", "text": ["Retinol, ácido, vitamina C", "e eu misturando tudo,", "*confiante*"], "head": ["O app mostra", "*o que não misturar*"], "screens": [{"img": "junto", "at": 3.6}]},
+    {"id": "2027-01-09", "clip": "a-rosto", "top": 1230, "sound": "creme", "text": ["“Qual é o seu tipo de pele?”", "*Eu: a do rosto*"], "head": ["Começa com", "*perguntas simples*"], "screens": [{"img": "tipo", "at": 3.6}]},
+    {"id": "2027-01-10", "clip": "a-mao", "top": 240, "sound": "creme", "text": ["Comprei o ácido na promoção.", "*Agora tenho medo de usar*"], "head": ["Nunca usou ativos?", "*Tem opção pra você*"], "screens": [{"img": "ativos", "at": 3.6, "ring": [18, 323, 540, 120], "ringAt": 4.7}]},
+    {"id": "2027-01-11", "clip": "a-mesa", "top": 1220, "sound": "gota", "text": ["Metade dos meus potes", "eu nem lembro", "*para que serve*"], "head": ["Cada produto", "*no seu passo*"], "screens": [{"img": "noite", "at": 3.6, "scroll": 1360}]},
+    {"id": "2027-01-12", "clip": "a-noite", "top": 960, "sound": "agua", "text": ["Vi 37 vídeos de skincare", "*e fiquei mais confusa*"], "head": ["Responda 7 perguntas", "*e veja a sua rotina*"], "screens": [{"img": "tipo", "at": 3.6}, {"img": "tempo", "at": 4.6}, {"img": "manha", "at": 5.4, "scroll": 300}]},
+    {"id": "2027-01-13", "clip": "a-olho", "top": 210, "sound": "creme", "text": ["Eu pulando etapa porque", "*amanhã acordo cedo*"], "head": ["Pouco tempo?", "*Tem rotina de 5 minutos*"], "screens": [{"img": "tempo", "at": 3.6, "ring": [18, 458, 540, 112], "ringAt": 4.7}]}
   ]
 }

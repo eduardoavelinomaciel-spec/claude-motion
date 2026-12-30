@@ -33,3 +33,6 @@ Pexels: h-espelho 8802295, h-pia 8802288, h-serum 8131886, h-mascara 4351016, h-
 ## Vídeos do app das 19h
 `CaraDeRicaApp-<data>` (`RealApp.tsx`), `timelines/caraderica-app.json`, telas em `public/caraderica-app/`, som: `APP_ID=<data> python3 -m sfx sfx/cues/caraderica_app.py`.
 Pexels: a-agua 8996184, a-frasco 7607767, a-creme 5524950, a-rotulo 6801666, a-pote 5468796, a-cama 7191199, a-frascos 7615789.
+
+## Semana de 07 a 13/01/2027
+Telas novas: `tipo`, `ativos`, `junto` e `manha` (rotina da manhã emendada). Pexels: h-mascara2 5353474, h-pijama 10222561, h-massagem 6813009, h-pump 9465647, h-patch 7011159, h-toalhaesp 4664956, h-pedra 6768506, a-praia 7467138, a-estante 7316385, a-rosto 6663996, a-mao 8996172, a-mesa 6446054, a-noite 7191228, a-olho 9642940.

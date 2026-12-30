@@ -11,7 +11,7 @@ import tl from '../../timelines/caraderica-app.json';
 
 export const APP_TL = tl;
 
-type Screen = {img: string; at: number; scroll?: number; ring?: number[]; ringAt?: number};
+type Screen = {img: string; at: number; scroll?: number; scrollEnd?: number; ring?: number[]; ringAt?: number};
 
 const PW = 820;
 const PH = 1220;
@@ -49,7 +49,7 @@ export const RealApp: React.FC<{id: string}> = ({id}) => {
               const until = screens[i + 1]?.at ?? tl.end + 0.5;
               const slide = i === 0 ? 1 : prog(t, s.at, s.at + 0.3, easeOut);
               if (t < s.at || t > until + 0.3) return null;
-              const y = (s.scroll ?? 0) * prog(t, s.at + (i === 0 ? 0.35 : 0.1), tl.end - 0.1, easeInOut);
+              const y = (s.scroll ?? 0) * prog(t, s.at + (i === 0 ? 0.35 : 0.1), s.scrollEnd ?? tl.end - 0.1, easeInOut);
               const r = s.ringAt ? prog(t, s.ringAt, s.ringAt + 0.3, easeOut) : 0;
               return (
                 <div key={s.img} style={{position: 'absolute', inset: 0, background: '#F7F5F1', transform: `translateX(${(1 - slide) * 100}%)`}}>
