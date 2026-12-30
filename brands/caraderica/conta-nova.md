@@ -42,3 +42,6 @@ Telas novas: `reage`, `turno`; prévias borradas: `junto-previa`, `noite-previa`
 
 ## Semana de 21 a 27/01/2027
 Tela nova: `cinco`. Pexels: h-cafe 7131683, h-ligacao 7681175, h-varanda 9474154, h-hotel 5937414, h-cotonete 10574092, h-pedido 6689309, h-batom 6801344, a-gota 8131887, a-abas 6446139, a-rolagem 6608789, a-toalhinha 41316926, a-bochecha 6446058, a-espera 10222557, a-lencol 7550880.
+
+## Semana de 28/01 a 03/02/2027
+Sem tela nova. Pexels: h-espuma 4155522, h-encomenda 6995100, h-insonia 8410597, h-banheira 8227199, h-fevereiro 6446188, h-cafezinho 9032807, h-explicando 6446082, a-vico 8131891, a-carrinho 4962806, a-kit 7316967, a-espuminha 8479085, a-labio 8995588, a-mascarada 7597235, a-tudo 7614398.
