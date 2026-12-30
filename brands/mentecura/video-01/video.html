@@ -1,0 +1,38 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><link rel="stylesheet" href="../estilo.css"><style>
+body{width:1080px;height:1920px;background:var(--azul)}
+#orb,#orb2{position:absolute;left:540px;top:930px;border-radius:50%;width:860px;height:860px;margin:-430px 0 0 -430px}
+#orb{background:radial-gradient(closest-side,rgba(58,78,104,.30),rgba(58,78,104,.20) 45%,rgba(255,255,255,.10) 80%,rgba(255,255,255,.38) 98%,transparent)}
+#orb2{background:radial-gradient(closest-side,rgba(255,255,255,.16),rgba(255,255,255,.16) 60%,transparent);width:1240px;height:1240px;margin:-620px 0 0 -620px}
+#w{position:absolute;left:0;right:0;top:930px;text-align:center;transform:translateY(-50%)}
+#w i{display:block;font:italic 400 112px/1.1 P}#w span{display:block;font:400 42px/1.3 U;margin-top:6px}
+#n{position:absolute;left:0;right:0;top:1480px;text-align:center;font:300 64px O}
+</style><body>
+<div id="orb2"></div><div id="orb"></div>
+<div id="hs" class="sombra" style="left:-20px;top:330px;width:960px;height:560px"></div>
+<div id="h" class="a" style="left:108px;top:470px">Se a ansiedade<br>bateu agora,<i>respira comigo.</i></div>
+<div id="w"></div><div id="n"></div>
+<div id="es" class="sombra" style="left:-20px;top:330px;width:960px;height:560px"></div>
+<div id="e" class="a" style="left:108px;top:470px">Soltar o ar devagar<br>ajuda o corpo a<i>desacelerar.</i></div>
+<div id="e2" class="b" style="left:500px;top:1230px">Salve para<br>quando a mente<br><i>não parar.</i><svg width="400" height="12"><path id="u" d="M2 9Q200 4 398 3" stroke="#fff" stroke-width="2.5" fill="none" pathLength="1" stroke-dasharray="1"/></svg></div>
+<div class="at" style="left:0;right:0;top:1640px;text-align:center;opacity:.95;font-size:36px">@mentecura</div>
+<script>
+const $=i=>document.getElementById(i),c=(x)=>Math.max(0,Math.min(1,x)),s=x=>{x=c(x);return x*x*(3-2*x)},p=(t,a,d)=>s((t-a)/d);
+const breathe=x=>(1-Math.cos(Math.PI*c(x)))/2;
+window.render=(t,T)=>{
+ const cyc=T.inhale+T.exhale,bEnd=T.breath+cyc*T.cycles;
+ const lo=.68,hi=1;let k=lo,txt='',sub='',num='',wo=0;
+ if(t>=T.breath&&t<bEnd){const u=t-T.breath,i=Math.floor(u/cyc),v=u-i*cyc,inn=v<T.inhale,len=inn?T.inhale:T.exhale,q=inn?v:v-T.inhale;
+  k=inn?lo+(hi-lo)*breathe(q/len):hi-(hi-lo)*breathe(q/len);
+  txt=inn?'Inspire':'Solte o ar';sub=inn?'pelo nariz':'bem devagar, pela boca';num=Math.floor(q)+1;
+  wo=Math.min(p(q,0,.45),1-p(q,len-.35,.35));const f=q%1;$('n').style.opacity=.9*Math.min(s(f/.25),1-s((f-.75)/.25));}
+ else $('n').style.opacity=0;
+ const vis=p(t,T.hookOut+.1,.6)*(1-p(t,bEnd-.1,.7));
+ $('orb').style.transform=`scale(${k})`;$('orb2').style.transform=`scale(${k})`;$('orb').style.opacity=vis;$('orb2').style.opacity=vis;
+ $('w').innerHTML=`<i>${txt}</i><span>${sub}</span>`;$('w').style.opacity=wo;$('n').textContent=num;
+ // o fim volta ao gancho para o vídeo repetir sem corte
+ const h=Math.max(1-p(t,T.hookOut-.4,.6),p(t,T.loopOut,T.duration-T.loopOut));$('h').style.opacity=h;$('hs').style.opacity=h;
+ const out=1-p(t,T.loopOut-.4,.4),e=p(t,T.end,.8)*out;$('e').style.opacity=e;$('es').style.opacity=p(t,T.end,.8)*(1-p(t,T.loopOut,T.duration-T.loopOut));
+ $('e').style.transform=`translateY(${(1-p(t,T.end,.9))*18}px)`;
+ $('e2').style.opacity=p(t,T.end2,.8)*out;$('u').style.strokeDashoffset=1-p(t,T.end2+.5,.8);
+};
+</script></body></html>
