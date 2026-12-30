@@ -34,7 +34,7 @@ export const reelMetadata: CalculateMetadataFunction<{tl: ReelTL}> = ({props}) =
 });
 export const exampleReel = example as unknown as ReelTL;
 
-const FACES: Record<string, Partial<Face>> = {
+export const FACES: Record<string, Partial<Face>> = {
   neutra: {},
   cansada: {tired: 0.9, open: 0.95, smile: -0.25, brow: -0.7, sweat: 1},
   exausta: {tired: 1, smile: -0.35, brow: -0.8, sweat: 1},

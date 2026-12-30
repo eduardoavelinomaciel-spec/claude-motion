@@ -6,6 +6,7 @@ import {BrotinhoR01} from './brotinho/BrotinhoR01';
 import {LOOP as CAPA_LOOP, SlideCapaAnim} from './brotinho/SlideAnim';
 import * as BR from './brotinho/theme';
 import {MaeFeliz, Slide, StoryFundo, StoryTexto} from './brotinho/Stills';
+import {MaeExpressoes} from './brotinho/Expressoes';
 import {BrotinhoReel, exampleReel, reelMetadata} from './brotinho/BrotinhoReel';
 import {LogoHorizontal, LogoPerfil, LogoPerfilAnel, LogoSimbolo, LogoSimboloCereja} from './brotinho/Logo';
 import {BrotinhoR01v1} from './brotinho/v1/BrotinhoR01';
@@ -82,6 +83,7 @@ export const Root: React.FC = () => (
     <Still id="BrotinhoSimboloCereja" component={LogoSimboloCereja} width={1080} height={1080} />
     <Composition id="BrotinhoR01v1" component={BrotinhoR01v1} durationInFrames={Math.round(BRv1.TL.duration * BRv1.FPS)} fps={BRv1.FPS} width={1080} height={1920} />
     <Composition id="BrotinhoReel" component={BrotinhoReel} defaultProps={{tl: exampleReel}} calculateMetadata={reelMetadata} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Still id="BrotinhoMaeExpressoes" component={MaeExpressoes} defaultProps={{mae: 'ruiva' as const}} width={1080} height={1120} />
     <Still id="BrotinhoMaeFeliz" component={MaeFeliz} defaultProps={{mae: 'clara'}} width={1080} height={1920} />
     <Still id="BrotinhoTexto" component={StoryTexto} defaultProps={{lines: ['Tem dia leve,', 'tem dia que pesa.']}} width={1080} height={1920} />
     <Still id="BrotinhoFundo" component={StoryFundo} defaultProps={{lines: ['E a noite de', 'ontem, mamãe?']}} width={1080} height={1920} />
