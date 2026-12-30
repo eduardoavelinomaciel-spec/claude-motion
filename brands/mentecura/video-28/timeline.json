@@ -1,0 +1,54 @@
+{
+ "fps": 30,
+ "duration": 28.0,
+ "sig": 4.4,
+ "hookOut": 3.5,
+ "beats": [
+  0.0,
+  3.7,
+  6.15,
+  8.65,
+  11.45,
+  14.6,
+  17.4
+ ],
+ "ctaT": 18.8,
+ "loopOut": 22.6,
+ "tinta": "#fff",
+ "clima": "ccttccc",
+ "raiz": 196,
+ "textos": [
+  [
+   "Você também",
+   "tem fases."
+  ],
+  [
+   "Tem dia de",
+   "brilhar."
+  ],
+  [
+   "Tem dia de",
+   "diminuir."
+  ],
+  [
+   "Tem dia de",
+   "sumir um pouco."
+  ],
+  [
+   "A lua não pede desculpa",
+   "por isso."
+  ],
+  [
+   "E nunca deixou",
+   "de ser lua."
+  ],
+  [
+   "Você também continua",
+   "por inteiro."
+  ]
+ ],
+ "cta": [
+  "Envie para quem está",
+  "numa fase difícil."
+ ]
+}

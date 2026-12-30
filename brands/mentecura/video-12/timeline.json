@@ -1,0 +1,54 @@
+{
+ "fps": 30,
+ "duration": 27.0,
+ "sig": 4.4,
+ "hookOut": 3.5,
+ "beats": [
+  0.0,
+  3.7,
+  6.1,
+  8.5,
+  10.9,
+  13.6,
+  16.45
+ ],
+ "ctaT": 17.85,
+ "loopOut": 21.6,
+ "tinta": "#fff",
+ "clima": "ctctttc",
+ "raiz": 233.08,
+ "textos": [
+  [
+   "Você compara seus bastidores",
+   "com o palco dos outros."
+  ],
+  [
+   "Você vê",
+   "a viagem."
+  ],
+  [
+   "Não vê",
+   "a dívida."
+  ],
+  [
+   "Você vê",
+   "o sorriso."
+  ],
+  [
+   "Não vê",
+   "o choro de antes."
+  ],
+  [
+   "O que aparece",
+   "é só a ponta."
+  ],
+  [
+   "Não se compare",
+   "com um pedaço."
+  ]
+ ],
+ "cta": [
+  "Envie para quem",
+  "anda se comparando."
+ ]
+}

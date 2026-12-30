@@ -1,0 +1,54 @@
+{
+ "fps": 30,
+ "duration": 28.9,
+ "sig": 4.4,
+ "hookOut": 3.5,
+ "beats": [
+  0.0,
+  3.7,
+  6.8,
+  9.85,
+  12.65,
+  15.2,
+  18.3
+ ],
+ "ctaT": 19.7,
+ "loopOut": 23.5,
+ "tinta": "#fff",
+ "clima": "cttttcc",
+ "raiz": 196,
+ "textos": [
+  [
+   "Não responder na hora",
+   "não é falta de amor."
+  ],
+  [
+   "Às vezes, é só",
+   "falta de energia."
+  ],
+  [
+   "Você lê e pensa:",
+   "“já respondo”."
+  ],
+  [
+   "Passa um dia.",
+   "Dá vergonha."
+  ],
+  [
+   "E aí pesa",
+   "ainda mais."
+  ],
+  [
+   "Quem gosta de você",
+   "pode esperar."
+  ],
+  [
+   "Responda quando der.",
+   "Sem pressa."
+  ]
+ ],
+ "cta": [
+  "Envie no lugar da",
+  "resposta que você deve."
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "fps": 30,
+ "duration": 30.3,
+ "sig": 4.4,
+ "hookOut": 3.5,
+ "beats": [
+  0.0,
+  3.7,
+  7.7,
+  11.7,
+  15.7,
+  19.7
+ ],
+ "ctaT": 21.1,
+ "loopOut": 24.9,
+ "tinta": "#fff",
+ "clima": "cccccc",
+ "raiz": 261.63,
+ "textos": [
+  [
+   "Desenhe um quadrado",
+   "com a respiração."
+  ],
+  [
+   "Puxe o ar",
+   "contando até 4."
+  ],
+  [
+   "Segure",
+   "contando até 4."
+  ],
+  [
+   "Solte o ar",
+   "contando até 4."
+  ],
+  [
+   "Espere",
+   "contando até 4."
+  ],
+  [
+   "Repita três vezes,",
+   "no seu ritmo."
+  ]
+ ],
+ "cta": [
+  "Salve para quando",
+  "precisar acalmar."
+ ]
+}

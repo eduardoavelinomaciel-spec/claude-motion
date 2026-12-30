@@ -1,0 +1,54 @@
+{
+ "fps": 30,
+ "duration": 29.0,
+ "sig": 4.4,
+ "hookOut": 3.5,
+ "beats": [
+  0.0,
+  3.7,
+  7.1,
+  10.5,
+  13.0,
+  15.85,
+  18.4
+ ],
+ "ctaT": 19.8,
+ "loopOut": 23.6,
+ "tinta": "#fff",
+ "clima": "tttcccc",
+ "raiz": 207.65,
+ "textos": [
+  [
+   "Domingo à noite",
+   "e o peito aperta."
+  ],
+  [
+   "A semana nem começou",
+   "e você já cansou."
+  ],
+  [
+   "A lista inteira já está",
+   "na sua cabeça."
+  ],
+  [
+   "Mas ainda é",
+   "domingo."
+  ],
+  [
+   "Anote três coisas.",
+   "Só três."
+  ],
+  [
+   "O resto",
+   "pode esperar."
+  ],
+  [
+   "Aproveite o que",
+   "ainda é seu."
+  ]
+ ],
+ "cta": [
+  "Envie para quem",
+  "sente isso também."
+ ]
+}

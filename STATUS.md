@@ -1,6 +1,6 @@
-# STATUS — @brotinhodemae (24/12/2026 a 08/01/2027)
+# STATUS — @brotinhodemae (24/12/2026 a 15/01/2027)
 
-Vídeos e legendas por dia: [Release](https://github.com/eduardoavelinomaciel-spec/claude-motion/releases/tag/brotinho-2026-12-23-a-30) (até 01/01) e [Release](https://github.com/eduardoavelinomaciel-spec/claude-motion/releases/tag/brotinho-2027-01-02-a-08) (02/01 a 08/01). Para atualizar, diga "postei DATA HORARIO" (ex.: "postei 24/12 12h"). Visitas = visitas ao perfil; cliques = toques no link da bio.
+Vídeos e legendas por dia: [Release](https://github.com/eduardoavelinomaciel-spec/claude-motion/releases/tag/brotinho-2026-12-23-a-30) (até 01/01) e [Release](https://github.com/eduardoavelinomaciel-spec/claude-motion/releases/tag/brotinho-2027-01-02-a-08) (02/01 a 08/01) e [Release](https://github.com/eduardoavelinomaciel-spec/claude-motion/releases/tag/brotinho-2027-01-09-a-15) (09/01 a 15/01). Para atualizar, diga "postei DATA HORARIO" (ex.: "postei 24/12 12h"). Visitas = visitas ao perfil; cliques = toques no link da bio.
 
 | Data | Horário | Pasta | Status | Visitas | Cliques | Vendas |
 |---|---|---|---|---|---|---|
@@ -36,6 +36,20 @@ Vídeos e legendas por dia: [Release](https://github.com/eduardoavelinomaciel-sp
 | 2027-01-07 | 19h | `2027-01-07/` | pendente | | | |
 | 2027-01-08 | 12h | `2027-01-08/` | pendente | | | |
 | 2027-01-08 | 19h | `2027-01-08/` | pendente | | | |
+| 2027-01-09 | 12h | `2027-01-09/` | pendente | | | |
+| 2027-01-09 | 19h | `2027-01-09/` | pendente | | | |
+| 2027-01-10 | 12h | `2027-01-10/` | pendente | | | |
+| 2027-01-10 | 19h | `2027-01-10/` | pendente | | | |
+| 2027-01-11 | 12h | `2027-01-11/` | pendente | | | |
+| 2027-01-11 | 19h | `2027-01-11/` | pendente | | | |
+| 2027-01-12 | 12h | `2027-01-12/` | pendente | | | |
+| 2027-01-12 | 19h | `2027-01-12/` | pendente | | | |
+| 2027-01-13 | 12h | `2027-01-13/` | pendente | | | |
+| 2027-01-13 | 19h | `2027-01-13/` | pendente | | | |
+| 2027-01-14 | 12h | `2027-01-14/` | pendente | | | |
+| 2027-01-14 | 19h | `2027-01-14/` | pendente | | | |
+| 2027-01-15 | 12h | `2027-01-15/` | pendente | | | |
+| 2027-01-15 | 19h | `2027-01-15/` | pendente | | | |
 
 ## Revisão após os 6 primeiros vídeos das 19h
 

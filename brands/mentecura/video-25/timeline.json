@@ -1,0 +1,54 @@
+{
+ "fps": 30,
+ "duration": 30.6,
+ "sig": 4.4,
+ "hookOut": 3.5,
+ "beats": [
+  0.0,
+  3.7,
+  6.9,
+  9.95,
+  13.45,
+  16.9,
+  20.05
+ ],
+ "ctaT": 21.45,
+ "loopOut": 25.2,
+ "tinta": "#fff",
+ "clima": "tttttcc",
+ "raiz": 233.08,
+ "textos": [
+  [
+   "Está tudo bem",
+   "e você espera o pior."
+  ],
+  [
+   "Se está tranquilo,",
+   "você desconfia."
+  ],
+  [
+   "Se alguém demora,",
+   "você imagina."
+  ],
+  [
+   "Talvez já tenha chovido",
+   "quando você não esperava."
+  ],
+  [
+   "Por isso, o guarda-chuva",
+   "sempre aberto."
+  ],
+  [
+   "Mas olhe em volta.",
+   "Agora tem sol."
+  ],
+  [
+   "Você pode",
+   "fechar um pouco."
+  ]
+ ],
+ "cta": [
+  "Envie para quem",
+  "vive em alerta."
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "fps": 30,
+ "duration": 26.5,
+ "sig": 4.4,
+ "hookOut": 3.5,
+ "beats": [
+  0.0,
+  3.7,
+  6.95,
+  10.3,
+  12.95,
+  15.9
+ ],
+ "ctaT": 17.3,
+ "loopOut": 21.1,
+ "tinta": "#fff",
+ "clima": "ctcccc",
+ "raiz": 246.94,
+ "textos": [
+  [
+   "Chorar",
+   "não é fraqueza."
+  ],
+  [
+   "É o que a boca",
+   "não conseguiu dizer."
+  ],
+  [
+   "Às vezes, é assim",
+   "que a gente alivia."
+  ],
+  [
+   "E depois",
+   "de tanta água…"
+  ],
+  [
+   "alguma coisa",
+   "volta a crescer."
+  ],
+  [
+   "Você pode chorar.",
+   "E pode florescer."
+  ]
+ ],
+ "cta": [
+  "Envie para quem está",
+  "segurando o choro."
+ ]
+}

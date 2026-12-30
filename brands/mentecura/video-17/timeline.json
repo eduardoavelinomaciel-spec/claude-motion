@@ -1,0 +1,54 @@
+{
+ "fps": 30,
+ "duration": 29.9,
+ "sig": 4.4,
+ "hookOut": 3.5,
+ "beats": [
+  0.0,
+  3.7,
+  6.75,
+  10.2,
+  13.55,
+  16.3,
+  19.3
+ ],
+ "ctaT": 20.7,
+ "loopOut": 24.5,
+ "tinta": "#fff",
+ "clima": "cttttcc",
+ "raiz": 220,
+ "textos": [
+  [
+   "Você não é",
+   "uma pessoa difícil."
+  ],
+  [
+   "Só aprendeu cedo",
+   "a se proteger."
+  ],
+  [
+   "Um espinho para",
+   "cada promessa quebrada."
+  ],
+  [
+   "Um espinho para",
+   "cada “você é demais”."
+  ],
+  [
+   "Espinho também",
+   "é cuidado."
+  ],
+  [
+   "Mas você pode",
+   "baixar a guarda."
+  ],
+  [
+   "Com quem sabe",
+   "chegar perto."
+  ]
+ ],
+ "cta": [
+  "Envie para quem",
+  "tem espinho e flor."
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "fps": 30,
+ "duration": 29.2,
+ "sig": 4.4,
+ "hookOut": 3.5,
+ "beats": [
+  0.0,
+  3.7,
+  6.4,
+  9.2,
+  11.95,
+  15.35,
+  18.6
+ ],
+ "ctaT": 20.0,
+ "loopOut": 23.8,
+ "tinta": "#fff",
+ "clima": "tcttccc",
+ "raiz": 220,
+ "textos": [
+  [
+   "Melhorar não é",
+   "uma linha reta."
+  ],
+  [
+   "Tem dia que",
+   "você avança."
+  ],
+  [
+   "Tem dia que",
+   "parece voltar."
+  ],
+  [
+   "Tem dia que",
+   "você só para."
+  ],
+  [
+   "Voltar um pouco não é",
+   "começar do zero."
+  ],
+  [
+   "Olhe de longe:",
+   "você já andou muito."
+  ],
+  [
+   "Continue.",
+   "No seu tempo."
+  ]
+ ],
+ "cta": [
+  "Salve para um",
+  "dia difícil."
+ ]
+}

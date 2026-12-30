@@ -1,0 +1,74 @@
+{
+  "id": "SEGUNDA_11-01-19H",
+  "mae": "ruiva",
+  "fixo": true,
+  "hook": {
+    "lines": [
+      "Bancada",
+      "da ordenha"
+    ],
+    "accent": 1
+  },
+  "beats": [
+    {
+      "text": [
+        "Tudo separado antes,",
+        "menos correria depois"
+      ],
+      "style": "card",
+      "face": "sorriso",
+      "bebe": "dormindo"
+    }
+  ],
+  "hero": {
+    "big": []
+  },
+  "prova": {
+    "pasta": "reels_segunda_11-01_19h",
+    "trechos": [
+      {
+        "src": "video_cozinha.mp4",
+        "de": 34.2,
+        "dur": 3.3,
+        "corte": [
+          0,
+          300,
+          624,
+          708
+        ]
+      },
+      {
+        "src": "copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV",
+        "de": 42.4,
+        "dur": 2.0,
+        "corte": [
+          62,
+          66,
+          494,
+          562
+        ],
+        "app": true
+      }
+    ]
+  },
+  "cta": {
+    "lines": [
+      "Conheça o app",
+      "Mamãe Nutre 🌱"
+    ],
+    "accent": 1,
+    "sticker": true,
+    "face": "feliz"
+  },
+  "tempos": {
+    "corte": true,
+    "beats": [
+      [
+        0.5,
+        5.8
+      ]
+    ],
+    "cta": 5.8,
+    "fim": 7.0
+  }
+}
