@@ -1,7 +1,7 @@
 # Cara de Rica — conta nova (decisão da usuária, 26 e 27/12/2026)
 
 - Motivo: a conta @caradericaskincare tem seguidores e curtidas de um grupo de troca de interações (inclusive o vídeo de 29/09), sem público de skincare. As 11 animações de dezembro tiveram de 4 a 29 visualizações.
-- @ e bio sugeridos, a confirmar pela usuária: `@peledecaraderica`, "Cara de Rica | Skincare simples".
+- **@ da conta nova no Instagram: `@minhacaraderica`** (criado pela usuária, 30/12/2026). Nome do perfil sugerido, a confirmar: "Cara de Rica | Skincare simples". A conta antiga fica parada, sem interagir com a nova.
 - Formato em teste: vídeos com pessoas e produtos reais. A usuária não tem material próprio; usar clipes do Pexels ou cedidos com autorização.
 - Teste: substituído em 27/12 pelo calendário de 2 Reels por dia (12h identificação, 19h app) em `CRONOGRAMA_CONTA_NOVA.md`. Vídeo 1 aprovado pela usuária em 27/12.
 - Som: só efeitos (água, creme); a usuária coloca música em alta no app.
