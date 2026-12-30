@@ -1,0 +1,86 @@
+{
+  "id": "SEXTA_08-01-19H",
+  "mae": "morena",
+  "fixo": true,
+  "hook": {
+    "lines": [
+      "Fim de semana",
+      "mais leve"
+    ],
+    "accent": 1
+  },
+  "beats": [
+    {
+      "text": [
+        "Guias, receitas e chás",
+        "num lugar só"
+      ],
+      "style": "card",
+      "face": "sorriso",
+      "bebe": "dormindo"
+    }
+  ],
+  "hero": {
+    "big": []
+  },
+  "prova": {
+    "pasta": "reels_sexta_08-01_19h",
+    "trechos": [
+      {
+        "src": "copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV",
+        "de": 22.4,
+        "dur": 1.8,
+        "corte": [
+          0,
+          0,
+          624,
+          708
+        ]
+      },
+      {
+        "src": "IMG_5138_8A6_Sm.mov",
+        "de": 9.6,
+        "dur": 1.5,
+        "corte": [
+          0,
+          130,
+          624,
+          708
+        ]
+      },
+      {
+        "src": "copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV",
+        "de": 52.75,
+        "dur": 2.0,
+        "corte": [
+          62,
+          66,
+          494,
+          562
+        ],
+        "app": true,
+        "util": 0.6
+      }
+    ]
+  },
+  "cta": {
+    "lines": [
+      "Conheça o app",
+      "Mamãe Nutre 🌱"
+    ],
+    "accent": 1,
+    "sticker": true,
+    "face": "feliz"
+  },
+  "tempos": {
+    "corte": true,
+    "beats": [
+      [
+        0.5,
+        5.8
+      ]
+    ],
+    "cta": 5.8,
+    "fim": 7.0
+  }
+}
