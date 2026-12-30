@@ -4,11 +4,16 @@ import {C as BASE, clamp} from './util';
 import {Mom as MomBranca} from './v1/Mom';
 
 /** Personagem. 'morena': a das peças até 14/12. 'branca': a personagem já salva do Reel 1 (src/brotinho/v1), principal a partir de 15/12.
- *  'clara': recoloração da morena feita em 14/12 e trocada pela 'branca' a pedido; guardada, sem uso. */
-export type Mae = 'morena' | 'branca' | 'clara';
+ *  'clara': recoloração da morena feita em 14/12 e trocada pela 'branca' a pedido; guardada, sem uso.
+ *  'ruiva': criada em 30/12, aguardando aprovação da usuária para entrar no rodízio: cabelo ruivo ondulado e sardas, mesmo corpo, rosto e bebê das outras. */
+export type Mae = 'morena' | 'branca' | 'clara' | 'ruiva';
 const BRANCA = {...BASE, skin: '#F3D2BD', skinShade: '#DDA98B', hair: '#4A2C1E', hairHi: '#7A5040', lip: '#B4605A', baby: '#F1CDB5', babyShade: '#DCAD92'};
+const RUIVA = {...BASE, skin: '#F8DCC8', skinShade: '#E0A98B', hair: '#A9441F', hairHi: '#D0703A', eye: '#2B1A12', lip: '#B85C50', baby: '#F6D5BF', babyShade: '#E2AE92'};
 export const MaeContext = React.createContext<Mae>('morena');
-const useC = () => (React.useContext(MaeContext) === 'clara' ? BRANCA : BASE);
+const useC = () => {
+  const mae = React.useContext(MaeContext);
+  return mae === 'clara' ? BRANCA : mae === 'ruiva' ? RUIVA : BASE;
+};
 
 export type Face = {
   /** eye openness, 1 = normal, >1 = wide (forced calm) */
@@ -71,6 +76,34 @@ const CurlMarks: React.FC<{pts: Array<[number, number, number]>; every?: number}
   </>
   );
 };
+
+// Ruiva: ondas longas até os ombros, risca de lado. Atrás do corpo, na frente dos ombros e franja.
+const Ondas: React.FC<{parte: 'tras' | 'mechas' | 'franja'}> = ({parte}) => {
+  const C = useC();
+  const fio = (d: string) => <path d={d} stroke={C.hairHi} strokeWidth={6} fill="none" strokeLinecap="round" />;
+  if (parte === 'tras') return <path d="M300 28 C400 26 512 92 518 206 C522 250 490 262 494 296 C500 330 530 332 526 372 C522 408 494 412 500 444 C504 470 520 474 508 492 C486 512 440 504 404 480 L196 480 C160 504 114 512 92 492 C80 474 96 470 100 444 C106 412 78 408 74 372 C70 332 100 330 106 296 C110 262 78 250 82 206 C88 92 200 26 300 28 Z" fill={C.hair} />;
+  if (parte === 'mechas')
+    return (
+      <>
+        <path d="M440 236 C462 262 440 290 446 318 C452 350 476 356 470 390 C464 420 442 428 450 458 C454 478 470 488 488 498 C506 500 516 478 500 444 C494 412 522 408 526 372 C530 332 500 330 494 296 C490 262 522 250 518 206 Z" fill={C.hair} />
+        <path d="M160 236 C138 262 160 290 154 318 C148 350 124 356 130 390 C136 420 158 428 150 458 C146 478 130 488 112 498 C94 500 84 478 100 444 C106 412 78 408 74 372 C70 332 100 330 106 296 C110 262 78 250 82 206 Z" fill={C.hair} />
+        {fio('M484 236 C500 262 466 286 472 316 C478 346 504 350 498 382 C492 408 470 416 476 446')}
+        {fio('M116 236 C100 262 134 286 128 316 C122 346 96 350 102 382 C108 408 130 416 124 446')}
+        {fio('M438 104 C468 126 486 158 486 200')}
+        {fio('M162 104 C132 126 114 158 114 200')}
+      </>
+    );
+  return (
+    <>
+      <path d="M352 84 C330 142 226 146 168 272 C136 222 136 128 214 84 C262 58 322 58 352 84 Z" fill={C.hair} />
+      <path d="M340 82 C362 140 418 160 434 270 C470 216 464 126 400 86 C378 72 354 72 340 82 Z" fill={C.hair} />
+      {fio('M318 92 C276 122 212 134 176 200')}
+      {fio('M276 82 C234 92 190 118 168 160')}
+      {fio('M376 98 C410 124 434 156 440 200')}
+    </>
+  );
+};
+const SARDAS: Array<[number, number]> = [[190, 292], [204, 284], [220, 290], [198, 302], [214, 304], [380, 290], [396, 284], [410, 292], [386, 304], [402, 302], [284, 276], [316, 276], [300, 270]];
 
 const Eye: React.FC<{x: number; f: Face; t: number; blink: number; side: -1 | 1}> = ({x, f, t, blink, side}) => {
   const C = useC();
@@ -159,11 +192,15 @@ export const Mom: React.FC<{f: Face; t: number; blink: number; headband?: string
   return (
     <svg viewBox="0 0 600 700" width="100%" height="100%" style={{overflow: 'visible', display: 'block'}}>
       {/* hair volume behind */}
-      <ellipse cx={300} cy={262} rx={172} ry={190} fill={C.hair} />
-      {CURLS.map(([x, y, r], i) => (
-        <circle key={i} cx={x} cy={y} r={r} fill={C.hair} />
-      ))}
-      <CurlMarks pts={CURLS} />
+      {mae === 'ruiva' ? <Ondas parte="tras" /> : (
+        <>
+          <ellipse cx={300} cy={262} rx={172} ry={190} fill={C.hair} />
+          {CURLS.map(([x, y, r], i) => (
+            <circle key={i} cx={x} cy={y} r={r} fill={C.hair} />
+          ))}
+          <CurlMarks pts={CURLS} />
+        </>
+      )}
 
       {/* body */}
       <rect x={272} y={334} width={56} height={60} fill={C.skinShade} />
@@ -174,10 +211,19 @@ export const Mom: React.FC<{f: Face; t: number; blink: number; headband?: string
       {/* face */}
       <ellipse cx={300} cy={240} rx={140} ry={150} fill={C.skin} />
       {headband ? <path d="M178 116 Q300 34 422 116" stroke={headband} strokeWidth={20} fill="none" strokeLinecap="round" /> : null}
-      {FRINGE.map(([x, y, r], i) => (
-        <circle key={i} cx={x} cy={y} r={r} fill={C.hair} />
-      ))}
-      <CurlMarks pts={FRINGE} every={2} />
+      {mae === 'ruiva' ? (
+        <>
+          <Ondas parte="mechas" />
+          <Ondas parte="franja" />
+        </>
+      ) : (
+        <>
+          {FRINGE.map(([x, y, r], i) => (
+            <circle key={i} cx={x} cy={y} r={r} fill={C.hair} />
+          ))}
+          <CurlMarks pts={FRINGE} every={2} />
+        </>
+      )}
 
       <path d={`M220 ${204 - browLift + f.tired * 4 + (f.brow < 0 ? -f.brow * 6 : 0)} q24 ${-10 - browLift * 0.5} 48 ${f.brow < 0 ? -f.brow * 8 : 0}`} stroke={C.hair} strokeWidth={8} fill="none" strokeLinecap="round" />
       <path d={`M332 ${204 - browLift + f.tired * 4 + (f.brow < 0 ? f.brow * 2 : 0)} q24 ${-10 - browLift * 0.5 + (f.brow < 0 ? -f.brow * 8 : 0)} 48 ${f.brow < 0 ? f.brow * 2 : 0}`} stroke={C.hair} strokeWidth={8} fill="none" strokeLinecap="round" />
@@ -189,6 +235,7 @@ export const Mom: React.FC<{f: Face; t: number; blink: number; headband?: string
       <path d="M292 286 q8 6 16 0" stroke={C.skinShade} strokeWidth={5} fill="none" strokeLinecap="round" />
       <ellipse cx={208} cy={304} rx={26} ry={15} fill={C.blush} opacity={0.4 + 0.45 * f.blush} />
       <ellipse cx={392} cy={304} rx={26} ry={15} fill={C.blush} opacity={0.4 + 0.45 * f.blush} />
+      {mae === 'ruiva' ? SARDAS.map(([x, y], i) => <circle key={i} cx={x} cy={y} r={3.2} fill="#C9845F" opacity={0.8} />) : null}
 
       <path d={`M${300 - mouthW} 322 Q300 ${smileY} ${300 + mouthW} 322`} stroke={C.lip} strokeWidth={7} fill="none" strokeLinecap="round" opacity={1 - bigSmile} />
       <path d={`M${300 - mouthW} 318 Q300 ${318 + 50} ${300 + mouthW} 318 Z`} fill={C.lip} stroke={C.lip} strokeWidth={6} strokeLinejoin="round" opacity={bigSmile} />
