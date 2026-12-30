@@ -7,7 +7,7 @@ import {Mom as MomBranca} from './v1/Mom';
  *  'clara': recoloração da morena feita em 14/12 e trocada pela 'branca' a pedido; guardada, sem uso.
  *  'ruiva': criada em 30/12, aprovada, estreia em 09/01/2027: cabelo ruivo ondulado e sardas, mesmo corpo, rosto e bebê das outras.
  *  'claraCoque' e 'claraChanel': opções de cabelo da clara recusadas (30/12), guardadas.
- *  'claraTranca': clara com trança de lado, castanho escuro. */
+ *  'claraTranca': clara com trança de lado, castanho escuro; aprovada, usar em toda peça nova da clara. */
 export type Mae = 'morena' | 'branca' | 'clara' | 'ruiva' | 'claraCoque' | 'claraChanel' | 'claraTranca';
 const BRANCA = {...BASE, skin: '#F3D2BD', skinShade: '#DDA98B', hair: '#4A2C1E', hairHi: '#7A5040', lip: '#B4605A', baby: '#F1CDB5', babyShade: '#DCAD92'};
 const RUIVA = {...BASE, skin: '#F8DCC8', skinShade: '#E0A98B', hair: '#A9441F', hairHi: '#D0703A', eye: '#2B1A12', lip: '#B85C50', baby: '#F6D5BF', babyShade: '#E2AE92'};
