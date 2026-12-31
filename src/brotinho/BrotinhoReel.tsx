@@ -3,6 +3,7 @@ import {AbsoluteFill, CalculateMetadataFunction, Img, staticFile, useCurrentFram
 import {Grain, Mask} from '../components/primitives';
 import {BASE, blinkAt, Bubble, Heart, POP, useFonts} from './BrotinhoR01';
 import {Face, Mom, MaeContext, type Mae} from './Mom';
+import {AnoNovo} from './AnoNovo';
 import {Natal} from './Natal';
 import {ChairBack, ChairFront, growAt, Plant, Room} from './Scene';
 import {DownArrow, DY, K, Wall} from './StoryS2';
@@ -17,6 +18,7 @@ export type ReelTL = {
   layout?: 'reel' | 'story';
   night?: boolean;
   natal?: boolean;  // enfeites de Natal no cenário
+  anoNovo?: boolean;  // bandeirinhas 2027 e balões no cenário
   fixo?: boolean;  // cenário 100% estático (só rosto e textos animam) e cards sem caixa vazia
   corte?: boolean;  // capa parada no quadro 0, corte seco para o 1º card e textos que entram inteiros (sem máscara)
   mae?: Mae;
@@ -404,6 +406,7 @@ export const BrotinhoReel: React.FC<{tl: ReelTL}> = ({tl}) => {
         // com o coque ou a trança o prendedor rosa da cortina encosta na cabeça e parece tiara: fica verde
         laco={tl.mae === 'claraCoque' || tl.mae === 'claraTranca' ? C.sageDark : undefined} />
       {tl.natal ? <Natal /> : null}
+      {tl.anoNovo ? <AnoNovo /> : null}
       <Plant t={ts} grow={tl.fixo ? 1 : growAt(t, tl.turn.sprout)} />
       <div style={{position: 'absolute', inset: 0, transform: `rotate(${tl.fixo ? 0 : rock}deg)`, transformOrigin: '540px 1770px'}}>
         <ChairBack />
