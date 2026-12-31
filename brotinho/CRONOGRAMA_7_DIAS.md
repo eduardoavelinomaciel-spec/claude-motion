@@ -119,13 +119,19 @@ Os dois vídeos vieram de quarta, 23/12 (não foram postados no dia).
   - Final (`5.8s–7.0s`): `"Um dia de cada vez 🌱"`
   - Legenda IG: `Às vezes a casa inteira dorme e só você fica acordada ouvindo os próprios pensamentos. Como foi a noite por aí? #maternidadereal #maedebebe #vidademae #maternidade`
   - Legenda TikTok: `O silêncio da casa também pesa às vezes. #maternidadereal #maedebebe`
-- **19h · Prova / App (Prova Social)**
+- **19h · Especial de Ano Novo (POV)** (`brotinho/reels/reels_ano_novo_31-12.json`, personagem `claraTranca`; Release `brotinho-2026-12-31-ano-novo`)
+  - Capa (`0.0s–0.5s`): `"POV: virada de mãe"`
+  - Miolo (`0.5s–5.8s`): cenário fixo com bandeirinhas "2027" e balões parados: `0.5s–3.0s` cansada, bebê acordado, relógio, `"10, 9, 8… e o bebê acordou"`; `3.0s–5.8s` sorrindo com o bebê no colo e corações, `"…e foi assim que eu abracei o ano novo"`
+  - Final (`5.8s–7.0s`): `"Feliz 2027, mamãe 🌱"`
+  - Legenda IG: `Tem virada com fogos e tem virada com o bebê no colo. Como vai ser a sua hoje? #maternidadereal #anonovo #vidademae #maedebebe`
+  - Legenda TikTok: `Virada de mãe é com o bebê no colo. #maternidadereal #anonovo`
+- **Guardado, sem data · Prova / App (Prova Social)** (saiu das 19h de 31/12 para dar lugar ao especial; MP4 em `2026-12-31_19h.mp4` na Release `brotinho-2026-12-23-a-30`; rascunhos sem horário no vidIQ)
   - Capa (`0.0s–0.5s`): `"Olha esse resultado"`
   - Miolo (`0.5s–3.8s`): `midia/IMG_5138_8A6_Sm.mov` (`00:13.2–00:16.5`, coletor em `180ml`, zoom 108%–115%) | Texto: `"Rotina simples, leite garantido no dia"`
   - App (`3.8s–5.8s`): lista de protocolos em `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:41.5–00:43.5`, recorte superior)
   - Final (`5.8s–7.0s`): `"Conheça o app Mamãe Nutre 🌱"`
-  - Legenda IG: `Ter os protocolos organizados em um lugar só tira o peso de ficar procurando resposta no cansaço. #amamentacao #leitematerno #ordenha #maternidadereal`
-  - Legenda TikTok: `Rotina simples faz diferença no dia. #amamentacao #leitematerno`
+  - Legenda guardada IG: `Ter os protocolos organizados em um lugar só tira o peso de ficar procurando resposta no cansaço. #amamentacao #leitematerno #ordenha #maternidadereal`
+  - Legenda guardada TikTok: `Rotina simples faz diferença no dia. #amamentacao #leitematerno`
 
 ## Sexta, 01/01
 Movido de quinta, 24/12 (deu lugar ao especial de Natal).
