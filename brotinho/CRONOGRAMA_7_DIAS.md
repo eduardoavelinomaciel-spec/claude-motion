@@ -135,12 +135,12 @@ Os dois vídeos vieram de quarta, 23/12 (não foram postados no dia).
 
 ## Sexta, 01/01
 Movido de quinta, 24/12 (deu lugar ao especial de Natal).
-- **12h · Identificação (Listagem)**
-  - Capa (`0.0s–0.5s`): `"3 coisas que cansam"`
-  - Miolo (`0.5s–5.8s`): duas cenas da mãe no cenário fixo: `0.5s–3.0s` emocionada, rabisco, `"Culpa, palpite…"`; `3.0s–5.8s` cansada, bebê acordado, relógio, `"…e olhar o relógio o tempo todo"`
+- **12h · Especial de Ano Novo (Identificação)** (`brotinho/reels/reels_ano_novo_01-01_12h.json`, personagem `claraTranca`; Release `brotinho-2027-01-01-ano-novo`)
+  - Capa (`0.0s–0.5s`): `"1º de janeiro com bebê"`
+  - Miolo (`0.5s–5.8s`): cenário fixo com bandeirinhas "2027" e balões parados: `0.5s–3.0s` cansada, bebê acordado, `"Todo mundo dormindo até tarde…"`; `3.0s–5.8s` sorrindo com o bebê no colo e corações, `"…e eu já ganhei o primeiro chamego do ano"`
   - Final (`5.8s–7.0s`): `"Um dia de cada vez 🌱"`
-  - Legenda IG: `O cansaço nem sempre vem só do sono picado. Qual desses três mais pesa na sua semana? #maternidadereal #puerperio #vidademae #maedebebe`
-  - Legenda TikTok: `Culpa, palpite e relógio cansam demais. #maternidadereal #puerperio`
+  - Legenda IG: `Enquanto a casa dorme, o ano de vocês dois já começou. Que horas o seu bebê acordou hoje? #maternidadereal #anonovo #vidademae #maedebebe`
+  - Legenda TikTok: `O primeiro chamego do ano é da mãe. #maternidadereal #anonovo`
 - **19h · Prova / App (Ano novo)** (criado em 29/12; primeiro com a personagem morena)
   - Capa (`0.0s–0.5s`): `"Ano novo, ordenha mais leve"`
   - Miolo (`0.5s–3.8s`): `midia/copy_051D9B76-1DCB-4DE1-877E-CA981290C28A_OLHFLU.MOV` (`00:33.4–00:36.7`, coletor cheio erguido sobre a cama, zoom 108%–115%, recorte superior) | Texto: `"Começar o ano com a rotina organizada"`
@@ -148,6 +148,12 @@ Movido de quinta, 24/12 (deu lugar ao especial de Natal).
   - Final (`5.8s–7.0s`): `"Conheça o app Mamãe Nutre 🌱"`
   - Legenda IG: `O primeiro dia do ano não precisa de lista de metas. Ter a rotina da ordenha organizada já tira um peso dos dias. #amamentacao #ordenha #leitematerno #maternidadereal`
   - Legenda TikTok: `Ano novo com a ordenha mais organizada. #amamentacao #ordenha`
+- **Guardado, sem data · Identificação (Listagem)** (saiu das 12h de 01/01 para dar lugar ao especial; MP4 em `2027-01-01_12h.mp4` na Release `brotinho-2026-12-23-a-30`; rascunhos sem horário no vidIQ)
+  - Capa (`0.0s–0.5s`): `"3 coisas que cansam"`
+  - Miolo (`0.5s–5.8s`): duas cenas da mãe no cenário fixo: `0.5s–3.0s` emocionada, rabisco, `"Culpa, palpite…"`; `3.0s–5.8s` cansada, bebê acordado, relógio, `"…e olhar o relógio o tempo todo"`
+  - Final (`5.8s–7.0s`): `"Um dia de cada vez 🌱"`
+  - Legenda guardada IG: `O cansaço nem sempre vem só do sono picado. Qual desses três mais pesa na sua semana? #maternidadereal #puerperio #vidademae #maedebebe`
+  - Legenda guardada TikTok: `Culpa, palpite e relógio cansam demais. #maternidadereal #puerperio`
 
 ---
 
