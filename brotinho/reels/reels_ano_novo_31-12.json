@@ -2,7 +2,7 @@
  "id": "ANO_NOVO_31-12",
  "mae": "claraTranca",
  "fixo": true,
- "hook": {"lines": ["POV:", "virada de mãe"], "accent": 1},
+ "hook": {"lines": ["POV:", "virada de mãe"], "accent": 1, "face": "sorriso"},
  "beats": [
   {"text": ["10, 9, 8…", "e o bebê acordou"], "style": "card", "face": "cansada", "bebe": "acordado", "prop": "relogio"},
   {"text": ["…e foi assim que eu", "abracei o ano novo"], "style": "card", "face": "apaixonada", "bebe": "dormindo"}
