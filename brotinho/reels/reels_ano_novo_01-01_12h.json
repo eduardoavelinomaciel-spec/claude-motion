@@ -1,0 +1,14 @@
+{
+ "id": "ANO_NOVO_01-01-12H",
+ "mae": "claraTranca",
+ "fixo": true,
+ "hook": {"lines": ["1º de janeiro", "com bebê"], "accent": 1, "face": "sorriso"},
+ "beats": [
+  {"text": ["Todo mundo dormindo", "até tarde…"], "style": "card", "face": "cansada", "bebe": "acordado", "prop": "zzz"},
+  {"text": ["…e eu já ganhei o primeiro", "chamego do ano"], "style": "card", "face": "apaixonada", "bebe": "dormindo"}
+ ],
+ "hero": {"big": []},
+ "cta": {"lines": ["Um dia de", "cada vez 🌱"], "accent": 1, "sticker": true, "face": "feliz"},
+ "tempos": {"corte": true, "beats": [[0.5, 3.0], [3.0, 5.8]], "cta": 5.8, "fim": 7.0, "coracoes": 3.3},
+ "anoNovo": true
+}
