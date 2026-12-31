@@ -4,7 +4,7 @@
  "fixo": true,
  "hook": {"lines": ["1º de janeiro", "com bebê"], "accent": 1, "face": "sorriso"},
  "beats": [
-  {"text": ["Todo mundo dormindo", "até tarde…"], "style": "card", "face": "cansada", "bebe": "acordado", "prop": "zzz"},
+  {"text": ["Todo mundo dormindo", "até tarde…"], "style": "card", "face": "cansada", "bebe": "acordado"},
   {"text": ["…e eu já ganhei o primeiro", "chamego do ano"], "style": "card", "face": "apaixonada", "bebe": "dormindo"}
  ],
  "hero": {"big": []},
