@@ -1,10 +1,10 @@
-name: Render Reel de Ano Novo (01/01, 12h)
+name: Render Reels por dia (09/01 a 15/01)
 
 # Disparo manual: gh workflow run render_video.yml (com -f publicar=false só renderiza, para conferir os artefatos)
 # Renderiza os Reels da lista abaixo (brotinho/CRONOGRAMA_7_DIAS.md) e completa a Release fixa brotinho-2027-01-09-a-15:
 # AAAA-MM-DD.zip (pasta do dia com 12h.mp4, 19h.mp4 e legendas.txt) e os MP4 soltos. Os MP4 já publicados na
 # Release são reaproveitados. Para refazer um vídeo, incluir na lista {dia, hora, nome}.
-# Versões anteriores (02/01 a 08/01, Release brotinho-2027-01-02-a-08; 24/12 a 01/01, Release brotinho-2026-12-23-a-30; os 17 Reels juntos; Reels das 12h por dia; terça 12h; segunda 19h; mãe real + cozinha): ver o histórico do arquivo.
+# Versões anteriores (especial de Ano Novo 31/12, Release brotinho-2026-12-31-ano-novo, commit 9cde57b; 02/01 a 08/01, Release brotinho-2027-01-02-a-08; 24/12 a 01/01, Release brotinho-2026-12-23-a-30; os 17 Reels juntos; Reels das 12h por dia; terça 12h; segunda 19h; mãe real + cozinha): ver o histórico do arquivo.
 
 on:
   workflow_dispatch:
@@ -25,7 +25,20 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {dia: '2027-01-01', hora: ano-novo-12h, nome: reels_ano_novo_01-01_12h}
+          - {dia: '2027-01-09', hora: 12h, nome: reels_sabado_09-01_12h}
+          - {dia: '2027-01-09', hora: 19h, nome: reels_sabado_09-01_19h}
+          - {dia: '2027-01-10', hora: 12h, nome: reels_domingo_10-01_12h}
+          - {dia: '2027-01-10', hora: 19h, nome: reels_domingo_10-01_19h}
+          - {dia: '2027-01-11', hora: 12h, nome: reels_segunda_11-01_12h}
+          - {dia: '2027-01-11', hora: 19h, nome: reels_segunda_11-01_19h}
+          - {dia: '2027-01-12', hora: 12h, nome: reels_terca_12-01_12h}
+          - {dia: '2027-01-12', hora: 19h, nome: reels_terca_12-01_19h}
+          - {dia: '2027-01-13', hora: 12h, nome: reels_quarta_13-01_12h}
+          - {dia: '2027-01-13', hora: 19h, nome: reels_quarta_13-01_19h}
+          - {dia: '2027-01-14', hora: 12h, nome: reels_quinta_14-01_12h}
+          - {dia: '2027-01-14', hora: 19h, nome: reels_quinta_14-01_19h}
+          - {dia: '2027-01-15', hora: 12h, nome: reels_sexta_15-01_12h}
+          - {dia: '2027-01-15', hora: 19h, nome: reels_sexta_15-01_19h}
     env:
       NOME: ${{ matrix.nome }}
       DIA: ${{ matrix.dia }}
@@ -80,16 +93,31 @@ jobs:
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ github.token }}
-      TAG: brotinho-2027-01-01-ano-novo
+      TAG: brotinho-2027-01-09-a-15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
           path: mp4
+      - name: Montar uma pasta por dia
+        run: |
+          mkdir -p saida soltos
+          python3 scripts/brotinho_legendas.py
+          mkdir -p publicados
+          gh release download "$TAG" -p '*.mp4' -D publicados || echo "Release ainda sem vídeos"
+          for DIA in 2027-01-09 2027-01-10 2027-01-11 2027-01-12 2027-01-13 2027-01-14 2027-01-15; do
+            mkdir "saida/$DIA"
+            cp "entregas/$DIA/legendas.txt" "saida/$DIA/"
+            for h in $(grep -E '^(12|19)h$' "entregas/$DIA/legendas.txt"); do
+              NOVO="mp4/${DIA}_$h/$h.mp4"
+              if [ ! -f "$NOVO" ]; then NOVO="publicados/${DIA}_$h.mp4"; fi
+              cp "$NOVO" "saida/$DIA/$h.mp4"
+              cp "$NOVO" "soltos/${DIA}_$h.mp4"
+            done
+            (cd saida && zip -qr "../soltos/$DIA.zip" "$DIA")
+          done
+          ls -lR saida
       - name: Publicar na Release
         run: |
-          mkdir -p soltos
-          cp mp4/2027-01-01_ano-novo-12h/ano-novo-12h.mp4 soltos/2027-01-01_ano-novo-12h.mp4 || cp mp4/ano-novo-12h.mp4 soltos/2027-01-01_ano-novo-12h.mp4
-          cp entregas/2027-01-01/legenda-ano-novo-12h.txt soltos/
-          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Brotinho: especial de Ano Novo (01/01, 12h)" --notes "Reel especial de Ano Novo e legendas. 1080x1920, 7 s."
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Brotinho: Reels de 09 a 15/01, por dia" --notes "Um zip por dia (pasta AAAA-MM-DD com os vídeos e legendas.txt) e os MP4 soltos. 1080x1920, 7 s."
           gh release upload "$TAG" soltos/* --clobber
