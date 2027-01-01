@@ -1,17 +1,18 @@
 # MenteCura: teste Reel x post, de 01/01/2027 a 28/01/2027
 
-1 publicação por dia, sempre às **19h** (Brasília), um dia Reel e no outro post: 14 Reels e 14 posts. Cada formato cai duas vezes em cada dia da semana e tem a mesma divisão de temas (7 identificação, 4 técnica, 3 "de onde vem"). Entre os posts, 7 clean e 7 letra de giz.
+1 publicação por dia, às **19h** (Brasília; só 01/01 é às **12h**), um dia Reel e no outro post (só 01/01 e 02/01 são dois Reels seguidos): 15 Reels e 13 posts. Temas: Reels com 8 identificação, 4 técnica, 3 "de onde vem"; posts com 6, 4 e 3. Entre os posts, 6 clean e 7 letra de giz.
 Não mudar o horário durante o teste. Legendas na ordem em `LEGENDAS.txt` (em janeiro, a última hashtag é #janeirobranco).
 
 Antes do teste: qua, 30/12, `post-04` sugerido para o dia (falta confirmar se foi postado; não entra na conta).
 
-Início em 01/01, com o especial de Ano Novo (`post-05`): a usuária não conseguiu postar em 31/12, e o Reel desse dia (`video-27`) passou para qui, 28/01.
+Início em 01/01, às 12h, com o especial de Ano Novo em Reel (`video-31`, aprovado em 01/01): a usuária não conseguiu postar em 31/12, e o Reel desse dia (`video-27`) passou para qui, 28/01.
+A versão em imagem (`post-05`) ficou guardada, sem data. Na comparação, lembrar que 01/01 saiu em outro horário e em feriado.
 
 **Números:** anotar 3 dias depois de cada publicação, só os que a usuária informar.
 
 | Data | Formato | Peça | Tema | Pasta | Status | Alcance | Envios | Salvamentos | Seguidores novos |
 |---|---|---|---|---|---|---|---|---|---|
-| sex, 01/01 | Post (clean) | O ano é novo. Você não precisa recomeçar | identificação | post-05 | a postar | | | | |
+| sex, 01/01 (12h) | Reel | O ano é novo. Você não precisa recomeçar | identificação | video-31 | a postar | | | | |
 | sáb, 02/01 | Reel | Sua ansiedade não veio do nada | de onde vem | video-08 | a postar | | | | |
 | dom, 03/01 | Post (giz) | Você responde “tô bem” tão rápido | identificação | post-06 | a postar | | | | |
 | seg, 04/01 | Reel | Você não precisa resolver tudo hoje | identificação | video-30 | a postar | | | | |
@@ -42,7 +43,7 @@ Início em 01/01, com o especial de Ano Novo (`post-05`): a usuária não conseg
 
 ## Resultado (preencher a partir de 31/01)
 
-Comparar (envios + salvamentos) ÷ alcance, o alcance e os seguidores novos: Reel x post, clean x giz e entre os temas. Com 14 peças de cada formato, é tendência, não certeza. `post-09` e `video-01` ensinam a mesma respiração: comparação direta entre os formatos.
+Comparar (envios + salvamentos) ÷ alcance, o alcance e os seguidores novos: Reel x post, clean x giz e entre os temas. Com 15 Reels e 13 posts, é tendência, não certeza. `post-09` e `video-01` ensinam a mesma respiração: comparação direta entre os formatos.
 
 ## Reels prontos para depois do teste
 

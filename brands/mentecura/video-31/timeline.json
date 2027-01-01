@@ -1,0 +1,23 @@
+{
+ "fps": 30,
+ "duration": 29.4,
+ "sig": 4.4,
+ "hookOut": 3.7,
+ "beats": [0.0, 3.9, 6.8, 9.6, 12.6, 15.7, 18.7],
+ "ctaT": 20.2,
+ "loopOut": 24.0,
+ "tinta": "#fff",
+ "clima": "tttcccc",
+ "raiz": 196,
+ "cobrancas": ["mudar tudo", "acordar às 5h", "dar conta de tudo", "ser outra pessoa"],
+ "textos": [
+  ["O ano é novo.<br>Você não precisa", "recomeçar."],
+  ["Mal virou o ano", "e já veio a cobrança."],
+  ["Virar outra pessoa", "da noite para o dia."],
+  ["Mas nada zerou", "à meia-noite."],
+  ["O que você construiu", "veio com você."],
+  ["Siga de onde parou,", "no seu ritmo."],
+  ["Não precisa recomeçar.", "Dá para só continuar."]
+ ],
+ "cta": ["Envie para quem já", "começou o ano se cobrando."]
+}
