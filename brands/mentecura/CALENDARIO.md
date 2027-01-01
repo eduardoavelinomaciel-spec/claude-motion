@@ -1,15 +1,16 @@
-# MenteCura: teste Reel x post, de 31/12/2026 a 27/01/2027
+# MenteCura: teste Reel x post, de 01/01/2027 a 28/01/2027
 
 1 publicação por dia, sempre às **19h** (Brasília), um dia Reel e no outro post: 14 Reels e 14 posts. Cada formato cai duas vezes em cada dia da semana e tem a mesma divisão de temas (7 identificação, 4 técnica, 3 "de onde vem"). Entre os posts, 7 clean e 7 letra de giz.
 Não mudar o horário durante o teste. Legendas na ordem em `LEGENDAS.txt` (em janeiro, a última hashtag é #janeirobranco).
 
 Antes do teste: qua, 30/12, `post-04` sugerido para o dia (falta confirmar se foi postado; não entra na conta).
 
+Início em 01/01, com o especial de Ano Novo (`post-05`): a usuária não conseguiu postar em 31/12, e o Reel desse dia (`video-27`) passou para qui, 28/01.
+
 **Números:** anotar 3 dias depois de cada publicação, só os que a usuária informar.
 
 | Data | Formato | Peça | Tema | Pasta | Status | Alcance | Envios | Salvamentos | Seguidores novos |
 |---|---|---|---|---|---|---|---|---|---|
-| qui, 31/12 | Reel | Melhorar não é uma linha reta | identificação | video-27 | a postar | | | | |
 | sex, 01/01 | Post (clean) | O ano é novo. Você não precisa recomeçar | identificação | post-05 | a postar | | | | |
 | sáb, 02/01 | Reel | Sua ansiedade não veio do nada | de onde vem | video-08 | a postar | | | | |
 | dom, 03/01 | Post (giz) | Você responde “tô bem” tão rápido | identificação | post-06 | a postar | | | | |
@@ -37,8 +38,9 @@ Antes do teste: qua, 30/12, `post-04` sugerido para o dia (falta confirmar se fo
 | seg, 25/01 | Post (clean) | Olhe para o ponto mais longe | técnica | post-15 | a postar | | | | |
 | ter, 26/01 | Reel | Abraço da borboleta | técnica | video-03 | a postar | | | | |
 | qua, 27/01 | Post (giz) | Você reescreveu a mensagem quatro vezes | identificação | post-16 | a postar | | | | |
+| qui, 28/01 | Reel | Melhorar não é uma linha reta | identificação | video-27 | a postar | | | | |
 
-## Resultado (preencher a partir de 30/01)
+## Resultado (preencher a partir de 31/01)
 
 Comparar (envios + salvamentos) ÷ alcance, o alcance e os seguidores novos: Reel x post, clean x giz e entre os temas. Com 14 peças de cada formato, é tendência, não certeza. `post-09` e `video-01` ensinam a mesma respiração: comparação direta entre os formatos.
 
