@@ -27,16 +27,22 @@ Versão 2, de 27/12/2026: refeita no formato dos vídeos em alta do nicho, a ped
   - Legenda TikTok: `Falei a mesma coisa em 2026. #skincare #anonovo`
 
 ## Sexta, 01/01
-- **12h · Identificação** (pronto: `entregas/caraderica-conta-nova/2027-01-01-12h.mp4`)
+- **12h · Especial de Ano Novo** (`entregas/caraderica-conta-nova/2027-01-01-especial-ano-novo.mp4`, composição `CaraDeRicaHumor-2027-01-01-especial`)
+  - Frase: Ano novo, vida nova. A maquiagem ainda é de 2026
+  - Legenda IG: `Primeira promessa do ano já quebrada. Quem mais acordou de maquiagem? #anonovo #maquiagem #humorfeminino #skincarebrasil`
+  - Legenda TikTok: `Quem mais acordou de maquiagem? #anonovo #maquiagem`
+- **19h · Identificação** (era o das 12h) (pronto: `entregas/caraderica-conta-nova/2027-01-01-12h.mp4`)
   - Frase: Meta de 2027: lavar o rosto antes de deitar. Não falei que é todo dia
   - Legenda IG: `Meta realista é meta cumprida. Qual é a sua? #skincare #anonovo #vidareal #skincarebrasil`
   - Legenda TikTok: `Meta realista é meta cumprida. #skincare #anonovo`
-- **19h · Conhecer o app** (pronto: `entregas/caraderica-conta-nova/2027-01-01-19h.mp4`)
-  - Frase: Eu na farmácia fingindo que entendo o rótulo
-  - Tela do app: Pare de errar sozinha
-  - Final: Conheça o app Cara de Rica ✨
-  - Legenda IG: `Leio tudo, faço cara de séria e levo o da embalagem bonita. Quem mais? #skincare #farmacia #vidareal #skincarebrasil`
-  - Legenda TikTok: `E levo o da embalagem bonita. Quem mais? #skincare #farmacia`
+- Neste dia não sai vídeo do app (pedido da usuária, 01/01).
+- **Guardado, sem data** (era o das 19h):
+  - **Conhecer o app** (pronto: `entregas/caraderica-conta-nova/2027-01-01-19h.mp4`)
+    - Frase: Eu na farmácia fingindo que entendo o rótulo
+    - Tela do app: Pare de errar sozinha
+    - Final: Conheça o app Cara de Rica ✨
+    - Legenda IG: `Leio tudo, faço cara de séria e levo o da embalagem bonita. Quem mais? #skincare #farmacia #vidareal #skincarebrasil`
+    - Legenda TikTok: `E levo o da embalagem bonita. Quem mais? #skincare #farmacia`
 
 ## Sábado, 02/01
 - **12h · Identificação** (pronto: `entregas/caraderica-conta-nova/2027-01-02-12h.mp4`)
