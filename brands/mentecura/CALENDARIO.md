@@ -6,6 +6,7 @@ Não mudar o horário durante o teste. Legendas na ordem em `LEGENDAS.txt` (em j
 Antes do teste: qua, 30/12, `post-04` sugerido para o dia (falta confirmar se foi postado; não entra na conta).
 
 Início em 01/01, com o especial de Ano Novo (`post-05`): a usuária não conseguiu postar em 31/12, e o Reel desse dia (`video-27`) passou para qui, 28/01.
+Versão em Reel do especial: `video-31`, aguardando aprovação da usuária. Se aprovada, troca o `post-05` em 01/01 (o teste fica com 15 Reels e 13 posts).
 
 **Números:** anotar 3 dias depois de cada publicação, só os que a usuária informar.
 
