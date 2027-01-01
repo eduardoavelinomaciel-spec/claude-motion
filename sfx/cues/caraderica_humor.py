@@ -7,7 +7,7 @@ import math
 import os
 
 from sfx.samples import load as _load
-from sfx.synth import SR, bandnoise
+from sfx.synth import SR, bandnoise, chime
 
 ID = os.environ["HUMOR_ID"]
 TIMELINE = "timelines/caraderica-humor.json"
@@ -33,6 +33,11 @@ def score(mix, tl):
     elif kind == "gota":
         for k in (0.06, 0.24, 0.45, 0.66, 0.86):
             mix.put(d * k, _load(V + "drop.wav"), 0.4, 0.1)
+    elif kind == "festa":  # taças e brilho de longe, com a festa já no fim
+        mix.put(0.25, _load(V + "clink.wav"), 0.35, -0.2)
+        mix.put(d * 0.3, chime([1046.5, 1318.5], dur=1.4, tau=0.5), 0.08, 0.3)
+        mix.put(d * 0.52, _load(V + "clink.wav"), 0.18, 0.3)
+        mix.put(d * 0.74, chime([880.0, 1174.7], dur=1.4, tau=0.5), 0.07, -0.3)
     else:
         t, i = 0.2, 0
         while t < d - 1.0:
