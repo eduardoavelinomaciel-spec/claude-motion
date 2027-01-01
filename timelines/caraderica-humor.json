@@ -3,7 +3,7 @@
   "duration": 7,
   "videos": [
     {"id": "2026-12-31", "clip": "h-mascara", "top": 1130, "sound": "creme", "text": ["Eu às 23h47 do dia 31", "tentando resolver o ano", "*inteiro com uma máscara*"]},
-    {"id": "2027-01-01-especial", "clip": "h-confete", "top": 1190, "sound": "festa", "text": ["Ano novo, vida nova.", "*A maquiagem ainda é de 2026*"]},
+    {"id": "2027-01-01-especial", "clip": "h-confete", "top": 1150, "sound": "festa", "text": ["Ano novo, vida nova.", "A maquiagem", "*ainda é de 2026*"]},
     {"id": "2027-01-01", "clip": "h-pia", "top": 1130, "sound": "agua", "text": ["Meta de 2027: lavar o rosto", "antes de deitar.", "*Não falei que é todo dia*"]},
     {"id": "2027-01-02", "clip": "h-roupao", "top": 1080, "sound": "creme", "text": ["“Vou só passar um creme”", "Eu, 40 minutos depois,", "porque é o único lugar", "*onde ninguém me chama*"]},
     {"id": "2027-01-04", "clip": "h-toalha", "top": 230, "sound": "creme", "text": ["Segunda-feira:", "0 paciência,", "*4 camadas de creme*"]},
