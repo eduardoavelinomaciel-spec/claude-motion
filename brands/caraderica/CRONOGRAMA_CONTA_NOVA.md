@@ -1,6 +1,8 @@
-# Cronograma — Cara de Rica, conta nova (31/12/2026 a 03/02/2027 · 70 Reels)
+# Cronograma — Cara de Rica, conta nova (01/01 a 03/02/2027 · 68 Reels)
 
-Início mudado para quinta, 31/12, a pedido da usuária: os vídeos de 29 e 30/12 passaram para 05 e 06/01, e as semanas a partir de 07/01 são novas.
+**Início em sexta, 01/01/2027** (a usuária não conseguiu postar em 31/12). Os outros dias não mudam. Os dois vídeos de 31/12 ficam guardados, sem data: o das 12h só serve para outra virada; o das 19h ainda serve em janeiro.
+
+Antes disso, início mudado para quinta, 31/12, a pedido da usuária: os vídeos de 29 e 30/12 passaram para 05 e 06/01, e as semanas a partir de 07/01 são novas.
 
 Versão 2, de 27/12/2026: refeita no formato dos vídeos em alta do nicho, a pedido da usuária (`REFERENCIAS_VIRAIS.md`). A versão 1 está no histórico do git.
 
@@ -12,7 +14,7 @@ Versão 2, de 27/12/2026: refeita no formato dos vídeos em alta do nicho, a ped
 - Não mostrar listas completas do app legíveis (dá para tirar print): só uma prévia, o resto borrado (pedido da usuária).
 - Telas do app: gravação da usuária de 27/12. Ficam de fora as telas com preço, marcas, condição de pele diagnosticada e aulas de acne.
 
-## Quinta, 31/12
+## Quinta, 31/12 (não postado, guardado sem data)
 - **12h · Identificação** (pronto: `entregas/caraderica-conta-nova/2026-12-31-12h.mp4`)
   - Frase: Eu às 23h47 do dia 31 tentando resolver o ano inteiro com uma máscara
   - Legenda IG: `Ainda dá tempo. Manda para quem vai virar o ano de máscara no rosto. #skincare #anonovo #humorfeminino #skincarebrasil`
